@@ -1,0 +1,223 @@
+{
+  "bandpass": {
+    "added_hz": [
+      408600000
+    ],
+    "contract": {
+      "bands": [
+        {
+          "hi": 398000000,
+          "label": "lower",
+          "lo": 303000000,
+          "maximum_db": -30,
+          "minimum_db": -200
+        },
+        {
+          "hi": 406000000,
+          "label": "channel",
+          "lo": 401000000,
+          "maximum_db": 0,
+          "minimum_db": -3.5
+        },
+        {
+          "hi": 503000000,
+          "label": "upper",
+          "lo": 408000000,
+          "maximum_db": -30,
+          "minimum_db": -200
+        }
+      ],
+      "guard_db": 0.5,
+      "legacy_hz": [
+        343000000,
+        403000000,
+        463000000
+      ]
+    },
+    "format": "nullbench-rf-suite/1",
+    "minimum_additional_acquisitions": 1,
+    "outcomes": {
+      "bandpass": {
+        "after": "fail",
+        "grid": "application_miss"
+      }
+    },
+    "tests_hz": [
+      343000000,
+      403000000,
+      463000000,
+      408600000
+    ]
+  },
+  "isolation": {
+    "added_hz": [
+      5412098000
+    ],
+    "contract": {
+      "bands": [
+        {
+          "hi": 6000000000,
+          "label": "isolation",
+          "lo": 100000000,
+          "maximum_db": -60,
+          "minimum_db": -200
+        }
+      ],
+      "guard_db": 1,
+      "legacy_hz": [
+        600900000,
+        1800700000,
+        3000500000
+      ]
+    },
+    "format": "nullbench-rf-suite/1",
+    "minimum_additional_acquisitions": 1,
+    "outcomes": {
+      "compensated": {
+        "after": "pass",
+        "grid": "pass_at_samples"
+      },
+      "isolation": {
+        "after": "fail",
+        "grid": "application_miss"
+      }
+    },
+    "tests_hz": [
+      600900000,
+      1800700000,
+      3000500000,
+      5412098000
+    ]
+  },
+  "microstrip": {
+    "added_hz": [
+      18250000000,
+      23250000000
+    ],
+    "contract": {
+      "bands": [
+        {
+          "hi": 50000000000,
+          "label": "transmission",
+          "lo": 1000000000,
+          "maximum_db": 1,
+          "minimum_db": -1
+        }
+      ],
+      "guard_db": 0.1,
+      "legacy_hz": [
+        1000000000,
+        3250000000,
+        5750000000
+      ]
+    },
+    "format": "nullbench-rf-suite/1",
+    "minimum_additional_acquisitions": 2,
+    "outcomes": {
+      "dut_stepline.s2p": {
+        "after": "fail",
+        "grid": "legacy_blocked"
+      },
+      "trl_line_-3_5mm.s2p": {
+        "after": "uncertain",
+        "grid": "unresolved"
+      },
+      "trl_line_0_5mm.s2p": {
+        "after": "pass",
+        "grid": "pass_at_samples"
+      },
+      "trl_line_4_0mm.s2p": {
+        "after": "pass",
+        "grid": "unresolved"
+      },
+      "trl_line_5_5mm.s2p": {
+        "after": "pass",
+        "grid": "unresolved"
+      },
+      "trl_line_6_5mm.s2p": {
+        "after": "fail",
+        "grid": "application_miss"
+      },
+      "trl_line_8_5mm.s2p": {
+        "after": "fail",
+        "grid": "application_miss"
+      }
+    },
+    "tests_hz": [
+      1000000000,
+      3250000000,
+      5750000000,
+      18250000000,
+      23250000000
+    ]
+  },
+  "pad10": {
+    "added_hz": [
+      5448092000
+    ],
+    "contract": {
+      "bands": [
+        {
+          "hi": 6000000000,
+          "label": "flat",
+          "lo": 100000000,
+          "maximum_db": -9.5,
+          "minimum_db": -10.5
+        }
+      ],
+      "guard_db": 0.1,
+      "legacy_hz": [
+        600900000,
+        1200800000,
+        1800700000
+      ]
+    },
+    "format": "nullbench-rf-suite/1",
+    "minimum_additional_acquisitions": 1,
+    "outcomes": {
+      "pad10": {
+        "after": "fail",
+        "grid": "application_miss"
+      }
+    },
+    "tests_hz": [
+      600900000,
+      1200800000,
+      1800700000,
+      5448092000
+    ]
+  },
+  "pad6": {
+    "added_hz": [],
+    "contract": {
+      "bands": [
+        {
+          "hi": 6000000000,
+          "label": "flat",
+          "lo": 100000000,
+          "maximum_db": -5.5,
+          "minimum_db": -6.5
+        }
+      ],
+      "guard_db": 0.1,
+      "legacy_hz": [
+        600900000,
+        1200800000,
+        1800700000
+      ]
+    },
+    "format": "nullbench-rf-suite/1",
+    "minimum_additional_acquisitions": 0,
+    "outcomes": {
+      "pad6": {
+        "after": "pass",
+        "grid": "unresolved"
+      }
+    },
+    "tests_hz": [
+      600900000,
+      1200800000,
+      1800700000
+    ]
+  }
+}

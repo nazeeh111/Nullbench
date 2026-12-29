@@ -1,0 +1,159 @@
+{
+  "binding_corner": [
+    [
+      "R1",
+      "in",
+      "out",
+      32.67
+    ],
+    [
+      "R2",
+      "out",
+      "0",
+      22220.0
+    ],
+    [
+      "L1",
+      "out",
+      "n1",
+      0.0102
+    ],
+    [
+      "C1",
+      "n1",
+      "n2",
+      8.364e-09
+    ],
+    [
+      "R3",
+      "n2",
+      "0",
+      37.05
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1010000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4.5e-11
+    ]
+  ],
+  "config": {
+    "build": "d0ecc83aa7f77",
+    "format": "nullbench-ridge-box/1",
+    "frequency_error_hz": 1,
+    "relative_tolerance": {
+      "C1": 0.02,
+      "C99": 0.125,
+      "L1": 0.02,
+      "R1": 0.01,
+      "R2": 0.01,
+      "R3": 0.05,
+      "R99": 0.01
+    }
+  },
+  "corner_at_nominal": 0.9505278656794361,
+  "format": "nullbench-box-result/1",
+  "max_shunt_siemens": 5.147907969951843e-06,
+  "model": "damped shunt trap",
+  "necessary_corner_ranges": {
+    "fine": [
+      [
+        1000,
+        16045,
+        "pass"
+      ],
+      [
+        16046,
+        16194,
+        "uncertain"
+      ],
+      [
+        16195,
+        18331,
+        "fail"
+      ],
+      [
+        18332,
+        18501,
+        "uncertain"
+      ],
+      [
+        18502,
+        42000,
+        "pass"
+      ]
+    ],
+    "quick": [
+      [
+        1000,
+        15830,
+        "pass"
+      ],
+      [
+        15831,
+        16305,
+        "uncertain"
+      ],
+      [
+        16306,
+        18206,
+        "fail"
+      ],
+      [
+        18207,
+        18752,
+        "uncertain"
+      ],
+      [
+        18753,
+        42000,
+        "pass"
+      ]
+    ]
+  },
+  "nominal": {
+    "band": "audio",
+    "cost_us": 88477,
+    "forest_gain": 0.9179103315180335,
+    "gain": 0.9179103315180336,
+    "guard": 0.012,
+    "hz": 18689,
+    "maximum": 1.04,
+    "minimum": 0.93,
+    "recipe": "quick",
+    "verdict": "fail"
+  },
+  "premium_us": 114,
+  "reactance_ohm": [
+    33.075445908891695,
+    121.73539400866517
+  ],
+  "universal": {
+    "band": "audio",
+    "bound_checks": 256,
+    "candidate_legacy_lower": [
+      0.9966784012778416,
+      0.9808673225210837,
+      0.9741569479010456,
+      0.9825864775756705
+    ],
+    "cheaper_excluded": 23794,
+    "cost_us": 88591,
+    "guard": 0.012,
+    "hz": 18206,
+    "max_with_error_and_guard": 0.9298875155080892,
+    "maximum": 1.04,
+    "minimum": 0.93,
+    "nominal_gain": 0.8201108847288895,
+    "recipe": "quick",
+    "reference_lower": 0.9906634861742291,
+    "remaining_gain_clearance": 0.00011248449191083448,
+    "upper_gain": 0.9058875155080892
+  }
+}

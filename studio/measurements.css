@@ -1,0 +1,15 @@
+.figure .box-pass,.figure .box-fail,.figure .box-uncertain{stroke-width:4;stroke-linecap:round;opacity:.79}
+.figure .box-fail{stroke:var(--bad)}.figure .box-pass{stroke:var(--good)}.figure .box-uncertain{stroke:var(--warn)}
+.figure .limit-rule{stroke:var(--warn);stroke-width:1.4;stroke-dasharray:4 4}
+.figure text.cap-label{fill:var(--warn)}
+#widthRead .kpi{font-size:37px}
+#widthRead p{max-width:65ch}
+#widthRead>.values{margin:10px 0}
+#widthRead .actions{margin-top:auto}
+.local-test{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);align-items:center}
+.local-test input{display:block;margin-top:8px;max-width:100%;font-size:12px}
+.local-test input::file-selector-button{font:inherit;border:1px solid var(--control);padding:8px 12px;background:var(--raised);color:var(--ink);border-radius:6px;margin-right:8px;cursor:pointer}
+.local-test #fileStatus{grid-column:1/-1}
+#fileStatus:empty{display:none}
+#paidGraph{margin-top:12px}
+@media(max-width:660px){.local-test{grid-template-columns:1fr}.lesson-tabs{gap:16px;scrollbar-width:thin;min-width:0}.lesson-tabs a{font-size:12px;line-height:1.25}.figure#widthPlot text{font-size:11px}}

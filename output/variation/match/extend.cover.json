@@ -1,0 +1,1 @@
+{"basis":["d5adbec991bbd","dc32460338c7d"],"bounds":[["1",0,345138],["2",1,218858]],"commands":[{"cost_us":218858,"mask":"2","test":{"hz":12760,"recipe":"fine"}},{"cost_us":345138,"mask":"1","test":{"hz":1799,"recipe":"fine"}}],"minimum_us":563996,"segments":64,"targets":46,"tests":[{"hz":12760,"recipe":"fine"},{"hz":1799,"recipe":"fine"}]}

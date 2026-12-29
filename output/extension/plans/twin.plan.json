@@ -1,0 +1,114 @@
+{
+  "binding": "f9695c3279876796a23798852a0481e83f46cdf009ca0897976b7d2e2d9382f6",
+  "fixed": [
+    {
+      "band": "base",
+      "buffer_s": 0.134217728,
+      "burst_cycles": 132,
+      "cost_us": 1416872,
+      "decimation": 1024,
+      "guard": 0.012,
+      "hz": 100,
+      "maximum": 1.02,
+      "minimum": 0.8,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.8
+    },
+    {
+      "band": "reject",
+      "buffer_s": 0.002097152,
+      "burst_cycles": 2609,
+      "cost_us": 96433,
+      "decimation": 16,
+      "guard": 0.012,
+      "hz": 9947,
+      "maximum": 0.06,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.008042625917362019
+    },
+    {
+      "band": "upper",
+      "buffer_s": 0.000131072,
+      "burst_cycles": 23355,
+      "cost_us": 81387,
+      "decimation": 1,
+      "guard": 0.012,
+      "hz": 93000,
+      "maximum": 1.02,
+      "minimum": 0.8,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0008602150537634409
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "7a711ebdb4e41a1106962d0bc7e3dd6630a89ed35e420dd0167c466667e87191",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "regression",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 1300,
+        "label": "base",
+        "lo": 100,
+        "maximum": 1.02,
+        "minimum": 0.8
+      },
+      {
+        "hi": 10100,
+        "label": "reject",
+        "lo": 9800,
+        "maximum": 0.06,
+        "minimum": 0
+      },
+      {
+        "hi": 94000,
+        "label": "upper",
+        "lo": 74000,
+        "maximum": 1.02,
+        "minimum": 0.8
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 100,
+        "recipe": "quick"
+      },
+      {
+        "hz": 9947,
+        "recipe": "quick"
+      },
+      {
+        "hz": 93000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "twin",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Twin-T rejection network",
+    "transfer_us": 30000
+  }
+}

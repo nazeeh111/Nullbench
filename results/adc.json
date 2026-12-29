@@ -1,0 +1,45 @@
+{
+  "policy": {
+    "advance": 48,
+    "cheaper_decisive": 0,
+    "common_starts": 157,
+    "extra_settings": 2,
+    "guard": 0.5,
+    "intervals": [
+      [
+        4076,
+        4120
+      ],
+      [
+        12336,
+        12371
+      ],
+      [
+        12373,
+        12373
+      ],
+      [
+        20572,
+        20609
+      ],
+      [
+        28824,
+        28824
+      ],
+      [
+        28826,
+        28861
+      ]
+    ],
+    "legacy_starts": [
+      2048,
+      8192,
+      16384,
+      24576,
+      30720
+    ],
+    "min_delta": 2,
+    "normalized_start": 4098,
+    "type": "adc-pair/1"
+  }
+}

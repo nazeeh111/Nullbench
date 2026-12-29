@@ -1,0 +1,132 @@
+{
+  "changes": 2,
+  "format": "nullbench-space/1",
+  "reference": [
+    [
+      "R1",
+      "in",
+      "a",
+      390
+    ],
+    [
+      "C1",
+      "a",
+      "b",
+      2.2e-08
+    ],
+    [
+      "L1",
+      "b",
+      "out",
+      0.0047
+    ],
+    [
+      "R2",
+      "out",
+      "0",
+      330
+    ],
+    [
+      "R3",
+      "out",
+      "c",
+      1000
+    ],
+    [
+      "C2",
+      "c",
+      "0",
+      4.7e-09
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1000000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4e-11
+    ]
+  ],
+  "replace": {
+    "C1": [
+      1.2e-08,
+      1.5e-08,
+      2.7e-08,
+      3.3e-08,
+      4.7e-08
+    ],
+    "L1": [
+      0.0015,
+      0.0022,
+      0.0033,
+      0.0039,
+      0.0068
+    ],
+    "R1": [
+      180,
+      270,
+      330,
+      470
+    ]
+  },
+  "spec": {
+    "bands": [
+      {
+        "hi": 1800,
+        "label": "dc",
+        "lo": 100,
+        "maximum": 0.19,
+        "minimum": 0
+      },
+      {
+        "hi": 20000,
+        "label": "tone",
+        "lo": 11000,
+        "maximum": 0.6,
+        "minimum": 0.34
+      },
+      {
+        "hi": 100000,
+        "label": "spur",
+        "lo": 70000,
+        "maximum": 0.19,
+        "minimum": 0
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 1000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 15500,
+        "recipe": "quick"
+      },
+      {
+        "hz": 100000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "match",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Loaded series matching section",
+    "transfer_us": 30000
+  }
+}

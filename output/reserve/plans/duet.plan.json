@@ -1,0 +1,264 @@
+{
+  "binding": "53e8765675b75988e33161cfd1c95544e19c8dd5cd19737d4303c2b0489f5365",
+  "fixed": [
+    {
+      "band": "flat",
+      "buffer_s": 0.016777216,
+      "burst_cycles": 364,
+      "cost_us": 227110,
+      "decimation": 128,
+      "guard": 0.012,
+      "hz": 1000,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.08
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.004194304,
+      "burst_cycles": 1372,
+      "cost_us": 112778,
+      "decimation": 32,
+      "guard": 0.012,
+      "hz": 5000,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.016
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 9871,
+      "cost_us": 84150,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 39000,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0020512820512820513
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 11127,
+      "cost_us": 83917,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 44000,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0018181818181818182
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 7967,
+      "cost_us": 84645,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 31415,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.002546554193856438
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 6675,
+      "cost_us": 85144,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 26266,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.00304576258280667
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 5643,
+      "cost_us": 87822,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 22063,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.003625980147758691
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 5148,
+      "cost_us": 88177,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 20098,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.003980495571698677
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 4106,
+      "cost_us": 89207,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 15967,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.005010333813490324
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 3775,
+      "cost_us": 89655,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 14655,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.005458887751620608
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 3139,
+      "cost_us": 90792,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 12129,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.006595762222771869
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.002097152,
+      "burst_cycles": 2650,
+      "cost_us": 96306,
+      "decimation": 16,
+      "guard": 0.012,
+      "hz": 10107,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.007915306223409519
+    },
+    {
+      "band": "flat",
+      "buffer_s": 0.002097152,
+      "burst_cycles": 2387,
+      "cost_us": 97212,
+      "decimation": 16,
+      "guard": 0.012,
+      "hz": 9069,
+      "maximum": 1.04,
+      "minimum": 0.94,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.008821259234755761
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "23fa0d1d30ad1961b49cc614006020d4d05e81db8b0b0f667d5cb8ae05910e21",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "regression",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 44000,
+        "label": "flat",
+        "lo": 1000,
+        "maximum": 1.04,
+        "minimum": 0.94
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 1000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 5000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 39000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 44000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "duet",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Two independently damped traps",
+    "transfer_us": 30000
+  }
+}

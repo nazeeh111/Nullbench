@@ -1,0 +1,124 @@
+{
+  "cases": {
+    "coupling": {
+      "distinct_n": 16,
+      "distinct_us": 3481679,
+      "greedy_n": 4,
+      "greedy_us": 2196380,
+      "minimum_n": 2,
+      "minimum_us": 1504041,
+      "unshared_n": 23,
+      "unshared_us": 8177607
+    },
+    "duet": {
+      "distinct_n": 79,
+      "distinct_us": 8109628,
+      "greedy_n": 13,
+      "greedy_us": 1660151,
+      "minimum_n": 9,
+      "minimum_us": 1314131,
+      "unshared_n": 88,
+      "unshared_us": 8898165
+    },
+    "ladder": {
+      "distinct_n": 9,
+      "distinct_us": 881918,
+      "greedy_n": 3,
+      "greedy_us": 390334,
+      "minimum_n": 2,
+      "minimum_us": 300423,
+      "unshared_n": 31,
+      "unshared_us": 2988352
+    },
+    "match": {
+      "distinct_n": 16,
+      "distinct_us": 1409019,
+      "greedy_n": 3,
+      "greedy_us": 265844,
+      "minimum_n": 3,
+      "minimum_us": 265844,
+      "unshared_n": 18,
+      "unshared_us": 1585411
+    },
+    "ridge": {
+      "distinct_n": 33,
+      "distinct_us": 3793102,
+      "greedy_n": 7,
+      "greedy_us": 1125277,
+      "minimum_n": 4,
+      "minimum_us": 860063,
+      "unshared_n": 33,
+      "unshared_us": 3793102
+    },
+    "sense": {
+      "distinct_n": 8,
+      "distinct_us": 881242,
+      "greedy_n": 3,
+      "greedy_us": 469601,
+      "minimum_n": 2,
+      "minimum_us": 352823,
+      "unshared_n": 21,
+      "unshared_us": 2399356
+    },
+    "shelf": {
+      "distinct_n": 2,
+      "distinct_us": 286084,
+      "greedy_n": 2,
+      "greedy_us": 286084,
+      "minimum_n": 1,
+      "minimum_us": 204092,
+      "unshared_n": 16,
+      "unshared_us": 1678172
+    },
+    "snubber": {
+      "distinct_n": 2,
+      "distinct_us": 170861,
+      "greedy_n": 2,
+      "greedy_us": 170861,
+      "minimum_n": 2,
+      "minimum_us": 170861,
+      "unshared_n": 41,
+      "unshared_us": 3497483
+    },
+    "tank": {
+      "distinct_n": 45,
+      "distinct_us": 3957496,
+      "greedy_n": 4,
+      "greedy_us": 359249,
+      "minimum_n": 3,
+      "minimum_us": 265485,
+      "unshared_n": 45,
+      "unshared_us": 3957496
+    },
+    "twin": {
+      "distinct_n": 0,
+      "distinct_us": 0,
+      "greedy_n": 0,
+      "greedy_us": 0,
+      "minimum_n": 0,
+      "minimum_us": 0,
+      "unshared_n": 0,
+      "unshared_us": 0
+    },
+    "window": {
+      "distinct_n": 17,
+      "distinct_us": 2401545,
+      "greedy_n": 5,
+      "greedy_us": 1249716,
+      "minimum_n": 4,
+      "minimum_us": 1097306,
+      "unshared_n": 39,
+      "unshared_us": 10778160
+    }
+  },
+  "totals": {
+    "distinct_n": 227,
+    "distinct_us": 25372574,
+    "greedy_n": 46,
+    "greedy_us": 8173497,
+    "minimum_n": 32,
+    "minimum_us": 6335069,
+    "unshared_n": 355,
+    "unshared_us": 47753304
+  }
+}

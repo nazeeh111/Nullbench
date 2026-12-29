@@ -1,0 +1,7310 @@
+{
+ "d0015f85faec7": {
+  "status": "initial_failure"
+ },
+ "d00196f90aaf6": {
+  "status": "initial_failure"
+ },
+ "d00544ef3a1de": {
+  "status": "initial_failure"
+ },
+ "d005c9c6f61c7": {
+  "status": "initial_failure"
+ },
+ "d005e0462dd7c": {
+  "status": "initial_failure"
+ },
+ "d009a83942629": {
+  "status": "initial_uncertain"
+ },
+ "d00a7fb98d991": {
+  "status": "initial_failure"
+ },
+ "d00ac428a83d4": {
+  "status": "conforming_on_grid"
+ },
+ "d00bcb0e22503": {
+  "status": "initial_failure"
+ },
+ "d00ca05bc2bbf": {
+  "status": "initial_failure"
+ },
+ "d00e0a263ee94": {
+  "status": "initial_failure"
+ },
+ "d00e7cd6cc66a": {
+  "status": "initial_failure"
+ },
+ "d00f9841c3d26": {
+  "status": "initial_failure"
+ },
+ "d01011db6740c": {
+  "status": "initial_failure"
+ },
+ "d010aca7ab708": {
+  "status": "initial_failure"
+ },
+ "d0162ed29b7a9": {
+  "status": "initial_failure"
+ },
+ "d01903929879b": {
+  "status": "initial_failure"
+ },
+ "d01ac8ead3c7f": {
+  "status": "initial_failure"
+ },
+ "d01b22a38207f": {
+  "status": "conforming_on_grid"
+ },
+ "d01f8cef64475": {
+  "status": "conforming_on_grid"
+ },
+ "d02041ec33017": {
+  "status": "initial_failure"
+ },
+ "d0222354fd39a": {
+  "status": "conforming_on_grid"
+ },
+ "d022d6f801d93": {
+  "status": "initial_failure"
+ },
+ "d02498502ad97": {
+  "status": "initial_failure"
+ },
+ "d02a0e49710f3": {
+  "status": "initial_failure"
+ },
+ "d02dd38473926": {
+  "status": "initial_failure"
+ },
+ "d03131e0162ac": {
+  "status": "initial_failure"
+ },
+ "d0319d51a1727": {
+  "status": "initial_failure"
+ },
+ "d03211273acba": {
+  "status": "initial_failure"
+ },
+ "d03658c69c77a": {
+  "status": "initial_failure"
+ },
+ "d03897d1c0da7": {
+  "status": "initial_failure"
+ },
+ "d03b35b5c831c": {
+  "status": "initial_failure"
+ },
+ "d03c39053d7e7": {
+  "status": "initial_failure"
+ },
+ "d0420f45beab1": {
+  "status": "initial_failure"
+ },
+ "d042e017337f2": {
+  "status": "initial_failure"
+ },
+ "d042e07a2352c": {
+  "status": "initial_failure"
+ },
+ "d04330227425b": {
+  "status": "initial_failure"
+ },
+ "d0443e7c6e8a0": {
+  "status": "initial_failure"
+ },
+ "d0451754c1cd5": {
+  "status": "unresolved"
+ },
+ "d04aa97537800": {
+  "status": "initial_failure"
+ },
+ "d04bba163f9b7": {
+  "status": "initial_failure"
+ },
+ "d050efb2da6cd": {
+  "status": "initial_uncertain"
+ },
+ "d05244276e2dd": {
+  "status": "initial_failure"
+ },
+ "d0531dafe3d84": {
+  "status": "conforming_on_grid"
+ },
+ "d0541f1092ef0": {
+  "status": "conforming_on_grid"
+ },
+ "d056afde00bc0": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 39556,
+   "clearance": 0.000393454809,
+   "cost_us": 84077,
+   "gain": 0.462393454809,
+   "hz": 40425,
+   "recipe": "quick",
+   "ties": 18
+  }
+ },
+ "d057d79c1af48": {
+  "status": "initial_failure"
+ },
+ "d05ea7dcf2d99": {
+  "status": "initial_failure"
+ },
+ "d05ec7799a286": {
+  "status": "initial_failure"
+ },
+ "d05f087b44842": {
+  "status": "initial_failure"
+ },
+ "d065d5dbe5a4e": {
+  "status": "conforming_on_grid"
+ },
+ "d06bcab8b7a65": {
+  "status": "initial_failure"
+ },
+ "d06c1d1caee3a": {
+  "status": "initial_failure"
+ },
+ "d06fd5b835c84": {
+  "status": "initial_failure"
+ },
+ "d071de1c948a5": {
+  "status": "initial_failure"
+ },
+ "d0725be01a9da": {
+  "status": "initial_failure"
+ },
+ "d07293e6066a0": {
+  "status": "initial_failure"
+ },
+ "d0738738c574f": {
+  "status": "conforming_on_grid"
+ },
+ "d0751f9c37fdb": {
+  "status": "initial_failure"
+ },
+ "d075543706692": {
+  "status": "initial_failure"
+ },
+ "d0780d9abb3dc": {
+  "status": "initial_failure"
+ },
+ "d07e5a5292691": {
+  "status": "initial_failure"
+ },
+ "d082a6e09cbe4": {
+  "status": "initial_failure"
+ },
+ "d083f93989232": {
+  "status": "initial_failure"
+ },
+ "d084ed8d911ed": {
+  "status": "initial_failure"
+ },
+ "d08560f1a03af": {
+  "status": "initial_failure"
+ },
+ "d089b157eefdc": {
+  "status": "initial_failure"
+ },
+ "d08afcea03347": {
+  "status": "initial_failure"
+ },
+ "d08cd95d6f3c0": {
+  "status": "initial_failure"
+ },
+ "d08cef578f373": {
+  "status": "initial_failure"
+ },
+ "d08fe9cc81412": {
+  "status": "initial_failure"
+ },
+ "d0933a076edbf": {
+  "status": "initial_failure"
+ },
+ "d093adfec7209": {
+  "status": "initial_failure"
+ },
+ "d0968bd012a02": {
+  "status": "initial_failure"
+ },
+ "d09de949cb98a": {
+  "status": "conforming_on_grid"
+ },
+ "d09fb7128df22": {
+  "status": "initial_failure"
+ },
+ "d0a865fa3652a": {
+  "status": "initial_failure"
+ },
+ "d0abec54ec4e9": {
+  "status": "initial_failure"
+ },
+ "d0ad3b1496f8e": {
+  "status": "initial_failure"
+ },
+ "d0afaf023b4a8": {
+  "status": "initial_failure"
+ },
+ "d0b5757104680": {
+  "status": "conforming_on_grid"
+ },
+ "d0b7e9eba0876": {
+  "status": "initial_failure"
+ },
+ "d0b8dee69654f": {
+  "status": "initial_uncertain"
+ },
+ "d0b90630ba363": {
+  "status": "initial_failure"
+ },
+ "d0be7c4cbed7a": {
+  "status": "initial_failure"
+ },
+ "d0c28ce1c4cde": {
+  "status": "initial_failure"
+ },
+ "d0c33249767a0": {
+  "status": "initial_failure"
+ },
+ "d0c39a67ab057": {
+  "status": "initial_failure"
+ },
+ "d0c50061e2142": {
+  "status": "initial_failure"
+ },
+ "d0c6982577142": {
+  "status": "initial_failure"
+ },
+ "d0cbb5a9d9569": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7405,
+   "clearance": 0.000584904345,
+   "cost_us": 82153,
+   "gain": 0.462584904345,
+   "hz": 72530,
+   "recipe": "quick",
+   "ties": 17
+  }
+ },
+ "d0cc4b3b91bf9": {
+  "status": "initial_failure"
+ },
+ "d0cf4346a8da0": {
+  "status": "initial_failure"
+ },
+ "d0d109f57d08b": {
+  "status": "initial_failure"
+ },
+ "d0d17371a53c1": {
+  "status": "initial_failure"
+ },
+ "d0d38a21c5a0b": {
+  "status": "initial_failure"
+ },
+ "d0d4420d917a4": {
+  "status": "initial_failure"
+ },
+ "d0d5810a602c0": {
+  "status": "initial_failure"
+ },
+ "d0d6eb27e2f15": {
+  "status": "initial_failure"
+ },
+ "d0dd6c85ed590": {
+  "status": "initial_failure"
+ },
+ "d0e0feb650888": {
+  "status": "initial_failure"
+ },
+ "d0e12c66ac3af": {
+  "status": "initial_failure"
+ },
+ "d0e1c904f9853": {
+  "status": "initial_failure"
+ },
+ "d0e286eb5e1a3": {
+  "status": "initial_failure"
+ },
+ "d0e298e6035c8": {
+  "status": "initial_failure"
+ },
+ "d0e96edeaa099": {
+  "status": "initial_failure"
+ },
+ "d0ead42fd4010": {
+  "status": "initial_failure"
+ },
+ "d0eb94abb1cb1": {
+  "status": "initial_failure"
+ },
+ "d0ebf31b08e7d": {
+  "status": "initial_failure"
+ },
+ "d0edaf273d1dc": {
+  "status": "initial_failure"
+ },
+ "d0f0cd00166b2": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 36757,
+   "clearance": 0.000238313889,
+   "cost_us": 83949,
+   "gain": 0.462238313889,
+   "hz": 43220,
+   "recipe": "quick",
+   "ties": 13
+  }
+ },
+ "d0f1219f62ac1": {
+  "status": "initial_failure"
+ },
+ "d0f216e84d121": {
+  "status": "initial_failure"
+ },
+ "d0f286746cb83": {
+  "status": "initial_failure"
+ },
+ "d0f463d435b7e": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 22364,
+   "clearance": 0.00036208992,
+   "cost_us": 82439,
+   "gain": 0.46236208992,
+   "hz": 57596,
+   "recipe": "quick",
+   "ties": 17
+  }
+ },
+ "d0f543b5cad15": {
+  "status": "initial_failure"
+ },
+ "d0f78ea28981b": {
+  "status": "conforming_on_grid"
+ },
+ "d0f943d0e9c3e": {
+  "status": "initial_failure"
+ },
+ "d0f95b2073051": {
+  "status": "initial_failure"
+ },
+ "d0fea26a04775": {
+  "status": "initial_failure"
+ },
+ "d10279f855587": {
+  "status": "initial_failure"
+ },
+ "d10447d7704cc": {
+  "status": "initial_failure"
+ },
+ "d1045842f90cf": {
+  "status": "initial_failure"
+ },
+ "d1047ab54db74": {
+  "status": "initial_failure"
+ },
+ "d1059590d1544": {
+  "status": "initial_failure"
+ },
+ "d108f5368e622": {
+  "status": "conforming_on_grid"
+ },
+ "d10a6f5050e6e": {
+  "status": "initial_failure"
+ },
+ "d1100ccca81a9": {
+  "status": "conforming_on_grid"
+ },
+ "d11197a35cfb5": {
+  "status": "initial_failure"
+ },
+ "d111a6962d4f8": {
+  "status": "initial_failure"
+ },
+ "d11b046f0120d": {
+  "status": "initial_failure"
+ },
+ "d11bfd652ef5c": {
+  "status": "initial_failure"
+ },
+ "d11c336eeffae": {
+  "status": "initial_failure"
+ },
+ "d11d28cfac0db": {
+  "status": "initial_failure"
+ },
+ "d120a1ef17ef4": {
+  "status": "initial_failure"
+ },
+ "d122f2b502413": {
+  "status": "initial_failure"
+ },
+ "d12a345f693c4": {
+  "status": "initial_failure"
+ },
+ "d12cd5b52dff1": {
+  "status": "initial_failure"
+ },
+ "d1351350c468c": {
+  "status": "initial_failure"
+ },
+ "d13b5301e8cce": {
+  "status": "initial_failure"
+ },
+ "d13d5562a5e3d": {
+  "status": "initial_failure"
+ },
+ "d140d70c2185b": {
+  "status": "initial_failure"
+ },
+ "d145c2ddfc188": {
+  "status": "initial_failure"
+ },
+ "d1485e3bcfde0": {
+  "status": "initial_failure"
+ },
+ "d14901e5ced8d": {
+  "status": "initial_failure"
+ },
+ "d14b1d8086b7f": {
+  "status": "conforming_on_grid"
+ },
+ "d14d06374f78a": {
+  "status": "initial_failure"
+ },
+ "d1535f4553415": {
+  "status": "initial_failure"
+ },
+ "d1547f7030258": {
+  "status": "conforming_on_grid"
+ },
+ "d15ac490c4ae6": {
+  "status": "initial_failure"
+ },
+ "d15ad2c435cc1": {
+  "status": "initial_failure"
+ },
+ "d15b4c619b3ef": {
+  "status": "initial_failure"
+ },
+ "d15d5ba47f38e": {
+  "status": "initial_failure"
+ },
+ "d15f64e02d9bb": {
+  "status": "initial_failure"
+ },
+ "d15fbd7051149": {
+  "status": "conforming_on_grid"
+ },
+ "d15fe5cd6c5fc": {
+  "status": "initial_failure"
+ },
+ "d162ddc175819": {
+  "status": "initial_failure"
+ },
+ "d164bc8adf476": {
+  "status": "initial_failure"
+ },
+ "d166027ecf9e3": {
+  "status": "initial_failure"
+ },
+ "d16d235571990": {
+  "status": "initial_failure"
+ },
+ "d16d6c7390501": {
+  "status": "initial_failure"
+ },
+ "d170b47e765b7": {
+  "status": "initial_failure"
+ },
+ "d173279137dd8": {
+  "status": "conforming_on_grid"
+ },
+ "d173e7c201871": {
+  "status": "initial_failure"
+ },
+ "d178dca3b0a19": {
+  "status": "initial_failure"
+ },
+ "d179207b44a0c": {
+  "status": "initial_failure"
+ },
+ "d17ab98f53097": {
+  "status": "initial_failure"
+ },
+ "d17b8927ef9e8": {
+  "status": "initial_failure"
+ },
+ "d182a7036d3e9": {
+  "status": "initial_failure"
+ },
+ "d188ed4955aa3": {
+  "status": "initial_failure"
+ },
+ "d189baf44c0dc": {
+  "status": "initial_failure"
+ },
+ "d189be10c2d67": {
+  "status": "initial_failure"
+ },
+ "d18a6c8c8f535": {
+  "status": "initial_uncertain"
+ },
+ "d1904e151242e": {
+  "status": "initial_failure"
+ },
+ "d19286ff62987": {
+  "status": "initial_failure"
+ },
+ "d1936b9c8f2d1": {
+  "status": "initial_failure"
+ },
+ "d197b047973b9": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 30618,
+   "clearance": 0.000258445765,
+   "cost_us": 82671,
+   "gain": 0.462258445765,
+   "hz": 49353,
+   "recipe": "quick",
+   "ties": 10
+  }
+ },
+ "d197d274f295d": {
+  "status": "conforming_on_grid"
+ },
+ "d1989d045ee5a": {
+  "status": "initial_failure"
+ },
+ "d19bc56bacca3": {
+  "status": "conforming_on_grid"
+ },
+ "d19be0476a970": {
+  "status": "initial_failure"
+ },
+ "d19d9eb052455": {
+  "status": "initial_failure"
+ },
+ "d19e844961abe": {
+  "status": "initial_failure"
+ },
+ "d1a1ec77ebaf8": {
+  "status": "initial_failure"
+ },
+ "d1a263fc1aa02": {
+  "status": "initial_failure"
+ },
+ "d1a3eea1ed12f": {
+  "status": "initial_failure"
+ },
+ "d1a4ca1557357": {
+  "status": "initial_failure"
+ },
+ "d1a5a33206363": {
+  "status": "initial_failure"
+ },
+ "d1a72359126fa": {
+  "status": "initial_failure"
+ },
+ "d1ab965e07a1e": {
+  "status": "initial_failure"
+ },
+ "d1abc9a06f8de": {
+  "status": "conforming_on_grid"
+ },
+ "d1ade57e1e8c5": {
+  "status": "initial_failure"
+ },
+ "d1aeed9f86ba9": {
+  "status": "conforming_on_grid"
+ },
+ "d1b115793a06f": {
+  "status": "initial_failure"
+ },
+ "d1b30aeaa4c2e": {
+  "status": "initial_failure"
+ },
+ "d1b6ae80edcdb": {
+  "status": "initial_failure"
+ },
+ "d1b6f83c314f7": {
+  "status": "initial_failure"
+ },
+ "d1ba1c70b94c5": {
+  "status": "initial_failure"
+ },
+ "d1baea5b34705": {
+  "status": "initial_failure"
+ },
+ "d1bbecbd80403": {
+  "status": "initial_failure"
+ },
+ "d1bda8d8f8924": {
+  "status": "initial_failure"
+ },
+ "d1bf8788a33a3": {
+  "status": "initial_failure"
+ },
+ "d1c7e391073b0": {
+  "status": "conforming_on_grid"
+ },
+ "d1c841e00ab4a": {
+  "status": "initial_failure"
+ },
+ "d1c93d6b0b5cd": {
+  "status": "initial_failure"
+ },
+ "d1cd876a56dca": {
+  "status": "initial_failure"
+ },
+ "d1cdddf806fd3": {
+  "status": "initial_failure"
+ },
+ "d1d29f1a9a482": {
+  "status": "initial_failure"
+ },
+ "d1d519220ca0b": {
+  "status": "initial_failure"
+ },
+ "d1d919cdc1c93": {
+  "status": "initial_failure"
+ },
+ "d1d97de8b3723": {
+  "status": "initial_failure"
+ },
+ "d1dd71fe1abef": {
+  "status": "initial_failure"
+ },
+ "d1e00ee761fbf": {
+  "status": "initial_failure"
+ },
+ "d1e246d5fed9a": {
+  "status": "initial_uncertain"
+ },
+ "d1e6b29c43c33": {
+  "status": "initial_failure"
+ },
+ "d1e7049ecd877": {
+  "status": "initial_failure"
+ },
+ "d1e7204bcc41b": {
+  "status": "initial_failure"
+ },
+ "d1e76fd59851e": {
+  "status": "initial_failure"
+ },
+ "d1e8aa093d3d1": {
+  "status": "initial_uncertain"
+ },
+ "d1eb33d1e822e": {
+  "status": "initial_failure"
+ },
+ "d1ec23418a9f6": {
+  "status": "initial_failure"
+ },
+ "d1ec9ae135a6c": {
+  "status": "initial_failure"
+ },
+ "d1edd46fe5f75": {
+  "status": "initial_failure"
+ },
+ "d1ee815e28755": {
+  "status": "initial_failure"
+ },
+ "d1f0b8401031d": {
+  "status": "initial_failure"
+ },
+ "d1f2c5c9cd8d0": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 33272,
+   "clearance": 0.000119256476,
+   "cost_us": 82763,
+   "gain": 0.462119256476,
+   "hz": 46702,
+   "recipe": "quick",
+   "ties": 6
+  }
+ },
+ "d1f5fb84e86a8": {
+  "status": "conforming_on_grid"
+ },
+ "d1f705217b938": {
+  "status": "initial_failure"
+ },
+ "d1f7d1c4dd16f": {
+  "status": "initial_failure"
+ },
+ "d1f88a151cbf6": {
+  "status": "initial_failure"
+ },
+ "d1f977a93eb8a": {
+  "status": "initial_failure"
+ },
+ "d1fc9ca8a78e5": {
+  "status": "initial_failure"
+ },
+ "d201187de6176": {
+  "status": "initial_failure"
+ },
+ "d2051fe14b0f9": {
+  "status": "initial_uncertain"
+ },
+ "d205761c34381": {
+  "status": "initial_failure"
+ },
+ "d205f4b7719b1": {
+  "status": "initial_failure"
+ },
+ "d2073b9924456": {
+  "status": "initial_failure"
+ },
+ "d2083385dce40": {
+  "status": "initial_failure"
+ },
+ "d20ab61d2635e": {
+  "status": "initial_failure"
+ },
+ "d20c56046f7df": {
+  "status": "initial_failure"
+ },
+ "d21091ff88bcf": {
+  "status": "initial_failure"
+ },
+ "d2109532d6621": {
+  "status": "initial_failure"
+ },
+ "d210db1154350": {
+  "status": "conforming_on_grid"
+ },
+ "d2119a7f64346": {
+  "status": "initial_failure"
+ },
+ "d212e58de7c32": {
+  "status": "initial_failure"
+ },
+ "d2148d977d475": {
+  "status": "initial_failure"
+ },
+ "d222c4f44788e": {
+  "status": "initial_failure"
+ },
+ "d224b61fa459b": {
+  "status": "initial_uncertain"
+ },
+ "d226a41fe092b": {
+  "status": "initial_failure"
+ },
+ "d2279217557be": {
+  "status": "initial_failure"
+ },
+ "d22a651433f1c": {
+  "status": "initial_failure"
+ },
+ "d22b211a9c9e0": {
+  "status": "initial_failure"
+ },
+ "d230307e64f89": {
+  "status": "initial_failure"
+ },
+ "d23040d193ec8": {
+  "status": "initial_failure"
+ },
+ "d23b09525f1d6": {
+  "status": "initial_failure"
+ },
+ "d23b35516644e": {
+  "status": "initial_failure"
+ },
+ "d23b3a7be906d": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 80000,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 80000,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 0,
+   "clearance": 0.290628360261,
+   "cost_us": 82050,
+   "gain": 0.752628360261,
+   "hz": 80000,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d2402b8acb873": {
+  "status": "initial_failure"
+ },
+ "d240e9835926c": {
+  "status": "initial_failure"
+ },
+ "d241612800daf": {
+  "status": "initial_failure"
+ },
+ "d2465c27fa3c6": {
+  "status": "initial_failure"
+ },
+ "d24760be2d51f": {
+  "status": "initial_failure"
+ },
+ "d2496d6fe5226": {
+  "status": "initial_failure"
+ },
+ "d2498415d8e4b": {
+  "status": "initial_failure"
+ },
+ "d24c9e7d51d32": {
+  "status": "conforming_on_grid"
+ },
+ "d24cf362c70f4": {
+  "status": "initial_failure"
+ },
+ "d256af21c12a3": {
+  "status": "conforming_on_grid"
+ },
+ "d26352261d3c6": {
+  "status": "initial_failure"
+ },
+ "d2641696f6b9e": {
+  "status": "initial_failure"
+ },
+ "d268c088093b5": {
+  "status": "initial_failure"
+ },
+ "d269d391d9603": {
+  "status": "conforming_on_grid"
+ },
+ "d2701ca18264a": {
+  "status": "initial_failure"
+ },
+ "d2759f140a654": {
+  "status": "initial_failure"
+ },
+ "d276122c0a6cd": {
+  "status": "initial_failure"
+ },
+ "d2773d8f8ab0d": {
+  "status": "initial_failure"
+ },
+ "d277f5fa7df25": {
+  "status": "initial_failure"
+ },
+ "d27c986e8e812": {
+  "status": "initial_failure"
+ },
+ "d27d2fd36b1cd": {
+  "status": "initial_failure"
+ },
+ "d280df0a2505f": {
+  "status": "initial_failure"
+ },
+ "d28215c76ba0d": {
+  "status": "initial_failure"
+ },
+ "d2825d8d18513": {
+  "status": "initial_failure"
+ },
+ "d28349830d167": {
+  "status": "initial_failure"
+ },
+ "d28458a6b2b36": {
+  "status": "initial_failure"
+ },
+ "d2847aa38dba7": {
+  "status": "initial_failure"
+ },
+ "d2856b6d499e1": {
+  "status": "initial_failure"
+ },
+ "d28601a5ff304": {
+  "status": "initial_failure"
+ },
+ "d28624e4b90d9": {
+  "status": "initial_failure"
+ },
+ "d286a6d80363c": {
+  "status": "initial_failure"
+ },
+ "d2892cc03f113": {
+  "status": "conforming_on_grid"
+ },
+ "d289abc9c8170": {
+  "status": "initial_failure"
+ },
+ "d28f97272144d": {
+  "status": "initial_failure"
+ },
+ "d2931e6f2f3ff": {
+  "status": "initial_failure"
+ },
+ "d296ed8be2985": {
+  "status": "initial_failure"
+ },
+ "d298cf7e8cad4": {
+  "status": "conforming_on_grid"
+ },
+ "d2995d8f971c5": {
+  "status": "initial_uncertain"
+ },
+ "d299b80e4b947": {
+  "status": "initial_failure"
+ },
+ "d29a11fb660ff": {
+  "status": "initial_failure"
+ },
+ "d29b2ab589096": {
+  "status": "initial_failure"
+ },
+ "d2a106c211e2f": {
+  "status": "initial_failure"
+ },
+ "d2a4ffbbb4576": {
+  "status": "initial_failure"
+ },
+ "d2a6b7e809e8c": {
+  "status": "initial_failure"
+ },
+ "d2a7d63a7c049": {
+  "status": "conforming_on_grid"
+ },
+ "d2a8595b1e2ad": {
+  "status": "initial_failure"
+ },
+ "d2a9c656a4c59": {
+  "status": "initial_failure"
+ },
+ "d2aadea4c0b77": {
+  "status": "conforming_on_grid"
+ },
+ "d2aeef458b56a": {
+  "status": "initial_failure"
+ },
+ "d2aff5a9cf5fa": {
+  "status": "initial_failure"
+ },
+ "d2b12ed7e3770": {
+  "status": "initial_failure"
+ },
+ "d2b2097266df4": {
+  "status": "conforming_on_grid"
+ },
+ "d2b73485a4e74": {
+  "status": "initial_uncertain"
+ },
+ "d2b7e7f1091ee": {
+  "status": "initial_failure"
+ },
+ "d2bc0c83b1f78": {
+  "status": "initial_failure"
+ },
+ "d2c0665a091a8": {
+  "status": "conforming_on_grid"
+ },
+ "d2c0dd8711096": {
+  "status": "initial_failure"
+ },
+ "d2c1ca6bde774": {
+  "status": "initial_failure"
+ },
+ "d2c7801b1cf0f": {
+  "status": "conforming_on_grid"
+ },
+ "d2c8e19bdfc7c": {
+  "status": "initial_failure"
+ },
+ "d2cdd0c315900": {
+  "status": "conforming_on_grid"
+ },
+ "d2cde49a4daed": {
+  "status": "initial_uncertain"
+ },
+ "d2cec789bd9cf": {
+  "status": "conforming_on_grid"
+ },
+ "d2d14e60fc7bd": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35630,
+   "clearance": 0.000241942059,
+   "cost_us": 83902,
+   "gain": 0.462241942059,
+   "hz": 44346,
+   "recipe": "quick",
+   "ties": 11
+  }
+ },
+ "d2d1766ae6338": {
+  "status": "initial_uncertain"
+ },
+ "d2d18da576aae": {
+  "status": "initial_failure"
+ },
+ "d2d41b8f26d89": {
+  "status": "initial_failure"
+ },
+ "d2d4335edaf69": {
+  "status": "initial_failure"
+ },
+ "d2d5f2f42fc4a": {
+  "status": "initial_failure"
+ },
+ "d2d785d9937ad": {
+  "status": "conforming_on_grid"
+ },
+ "d2d8575240fb0": {
+  "status": "initial_failure"
+ },
+ "d2d932d72ac0a": {
+  "status": "initial_uncertain"
+ },
+ "d2da6662357e1": {
+  "status": "conforming_on_grid"
+ },
+ "d2dc22c89fcb2": {
+  "status": "conforming_on_grid"
+ },
+ "d2ddfbbb8c486": {
+  "status": "initial_failure"
+ },
+ "d2df720b1762f": {
+  "status": "initial_failure"
+ },
+ "d2dfbf1bbfb98": {
+  "status": "initial_failure"
+ },
+ "d2e0e3f46633b": {
+  "status": "initial_failure"
+ },
+ "d2e1dec77f76a": {
+  "status": "initial_failure"
+ },
+ "d2e3d88a791ad": {
+  "status": "initial_failure"
+ },
+ "d2e493ba650ab": {
+  "status": "initial_failure"
+ },
+ "d2e4a570cc361": {
+  "status": "initial_failure"
+ },
+ "d2e5778b00f31": {
+  "status": "conforming_on_grid"
+ },
+ "d2e8c6f674a62": {
+  "status": "initial_failure"
+ },
+ "d2e8fc48caadf": {
+  "status": "initial_failure"
+ },
+ "d2eb26c9f5ff5": {
+  "status": "conforming_on_grid"
+ },
+ "d2eb6cfd15792": {
+  "status": "initial_failure"
+ },
+ "d2ec232c5df55": {
+  "status": "initial_failure"
+ },
+ "d2f419771380e": {
+  "status": "initial_failure"
+ },
+ "d2f9a6df1a1f4": {
+  "status": "initial_failure"
+ },
+ "d2ffe748f50cd": {
+  "status": "initial_failure"
+ },
+ "d3000686ec6ac": {
+  "status": "initial_uncertain"
+ },
+ "d301cd2d93d4b": {
+  "status": "initial_failure"
+ },
+ "d304ab7927cea": {
+  "status": "initial_failure"
+ },
+ "d305f3c8b4cc6": {
+  "status": "initial_failure"
+ },
+ "d314d60ce628d": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 39556,
+   "clearance": 8.841503e-05,
+   "cost_us": 84077,
+   "gain": 0.46208841503,
+   "hz": 40425,
+   "recipe": "quick",
+   "ties": 5
+  }
+ },
+ "d319334b9ff21": {
+  "status": "initial_failure"
+ },
+ "d31a4e45a6f7a": {
+  "status": "initial_failure"
+ },
+ "d31a9bd9e8254": {
+  "status": "initial_failure"
+ },
+ "d31b33fdc9fc9": {
+  "status": "initial_failure"
+ },
+ "d31b5b5a96715": {
+  "status": "initial_failure"
+ },
+ "d31babb310ec3": {
+  "status": "initial_failure"
+ },
+ "d31cf166a5d05": {
+  "status": "initial_failure"
+ },
+ "d320ba4ba0cf1": {
+  "status": "initial_failure"
+ },
+ "d321b4a2c441c": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 26880,
+   "clearance": 0.000203588635,
+   "cost_us": 82557,
+   "gain": 0.462203588635,
+   "hz": 53086,
+   "recipe": "quick",
+   "ties": 7
+  }
+ },
+ "d3230bd21d3af": {
+  "status": "initial_failure"
+ },
+ "d325f5ba78ff3": {
+  "status": "initial_failure"
+ },
+ "d32779606c71f": {
+  "status": "initial_failure"
+ },
+ "d333da428a36d": {
+  "status": "initial_failure"
+ },
+ "d33542073b342": {
+  "status": "initial_failure"
+ },
+ "d33a95c277084": {
+  "status": "conforming_on_grid"
+ },
+ "d33b626666394": {
+  "status": "initial_failure"
+ },
+ "d33c56b26d1ec": {
+  "status": "initial_failure"
+ },
+ "d34128626ef2c": {
+  "status": "initial_failure"
+ },
+ "d3425fe4b739d": {
+  "status": "initial_failure"
+ },
+ "d3439bc651072": {
+  "status": "initial_failure"
+ },
+ "d3466144c97a2": {
+  "status": "initial_failure"
+ },
+ "d34740082ec06": {
+  "status": "initial_failure"
+ },
+ "d3496ddd896c8": {
+  "status": "initial_failure"
+ },
+ "d34a00f57571f": {
+  "status": "initial_failure"
+ },
+ "d34addb945f8d": {
+  "status": "initial_failure"
+ },
+ "d34bcbad73551": {
+  "status": "initial_failure"
+ },
+ "d34c1715cb845": {
+  "status": "initial_failure"
+ },
+ "d34c4b3890120": {
+  "status": "initial_failure"
+ },
+ "d34d6199fa55d": {
+  "status": "initial_failure"
+ },
+ "d34e30529575c": {
+  "status": "initial_failure"
+ },
+ "d34efe12a9c6e": {
+  "status": "initial_failure"
+ },
+ "d34f62d6f4764": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 34103,
+   "clearance": 3.3016304e-05,
+   "cost_us": 82794,
+   "gain": 0.462033016304,
+   "hz": 45872,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "d3502fee25a13": {
+  "status": "initial_failure"
+ },
+ "d351aafcaa846": {
+  "status": "conforming_on_grid"
+ },
+ "d35271e508886": {
+  "status": "initial_failure"
+ },
+ "d3537155a0182": {
+  "status": "initial_failure"
+ },
+ "d354c79999ea3": {
+  "status": "initial_failure"
+ },
+ "d356f80d8890a": {
+  "status": "initial_failure"
+ },
+ "d359f5cc6d56b": {
+  "status": "initial_failure"
+ },
+ "d35a8e494a6f6": {
+  "status": "initial_failure"
+ },
+ "d35aee95a8793": {
+  "status": "conforming_on_grid"
+ },
+ "d35fd6c408b0a": {
+  "status": "initial_failure"
+ },
+ "d3650429805e4": {
+  "status": "initial_failure"
+ },
+ "d36802fd23825": {
+  "status": "initial_failure"
+ },
+ "d36de9fa5f5c8": {
+  "status": "initial_failure"
+ },
+ "d36ecfab9434c": {
+  "status": "conforming_on_grid"
+ },
+ "d36f28fa5cb6e": {
+  "status": "initial_failure"
+ },
+ "d3711c457d619": {
+  "status": "initial_failure"
+ },
+ "d3722442c2b55": {
+  "status": "conforming_on_grid"
+ },
+ "d372cf133ce58": {
+  "status": "initial_failure"
+ },
+ "d37423f6eb1a9": {
+  "status": "initial_failure"
+ },
+ "d379b357dda73": {
+  "status": "initial_failure"
+ },
+ "d37bf83b7499e": {
+  "status": "initial_failure"
+ },
+ "d37c97921e769": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 30830,
+   "clearance": 0.000356654828,
+   "cost_us": 82678,
+   "gain": 0.462356654828,
+   "hz": 49141,
+   "recipe": "quick",
+   "ties": 15
+  }
+ },
+ "d37d6398be5b6": {
+  "status": "initial_failure"
+ },
+ "d37e9ec62c832": {
+  "status": "initial_failure"
+ },
+ "d38045e92c9f4": {
+  "status": "conforming_on_grid"
+ },
+ "d385f635b112e": {
+  "status": "initial_failure"
+ },
+ "d386788588a6e": {
+  "status": "conforming_on_grid"
+ },
+ "d388070d29830": {
+  "status": "initial_failure"
+ },
+ "d3898c7f3ef85": {
+  "status": "initial_failure"
+ },
+ "d38a50efd4a5b": {
+  "status": "conforming_on_grid"
+ },
+ "d38b168260182": {
+  "status": "initial_failure"
+ },
+ "d38d29221dec7": {
+  "status": "initial_failure"
+ },
+ "d3949050a7373": {
+  "status": "initial_failure"
+ },
+ "d394e35129c40": {
+  "status": "initial_failure"
+ },
+ "d3958a4b067f5": {
+  "status": "initial_failure"
+ },
+ "d395e766422d5": {
+  "status": "initial_failure"
+ },
+ "d398e8542354b": {
+  "status": "initial_failure"
+ },
+ "d39b965432faa": {
+  "status": "conforming_on_grid"
+ },
+ "d39d3b4d51177": {
+  "status": "initial_failure"
+ },
+ "d39e218053e46": {
+  "status": "initial_failure"
+ },
+ "d3a01996ff759": {
+  "status": "initial_failure"
+ },
+ "d3a54edc7432f": {
+  "status": "initial_failure"
+ },
+ "d3a63b6f283a4": {
+  "status": "initial_failure"
+ },
+ "d3aad7b46e350": {
+  "status": "initial_uncertain"
+ },
+ "d3ac3cef1c18c": {
+  "status": "initial_failure"
+ },
+ "d3ad3f6419860": {
+  "status": "initial_failure"
+ },
+ "d3b0c0f35f32d": {
+  "status": "initial_failure"
+ },
+ "d3b56de2c5d2e": {
+  "status": "initial_failure"
+ },
+ "d3b7653339378": {
+  "status": "initial_failure"
+ },
+ "d3b8a9327c42d": {
+  "status": "initial_failure"
+ },
+ "d3b8c88ff8123": {
+  "status": "initial_failure"
+ },
+ "d3bb85a6f874c": {
+  "status": "initial_failure"
+ },
+ "d3bbbf4e986d1": {
+  "status": "initial_failure"
+ },
+ "d3bd67b383f01": {
+  "status": "initial_failure"
+ },
+ "d3bd782b1535c": {
+  "status": "initial_failure"
+ },
+ "d3c0d42ee9fc4": {
+  "status": "conforming_on_grid"
+ },
+ "d3c10610818a1": {
+  "status": "initial_failure"
+ },
+ "d3c12b77a9b11": {
+  "status": "initial_failure"
+ },
+ "d3c1cff4d383b": {
+  "status": "initial_failure"
+ },
+ "d3c1f9c1d66b5": {
+  "status": "initial_failure"
+ },
+ "d3c6373501135": {
+  "status": "initial_failure"
+ },
+ "d3cad4bfb363b": {
+  "status": "initial_failure"
+ },
+ "d3d48d13def1b": {
+  "status": "initial_failure"
+ },
+ "d3dedc50dd97a": {
+  "status": "initial_failure"
+ },
+ "d3e0fae4dfe09": {
+  "status": "initial_failure"
+ },
+ "d3e46e44f11ec": {
+  "status": "initial_failure"
+ },
+ "d3e5c2af7562f": {
+  "status": "initial_failure"
+ },
+ "d3e5cbffef958": {
+  "status": "initial_failure"
+ },
+ "d3e6df1c52ead": {
+  "status": "initial_failure"
+ },
+ "d3e7084090211": {
+  "status": "initial_uncertain"
+ },
+ "d3e82f550d80f": {
+  "status": "initial_failure"
+ },
+ "d3e8c4adfac9c": {
+  "status": "initial_failure"
+ },
+ "d3eddda8fd2e4": {
+  "status": "initial_failure"
+ },
+ "d3f053a574d3b": {
+  "status": "initial_uncertain"
+ },
+ "d3f4ad41c91e2": {
+  "status": "initial_failure"
+ },
+ "d3f7cd53df45c": {
+  "status": "initial_failure"
+ },
+ "d3f92599fea54": {
+  "status": "initial_uncertain"
+ },
+ "d3fc0c78dd6c3": {
+  "status": "initial_failure"
+ },
+ "d400789667ceb": {
+  "status": "initial_failure"
+ },
+ "d40496c0ad8ec": {
+  "status": "initial_failure"
+ },
+ "d409f89e7f8d5": {
+  "status": "initial_failure"
+ },
+ "d40b635a6624c": {
+  "status": "initial_uncertain"
+ },
+ "d40f8305bc50a": {
+  "status": "initial_failure"
+ },
+ "d40fbeceac0d1": {
+  "status": "initial_failure"
+ },
+ "d41869fc3caaa": {
+  "status": "initial_uncertain"
+ },
+ "d418772bc9e42": {
+  "status": "initial_failure"
+ },
+ "d41df2edfd778": {
+  "status": "initial_failure"
+ },
+ "d41e313dba3bf": {
+  "status": "initial_failure"
+ },
+ "d41f89207bdb8": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 22980,
+   "clearance": 0.000631573218,
+   "cost_us": 82454,
+   "gain": 0.462631573218,
+   "hz": 56981,
+   "recipe": "quick",
+   "ties": 28
+  }
+ },
+ "d4201efeb9505": {
+  "status": "initial_failure"
+ },
+ "d420af6ef7754": {
+  "status": "initial_failure"
+ },
+ "d424dd51d5625": {
+  "status": "initial_failure"
+ },
+ "d4259b8357ee2": {
+  "status": "initial_failure"
+ },
+ "d42937a2c5c05": {
+  "status": "initial_failure"
+ },
+ "d4297556352ef": {
+  "status": "initial_failure"
+ },
+ "d42a8cd476bef": {
+  "status": "initial_failure"
+ },
+ "d42baef0fc1bb": {
+  "status": "conforming_on_grid"
+ },
+ "d42dca13c5874": {
+  "status": "initial_failure"
+ },
+ "d43087b9536d2": {
+  "status": "initial_failure"
+ },
+ "d4336cffbea02": {
+  "status": "initial_failure"
+ },
+ "d438ae81184d4": {
+  "status": "initial_failure"
+ },
+ "d43a1e42ab440": {
+  "status": "initial_failure"
+ },
+ "d43fe24aca82b": {
+  "status": "initial_failure"
+ },
+ "d4428761b637a": {
+  "status": "initial_failure"
+ },
+ "d442c62690b48": {
+  "status": "initial_failure"
+ },
+ "d449391b22bda": {
+  "status": "initial_failure"
+ },
+ "d44994f302397": {
+  "status": "initial_failure"
+ },
+ "d44ba8ea41fa9": {
+  "status": "initial_failure"
+ },
+ "d44c1d3c1fc0e": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32010,
+   "clearance": 9.979073e-05,
+   "cost_us": 82718,
+   "gain": 0.46209979073,
+   "hz": 47962,
+   "recipe": "quick",
+   "ties": 4
+  }
+ },
+ "d44d2d56d5320": {
+  "status": "initial_failure"
+ },
+ "d44d31957640f": {
+  "status": "initial_failure"
+ },
+ "d450776d4844f": {
+  "status": "initial_failure"
+ },
+ "d45161fb7d606": {
+  "status": "initial_failure"
+ },
+ "d45541768486f": {
+  "status": "initial_failure"
+ },
+ "d4562c34545be": {
+  "status": "initial_failure"
+ },
+ "d45a492f62494": {
+  "status": "conforming_on_grid"
+ },
+ "d45da362766af": {
+  "status": "conforming_on_grid"
+ },
+ "d45f07bbd327c": {
+  "status": "initial_failure"
+ },
+ "d46080d393edf": {
+  "status": "initial_failure"
+ },
+ "d4615f38ca917": {
+  "status": "initial_failure"
+ },
+ "d462110a6dd74": {
+  "status": "initial_failure"
+ },
+ "d463897aed8ce": {
+  "status": "initial_failure"
+ },
+ "d463b8f6bbc10": {
+  "status": "initial_failure"
+ },
+ "d463fde818a5a": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 39658,
+   "clearance": 0.000179007066,
+   "cost_us": 84082,
+   "gain": 0.462179007066,
+   "hz": 40323,
+   "recipe": "quick",
+   "ties": 9
+  }
+ },
+ "d4653ac26caae": {
+  "status": "conforming_on_grid"
+ },
+ "d467498b055cd": {
+  "status": "initial_uncertain"
+ },
+ "d467528695fda": {
+  "status": "initial_failure"
+ },
+ "d467ddb90aa75": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 21861,
+   "clearance": 0.000414318041,
+   "cost_us": 82427,
+   "gain": 0.462414318041,
+   "hz": 58098,
+   "recipe": "quick",
+   "ties": 26
+  }
+ },
+ "d4683e8de2448": {
+  "status": "initial_failure"
+ },
+ "d468842d478cc": {
+  "status": "initial_failure"
+ },
+ "d469e8c347393": {
+  "status": "initial_failure"
+ },
+ "d46b53cf91cc7": {
+  "status": "initial_failure"
+ },
+ "d475a689e6017": {
+  "status": "conforming_on_grid"
+ },
+ "d47605ead3b9a": {
+  "status": "initial_failure"
+ },
+ "d480bbf8b437a": {
+  "status": "initial_failure"
+ },
+ "d48275b2140b0": {
+  "status": "initial_failure"
+ },
+ "d48396920ed5b": {
+  "status": "initial_failure"
+ },
+ "d484a13f31dcd": {
+  "status": "initial_failure"
+ },
+ "d484e4d346390": {
+  "status": "initial_failure"
+ },
+ "d48747954f4d5": {
+  "status": "initial_failure"
+ },
+ "d4881506db5e6": {
+  "status": "initial_failure"
+ },
+ "d48e40ae8b0f2": {
+  "status": "initial_failure"
+ },
+ "d4920dcd5f08d": {
+  "status": "initial_failure"
+ },
+ "d498ef3940b12": {
+  "status": "initial_uncertain"
+ },
+ "d499ea6c09554": {
+  "status": "initial_failure"
+ },
+ "d49b4c7ee107e": {
+  "status": "initial_failure"
+ },
+ "d49ea65d5954e": {
+  "status": "initial_failure"
+ },
+ "d4a0cff361cd9": {
+  "status": "initial_failure"
+ },
+ "d4a1e5b1e8dc0": {
+  "status": "initial_failure"
+ },
+ "d4a61cb54038c": {
+  "status": "conforming_on_grid"
+ },
+ "d4ae406b17afe": {
+  "status": "initial_failure"
+ },
+ "d4ae75581a949": {
+  "status": "initial_failure"
+ },
+ "d4b02591829b1": {
+  "status": "initial_failure"
+ },
+ "d4bab49d0dcad": {
+  "status": "initial_failure"
+ },
+ "d4bb47a941e91": {
+  "status": "initial_failure"
+ },
+ "d4bc1e5faa7e3": {
+  "status": "initial_failure"
+ },
+ "d4bc806abff08": {
+  "status": "initial_failure"
+ },
+ "d4bd58df41bd8": {
+  "status": "initial_failure"
+ },
+ "d4bfe8256f3bf": {
+  "status": "initial_failure"
+ },
+ "d4c20f7605989": {
+  "status": "initial_failure"
+ },
+ "d4c263fcd9f95": {
+  "status": "conforming_on_grid"
+ },
+ "d4c54c0a5c112": {
+  "status": "initial_failure"
+ },
+ "d4c76c1d18a09": {
+  "status": "initial_failure"
+ },
+ "d4cad3e41c6ba": {
+  "status": "initial_failure"
+ },
+ "d4cb6f3c84805": {
+  "status": "initial_failure"
+ },
+ "d4cc4ec4bdb90": {
+  "status": "initial_failure"
+ },
+ "d4cc5e672be21": {
+  "status": "conforming_on_grid"
+ },
+ "d4ced8ac372cd": {
+  "status": "initial_failure"
+ },
+ "d4d033398f288": {
+  "status": "initial_failure"
+ },
+ "d4d231315a2b0": {
+  "status": "initial_failure"
+ },
+ "d4d4420d876ef": {
+  "status": "conforming_on_grid"
+ },
+ "d4d69b484d46b": {
+  "status": "initial_uncertain"
+ },
+ "d4d9987791c96": {
+  "status": "initial_failure"
+ },
+ "d4dbbcca85897": {
+  "status": "conforming_on_grid"
+ },
+ "d4de07d36c890": {
+  "status": "conforming_on_grid"
+ },
+ "d4de58fd93a58": {
+  "status": "initial_failure"
+ },
+ "d4df2005732f1": {
+  "status": "initial_uncertain"
+ },
+ "d4e25974b2466": {
+  "status": "initial_failure"
+ },
+ "d4e43a8c5613a": {
+  "status": "conforming_on_grid"
+ },
+ "d4e641e37221d": {
+  "status": "initial_failure"
+ },
+ "d4e8356ead647": {
+  "status": "initial_failure"
+ },
+ "d4ea310343df3": {
+  "status": "conforming_on_grid"
+ },
+ "d4ecadf6c3af5": {
+  "status": "initial_failure"
+ },
+ "d4edec326a96a": {
+  "status": "initial_failure"
+ },
+ "d4eea89de0493": {
+  "status": "initial_failure"
+ },
+ "d4f108313081e": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 26632,
+   "clearance": 0.000192833256,
+   "cost_us": 82550,
+   "gain": 0.462192833256,
+   "hz": 53334,
+   "recipe": "quick",
+   "ties": 6
+  }
+ },
+ "d4f44b4104b0e": {
+  "status": "conforming_on_grid"
+ },
+ "d4f4fa0f029da": {
+  "status": "initial_failure"
+ },
+ "d4f7e5f71c663": {
+  "status": "unresolved"
+ },
+ "d4fbee4bb9a28": {
+  "status": "initial_failure"
+ },
+ "d5022662ef339": {
+  "status": "initial_failure"
+ },
+ "d5047b5fee8ca": {
+  "status": "initial_failure"
+ },
+ "d505687762c0e": {
+  "status": "initial_failure"
+ },
+ "d50632d0cfeba": {
+  "status": "initial_failure"
+ },
+ "d508c18f11c6e": {
+  "status": "initial_failure"
+ },
+ "d50c120d24658": {
+  "status": "initial_failure"
+ },
+ "d50e724558f8d": {
+  "status": "initial_failure"
+ },
+ "d50fa9524e748": {
+  "status": "conforming_on_grid"
+ },
+ "d5118d67e121e": {
+  "status": "initial_failure"
+ },
+ "d511c598db7a7": {
+  "status": "initial_failure"
+ },
+ "d512172d129bb": {
+  "status": "initial_failure"
+ },
+ "d5127b704113e": {
+  "status": "initial_failure"
+ },
+ "d513798150b53": {
+  "status": "initial_failure"
+ },
+ "d513ee3976219": {
+  "status": "initial_failure"
+ },
+ "d51466f2333d1": {
+  "status": "initial_failure"
+ },
+ "d516d064056b6": {
+  "status": "initial_failure"
+ },
+ "d51be7f2fd397": {
+  "status": "initial_failure"
+ },
+ "d51c3f73f70db": {
+  "status": "initial_failure"
+ },
+ "d51cff462e7b7": {
+  "status": "initial_failure"
+ },
+ "d51ed1d8fb66d": {
+  "status": "initial_failure"
+ },
+ "d51fdb1d14323": {
+  "status": "conforming_on_grid"
+ },
+ "d52019a9570a8": {
+  "status": "initial_failure"
+ },
+ "d5265625745c6": {
+  "status": "initial_failure"
+ },
+ "d528001336974": {
+  "status": "conforming_on_grid"
+ },
+ "d528d1d6c82fb": {
+  "status": "initial_failure"
+ },
+ "d52b557084157": {
+  "status": "conforming_on_grid"
+ },
+ "d52f1ff703375": {
+  "status": "conforming_on_grid"
+ },
+ "d52f8158c9c0a": {
+  "status": "initial_failure"
+ },
+ "d53433cf11e2d": {
+  "status": "initial_failure"
+ },
+ "d535b5ad71736": {
+  "status": "initial_failure"
+ },
+ "d537150cafd36": {
+  "status": "initial_failure"
+ },
+ "d53828a352878": {
+  "status": "initial_failure"
+ },
+ "d538a40941089": {
+  "status": "initial_failure"
+ },
+ "d53956286e7c3": {
+  "status": "initial_failure"
+ },
+ "d53a7d3a09eb4": {
+  "status": "initial_failure"
+ },
+ "d53abfcf94c04": {
+  "status": "initial_failure"
+ },
+ "d53e58d4a10e3": {
+  "status": "conforming_on_grid"
+ },
+ "d542e1fcb3e95": {
+  "status": "initial_failure"
+ },
+ "d545559620848": {
+  "status": "initial_failure"
+ },
+ "d547f0fc77d76": {
+  "status": "initial_failure"
+ },
+ "d54ae714bb621": {
+  "status": "initial_failure"
+ },
+ "d54b12340ca48": {
+  "status": "initial_failure"
+ },
+ "d54cd6abfe71b": {
+  "status": "initial_failure"
+ },
+ "d54e3af350996": {
+  "status": "initial_failure"
+ },
+ "d550ffa339e9c": {
+  "status": "initial_uncertain"
+ },
+ "d5520b485068a": {
+  "status": "initial_uncertain"
+ },
+ "d556d33f39fe6": {
+  "status": "initial_failure"
+ },
+ "d5597a060b339": {
+  "status": "initial_failure"
+ },
+ "d55a063cc35ab": {
+  "status": "initial_failure"
+ },
+ "d55c62be56f5c": {
+  "status": "initial_failure"
+ },
+ "d55e043ca9e06": {
+  "status": "conforming_on_grid"
+ },
+ "d563da9c8489a": {
+  "status": "initial_failure"
+ },
+ "d5651e817fa27": {
+  "status": "initial_failure"
+ },
+ "d5663b37fdb12": {
+  "status": "initial_failure"
+ },
+ "d56655f80ee6d": {
+  "status": "initial_failure"
+ },
+ "d5675ab596b41": {
+  "status": "initial_failure"
+ },
+ "d569b92a40ee3": {
+  "status": "initial_failure"
+ },
+ "d56cb9a1bfabf": {
+  "status": "initial_failure"
+ },
+ "d56d3a2b9717e": {
+  "status": "initial_failure"
+ },
+ "d56e049f9694b": {
+  "status": "initial_failure"
+ },
+ "d56f49af95727": {
+  "status": "initial_failure"
+ },
+ "d573219d89521": {
+  "status": "initial_uncertain"
+ },
+ "d577543fc546a": {
+  "status": "initial_uncertain"
+ },
+ "d57f648df68ee": {
+  "status": "initial_failure"
+ },
+ "d582057d943b9": {
+  "status": "initial_failure"
+ },
+ "d587cb478d374": {
+  "status": "initial_failure"
+ },
+ "d58edde8d69c7": {
+  "status": "conforming_on_grid"
+ },
+ "d592114add0be": {
+  "status": "conforming_on_grid"
+ },
+ "d592212f3f9b2": {
+  "status": "initial_uncertain"
+ },
+ "d595472088844": {
+  "status": "initial_failure"
+ },
+ "d59612f757d0b": {
+  "status": "initial_failure"
+ },
+ "d59765963079a": {
+  "status": "initial_failure"
+ },
+ "d59862f7e9d9f": {
+  "status": "initial_failure"
+ },
+ "d598bfa5fee9a": {
+  "status": "initial_failure"
+ },
+ "d59a0299375e9": {
+  "status": "initial_failure"
+ },
+ "d59c911535b44": {
+  "status": "initial_failure"
+ },
+ "d59e2ddd9ee1a": {
+  "status": "conforming_on_grid"
+ },
+ "d59e47e882c5d": {
+  "status": "conforming_on_grid"
+ },
+ "d59f0ae009594": {
+  "status": "initial_failure"
+ },
+ "d5a1c9360dfd7": {
+  "status": "initial_failure"
+ },
+ "d5a2564c82e4a": {
+  "status": "initial_failure"
+ },
+ "d5a25719d7850": {
+  "status": "unresolved"
+ },
+ "d5a32cb750973": {
+  "status": "initial_failure"
+ },
+ "d5a6f587b4dde": {
+  "status": "initial_uncertain"
+ },
+ "d5a7287fdac7f": {
+  "status": "initial_failure"
+ },
+ "d5a7911779bef": {
+  "status": "initial_failure"
+ },
+ "d5a9e5cf0effc": {
+  "status": "initial_uncertain"
+ },
+ "d5adde9cdd966": {
+  "status": "initial_failure"
+ },
+ "d5af0639f2073": {
+  "status": "conforming_on_grid"
+ },
+ "d5b30b833321f": {
+  "status": "initial_failure"
+ },
+ "d5b34808efe26": {
+  "status": "initial_failure"
+ },
+ "d5b4d479d54c1": {
+  "status": "initial_failure"
+ },
+ "d5b55ab71485c": {
+  "status": "initial_failure"
+ },
+ "d5b643504664b": {
+  "status": "initial_failure"
+ },
+ "d5b64e54eb071": {
+  "status": "conforming_on_grid"
+ },
+ "d5b685eefc1cd": {
+  "status": "initial_failure"
+ },
+ "d5b691a8fd8f4": {
+  "status": "initial_failure"
+ },
+ "d5b875d73fd2e": {
+  "status": "initial_failure"
+ },
+ "d5bd26f7f7beb": {
+  "status": "initial_failure"
+ },
+ "d5bdb336c622a": {
+  "status": "initial_failure"
+ },
+ "d5bee128f831b": {
+  "status": "initial_failure"
+ },
+ "d5beffad58119": {
+  "status": "initial_failure"
+ },
+ "d5c1010f4b747": {
+  "status": "initial_failure"
+ },
+ "d5c431f0b3e69": {
+  "status": "initial_failure"
+ },
+ "d5c612f0269eb": {
+  "status": "initial_failure"
+ },
+ "d5c6f45cfe1bd": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 37984,
+   "clearance": 0.000120318994,
+   "cost_us": 84003,
+   "gain": 0.462120318994,
+   "hz": 41995,
+   "recipe": "quick",
+   "ties": 7
+  }
+ },
+ "d5c777bf08b4a": {
+  "status": "initial_failure"
+ },
+ "d5cbe2e954d50": {
+  "status": "initial_failure"
+ },
+ "d5cd61c87eeee": {
+  "status": "initial_uncertain"
+ },
+ "d5ce2db37767a": {
+  "status": "initial_failure"
+ },
+ "d5ce51fec0fdb": {
+  "status": "initial_failure"
+ },
+ "d5ce5da7a7315": {
+  "status": "initial_failure"
+ },
+ "d5d05f62f259c": {
+  "status": "initial_failure"
+ },
+ "d5d2a59c900b0": {
+  "status": "initial_failure"
+ },
+ "d5d2aa9b665a8": {
+  "status": "initial_failure"
+ },
+ "d5d2cbd6da660": {
+  "status": "initial_failure"
+ },
+ "d5d4d64650675": {
+  "status": "initial_failure"
+ },
+ "d5d53e2801242": {
+  "status": "initial_failure"
+ },
+ "d5d5d8be403a3": {
+  "status": "initial_failure"
+ },
+ "d5d76ea9e9473": {
+  "status": "initial_failure"
+ },
+ "d5d81fb3aacbe": {
+  "status": "initial_failure"
+ },
+ "d5d9e3fa1bbf7": {
+  "status": "initial_failure"
+ },
+ "d5dc56ddd6f14": {
+  "status": "initial_failure"
+ },
+ "d5e056b50e664": {
+  "status": "initial_failure"
+ },
+ "d5e2d439c6afd": {
+  "status": "conforming_on_grid"
+ },
+ "d5e40d5e47d87": {
+  "status": "initial_failure"
+ },
+ "d5e5fc16f9d71": {
+  "status": "initial_failure"
+ },
+ "d5e6e5f5b1f59": {
+  "status": "initial_failure"
+ },
+ "d5e6fabc97e8b": {
+  "status": "initial_failure"
+ },
+ "d5e84d9d5d4ae": {
+  "status": "initial_failure"
+ },
+ "d5e9667860abb": {
+  "status": "conforming_on_grid"
+ },
+ "d5ebe118cdc40": {
+  "status": "initial_failure"
+ },
+ "d5ecddf13029e": {
+  "status": "initial_failure"
+ },
+ "d5eec3351dfd7": {
+  "status": "initial_failure"
+ },
+ "d5f487c39cead": {
+  "status": "initial_failure"
+ },
+ "d5f7a9f19aa89": {
+  "status": "initial_failure"
+ },
+ "d5f7f407db476": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 31457,
+   "clearance": 0.000348032414,
+   "cost_us": 82699,
+   "gain": 0.462348032414,
+   "hz": 48515,
+   "recipe": "quick",
+   "ties": 16
+  }
+ },
+ "d5f8060293fc3": {
+  "status": "initial_failure"
+ },
+ "d5f9747be6f6b": {
+  "status": "initial_failure"
+ },
+ "d5fcd27884397": {
+  "status": "initial_failure"
+ },
+ "d6052bdaf51fd": {
+  "status": "initial_failure"
+ },
+ "d6087d7ea4f55": {
+  "status": "initial_failure"
+ },
+ "d60a964d99c13": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 37851,
+   "clearance": 0.000318380475,
+   "cost_us": 83997,
+   "gain": 0.462318380475,
+   "hz": 42128,
+   "recipe": "quick",
+   "ties": 17
+  }
+ },
+ "d60af6b19fd4b": {
+  "status": "initial_failure"
+ },
+ "d60b2a01af167": {
+  "status": "conforming_on_grid"
+ },
+ "d60f33edb4f7c": {
+  "status": "initial_failure"
+ },
+ "d60f9548c37ee": {
+  "status": "initial_failure"
+ },
+ "d60ffae42a483": {
+  "status": "initial_failure"
+ },
+ "d610217c0cab6": {
+  "status": "initial_failure"
+ },
+ "d6147c9959dca": {
+  "status": "initial_failure"
+ },
+ "d61eae0ac8d71": {
+  "status": "initial_failure"
+ },
+ "d620dd7abeb27": {
+  "status": "initial_uncertain"
+ },
+ "d623eb9098042": {
+  "status": "initial_failure"
+ },
+ "d624480b6cdff": {
+  "status": "conforming_on_grid"
+ },
+ "d624be6f5e43a": {
+  "status": "initial_failure"
+ },
+ "d62534dba7d35": {
+  "status": "conforming_on_grid"
+ },
+ "d6279c15fba33": {
+  "status": "conforming_on_grid"
+ },
+ "d62ed7f9dc284": {
+  "status": "initial_failure"
+ },
+ "d62f9025f98c4": {
+  "status": "initial_failure"
+ },
+ "d6335f434936d": {
+  "status": "initial_uncertain"
+ },
+ "d6393095319ba": {
+  "status": "initial_failure"
+ },
+ "d63a491b91c35": {
+  "status": "conforming_on_grid"
+ },
+ "d63ba7b6b0137": {
+  "status": "conforming_on_grid"
+ },
+ "d63f83fc1db41": {
+  "status": "initial_failure"
+ },
+ "d6436af48f068": {
+  "status": "initial_failure"
+ },
+ "d644c9d2a04ba": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 36546,
+   "clearance": 0.000567480201,
+   "cost_us": 83940,
+   "gain": 0.462567480201,
+   "hz": 43432,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "d644da7a16bbb": {
+  "status": "initial_failure"
+ },
+ "d6450a045b8ef": {
+  "status": "initial_failure"
+ },
+ "d647b0a38c1c2": {
+  "status": "initial_failure"
+ },
+ "d648006533170": {
+  "status": "initial_failure"
+ },
+ "d64c4625bc4ca": {
+  "status": "initial_failure"
+ },
+ "d64cad36c2186": {
+  "status": "initial_uncertain"
+ },
+ "d6501d93d50ac": {
+  "status": "initial_failure"
+ },
+ "d65042f43a85a": {
+  "status": "initial_failure"
+ },
+ "d6567fb7b0716": {
+  "status": "initial_failure"
+ },
+ "d65d9f0c51b9f": {
+  "status": "initial_failure"
+ },
+ "d65fb8bb7d23f": {
+  "status": "initial_failure"
+ },
+ "d662c165acd48": {
+  "status": "conforming_on_grid"
+ },
+ "d66375b0be4f2": {
+  "status": "initial_failure"
+ },
+ "d666e22ba1988": {
+  "status": "initial_uncertain"
+ },
+ "d66da1f640afb": {
+  "status": "initial_failure"
+ },
+ "d66e0688040be": {
+  "status": "initial_failure"
+ },
+ "d66f248dc017c": {
+  "status": "initial_failure"
+ },
+ "d66f7b98fe052": {
+  "status": "initial_failure"
+ },
+ "d67113aea36a4": {
+  "status": "conforming_on_grid"
+ },
+ "d67128990204d": {
+  "status": "initial_failure"
+ },
+ "d672fa7866c0d": {
+  "status": "initial_failure"
+ },
+ "d68337494a01a": {
+  "status": "conforming_on_grid"
+ },
+ "d6866e50650d1": {
+  "status": "initial_failure"
+ },
+ "d68b64afe06bc": {
+  "status": "initial_failure"
+ },
+ "d691d9ffa9792": {
+  "status": "initial_failure"
+ },
+ "d695cb789286b": {
+  "status": "conforming_on_grid"
+ },
+ "d6987f65e403f": {
+  "status": "initial_failure"
+ },
+ "d69a77b20dd80": {
+  "status": "initial_failure"
+ },
+ "d69ae08722294": {
+  "status": "initial_failure"
+ },
+ "d69cedff1e88f": {
+  "status": "initial_failure"
+ },
+ "d69f2c6b1d1c2": {
+  "status": "conforming_on_grid"
+ },
+ "d6a510fa1840a": {
+  "status": "initial_failure"
+ },
+ "d6a65a325de34": {
+  "status": "initial_failure"
+ },
+ "d6a811511f3e6": {
+  "status": "initial_failure"
+ },
+ "d6abbb7593db1": {
+  "status": "initial_uncertain"
+ },
+ "d6ac1b36b0820": {
+  "status": "initial_failure"
+ },
+ "d6ac67d3fd83d": {
+  "status": "initial_failure"
+ },
+ "d6af3fc493764": {
+  "status": "initial_failure"
+ },
+ "d6afb53dc68f9": {
+  "status": "initial_failure"
+ },
+ "d6b4ae9159a0f": {
+  "status": "conforming_on_grid"
+ },
+ "d6b7fddefae0d": {
+  "status": "conforming_on_grid"
+ },
+ "d6b83c9010043": {
+  "status": "initial_failure"
+ },
+ "d6b88a18cc3ed": {
+  "status": "initial_failure"
+ },
+ "d6bb0e89c8f45": {
+  "status": "initial_failure"
+ },
+ "d6bb48f1458c6": {
+  "status": "initial_failure"
+ },
+ "d6bdeba819e2b": {
+  "status": "initial_failure"
+ },
+ "d6bf9408817f2": {
+  "status": "initial_failure"
+ },
+ "d6c00a14b60cd": {
+  "status": "initial_failure"
+ },
+ "d6c349cff7f18": {
+  "status": "initial_failure"
+ },
+ "d6c54ea72cf96": {
+  "status": "initial_uncertain"
+ },
+ "d6c6e7265302d": {
+  "status": "initial_failure"
+ },
+ "d6cbf2919a997": {
+  "status": "initial_failure"
+ },
+ "d6cec271174a1": {
+  "status": "initial_failure"
+ },
+ "d6cf04b0fddd2": {
+  "status": "initial_failure"
+ },
+ "d6cf35425854b": {
+  "status": "initial_failure"
+ },
+ "d6cf5186469ce": {
+  "status": "initial_failure"
+ },
+ "d6d21d57c097e": {
+  "status": "initial_failure"
+ },
+ "d6d5ff7544432": {
+  "status": "initial_failure"
+ },
+ "d6d6228db058c": {
+  "status": "initial_failure"
+ },
+ "d6d978e6be9bf": {
+  "status": "initial_failure"
+ },
+ "d6da3561afd11": {
+  "status": "initial_failure"
+ },
+ "d6da61cfc0b61": {
+  "status": "initial_failure"
+ },
+ "d6db87593a0e7": {
+  "status": "initial_uncertain"
+ },
+ "d6e17a55e4272": {
+  "status": "initial_failure"
+ },
+ "d6e429a0c6e4a": {
+  "status": "initial_failure"
+ },
+ "d6e543935906b": {
+  "status": "initial_failure"
+ },
+ "d6eade213daee": {
+  "status": "initial_failure"
+ },
+ "d6ed953f356d9": {
+  "status": "initial_failure"
+ },
+ "d6edad81611ba": {
+  "status": "initial_failure"
+ },
+ "d6f15fd02df33": {
+  "status": "initial_failure"
+ },
+ "d6f4264c1a02e": {
+  "status": "initial_failure"
+ },
+ "d6f5e1ef70719": {
+  "status": "conforming_on_grid"
+ },
+ "d6f8e9f23866c": {
+  "status": "initial_failure"
+ },
+ "d6fb89a270ec8": {
+  "status": "initial_failure"
+ },
+ "d6fe00c90b54d": {
+  "status": "conforming_on_grid"
+ },
+ "d6fe5c36f0dc3": {
+  "status": "initial_failure"
+ },
+ "d700fafc5fb22": {
+  "status": "initial_failure"
+ },
+ "d7039fb995a52": {
+  "status": "initial_failure"
+ },
+ "d705e1856753a": {
+  "status": "initial_failure"
+ },
+ "d707a70db0310": {
+  "status": "initial_failure"
+ },
+ "d70bcaaa627b6": {
+  "status": "initial_failure"
+ },
+ "d70d4472f6206": {
+  "status": "initial_failure"
+ },
+ "d70e6ca597938": {
+  "status": "initial_failure"
+ },
+ "d70f2b1ac74ef": {
+  "status": "initial_failure"
+ },
+ "d712da4294fbe": {
+  "status": "conforming_on_grid"
+ },
+ "d7130cdf07a53": {
+  "status": "initial_failure"
+ },
+ "d714d2518517b": {
+  "status": "initial_failure"
+ },
+ "d7155f6fe3062": {
+  "status": "initial_failure"
+ },
+ "d715cacd9e9d6": {
+  "status": "initial_failure"
+ },
+ "d716dabaf89ef": {
+  "status": "initial_failure"
+ },
+ "d71848c228758": {
+  "status": "initial_failure"
+ },
+ "d719c7bba391c": {
+  "status": "initial_failure"
+ },
+ "d71a92afff8f6": {
+  "status": "initial_failure"
+ },
+ "d71b3e3a9ffcb": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 36920,
+   "clearance": 0.000539447974,
+   "cost_us": 83956,
+   "gain": 0.462539447974,
+   "hz": 43058,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "d71c222b126f3": {
+  "status": "conforming_on_grid"
+ },
+ "d71d69a9b5fae": {
+  "status": "conforming_on_grid"
+ },
+ "d71f0e60c3f4e": {
+  "status": "initial_failure"
+ },
+ "d726b0af3796b": {
+  "status": "initial_failure"
+ },
+ "d728e34b3d244": {
+  "status": "initial_failure"
+ },
+ "d730ba4007ab6": {
+  "status": "initial_failure"
+ },
+ "d731bdcd3acf5": {
+  "status": "initial_failure"
+ },
+ "d733132ab5473": {
+  "status": "initial_failure"
+ },
+ "d733edfe830ad": {
+  "status": "initial_failure"
+ },
+ "d7383464b24c3": {
+  "status": "initial_failure"
+ },
+ "d73c3a600444e": {
+  "status": "initial_failure"
+ },
+ "d73e899b7cb7f": {
+  "status": "initial_failure"
+ },
+ "d74368882d31f": {
+  "status": "initial_failure"
+ },
+ "d748bbc735df8": {
+  "status": "conforming_on_grid"
+ },
+ "d7504187021a6": {
+  "status": "initial_failure"
+ },
+ "d7516ddd3ca97": {
+  "status": "initial_failure"
+ },
+ "d7523b10ae680": {
+  "status": "initial_failure"
+ },
+ "d752a360913eb": {
+  "status": "initial_failure"
+ },
+ "d7531be00b74d": {
+  "status": "conforming_on_grid"
+ },
+ "d754e07434424": {
+  "status": "initial_failure"
+ },
+ "d755666f1b4cb": {
+  "status": "initial_failure"
+ },
+ "d75684a4e28a5": {
+  "status": "initial_failure"
+ },
+ "d759ade8e9679": {
+  "status": "initial_failure"
+ },
+ "d75c86d2dde7f": {
+  "status": "initial_failure"
+ },
+ "d75ed8fb830d3": {
+  "status": "initial_failure"
+ },
+ "d760d62be70a8": {
+  "status": "initial_failure"
+ },
+ "d7668963de115": {
+  "status": "conforming_on_grid"
+ },
+ "d768ec1ba1637": {
+  "status": "initial_failure"
+ },
+ "d770e76e1bc6c": {
+  "status": "conforming_on_grid"
+ },
+ "d77366573afa7": {
+  "status": "initial_failure"
+ },
+ "d778f6257deb7": {
+  "status": "initial_failure"
+ },
+ "d77c878732ad2": {
+  "status": "initial_uncertain"
+ },
+ "d7817d83c9787": {
+  "status": "initial_failure"
+ },
+ "d781add4f0cb9": {
+  "status": "initial_failure"
+ },
+ "d7891aca22037": {
+  "status": "initial_failure"
+ },
+ "d78941c4abce1": {
+  "status": "initial_failure"
+ },
+ "d78d089afd00d": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 30496,
+   "clearance": 0.000316579443,
+   "cost_us": 82667,
+   "gain": 0.462316579443,
+   "hz": 49475,
+   "recipe": "quick",
+   "ties": 12
+  }
+ },
+ "d791d6652d1c3": {
+  "status": "initial_failure"
+ },
+ "d792058430d25": {
+  "status": "conforming_on_grid"
+ },
+ "d79b447ba99c7": {
+  "status": "initial_failure"
+ },
+ "d79b665fa0dc5": {
+  "status": "initial_failure"
+ },
+ "d79bcc40aaf67": {
+  "status": "initial_failure"
+ },
+ "d79ea39832bf0": {
+  "status": "initial_failure"
+ },
+ "d79f7af9651ea": {
+  "status": "initial_failure"
+ },
+ "d7a196ba61003": {
+  "status": "initial_failure"
+ },
+ "d7a58071b7cee": {
+  "status": "initial_failure"
+ },
+ "d7a9ebd8c4570": {
+  "status": "initial_failure"
+ },
+ "d7ac4bbfd963f": {
+  "status": "initial_failure"
+ },
+ "d7aca53357a18": {
+  "status": "initial_failure"
+ },
+ "d7acc1c2f1b88": {
+  "status": "initial_failure"
+ },
+ "d7af1278be79e": {
+  "status": "initial_failure"
+ },
+ "d7b02dc7b32b3": {
+  "status": "initial_failure"
+ },
+ "d7b22085384e5": {
+  "status": "conforming_on_grid"
+ },
+ "d7b85ab873c4c": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 6200,
+   "clearance": 0.001958004082,
+   "cost_us": 82135,
+   "gain": 0.463958004082,
+   "hz": 73733,
+   "recipe": "quick",
+   "ties": 42
+  }
+ },
+ "d7ba61bff498d": {
+  "status": "initial_failure"
+ },
+ "d7bdf792592a8": {
+  "status": "initial_failure"
+ },
+ "d7c1adec1c8fa": {
+  "status": "initial_failure"
+ },
+ "d7c6e5bc1ca7c": {
+  "status": "initial_failure"
+ },
+ "d7c9159d618ef": {
+  "status": "initial_failure"
+ },
+ "d7cd1830d95cb": {
+  "status": "initial_failure"
+ },
+ "d7cdcada6520b": {
+  "status": "initial_failure"
+ },
+ "d7cdd1e9c9742": {
+  "status": "initial_failure"
+ },
+ "d7ce0968aee0f": {
+  "status": "initial_failure"
+ },
+ "d7d378c63632d": {
+  "status": "initial_failure"
+ },
+ "d7d39c760a755": {
+  "status": "initial_failure"
+ },
+ "d7d4cd127d5f4": {
+  "status": "initial_failure"
+ },
+ "d7d58b4389339": {
+  "status": "initial_failure"
+ },
+ "d7db0bcf206fc": {
+  "beyond_q": false,
+  "forecast": true,
+  "joint": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 40542,
+   "clearance": 9.2580699e-05,
+   "cost_us": 97848,
+   "gain": 0.637907419301,
+   "hz": 8459,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d7dc3667d6fe2": {
+  "status": "initial_uncertain"
+ },
+ "d7dda8eeb2ab3": {
+  "status": "conforming_on_grid"
+ },
+ "d7ddf6975f2a4": {
+  "status": "initial_failure"
+ },
+ "d7deaef254372": {
+  "status": "initial_failure"
+ },
+ "d7dfab333409d": {
+  "status": "initial_failure"
+ },
+ "d7e09893c825f": {
+  "status": "initial_failure"
+ },
+ "d7e37263d58a9": {
+  "status": "initial_failure"
+ },
+ "d7e3732989e87": {
+  "status": "initial_failure"
+ },
+ "d7e9ce2fede29": {
+  "status": "initial_failure"
+ },
+ "d7ec251f6d1e8": {
+  "status": "conforming_on_grid"
+ },
+ "d7eca58495766": {
+  "status": "initial_failure"
+ },
+ "d7ee2d6b56693": {
+  "status": "initial_failure"
+ },
+ "d7ef7dc9f7f69": {
+  "status": "initial_failure"
+ },
+ "d7f2d537f02c9": {
+  "status": "initial_failure"
+ },
+ "d7f4d683827a1": {
+  "status": "initial_failure"
+ },
+ "d7f544d78cfa9": {
+  "status": "initial_failure"
+ },
+ "d7f93e04c30e7": {
+  "status": "initial_failure"
+ },
+ "d7f97b120bff7": {
+  "status": "initial_failure"
+ },
+ "d7fa8b634370b": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 27713,
+   "clearance": 0.000472614074,
+   "cost_us": 82581,
+   "gain": 0.462472614074,
+   "hz": 52254,
+   "recipe": "quick",
+   "ties": 18
+  }
+ },
+ "d7fda567ef91e": {
+  "status": "initial_uncertain"
+ },
+ "d7fdcba660158": {
+  "status": "initial_failure"
+ },
+ "d801bf59c1189": {
+  "status": "initial_failure"
+ },
+ "d80697747681a": {
+  "status": "initial_failure"
+ },
+ "d80a0182a1248": {
+  "status": "initial_failure"
+ },
+ "d80b06173e1df": {
+  "status": "initial_failure"
+ },
+ "d80ee1a035d7a": {
+  "status": "initial_failure"
+ },
+ "d8105c069e485": {
+  "status": "initial_failure"
+ },
+ "d811b0d0a3933": {
+  "status": "initial_failure"
+ },
+ "d812360aa53a6": {
+  "status": "initial_failure"
+ },
+ "d812948a25432": {
+  "status": "initial_uncertain"
+ },
+ "d814d62d9e6c9": {
+  "status": "initial_failure"
+ },
+ "d8161335dad73": {
+  "status": "initial_failure"
+ },
+ "d8162537aed5a": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35972,
+   "clearance": 4.9238561e-05,
+   "cost_us": 83916,
+   "gain": 0.462049238561,
+   "hz": 44005,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "d81cfc32dedcc": {
+  "status": "initial_failure"
+ },
+ "d81e2ef0acabf": {
+  "status": "initial_failure"
+ },
+ "d82273b79f8a9": {
+  "status": "initial_failure"
+ },
+ "d824b4c16211c": {
+  "status": "initial_failure"
+ },
+ "d82ddefdce757": {
+  "status": "initial_failure"
+ },
+ "d82e78af511d3": {
+  "status": "initial_failure"
+ },
+ "d836a7c84956d": {
+  "status": "initial_failure"
+ },
+ "d83950cebc8b1": {
+  "beyond_q": false,
+  "forecast": true,
+  "joint": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 40465,
+   "clearance": 0.000140779363,
+   "cost_us": 97763,
+   "gain": 0.637859220637,
+   "hz": 8536,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d83d9e2c60b4d": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32635,
+   "clearance": 0.000225987973,
+   "cost_us": 82740,
+   "gain": 0.462225987973,
+   "hz": 47338,
+   "recipe": "quick",
+   "ties": 9
+  }
+ },
+ "d83e08ed377b0": {
+  "status": "initial_failure"
+ },
+ "d841d17edf5c7": {
+  "status": "initial_failure"
+ },
+ "d84227cc4535c": {
+  "status": "initial_failure"
+ },
+ "d842becbda57c": {
+  "status": "initial_failure"
+ },
+ "d843773f20671": {
+  "status": "initial_failure"
+ },
+ "d843d11e0cf21": {
+  "status": "initial_failure"
+ },
+ "d844556cb6f67": {
+  "status": "conforming_on_grid"
+ },
+ "d846b04993055": {
+  "status": "initial_failure"
+ },
+ "d846f5d102052": {
+  "status": "conforming_on_grid"
+ },
+ "d847451bebd18": {
+  "status": "initial_failure"
+ },
+ "d847e7cc7aef4": {
+  "status": "initial_uncertain"
+ },
+ "d84b4dcb33f89": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 86902,
+   "clearance": 0.00015685084,
+   "cost_us": 208290,
+   "gain": 0.45415685084,
+   "hz": 40081,
+   "recipe": "fine",
+   "ties": 9
+  }
+ },
+ "d84e0d5638437": {
+  "status": "initial_failure"
+ },
+ "d84e6c96f3764": {
+  "status": "initial_failure"
+ },
+ "d85030112a134": {
+  "status": "initial_failure"
+ },
+ "d850f78793d06": {
+  "status": "initial_failure"
+ },
+ "d85301beeca23": {
+  "status": "initial_failure"
+ },
+ "d853db9ba286c": {
+  "status": "initial_failure"
+ },
+ "d8548c7e0aa96": {
+  "status": "initial_failure"
+ },
+ "d857f975231ca": {
+  "status": "initial_failure"
+ },
+ "d85ace6b3f65c": {
+  "status": "conforming_on_grid"
+ },
+ "d85bf8379b1ce": {
+  "status": "initial_failure"
+ },
+ "d85c7028ff140": {
+  "status": "initial_failure"
+ },
+ "d8634abe079d7": {
+  "status": "initial_failure"
+ },
+ "d864d2e17f60c": {
+  "status": "initial_failure"
+ },
+ "d8660bcdf4da3": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 6063,
+   "clearance": 0.000922083435,
+   "cost_us": 82133,
+   "gain": 0.462922083435,
+   "hz": 73869,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "d86766d7caf5f": {
+  "status": "initial_failure"
+ },
+ "d869514327209": {
+  "status": "conforming_on_grid"
+ },
+ "d86afa42a46de": {
+  "status": "initial_failure"
+ },
+ "d86c013094dcf": {
+  "status": "initial_failure"
+ },
+ "d86d2b087feca": {
+  "status": "initial_failure"
+ },
+ "d86f10c30cd39": {
+  "status": "initial_failure"
+ },
+ "d86f73607b804": {
+  "status": "initial_failure"
+ },
+ "d871cfc5c9412": {
+  "status": "initial_failure"
+ },
+ "d873b4b317495": {
+  "status": "initial_failure"
+ },
+ "d8758b9918db4": {
+  "status": "conforming_on_grid"
+ },
+ "d8762141a31b1": {
+  "status": "initial_failure"
+ },
+ "d877d506264b9": {
+  "status": "initial_failure"
+ },
+ "d87e6769d92a9": {
+  "status": "initial_uncertain"
+ },
+ "d87f15b1e59a3": {
+  "status": "initial_failure"
+ },
+ "d88320a679eb4": {
+  "status": "initial_uncertain"
+ },
+ "d88397c13e3cb": {
+  "status": "initial_uncertain"
+ },
+ "d88633946cbeb": {
+  "status": "initial_uncertain"
+ },
+ "d88d0edf81469": {
+  "status": "initial_failure"
+ },
+ "d88f64bc790c7": {
+  "status": "initial_uncertain"
+ },
+ "d88f7cda7e7b2": {
+  "status": "initial_failure"
+ },
+ "d89418f9bd3e9": {
+  "status": "initial_failure"
+ },
+ "d8958a6a2e313": {
+  "status": "initial_uncertain"
+ },
+ "d898d2ee7be22": {
+  "status": "initial_failure"
+ },
+ "d8994ac8456f3": {
+  "status": "initial_failure"
+ },
+ "d899e583309b0": {
+  "status": "initial_failure"
+ },
+ "d8a0cc8c03a4a": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 40605,
+   "clearance": 0.000331169082,
+   "cost_us": 97919,
+   "gain": 0.637668830918,
+   "hz": 8396,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d8a25f5245764": {
+  "status": "conforming_on_grid"
+ },
+ "d8a7f22811552": {
+  "status": "initial_failure"
+ },
+ "d8a9bcfd4fcb7": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 33543,
+   "clearance": 0.000494023897,
+   "cost_us": 82773,
+   "gain": 0.462494023897,
+   "hz": 46431,
+   "recipe": "quick",
+   "ties": 24
+  }
+ },
+ "d8b1ea4e33343": {
+  "status": "initial_failure"
+ },
+ "d8b24c2344ca3": {
+  "status": "conforming_on_grid"
+ },
+ "d8b58d611a8fb": {
+  "status": "initial_failure"
+ },
+ "d8ba9640456f5": {
+  "status": "initial_failure"
+ },
+ "d8bbfb1e627f0": {
+  "status": "initial_failure"
+ },
+ "d8c162a8df4a2": {
+  "status": "initial_failure"
+ },
+ "d8c48180964f7": {
+  "status": "initial_failure"
+ },
+ "d8c54dd9a9bb2": {
+  "status": "initial_failure"
+ },
+ "d8c914bb6388f": {
+  "status": "initial_failure"
+ },
+ "d8c9882ac6d2e": {
+  "status": "initial_failure"
+ },
+ "d8cbf3c2343f2": {
+  "status": "conforming_on_grid"
+ },
+ "d8d276ed5a086": {
+  "status": "initial_failure"
+ },
+ "d8d2941370ecb": {
+  "status": "initial_failure"
+ },
+ "d8d6ece3aff62": {
+  "status": "initial_failure"
+ },
+ "d8d81cf73f088": {
+  "status": "initial_failure"
+ },
+ "d8d9d363acf8b": {
+  "status": "initial_failure"
+ },
+ "d8dd9d4ca0505": {
+  "status": "initial_failure"
+ },
+ "d8df3f341158a": {
+  "status": "initial_uncertain"
+ },
+ "d8e07f8680a4a": {
+  "status": "initial_failure"
+ },
+ "d8e14152b0861": {
+  "status": "conforming_on_grid"
+ },
+ "d8ec5a8fcf8e7": {
+  "status": "initial_uncertain"
+ },
+ "d8eddf0d930bc": {
+  "status": "initial_failure"
+ },
+ "d8ef92f618e79": {
+  "status": "initial_uncertain"
+ },
+ "d8f05e8afd758": {
+  "status": "initial_failure"
+ },
+ "d8f7abd0336dc": {
+  "status": "initial_failure"
+ },
+ "d8fbc65b48c51": {
+  "beyond_q": false,
+  "forecast": true,
+  "joint": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 8676,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 40325,
+   "clearance": 0.000218682789,
+   "cost_us": 97611,
+   "gain": 0.637781317211,
+   "hz": 8676,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d8fe2f3b69578": {
+  "status": "initial_failure"
+ },
+ "d8ff9f69f2c58": {
+  "status": "initial_failure"
+ },
+ "d902301c8d7cd": {
+  "status": "initial_failure"
+ },
+ "d9038f1e577f4": {
+  "status": "initial_failure"
+ },
+ "d906f1682abe4": {
+  "status": "initial_failure"
+ },
+ "d9079412649e0": {
+  "status": "initial_failure"
+ },
+ "d90a4022317df": {
+  "status": "initial_failure"
+ },
+ "d90adf9ffe420": {
+  "status": "conforming_on_grid"
+ },
+ "d90c0312857cd": {
+  "status": "initial_failure"
+ },
+ "d90db1b566748": {
+  "status": "initial_failure"
+ },
+ "d90de87863d70": {
+  "status": "initial_failure"
+ },
+ "d90decc35004a": {
+  "status": "conforming_on_grid"
+ },
+ "d90e07bb1eef3": {
+  "status": "initial_failure"
+ },
+ "d90f3296d83f6": {
+  "status": "initial_failure"
+ },
+ "d9117259a8fc3": {
+  "status": "initial_failure"
+ },
+ "d913e8cdb5691": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 20697,
+   "clearance": 0.001814190588,
+   "cost_us": 82400,
+   "gain": 0.463814190588,
+   "hz": 59260,
+   "recipe": "quick",
+   "ties": 41
+  }
+ },
+ "d91864c876aaa": {
+  "status": "initial_failure"
+ },
+ "d918751675746": {
+  "status": "initial_uncertain"
+ },
+ "d919006300bac": {
+  "status": "initial_failure"
+ },
+ "d9200d2e30f15": {
+  "status": "initial_failure"
+ },
+ "d9211a02347d1": {
+  "status": "initial_failure"
+ },
+ "d921567d3dd9f": {
+  "status": "initial_failure"
+ },
+ "d922275ae193f": {
+  "status": "initial_failure"
+ },
+ "d923c353c5f42": {
+  "status": "initial_failure"
+ },
+ "d92423fc9eca8": {
+  "status": "initial_failure"
+ },
+ "d92a2174fd45b": {
+  "status": "initial_failure"
+ },
+ "d930336aee1c8": {
+  "status": "initial_failure"
+ },
+ "d931abd07ce5a": {
+  "status": "initial_failure"
+ },
+ "d93279dd965a3": {
+  "status": "initial_failure"
+ },
+ "d93397b6e36bd": {
+  "status": "initial_failure"
+ },
+ "d9351e0d8b2bd": {
+  "status": "initial_failure"
+ },
+ "d938d9515b22f": {
+  "status": "initial_failure"
+ },
+ "d93b9d16980ff": {
+  "status": "initial_failure"
+ },
+ "d94335c414345": {
+  "status": "initial_failure"
+ },
+ "d9434d135333d": {
+  "status": "initial_failure"
+ },
+ "d94403580881f": {
+  "status": "initial_failure"
+ },
+ "d9447c423d135": {
+  "status": "initial_failure"
+ },
+ "d94816cab421f": {
+  "status": "conforming_on_grid"
+ },
+ "d948f7eb4a110": {
+  "status": "initial_failure"
+ },
+ "d949010bfd8cb": {
+  "status": "initial_failure"
+ },
+ "d94b6986c7c15": {
+  "status": "initial_uncertain"
+ },
+ "d94e2626ac0ed": {
+  "status": "initial_failure"
+ },
+ "d9503d5f3ffac": {
+  "status": "conforming_on_grid"
+ },
+ "d950b50ac88f5": {
+  "status": "initial_failure"
+ },
+ "d958ef69f3c99": {
+  "status": "initial_failure"
+ },
+ "d95be48964333": {
+  "status": "initial_failure"
+ },
+ "d964b4aacb5f1": {
+  "status": "initial_failure"
+ },
+ "d966b69160364": {
+  "status": "initial_failure"
+ },
+ "d9674d31e5ebf": {
+  "status": "initial_failure"
+ },
+ "d968916eac3f2": {
+  "status": "initial_failure"
+ },
+ "d96f6c0a266b3": {
+  "status": "initial_failure"
+ },
+ "d9711d388aa2e": {
+  "status": "initial_failure"
+ },
+ "d97506bfa49c7": {
+  "status": "initial_failure"
+ },
+ "d977a66d2cfd0": {
+  "status": "initial_failure"
+ },
+ "d978bda25eeba": {
+  "status": "initial_failure"
+ },
+ "d97e66b6f2b22": {
+  "status": "initial_failure"
+ },
+ "d97f4d0955a4c": {
+  "status": "initial_failure"
+ },
+ "d981a92f90723": {
+  "status": "conforming_on_grid"
+ },
+ "d98260fb5415b": {
+  "status": "initial_failure"
+ },
+ "d98463c48a7fe": {
+  "status": "initial_failure"
+ },
+ "d986b51a8d8b7": {
+  "status": "initial_failure"
+ },
+ "d988276dd2647": {
+  "status": "conforming_on_grid"
+ },
+ "d9882eadea5fd": {
+  "status": "initial_failure"
+ },
+ "d989a3f773884": {
+  "status": "initial_failure"
+ },
+ "d98a34fea07b2": {
+  "status": "initial_failure"
+ },
+ "d98a53735f6a0": {
+  "status": "initial_failure"
+ },
+ "d98fb05f5fad5": {
+  "status": "initial_failure"
+ },
+ "d994ba1937e6a": {
+  "status": "initial_failure"
+ },
+ "d998ba920c3b7": {
+  "status": "initial_failure"
+ },
+ "d999bce644a15": {
+  "status": "conforming_on_grid"
+ },
+ "d99c5e94146b6": {
+  "status": "initial_failure"
+ },
+ "d99dadb70e046": {
+  "status": "initial_failure"
+ },
+ "d99dd211cc7c1": {
+  "status": "conforming_on_grid"
+ },
+ "d9a49d94db4eb": {
+  "status": "initial_failure"
+ },
+ "d9ab416667ecc": {
+  "status": "conforming_on_grid"
+ },
+ "d9ab43315d49e": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35923,
+   "clearance": 4.4406792e-05,
+   "cost_us": 83914,
+   "gain": 0.462044406792,
+   "hz": 44053,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "d9aca8a5a83f0": {
+  "status": "conforming_on_grid"
+ },
+ "d9ae55654f538": {
+  "status": "initial_failure"
+ },
+ "d9af2bbcbe27f": {
+  "status": "initial_failure"
+ },
+ "d9b2925bef819": {
+  "status": "initial_failure"
+ },
+ "d9b2a2abe1e54": {
+  "status": "initial_failure"
+ },
+ "d9b31ea306229": {
+  "status": "initial_failure"
+ },
+ "d9b4c44bc8577": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32551,
+   "clearance": 0.000555872704,
+   "cost_us": 82737,
+   "gain": 0.462555872704,
+   "hz": 47422,
+   "recipe": "quick",
+   "ties": 21
+  }
+ },
+ "d9b5af5caf642": {
+  "status": "initial_uncertain"
+ },
+ "d9b94acc46ceb": {
+  "status": "initial_failure"
+ },
+ "d9bbc78642df7": {
+  "status": "initial_failure"
+ },
+ "d9bc1e39770ed": {
+  "status": "initial_failure"
+ },
+ "d9bc9b8e4e7e1": {
+  "status": "initial_failure"
+ },
+ "d9c0de01bfad9": {
+  "status": "initial_uncertain"
+ },
+ "d9c340f277bc1": {
+  "status": "initial_failure"
+ },
+ "d9c5e1d3af7be": {
+  "status": "initial_uncertain"
+ },
+ "d9cae8547972a": {
+  "status": "conforming_on_grid"
+ },
+ "d9cce88ddb58c": {
+  "status": "conforming_on_grid"
+ },
+ "d9cf127bc3f40": {
+  "status": "initial_failure"
+ },
+ "d9d40fec63fbc": {
+  "status": "initial_failure"
+ },
+ "d9d7118c4ba58": {
+  "status": "initial_uncertain"
+ },
+ "d9db2b10a2ebb": {
+  "status": "initial_failure"
+ },
+ "d9db769bd7309": {
+  "status": "initial_failure"
+ },
+ "d9ddbf353c69b": {
+  "status": "initial_failure"
+ },
+ "d9dec3bb1f1a9": {
+  "status": "initial_failure"
+ },
+ "d9dfb170d97c5": {
+  "status": "initial_failure"
+ },
+ "d9e6854fa0359": {
+  "status": "initial_failure"
+ },
+ "d9e6f0abc6912": {
+  "status": "initial_failure"
+ },
+ "d9e7919f7589b": {
+  "status": "initial_failure"
+ },
+ "d9ebc6a9b577d": {
+  "status": "initial_uncertain"
+ },
+ "d9ee9856c085d": {
+  "status": "initial_uncertain"
+ },
+ "d9ef8f095b08b": {
+  "status": "initial_failure"
+ },
+ "d9f0c4148e28c": {
+  "status": "conforming_on_grid"
+ },
+ "d9f35ec9a39e0": {
+  "status": "conforming_on_grid"
+ },
+ "d9f45e3de99d4": {
+  "status": "initial_failure"
+ },
+ "d9f8f50dfa65b": {
+  "status": "initial_failure"
+ },
+ "d9fad1bda5344": {
+  "status": "initial_uncertain"
+ },
+ "d9fc825ee40ee": {
+  "status": "initial_failure"
+ },
+ "da00fd6ac7675": {
+  "status": "initial_failure"
+ },
+ "da02c4cdfe700": {
+  "status": "initial_failure"
+ },
+ "da03d5f6499cd": {
+  "status": "initial_uncertain"
+ },
+ "da07cb94d17c5": {
+  "status": "initial_failure"
+ },
+ "da085e008d064": {
+  "status": "initial_failure"
+ },
+ "da139ef436d10": {
+  "status": "initial_failure"
+ },
+ "da14b8f17f03f": {
+  "status": "conforming_on_grid"
+ },
+ "da1578e9899fa": {
+  "status": "initial_failure"
+ },
+ "da1b7bbc064fd": {
+  "status": "initial_failure"
+ },
+ "da1bd1bc4655a": {
+  "status": "initial_failure"
+ },
+ "da1bfca020ebd": {
+  "status": "initial_failure"
+ },
+ "da1cba06b7e23": {
+  "status": "initial_failure"
+ },
+ "da254eda22de8": {
+  "status": "initial_failure"
+ },
+ "da25c807ad844": {
+  "status": "initial_failure"
+ },
+ "da26ffe9d8694": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 26489,
+   "clearance": 0.0001767517,
+   "cost_us": 82546,
+   "gain": 0.4621767517,
+   "hz": 53476,
+   "recipe": "quick",
+   "ties": 6
+  }
+ },
+ "da27b4df59df9": {
+  "status": "initial_failure"
+ },
+ "da2806f1dd9ef": {
+  "status": "initial_failure"
+ },
+ "da294d2ab9478": {
+  "status": "initial_failure"
+ },
+ "da2c1ddbeefb6": {
+  "status": "conforming_on_grid"
+ },
+ "da2ec8f5e71cb": {
+  "status": "conforming_on_grid"
+ },
+ "da2fd4636e81f": {
+  "status": "conforming_on_grid"
+ },
+ "da36acf9dcf23": {
+  "status": "initial_failure"
+ },
+ "da3867bf55a9c": {
+  "status": "conforming_on_grid"
+ },
+ "da3b510ab2b86": {
+  "status": "conforming_on_grid"
+ },
+ "da3e3121df045": {
+  "status": "initial_failure"
+ },
+ "da3ea20dd8186": {
+  "status": "conforming_on_grid"
+ },
+ "da3ee2d5ce8a5": {
+  "status": "initial_failure"
+ },
+ "da404a7d32cc9": {
+  "status": "initial_failure"
+ },
+ "da40b76c99d82": {
+  "status": "initial_failure"
+ },
+ "da410944d1a65": {
+  "status": "initial_failure"
+ },
+ "da435fe31cf30": {
+  "status": "initial_failure"
+ },
+ "da444a4a9b9ee": {
+  "status": "initial_failure"
+ },
+ "da463d2a479c0": {
+  "status": "initial_failure"
+ },
+ "da46449941f8a": {
+  "status": "initial_failure"
+ },
+ "da4808be41355": {
+  "status": "initial_failure"
+ },
+ "da4b2c5965a36": {
+  "status": "initial_failure"
+ },
+ "da4e9381a1d32": {
+  "status": "initial_failure"
+ },
+ "da50638d440cf": {
+  "status": "initial_failure"
+ },
+ "da537fd5a245a": {
+  "status": "initial_uncertain"
+ },
+ "da577040dd387": {
+  "status": "initial_failure"
+ },
+ "da57a36bbe7ce": {
+  "status": "initial_failure"
+ },
+ "da58c3a2068b2": {
+  "status": "initial_failure"
+ },
+ "da59d8a186080": {
+  "status": "initial_failure"
+ },
+ "da5a0de477d1e": {
+  "status": "initial_failure"
+ },
+ "da5cab9f87d18": {
+  "status": "initial_failure"
+ },
+ "da5d75182602b": {
+  "status": "initial_failure"
+ },
+ "da5ed9343991b": {
+  "status": "initial_failure"
+ },
+ "da620217fc86b": {
+  "status": "conforming_on_grid"
+ },
+ "da6564d925312": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 22029,
+   "clearance": 0.000998328794,
+   "cost_us": 82431,
+   "gain": 0.462998328794,
+   "hz": 57930,
+   "recipe": "quick",
+   "ties": 39
+  }
+ },
+ "da66e30c84d89": {
+  "status": "conforming_on_grid"
+ },
+ "da67f1110f0a1": {
+  "status": "initial_failure"
+ },
+ "da6864c007ddc": {
+  "status": "initial_failure"
+ },
+ "da6cd4e0a4bf2": {
+  "status": "initial_failure"
+ },
+ "da6daca6c2b8b": {
+  "status": "initial_failure"
+ },
+ "da6dca9b501fd": {
+  "status": "initial_failure"
+ },
+ "da6ec620143d4": {
+  "status": "initial_failure"
+ },
+ "da711c26a0613": {
+  "status": "initial_failure"
+ },
+ "da734b69505a8": {
+  "status": "initial_failure"
+ },
+ "da740549e6bf8": {
+  "status": "initial_failure"
+ },
+ "da777e4c8a3e3": {
+  "status": "initial_failure"
+ },
+ "da786d2614712": {
+  "status": "initial_uncertain"
+ },
+ "da7b5175dc1f2": {
+  "status": "initial_failure"
+ },
+ "da7bb5910433c": {
+  "status": "initial_failure"
+ },
+ "da7f1bca39463": {
+  "status": "initial_failure"
+ },
+ "da7fa7ea54b54": {
+  "status": "initial_failure"
+ },
+ "da801bae7116c": {
+  "status": "initial_failure"
+ },
+ "da8489ba86ca5": {
+  "status": "initial_failure"
+ },
+ "da85d37287eb6": {
+  "status": "initial_failure"
+ },
+ "da89255d62563": {
+  "status": "initial_failure"
+ },
+ "da8b9299fb8df": {
+  "status": "initial_failure"
+ },
+ "da8ba28fc1635": {
+  "status": "initial_failure"
+ },
+ "da8c7fde24966": {
+  "status": "initial_failure"
+ },
+ "da99a84d93b0b": {
+  "status": "initial_failure"
+ },
+ "da99f7db63115": {
+  "status": "initial_failure"
+ },
+ "daa033b6d106c": {
+  "status": "initial_uncertain"
+ },
+ "daa18c701da6d": {
+  "status": "initial_failure"
+ },
+ "daa9080efcd43": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35996,
+   "clearance": 6.4492413e-05,
+   "cost_us": 83917,
+   "gain": 0.462064492413,
+   "hz": 43981,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "dab0739c2645d": {
+  "status": "initial_failure"
+ },
+ "dab1afba8fb7e": {
+  "status": "initial_failure"
+ },
+ "dab1c472461ca": {
+  "status": "initial_failure"
+ },
+ "dab3dd4fa09ba": {
+  "status": "initial_failure"
+ },
+ "dab577e822da3": {
+  "status": "conforming_on_grid"
+ },
+ "dab6a2150c118": {
+  "status": "initial_failure"
+ },
+ "dab8f6e9fc70a": {
+  "status": "initial_failure"
+ },
+ "daba21065cb5b": {
+  "status": "initial_failure"
+ },
+ "dac08de9597d4": {
+  "status": "initial_failure"
+ },
+ "dac266fa13069": {
+  "status": "initial_failure"
+ },
+ "dac4786280466": {
+  "status": "initial_failure"
+ },
+ "dac4a7f35c7b5": {
+  "status": "initial_failure"
+ },
+ "dac528de2cd0f": {
+  "status": "initial_failure"
+ },
+ "dacb90736fa4f": {
+  "status": "initial_failure"
+ },
+ "dacc59e359ef6": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 30526,
+   "clearance": 0.00011981052,
+   "cost_us": 82668,
+   "gain": 0.46211981052,
+   "hz": 49444,
+   "recipe": "quick",
+   "ties": 5
+  }
+ },
+ "dace363380589": {
+  "status": "initial_failure"
+ },
+ "dacf99e394396": {
+  "status": "initial_failure"
+ },
+ "dad02c7fec1ff": {
+  "status": "initial_failure"
+ },
+ "dad39248595cd": {
+  "status": "initial_failure"
+ },
+ "dad7876bd0689": {
+  "status": "initial_failure"
+ },
+ "dad79cb43bf27": {
+  "status": "initial_failure"
+ },
+ "dad7bafef3fd0": {
+  "status": "initial_failure"
+ },
+ "dad8a136140c3": {
+  "status": "initial_failure"
+ },
+ "dada0f92cb531": {
+  "status": "initial_failure"
+ },
+ "dade7e584de78": {
+  "status": "initial_failure"
+ },
+ "dae031f139f6c": {
+  "status": "initial_failure"
+ },
+ "dae0984289bde": {
+  "status": "initial_failure"
+ },
+ "dae137d76370d": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32691,
+   "clearance": 0.000470660329,
+   "cost_us": 82742,
+   "gain": 0.462470660329,
+   "hz": 47282,
+   "recipe": "quick",
+   "ties": 17
+  }
+ },
+ "dae212f6d9644": {
+  "status": "initial_failure"
+ },
+ "dae382aacfe49": {
+  "status": "initial_failure"
+ },
+ "dae4c333895e0": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 37288,
+   "clearance": 0.000370382156,
+   "cost_us": 83972,
+   "gain": 0.462370382156,
+   "hz": 42690,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "dae54a67cb447": {
+  "status": "initial_failure"
+ },
+ "dae695f1b6e6c": {
+  "status": "initial_failure"
+ },
+ "daeb572a9523e": {
+  "status": "initial_failure"
+ },
+ "daebed9770c12": {
+  "status": "initial_failure"
+ },
+ "daec3f931ea95": {
+  "status": "initial_failure"
+ },
+ "daec538a94de6": {
+  "status": "initial_failure"
+ },
+ "daed3239c19a4": {
+  "status": "conforming_on_grid"
+ },
+ "daf285e535631": {
+  "status": "initial_uncertain"
+ },
+ "daf39235a96cd": {
+  "status": "initial_failure"
+ },
+ "daf7b1c6d394f": {
+  "status": "initial_failure"
+ },
+ "daf9a9f16ad50": {
+  "status": "conforming_on_grid"
+ },
+ "dafd1636c28fc": {
+  "status": "initial_failure"
+ },
+ "dafdfb7fb315e": {
+  "status": "initial_failure"
+ },
+ "daffe373ec4f5": {
+  "status": "initial_failure"
+ },
+ "db00d0fa225b0": {
+  "status": "conforming_on_grid"
+ },
+ "db04f31265536": {
+  "status": "initial_uncertain"
+ },
+ "db11a62772871": {
+  "status": "initial_failure"
+ },
+ "db11f569cd3ea": {
+  "status": "initial_failure"
+ },
+ "db1435ba5f671": {
+  "status": "initial_failure"
+ },
+ "db15e53f18744": {
+  "status": "initial_failure"
+ },
+ "db1780331b928": {
+  "status": "conforming_on_grid"
+ },
+ "db17ef4b4205d": {
+  "status": "conforming_on_grid"
+ },
+ "db18ed0878805": {
+  "status": "conforming_on_grid"
+ },
+ "db1960eb11897": {
+  "status": "initial_uncertain"
+ },
+ "db1d89a19bfd6": {
+  "status": "initial_failure"
+ },
+ "db1dc3654e75b": {
+  "status": "initial_failure"
+ },
+ "db234cfd26de2": {
+  "status": "initial_failure"
+ },
+ "db25316ae3495": {
+  "status": "initial_failure"
+ },
+ "db2937b767bab": {
+  "status": "initial_failure"
+ },
+ "db2bed62e8340": {
+  "status": "initial_failure"
+ },
+ "db2f04b338e67": {
+  "status": "initial_failure"
+ },
+ "db306a42d53fd": {
+  "status": "initial_failure"
+ },
+ "db31f19fe064b": {
+  "status": "conforming_on_grid"
+ },
+ "db329e87e05f6": {
+  "status": "initial_failure"
+ },
+ "db3381a923a4a": {
+  "status": "initial_failure"
+ },
+ "db346269fb946": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 22939,
+   "clearance": 0.000653651237,
+   "cost_us": 82453,
+   "gain": 0.462653651237,
+   "hz": 57021,
+   "recipe": "quick",
+   "ties": 29
+  }
+ },
+ "db36a07cbf839": {
+  "status": "initial_failure"
+ },
+ "db3b9d3b85aff": {
+  "status": "initial_uncertain"
+ },
+ "db4028dc98af8": {
+  "status": "conforming_on_grid"
+ },
+ "db40a997e33b5": {
+  "status": "initial_failure"
+ },
+ "db41c65e50610": {
+  "status": "conforming_on_grid"
+ },
+ "db4253847cf3d": {
+  "status": "conforming_on_grid"
+ },
+ "db465c4fa617d": {
+  "status": "initial_failure"
+ },
+ "db4a88905d055": {
+  "status": "initial_failure"
+ },
+ "db4ae89815f00": {
+  "status": "initial_failure"
+ },
+ "db4ff60716feb": {
+  "status": "initial_failure"
+ },
+ "db50690e90782": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 39840,
+   "clearance": 0.000282673317,
+   "cost_us": 84091,
+   "gain": 0.462282673317,
+   "hz": 40141,
+   "recipe": "quick",
+   "ties": 14
+  }
+ },
+ "db5265242b503": {
+  "status": "initial_failure"
+ },
+ "db532e5cc491d": {
+  "status": "initial_failure"
+ },
+ "db578b979acc6": {
+  "status": "initial_failure"
+ },
+ "db5ca6aa99c0f": {
+  "status": "initial_failure"
+ },
+ "db5d68ef05d82": {
+  "status": "initial_failure"
+ },
+ "db60d58e2d97c": {
+  "status": "conforming_on_grid"
+ },
+ "db6200cd6af22": {
+  "status": "conforming_on_grid"
+ },
+ "db66c4c065ca0": {
+  "status": "initial_failure"
+ },
+ "db6d838c1a133": {
+  "status": "initial_failure"
+ },
+ "db71c50b21b5d": {
+  "status": "initial_failure"
+ },
+ "db723eaaf0df8": {
+  "status": "initial_failure"
+ },
+ "db727a8733b2b": {
+  "status": "initial_failure"
+ },
+ "db729e73c583c": {
+  "status": "initial_failure"
+ },
+ "db73c7d543285": {
+  "status": "initial_failure"
+ },
+ "db75c7e3f34c0": {
+  "status": "initial_uncertain"
+ },
+ "db774846879be": {
+  "status": "initial_failure"
+ },
+ "db78912bde55e": {
+  "status": "initial_failure"
+ },
+ "db7b63fdd61de": {
+  "status": "initial_failure"
+ },
+ "db7b91be3ece9": {
+  "status": "initial_failure"
+ },
+ "db7ebfe862311": {
+  "status": "initial_failure"
+ },
+ "db81e2c5d2a5d": {
+  "status": "initial_failure"
+ },
+ "db834d96b5a57": {
+  "status": "initial_failure"
+ },
+ "db84fb9ea35e2": {
+  "status": "initial_failure"
+ },
+ "db85d286091bb": {
+  "status": "initial_failure"
+ },
+ "db864c7ba1696": {
+  "status": "initial_failure"
+ },
+ "db8687d8fa8ba": {
+  "status": "initial_failure"
+ },
+ "db86a9ba44775": {
+  "status": "initial_failure"
+ },
+ "db892c0046fa3": {
+  "status": "initial_failure"
+ },
+ "db8adb2ffc6ea": {
+  "status": "initial_failure"
+ },
+ "db8af8760694d": {
+  "status": "initial_failure"
+ },
+ "db8b187d6e831": {
+  "status": "initial_failure"
+ },
+ "db8c6b739b4ea": {
+  "status": "initial_failure"
+ },
+ "db8f93d6210e9": {
+  "status": "initial_failure"
+ },
+ "db91893454c2f": {
+  "status": "initial_failure"
+ },
+ "db921cd676971": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 20210,
+   "clearance": 0.00113457014,
+   "cost_us": 82389,
+   "gain": 0.46313457014,
+   "hz": 59747,
+   "recipe": "quick",
+   "ties": 23
+  }
+ },
+ "db930e3b8d74f": {
+  "status": "initial_failure"
+ },
+ "db96ccd5a0d73": {
+  "status": "conforming_on_grid"
+ },
+ "db9fdcace898d": {
+  "status": "initial_failure"
+ },
+ "dba385c002260": {
+  "status": "initial_failure"
+ },
+ "dba9eaaa78f21": {
+  "status": "initial_failure"
+ },
+ "dbaaaaba0f2af": {
+  "status": "initial_failure"
+ },
+ "dbabbc984c78b": {
+  "status": "initial_failure"
+ },
+ "dbac023fb7b53": {
+  "status": "initial_failure"
+ },
+ "dbaebc1100955": {
+  "status": "initial_failure"
+ },
+ "dbaee820f60df": {
+  "status": "initial_failure"
+ },
+ "dbb124642675c": {
+  "status": "initial_uncertain"
+ },
+ "dbb3f7cbff194": {
+  "status": "initial_failure"
+ },
+ "dbb47287a24d3": {
+  "status": "initial_failure"
+ },
+ "dbb7223deb235": {
+  "status": "initial_failure"
+ },
+ "dbb7d3fee9d6e": {
+  "status": "initial_failure"
+ },
+ "dbb9159ed8e03": {
+  "status": "initial_failure"
+ },
+ "dbbf3edc531ec": {
+  "status": "initial_failure"
+ },
+ "dbbfbd6bbfaed": {
+  "status": "initial_failure"
+ },
+ "dbc150200b571": {
+  "status": "initial_failure"
+ },
+ "dbc15ecd475ff": {
+  "status": "initial_failure"
+ },
+ "dbc30bfc54961": {
+  "status": "initial_failure"
+ },
+ "dbc6270486d39": {
+  "status": "initial_failure"
+ },
+ "dbc64108f85a3": {
+  "status": "initial_failure"
+ },
+ "dbca9b1c6894d": {
+  "status": "initial_failure"
+ },
+ "dbcc28d7b1530": {
+  "status": "initial_failure"
+ },
+ "dbcd4988630c5": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 33353,
+   "clearance": 0.000245199151,
+   "cost_us": 82766,
+   "gain": 0.462245199151,
+   "hz": 46621,
+   "recipe": "quick",
+   "ties": 12
+  }
+ },
+ "dbcd873e0fb74": {
+  "status": "initial_failure"
+ },
+ "dbcea29e73338": {
+  "status": "initial_failure"
+ },
+ "dbcfdfbdf65aa": {
+  "status": "initial_uncertain"
+ },
+ "dbd4c14925ad0": {
+  "status": "initial_failure"
+ },
+ "dbd9311a59504": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 72546,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 6471,
+   "clearance": 0.001098511223,
+   "cost_us": 82139,
+   "gain": 0.463098511223,
+   "hz": 73462,
+   "recipe": "quick",
+   "ties": 25
+  }
+ },
+ "dbdbc114d9fb8": {
+  "status": "initial_failure"
+ },
+ "dbe0c5cf80319": {
+  "status": "initial_failure"
+ },
+ "dbe3b2b9ee501": {
+  "status": "conforming_on_grid"
+ },
+ "dbe447b1f4474": {
+  "status": "initial_failure"
+ },
+ "dbe5951197205": {
+  "status": "conforming_on_grid"
+ },
+ "dbe64546a8ee2": {
+  "status": "initial_failure"
+ },
+ "dbeb627262817": {
+  "status": "initial_failure"
+ },
+ "dbee0af6cca65": {
+  "status": "initial_failure"
+ },
+ "dbf02740ed7db": {
+  "status": "initial_failure"
+ },
+ "dbf0b315170e9": {
+  "status": "initial_failure"
+ },
+ "dbf1e60798661": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 37940,
+   "clearance": 0.000176015648,
+   "cost_us": 84001,
+   "gain": 0.462176015648,
+   "hz": 42039,
+   "recipe": "quick",
+   "ties": 9
+  }
+ },
+ "dbf7bfa0116a8": {
+  "status": "initial_failure"
+ },
+ "dbf8bbc6dd8f9": {
+  "status": "conforming_on_grid"
+ },
+ "dbf8fe2880f30": {
+  "status": "conforming_on_grid"
+ },
+ "dbfb01dcd8bf1": {
+  "status": "initial_failure"
+ },
+ "dbfbb3203600d": {
+  "status": "initial_failure"
+ },
+ "dbfbb50f9f3d0": {
+  "status": "conforming_on_grid"
+ },
+ "dc0496e1918ab": {
+  "status": "initial_failure"
+ },
+ "dc05238191270": {
+  "status": "initial_failure"
+ },
+ "dc06e97769bc8": {
+  "status": "conforming_on_grid"
+ },
+ "dc07b97e33ef4": {
+  "status": "initial_failure"
+ },
+ "dc07def8ead0b": {
+  "status": "initial_failure"
+ },
+ "dc08067166d12": {
+  "status": "initial_failure"
+ },
+ "dc0ac219f052c": {
+  "status": "initial_failure"
+ },
+ "dc0dfcb1b260f": {
+  "status": "conforming_on_grid"
+ },
+ "dc1155b7941f2": {
+  "status": "initial_failure"
+ },
+ "dc14ce83c2d47": {
+  "status": "initial_failure"
+ },
+ "dc18cedc30c46": {
+  "status": "initial_failure"
+ },
+ "dc18eaf13e94a": {
+  "status": "initial_failure"
+ },
+ "dc19248fa9d06": {
+  "status": "initial_failure"
+ },
+ "dc194743cb206": {
+  "status": "initial_failure"
+ },
+ "dc1bb3e4f369a": {
+  "status": "conforming_on_grid"
+ },
+ "dc1dac35a46f9": {
+  "status": "initial_failure"
+ },
+ "dc1f68eb12189": {
+  "status": "initial_failure"
+ },
+ "dc1f7c7768731": {
+  "status": "initial_failure"
+ },
+ "dc20457f6f251": {
+  "status": "initial_failure"
+ },
+ "dc2169e30776d": {
+  "status": "initial_failure"
+ },
+ "dc23c8ad068cd": {
+  "status": "initial_failure"
+ },
+ "dc254b4af1793": {
+  "status": "initial_failure"
+ },
+ "dc25d76f843fe": {
+  "status": "initial_failure"
+ },
+ "dc2a910aa4c6a": {
+  "status": "initial_failure"
+ },
+ "dc2d23fc6d72d": {
+  "status": "initial_failure"
+ },
+ "dc2f0730385f5": {
+  "status": "initial_failure"
+ },
+ "dc32b1431a43c": {
+  "status": "initial_failure"
+ },
+ "dc348a288a624": {
+  "status": "conforming_on_grid"
+ },
+ "dc358c3905db0": {
+  "status": "initial_failure"
+ },
+ "dc380a78492dd": {
+  "status": "initial_failure"
+ },
+ "dc38a78940bbf": {
+  "status": "initial_failure"
+ },
+ "dc38f79bb44f0": {
+  "status": "initial_failure"
+ },
+ "dc3be3c6e9e3a": {
+  "status": "initial_failure"
+ },
+ "dc3f47a5d2c81": {
+  "status": "initial_failure"
+ },
+ "dc48cd736e405": {
+  "status": "unresolved"
+ },
+ "dc49108f4e71e": {
+  "status": "initial_uncertain"
+ },
+ "dc497eb94abfc": {
+  "status": "initial_failure"
+ },
+ "dc4c101159611": {
+  "status": "initial_failure"
+ },
+ "dc4ceb5ac314d": {
+  "status": "initial_failure"
+ },
+ "dc4daeec633a5": {
+  "status": "initial_failure"
+ },
+ "dc4f0036c9675": {
+  "status": "initial_failure"
+ },
+ "dc4fd5ea9ec34": {
+  "status": "initial_failure"
+ },
+ "dc500e976c8ff": {
+  "status": "initial_failure"
+ },
+ "dc529f4bf700f": {
+  "status": "initial_failure"
+ },
+ "dc5320d88bfcf": {
+  "status": "initial_failure"
+ },
+ "dc55e5bf628cf": {
+  "status": "initial_failure"
+ },
+ "dc5669719612f": {
+  "status": "conforming_on_grid"
+ },
+ "dc570a345dfbd": {
+  "status": "initial_failure"
+ },
+ "dc5b4e7eb79fb": {
+  "status": "initial_failure"
+ },
+ "dc5c5580c1e44": {
+  "status": "initial_failure"
+ },
+ "dc5d02c4639e9": {
+  "status": "initial_failure"
+ },
+ "dc5fab18cf55a": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 26560,
+   "clearance": 0.001118642664,
+   "cost_us": 82548,
+   "gain": 0.463118642664,
+   "hz": 53405,
+   "recipe": "quick",
+   "ties": 33
+  }
+ },
+ "dc60c1cf33ef4": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 34050,
+   "clearance": 0.000449519904,
+   "cost_us": 82792,
+   "gain": 0.462449519904,
+   "hz": 45925,
+   "recipe": "quick",
+   "ties": 23
+  }
+ },
+ "dc68623633fe6": {
+  "status": "initial_failure"
+ },
+ "dc6898a43f834": {
+  "status": "initial_failure"
+ },
+ "dc6b03852dd54": {
+  "status": "initial_failure"
+ },
+ "dc6d7841aa8bc": {
+  "status": "initial_failure"
+ },
+ "dc758a2c51832": {
+  "status": "initial_failure"
+ },
+ "dc76fe0055455": {
+  "status": "initial_failure"
+ },
+ "dc78933c84a0d": {
+  "status": "initial_failure"
+ },
+ "dc7a510ee9357": {
+  "status": "initial_failure"
+ },
+ "dc83f91dcf9a3": {
+  "status": "initial_failure"
+ },
+ "dc850fa9ab8c2": {
+  "status": "initial_failure"
+ },
+ "dc861194a66b0": {
+  "status": "initial_failure"
+ },
+ "dc8827a9cf5ee": {
+  "status": "initial_failure"
+ },
+ "dc888b2e8dc4b": {
+  "status": "initial_failure"
+ },
+ "dc8ad007a0ffe": {
+  "status": "initial_failure"
+ },
+ "dc8c161fc3299": {
+  "status": "initial_failure"
+ },
+ "dc8c6e55774be": {
+  "status": "initial_failure"
+ },
+ "dc8c881a9c442": {
+  "status": "initial_failure"
+ },
+ "dc9019956b8ce": {
+  "status": "initial_failure"
+ },
+ "dc901ea8a4b27": {
+  "status": "initial_failure"
+ },
+ "dc93697f4eaa6": {
+  "status": "initial_failure"
+ },
+ "dc94d7df7865b": {
+  "status": "initial_failure"
+ },
+ "dc98b1ade6dd2": {
+  "status": "initial_failure"
+ },
+ "dc9bed41208bb": {
+  "status": "initial_failure"
+ },
+ "dca017865fec3": {
+  "status": "initial_failure"
+ },
+ "dca57f1dae303": {
+  "status": "initial_failure"
+ },
+ "dca6d6f055f70": {
+  "status": "initial_failure"
+ },
+ "dca89fc5be907": {
+  "status": "initial_failure"
+ },
+ "dca939a963c17": {
+  "status": "conforming_on_grid"
+ },
+ "dcaa3c646a4a8": {
+  "status": "initial_failure"
+ },
+ "dcaf0bc55555e": {
+  "status": "initial_failure"
+ },
+ "dcb1144bc4a2e": {
+  "status": "initial_failure"
+ },
+ "dcb18e3eae165": {
+  "status": "initial_failure"
+ },
+ "dcb1edd3fb739": {
+  "status": "initial_failure"
+ },
+ "dcb3051e69d32": {
+  "status": "conforming_on_grid"
+ },
+ "dcb5fb5b79583": {
+  "status": "initial_failure"
+ },
+ "dcb797214f525": {
+  "status": "initial_failure"
+ },
+ "dcb881737a143": {
+  "status": "conforming_on_grid"
+ },
+ "dcb8fe8c00b46": {
+  "status": "initial_failure"
+ },
+ "dcb924c5191e9": {
+  "status": "conforming_on_grid"
+ },
+ "dcb9e7974ad08": {
+  "status": "initial_failure"
+ },
+ "dcba18d7cb63a": {
+  "status": "initial_uncertain"
+ },
+ "dcbbf6160eaeb": {
+  "status": "initial_failure"
+ },
+ "dcc1e087f3889": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 33244,
+   "clearance": 0.000277045827,
+   "cost_us": 82762,
+   "gain": 0.462277045827,
+   "hz": 46729,
+   "recipe": "quick",
+   "ties": 13
+  }
+ },
+ "dcc42becb83d0": {
+  "status": "initial_failure"
+ },
+ "dcc50f94ffe89": {
+  "status": "initial_failure"
+ },
+ "dcc546be226ff": {
+  "status": "initial_failure"
+ },
+ "dcc70ec77f75c": {
+  "status": "initial_failure"
+ },
+ "dcc73f73f191c": {
+  "status": "initial_failure"
+ },
+ "dcc9c26243643": {
+  "status": "conforming_on_grid"
+ },
+ "dccd13748d65d": {
+  "status": "initial_failure"
+ },
+ "dccda2dee9ec4": {
+  "status": "initial_failure"
+ },
+ "dcced085ac37c": {
+  "status": "initial_failure"
+ },
+ "dccfcceff1a18": {
+  "status": "initial_failure"
+ },
+ "dcd1b4a455180": {
+  "status": "initial_failure"
+ },
+ "dcdb1852e63ba": {
+  "status": "initial_failure"
+ },
+ "dcdbae6b15db6": {
+  "status": "initial_failure"
+ },
+ "dce149fe4cdb9": {
+  "status": "initial_failure"
+ },
+ "dce1797c87dbf": {
+  "status": "conforming_on_grid"
+ },
+ "dce2eb41f4d4c": {
+  "status": "initial_failure"
+ },
+ "dce5bceaeb7b2": {
+  "status": "initial_failure"
+ },
+ "dce85346d47d9": {
+  "status": "initial_failure"
+ },
+ "dcebd67e8b049": {
+  "status": "initial_failure"
+ },
+ "dcee104489f8d": {
+  "status": "initial_failure"
+ },
+ "dceec0ab542e5": {
+  "status": "initial_uncertain"
+ },
+ "dcef21a412be8": {
+  "status": "initial_failure"
+ },
+ "dcefa0ff56f85": {
+  "status": "initial_failure"
+ },
+ "dcf053ebffec2": {
+  "status": "initial_failure"
+ },
+ "dcf60ed1e74d9": {
+  "status": "initial_failure"
+ },
+ "dcf6924c40217": {
+  "status": "initial_failure"
+ },
+ "dcf7947dafa70": {
+  "status": "initial_failure"
+ },
+ "dcf8dd74265c2": {
+  "status": "initial_failure"
+ },
+ "dcf8e7dc067b1": {
+  "status": "initial_failure"
+ },
+ "dcfcf8a5bd13e": {
+  "status": "initial_failure"
+ },
+ "dcfef1e0fc9c0": {
+  "status": "initial_uncertain"
+ },
+ "dcff0dfebb0a7": {
+  "status": "initial_failure"
+ },
+ "dd00bd4f94603": {
+  "status": "initial_failure"
+ },
+ "dd056c67c8e7b": {
+  "status": "initial_failure"
+ },
+ "dd075f8df6591": {
+  "status": "initial_failure"
+ },
+ "dd092de3717f8": {
+  "status": "initial_failure"
+ },
+ "dd094fa8c239d": {
+  "status": "conforming_on_grid"
+ },
+ "dd09c39d77d7a": {
+  "status": "initial_failure"
+ },
+ "dd0f39a515111": {
+  "status": "initial_failure"
+ },
+ "dd0fab0686615": {
+  "status": "initial_failure"
+ },
+ "dd0fed2f5df53": {
+  "status": "initial_failure"
+ },
+ "dd1054b305dc7": {
+  "status": "initial_failure"
+ },
+ "dd13d1d7948b7": {
+  "status": "conforming_on_grid"
+ },
+ "dd1b9d255e434": {
+  "status": "initial_failure"
+ },
+ "dd2035afbe3de": {
+  "status": "initial_failure"
+ },
+ "dd21968c3acd8": {
+  "status": "initial_failure"
+ },
+ "dd21e1f7ac3ce": {
+  "status": "initial_failure"
+ },
+ "dd273667448bd": {
+  "status": "initial_failure"
+ },
+ "dd281d1544e1a": {
+  "status": "initial_failure"
+ },
+ "dd2860cb0e86f": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 40579,
+   "clearance": 0.000434695432,
+   "cost_us": 97889,
+   "gain": 0.637565304568,
+   "hz": 8422,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "dd28b02ece72f": {
+  "status": "initial_failure"
+ },
+ "dd28bfe6ecdd9": {
+  "status": "unresolved"
+ },
+ "dd2be2c33c7b1": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 37650,
+   "clearance": 0.000359638751,
+   "cost_us": 83988,
+   "gain": 0.462359638751,
+   "hz": 42329,
+   "recipe": "quick",
+   "ties": 19
+  }
+ },
+ "dd2c09f279081": {
+  "status": "conforming_on_grid"
+ },
+ "dd2da0c66cf8f": {
+  "status": "initial_failure"
+ },
+ "dd307e409429e": {
+  "status": "initial_failure"
+ },
+ "dd317e9f56b73": {
+  "status": "initial_failure"
+ },
+ "dd32aea344700": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35826,
+   "clearance": 3.8777442e-05,
+   "cost_us": 83910,
+   "gain": 0.462038777442,
+   "hz": 44151,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "dd3400fed7aec": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 38006,
+   "clearance": 0.000104414167,
+   "cost_us": 84004,
+   "gain": 0.462104414167,
+   "hz": 41973,
+   "recipe": "quick",
+   "ties": 6
+  }
+ },
+ "dd350028b1e4b": {
+  "status": "initial_failure"
+ },
+ "dd36409fbd72f": {
+  "status": "initial_failure"
+ },
+ "dd3725fd2db75": {
+  "status": "initial_failure"
+ },
+ "dd37630a0a233": {
+  "status": "initial_failure"
+ },
+ "dd3b257995888": {
+  "status": "initial_failure"
+ },
+ "dd3b8376754e7": {
+  "status": "initial_failure"
+ },
+ "dd3ce7ff2c718": {
+  "status": "initial_failure"
+ },
+ "dd3f81c0398f8": {
+  "status": "initial_failure"
+ },
+ "dd40db4ad94e3": {
+  "status": "initial_failure"
+ },
+ "dd41624a0a830": {
+  "status": "initial_failure"
+ },
+ "dd43ccf5c070a": {
+  "status": "initial_failure"
+ },
+ "dd486fd7cc312": {
+  "status": "initial_uncertain"
+ },
+ "dd4877227761e": {
+  "status": "initial_failure"
+ },
+ "dd499744ef59b": {
+  "status": "initial_failure"
+ },
+ "dd4a82fdf96d1": {
+  "status": "initial_failure"
+ },
+ "dd51881f242a4": {
+  "status": "initial_failure"
+ },
+ "dd5340501afe4": {
+  "status": "initial_failure"
+ },
+ "dd568c0277716": {
+  "status": "initial_failure"
+ },
+ "dd5801350bde3": {
+  "status": "initial_uncertain"
+ },
+ "dd5aa782e3c55": {
+  "status": "initial_uncertain"
+ },
+ "dd5b06cb8dda2": {
+  "status": "initial_failure"
+ },
+ "dd5c234bede36": {
+  "status": "initial_uncertain"
+ },
+ "dd5c42f9c8dd8": {
+  "status": "initial_failure"
+ },
+ "dd5e6694a3e86": {
+  "status": "initial_failure"
+ },
+ "dd5e682447a32": {
+  "status": "initial_failure"
+ },
+ "dd5fefa304460": {
+  "status": "initial_failure"
+ },
+ "dd62293b06026": {
+  "status": "conforming_on_grid"
+ },
+ "dd6569e36b72e": {
+  "status": "initial_failure"
+ },
+ "dd695cdb8edf3": {
+  "status": "initial_failure"
+ },
+ "dd6bda24098ba": {
+  "status": "initial_failure"
+ },
+ "dd6e4dfd98463": {
+  "status": "initial_uncertain"
+ },
+ "dd7005627e4dc": {
+  "status": "conforming_on_grid"
+ },
+ "dd70a54bd9c1b": {
+  "status": "initial_failure"
+ },
+ "dd710fd3491f2": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 34803,
+   "clearance": 0.00024038947,
+   "cost_us": 83869,
+   "gain": 0.46224038947,
+   "hz": 45173,
+   "recipe": "quick",
+   "ties": 12
+  }
+ },
+ "dd71ff409a436": {
+  "status": "initial_failure"
+ },
+ "dd72e48d0d2e2": {
+  "status": "initial_failure"
+ },
+ "dd7444fbd7595": {
+  "status": "initial_failure"
+ },
+ "dd78f1d9d7a40": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 39596,
+   "clearance": 0.00032994571,
+   "cost_us": 84079,
+   "gain": 0.46232994571,
+   "hz": 40384,
+   "recipe": "quick",
+   "ties": 16
+  }
+ },
+ "dd7a1b0eeeaf1": {
+  "status": "initial_failure"
+ },
+ "dd7b6c038643b": {
+  "status": "initial_failure"
+ },
+ "dd7fbdfe42be5": {
+  "status": "conforming_on_grid"
+ },
+ "dd82fb03993d7": {
+  "status": "conforming_on_grid"
+ },
+ "dd85bc5e8e097": {
+  "status": "initial_failure"
+ },
+ "dd86390bd755b": {
+  "status": "initial_failure"
+ },
+ "dd877419d2846": {
+  "status": "initial_failure"
+ },
+ "dd8da4549f915": {
+  "status": "initial_failure"
+ },
+ "dd8e0093b7417": {
+  "status": "initial_failure"
+ },
+ "dd8e4c401ca84": {
+  "status": "initial_failure"
+ },
+ "dd8f13f9cf360": {
+  "status": "initial_failure"
+ },
+ "dd90015401756": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 37650,
+   "clearance": 0.000439663459,
+   "cost_us": 83988,
+   "gain": 0.462439663459,
+   "hz": 42329,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "dd91918efb511": {
+  "status": "conforming_on_grid"
+ },
+ "dd920c9d565c0": {
+  "status": "conforming_on_grid"
+ },
+ "dd923c976349f": {
+  "status": "initial_failure"
+ },
+ "dd941b950625d": {
+  "status": "initial_failure"
+ },
+ "dd94df5cc8827": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 22694,
+   "clearance": 0.000686772794,
+   "cost_us": 82447,
+   "gain": 0.462686772794,
+   "hz": 57266,
+   "recipe": "quick",
+   "ties": 31
+  }
+ },
+ "dd98209775734": {
+  "status": "conforming_on_grid"
+ },
+ "dd99b0927c6f1": {
+  "status": "initial_failure"
+ },
+ "dd9d7389b9be3": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 21945,
+   "clearance": 0.000583893465,
+   "cost_us": 82429,
+   "gain": 0.462583893465,
+   "hz": 58014,
+   "recipe": "quick",
+   "ties": 29
+  }
+ },
+ "dd9e535a4a79e": {
+  "status": "initial_uncertain"
+ },
+ "dd9e6bdb3b417": {
+  "status": "initial_failure"
+ },
+ "dd9fa8a76f801": {
+  "status": "initial_failure"
+ },
+ "dd9fd8a63ca32": {
+  "status": "initial_failure"
+ },
+ "dd9feefeb2c33": {
+  "status": "initial_failure"
+ },
+ "dda18d0a0236e": {
+  "status": "initial_failure"
+ },
+ "dda2ee17c308a": {
+  "status": "initial_failure"
+ },
+ "dda74d51f0f8d": {
+  "status": "initial_failure"
+ },
+ "ddac205b5a844": {
+  "status": "initial_uncertain"
+ },
+ "ddad5c99069a3": {
+  "status": "initial_failure"
+ },
+ "ddada4722f0f9": {
+  "status": "conforming_on_grid"
+ },
+ "ddb14cd7862dd": {
+  "status": "initial_failure"
+ },
+ "ddb36d8c7f441": {
+  "status": "conforming_on_grid"
+ },
+ "ddb3962ca5f07": {
+  "status": "initial_failure"
+ },
+ "ddb6668d28b7e": {
+  "status": "initial_failure"
+ },
+ "ddb9ac27c9c57": {
+  "status": "initial_failure"
+ },
+ "ddba7bb6c1f05": {
+  "status": "initial_failure"
+ },
+ "ddbbb0e18bc9f": {
+  "status": "initial_failure"
+ },
+ "ddbbbb26bd871": {
+  "status": "initial_failure"
+ },
+ "ddc29b5114498": {
+  "status": "conforming_on_grid"
+ },
+ "ddc69f31ce186": {
+  "status": "initial_failure"
+ },
+ "ddc94bff81259": {
+  "status": "initial_failure"
+ },
+ "ddcb517ca5853": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 36546,
+   "clearance": 7.3976675e-05,
+   "cost_us": 83940,
+   "gain": 0.462073976675,
+   "hz": 43432,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "ddcddf84d08b0": {
+  "status": "initial_failure"
+ },
+ "ddce74c6cc755": {
+  "status": "conforming_on_grid"
+ },
+ "ddd194b80ca81": {
+  "status": "initial_failure"
+ },
+ "ddd1bd72daf8e": {
+  "status": "initial_failure"
+ },
+ "ddd3b056dff92": {
+  "status": "initial_failure"
+ },
+ "ddd4666c661c5": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35283,
+   "clearance": 0.000392654389,
+   "cost_us": 83888,
+   "gain": 0.462392654389,
+   "hz": 44693,
+   "recipe": "quick",
+   "ties": 19
+  }
+ },
+ "dddb2c67df4ef": {
+  "status": "initial_failure"
+ },
+ "dddd2228159ec": {
+  "status": "initial_failure"
+ },
+ "ddde2f2bed0d5": {
+  "status": "initial_failure"
+ },
+ "ddde99cff6e4d": {
+  "status": "initial_failure"
+ },
+ "dde58a7a7f0c9": {
+  "status": "initial_failure"
+ },
+ "dde69a7e639bb": {
+  "status": "initial_failure"
+ },
+ "dde768baa45b5": {
+  "status": "initial_failure"
+ },
+ "dde934ea7f397": {
+  "status": "initial_failure"
+ },
+ "dde9637933048": {
+  "status": "initial_failure"
+ },
+ "dded5b9a8583b": {
+  "status": "conforming_on_grid"
+ },
+ "ddedcac645f20": {
+  "status": "initial_failure"
+ },
+ "ddee9244758ca": {
+  "status": "initial_failure"
+ },
+ "ddf1e29027536": {
+  "status": "conforming_on_grid"
+ },
+ "ddf31979341f6": {
+  "status": "initial_failure"
+ },
+ "ddf4c7368cdbb": {
+  "status": "initial_failure"
+ },
+ "ddf51c5376a79": {
+  "status": "conforming_on_grid"
+ },
+ "ddf660cdc4af3": {
+  "status": "initial_failure"
+ },
+ "ddf890485c7fe": {
+  "status": "initial_failure"
+ },
+ "ddfaa4d44af43": {
+  "status": "initial_failure"
+ },
+ "ddfd948525113": {
+  "status": "initial_failure"
+ },
+ "de00c0e956176": {
+  "status": "initial_failure"
+ },
+ "de00c436a3463": {
+  "status": "initial_failure"
+ },
+ "de015fdf782fe": {
+  "status": "conforming_on_grid"
+ },
+ "de01e4e3a5652": {
+  "status": "initial_failure"
+ },
+ "de021f2320692": {
+  "status": "initial_failure"
+ },
+ "de02977af7b87": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 20388,
+   "clearance": 0.001845451163,
+   "cost_us": 82393,
+   "gain": 0.463845451163,
+   "hz": 59569,
+   "recipe": "quick",
+   "ties": 39
+  }
+ },
+ "de0304539ac78": {
+  "status": "initial_failure"
+ },
+ "de07c99d161bc": {
+  "status": "initial_failure"
+ },
+ "de08c92a08e04": {
+  "status": "initial_failure"
+ },
+ "de08e1aebffd0": {
+  "status": "initial_failure"
+ },
+ "de0d7f538208c": {
+  "status": "initial_failure"
+ },
+ "de0dfa932497b": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32719,
+   "clearance": 0.000607141637,
+   "cost_us": 82743,
+   "gain": 0.462607141637,
+   "hz": 47254,
+   "recipe": "quick",
+   "ties": 22
+  }
+ },
+ "de0f461871f8b": {
+  "status": "conforming_on_grid"
+ },
+ "de1090380a2d1": {
+  "status": "initial_failure"
+ },
+ "de115e4e3999b": {
+  "status": "initial_failure"
+ },
+ "de1188d58f594": {
+  "status": "initial_failure"
+ },
+ "de133d6d46f4d": {
+  "status": "initial_failure"
+ },
+ "de1be24a0f493": {
+  "status": "initial_failure"
+ },
+ "de1d5c4c5ca9f": {
+  "status": "initial_failure"
+ },
+ "de1f8f54cbb80": {
+  "status": "initial_failure"
+ },
+ "de203b9f59a38": {
+  "status": "initial_failure"
+ },
+ "de210daadb2d2": {
+  "status": "initial_failure"
+ },
+ "de217a223e95d": {
+  "status": "initial_uncertain"
+ },
+ "de22d7d1bddd0": {
+  "status": "initial_failure"
+ },
+ "de23ab7b823a7": {
+  "status": "initial_failure"
+ },
+ "de244e04a5bb4": {
+  "status": "initial_failure"
+ },
+ "de252ed2d788a": {
+  "status": "initial_failure"
+ },
+ "de27f3377d2d1": {
+  "status": "initial_failure"
+ },
+ "de2ec1c6b5285": {
+  "status": "initial_failure"
+ },
+ "de3399028c8ea": {
+  "status": "initial_failure"
+ },
+ "de354361bb23f": {
+  "status": "initial_failure"
+ },
+ "de37f7f898cb4": {
+  "status": "initial_failure"
+ },
+ "de3956059c9a3": {
+  "status": "initial_failure"
+ },
+ "de3b6fd242322": {
+  "status": "initial_failure"
+ },
+ "de3b8da927b24": {
+  "status": "initial_failure"
+ },
+ "de3ba5df5d574": {
+  "status": "initial_failure"
+ },
+ "de3c6b7932f70": {
+  "status": "initial_failure"
+ },
+ "de3e9676fb413": {
+  "status": "initial_failure"
+ },
+ "de3efd919033b": {
+  "status": "initial_failure"
+ },
+ "de4184d65eb59": {
+  "status": "conforming_on_grid"
+ },
+ "de46a61de90a3": {
+  "status": "conforming_on_grid"
+ },
+ "de48d062dadb0": {
+  "status": "initial_failure"
+ },
+ "de49bd053e7c0": {
+  "status": "initial_failure"
+ },
+ "de49e1d6f8cf7": {
+  "status": "initial_failure"
+ },
+ "de4a7c604f20d": {
+  "status": "initial_failure"
+ },
+ "de4cd7de70083": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 20254,
+   "clearance": 0.000945730118,
+   "cost_us": 82390,
+   "gain": 0.462945730118,
+   "hz": 59702,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "de4f92a4b1caa": {
+  "status": "initial_failure"
+ },
+ "de50df63eca9c": {
+  "status": "conforming_on_grid"
+ },
+ "de51867c0fbfb": {
+  "status": "conforming_on_grid"
+ },
+ "de520b41c66db": {
+  "status": "conforming_on_grid"
+ },
+ "de5645d7e5107": {
+  "status": "initial_failure"
+ },
+ "de5779abeee9f": {
+  "status": "initial_failure"
+ },
+ "de587641e6a18": {
+  "status": "initial_failure"
+ },
+ "de58a7268697f": {
+  "status": "conforming_on_grid"
+ },
+ "de591ca8ae86f": {
+  "status": "initial_failure"
+ },
+ "de5948b254cac": {
+  "status": "initial_failure"
+ },
+ "de5ce64794b44": {
+  "status": "initial_failure"
+ },
+ "de5cfb4c227e8": {
+  "status": "initial_failure"
+ },
+ "de5d1ea2bd642": {
+  "status": "conforming_on_grid"
+ },
+ "de5e0bf5f9848": {
+  "status": "initial_failure"
+ },
+ "de5f4361c58a7": {
+  "status": "initial_failure"
+ },
+ "de63279711f27": {
+  "status": "initial_failure"
+ },
+ "de651769eaaa4": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 36687,
+   "clearance": 0.000606666321,
+   "cost_us": 83946,
+   "gain": 0.462606666321,
+   "hz": 43291,
+   "recipe": "quick",
+   "ties": 22
+  }
+ },
+ "de66380c9ba4d": {
+  "status": "initial_failure"
+ },
+ "de68af983c094": {
+  "status": "initial_failure"
+ },
+ "de6d1cf41c9b0": {
+  "status": "conforming_on_grid"
+ },
+ "de6dad2616cae": {
+  "status": "initial_failure"
+ },
+ "de6f10f43f037": {
+  "status": "initial_failure"
+ },
+ "de6f7aab8a148": {
+  "status": "initial_failure"
+ },
+ "de7496af1933c": {
+  "status": "conforming_on_grid"
+ },
+ "de796df5695bd": {
+  "status": "initial_failure"
+ },
+ "de7a66f695ccf": {
+  "status": "conforming_on_grid"
+ },
+ "de7aa2137ada1": {
+  "status": "initial_failure"
+ },
+ "de7c05c9dc107": {
+  "status": "initial_failure"
+ },
+ "de8229d6115e2": {
+  "status": "initial_failure"
+ },
+ "de858d41cc795": {
+  "status": "initial_failure"
+ },
+ "de880d08999e9": {
+  "status": "conforming_on_grid"
+ },
+ "de8d4ab02ca6e": {
+  "status": "initial_failure"
+ },
+ "de8d9bd7cb375": {
+  "status": "initial_failure"
+ },
+ "de8e72030a320": {
+  "status": "initial_uncertain"
+ },
+ "de8ebcd26c96c": {
+  "status": "initial_failure"
+ },
+ "de8eda58f0885": {
+  "status": "initial_failure"
+ },
+ "de8fd7f84565f": {
+  "status": "initial_failure"
+ },
+ "de90f759b40d9": {
+  "status": "initial_failure"
+ },
+ "de917e2673894": {
+  "status": "initial_failure"
+ },
+ "de91c05a1bc45": {
+  "status": "initial_failure"
+ },
+ "de9222cd2565e": {
+  "status": "initial_failure"
+ },
+ "de94672a1d1a8": {
+  "status": "initial_failure"
+ },
+ "de96e8ff9c625": {
+  "status": "initial_failure"
+ },
+ "de9a651bebf04": {
+  "status": "initial_failure"
+ },
+ "de9fc1482e6c0": {
+  "status": "initial_failure"
+ },
+ "dea38c18d9a68": {
+  "status": "initial_failure"
+ },
+ "dea4075adfda9": {
+  "status": "initial_failure"
+ },
+ "dea53fcffd1a1": {
+  "status": "initial_failure"
+ },
+ "dea75b651d7f3": {
+  "status": "initial_failure"
+ },
+ "deaaef9974f97": {
+  "status": "initial_failure"
+ },
+ "deab97672d6ed": {
+  "status": "initial_failure"
+ },
+ "deaf52997ea1f": {
+  "status": "initial_failure"
+ },
+ "deb402e04a429": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 80000,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 80000,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 0,
+   "clearance": 0.08691186295,
+   "cost_us": 82050,
+   "gain": 0.54891186295,
+   "hz": 80000,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "deb4b05949f5e": {
+  "status": "conforming_on_grid"
+ },
+ "deb559e6689e1": {
+  "status": "initial_failure"
+ },
+ "deb60e7c24730": {
+  "status": "initial_failure"
+ },
+ "deb6e5ab46390": {
+  "status": "initial_failure"
+ },
+ "deb6f94589c1b": {
+  "status": "initial_failure"
+ },
+ "debb9adf311cc": {
+  "status": "initial_failure"
+ },
+ "debbd91a42dd8": {
+  "status": "initial_failure"
+ },
+ "dec5ddbede500": {
+  "status": "initial_failure"
+ },
+ "dec824fa1b128": {
+  "status": "initial_failure"
+ },
+ "deca79218f87f": {
+  "status": "initial_failure"
+ },
+ "decb382975de4": {
+  "status": "initial_failure"
+ },
+ "decde14561614": {
+  "status": "initial_failure"
+ },
+ "ded08ee094a61": {
+  "status": "initial_failure"
+ },
+ "ded187e7c3c4c": {
+  "status": "initial_failure"
+ },
+ "ded50110b95f0": {
+  "status": "initial_failure"
+ },
+ "ded6d6a346646": {
+  "status": "initial_failure"
+ },
+ "ded86ff5cb64b": {
+  "status": "initial_failure"
+ },
+ "dedc6a1fb3d5f": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "shunt",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 36593,
+   "clearance": 0.000397297994,
+   "cost_us": 83942,
+   "gain": 0.462397297994,
+   "hz": 43384,
+   "recipe": "quick",
+   "ties": 14
+  }
+ },
+ "dee1e539dd761": {
+  "status": "initial_failure"
+ },
+ "dee297d791558": {
+  "status": "initial_failure"
+ },
+ "dee3a72e46c51": {
+  "status": "conforming_on_grid"
+ },
+ "dee52c48d4fd3": {
+  "status": "initial_failure"
+ },
+ "dee5674fe0506": {
+  "status": "initial_failure"
+ },
+ "dee5a8c5cc1f1": {
+  "status": "initial_failure"
+ },
+ "dee8ad26b6e47": {
+  "status": "initial_uncertain"
+ },
+ "deea4ef1b05cc": {
+  "status": "initial_failure"
+ },
+ "deea9bc123256": {
+  "status": "conforming_on_grid"
+ },
+ "deee2f0cb3420": {
+  "status": "conforming_on_grid"
+ },
+ "deee481bd5bde": {
+  "status": "initial_failure"
+ },
+ "def7b16e661e5": {
+  "status": "initial_failure"
+ },
+ "defc5685029ed": {
+  "status": "initial_failure"
+ },
+ "defd14a6300dd": {
+  "status": "initial_failure"
+ },
+ "defdc3c7b80be": {
+  "status": "initial_failure"
+ },
+ "deff125d6a342": {
+  "status": "initial_failure"
+ },
+ "df01e7fd46137": {
+  "status": "initial_failure"
+ },
+ "df02f297d0dc2": {
+  "status": "conforming_on_grid"
+ },
+ "df0502152c412": {
+  "status": "initial_failure"
+ },
+ "df054845790eb": {
+  "status": "initial_failure"
+ },
+ "df05d7e4e8077": {
+  "status": "initial_failure"
+ },
+ "df0890fcfeb5d": {
+  "status": "initial_failure"
+ },
+ "df0b14f0263ee": {
+  "status": "initial_failure"
+ },
+ "df0b3548979a5": {
+  "status": "initial_failure"
+ },
+ "df0c6d84f8887": {
+  "status": "initial_failure"
+ },
+ "df0d2ecb1516b": {
+  "status": "conforming_on_grid"
+ },
+ "df0e17eaa0435": {
+  "status": "initial_failure"
+ },
+ "df0ec17944124": {
+  "status": "initial_failure"
+ },
+ "df0f7cdcbb587": {
+  "status": "conforming_on_grid"
+ },
+ "df109b08675c9": {
+  "status": "initial_failure"
+ },
+ "df121733e60e4": {
+  "status": "initial_failure"
+ },
+ "df166bd8b2db8": {
+  "status": "initial_failure"
+ },
+ "df1848b37125d": {
+  "status": "initial_failure"
+ },
+ "df18bdce42da8": {
+  "status": "initial_failure"
+ },
+ "df1aa8ab07135": {
+  "status": "initial_failure"
+ },
+ "df20ab37839dd": {
+  "status": "initial_failure"
+ },
+ "df21d8b330fc9": {
+  "status": "initial_failure"
+ },
+ "df2906d704cd4": {
+  "status": "conforming_on_grid"
+ },
+ "df2bcc5529661": {
+  "status": "initial_failure"
+ },
+ "df2da08e93824": {
+  "status": "initial_failure"
+ },
+ "df32e0b654726": {
+  "status": "initial_failure"
+ },
+ "df3449988ff20": {
+  "status": "initial_failure"
+ },
+ "df389f7270e99": {
+  "status": "initial_failure"
+ },
+ "df38b10fe2a7c": {
+  "status": "initial_failure"
+ },
+ "df38cea5c059b": {
+  "status": "initial_failure"
+ },
+ "df391f0fef2a8": {
+  "status": "initial_failure"
+ },
+ "df3be25e8a5c7": {
+  "status": "initial_failure"
+ },
+ "df3c1be226dbf": {
+  "status": "initial_failure"
+ },
+ "df3e1eb643b8f": {
+  "status": "initial_failure"
+ },
+ "df3fc56533e44": {
+  "status": "initial_failure"
+ },
+ "df401350aa307": {
+  "status": "initial_failure"
+ },
+ "df441faca9712": {
+  "status": "initial_failure"
+ },
+ "df4a8a90c78c1": {
+  "status": "initial_failure"
+ },
+ "df4b34dc589dd": {
+  "status": "initial_failure"
+ },
+ "df4c2665f3360": {
+  "status": "initial_failure"
+ },
+ "df4c54fe9c00b": {
+  "status": "initial_failure"
+ },
+ "df4d15dc346ff": {
+  "status": "initial_failure"
+ },
+ "df4dc1a696044": {
+  "status": "initial_failure"
+ },
+ "df4eff3733023": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 57968,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 21903,
+   "clearance": 0.000228914162,
+   "cost_us": 82428,
+   "gain": 0.462228914162,
+   "hz": 58056,
+   "recipe": "quick",
+   "ties": 13
+  }
+ },
+ "df52fe287b699": {
+  "status": "conforming_on_grid"
+ },
+ "df5482b2c1452": {
+  "status": "initial_failure"
+ },
+ "df558f5f3a324": {
+  "status": "initial_failure"
+ },
+ "df559ff2bd064": {
+  "status": "initial_failure"
+ },
+ "df57b023d8c69": {
+  "status": "initial_failure"
+ },
+ "df5debc05060a": {
+  "status": "conforming_on_grid"
+ },
+ "df605f44656b5": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 40089,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 35802,
+   "clearance": 3.9550709e-05,
+   "cost_us": 83909,
+   "gain": 0.462039550709,
+   "hz": 44175,
+   "recipe": "quick",
+   "ties": 17
+  }
+ },
+ "df62d6512de3f": {
+  "status": "initial_failure"
+ },
+ "df634703f5b21": {
+  "status": "initial_failure"
+ },
+ "df641788cb933": {
+  "status": "initial_failure"
+ },
+ "df65bb9f84447": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 80000,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 80000,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 0,
+   "clearance": 0.209465012524,
+   "cost_us": 82050,
+   "gain": 0.671465012524,
+   "hz": 80000,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "df670d4c2c6c1": {
+  "status": "initial_failure"
+ },
+ "df67f8f5f7b2c": {
+  "status": "initial_failure"
+ },
+ "df6a72e8358a1": {
+  "status": "conforming_on_grid"
+ },
+ "df6ab5076ba53": {
+  "status": "initial_failure"
+ },
+ "df6d2a32ab55e": {
+  "status": "initial_failure"
+ },
+ "df6e856dfc95f": {
+  "status": "initial_failure"
+ },
+ "df6ee5291a3e8": {
+  "status": "initial_failure"
+ },
+ "df6f6071166cc": {
+  "status": "initial_failure"
+ },
+ "df6facfd17f1f": {
+  "status": "initial_failure"
+ },
+ "df70e05dbd68c": {
+  "status": "initial_failure"
+ },
+ "df71120e44d91": {
+  "status": "initial_failure"
+ },
+ "df74746653673": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 52271,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 22858,
+   "clearance": 0.000669671877,
+   "cost_us": 82451,
+   "gain": 0.462669671877,
+   "hz": 57103,
+   "recipe": "quick",
+   "ties": 30
+  }
+ },
+ "df7774bc3c721": {
+  "status": "initial_failure"
+ },
+ "df783fec39712": {
+  "status": "initial_failure"
+ },
+ "df78ae1b343c6": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 8396,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 40596,
+   "clearance": 0.000116166963,
+   "cost_us": 97909,
+   "gain": 0.637883833037,
+   "hz": 8405,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "df7982a96a080": {
+  "status": "initial_failure"
+ },
+ "df79cbc730c16": {
+  "status": "initial_failure"
+ },
+ "df7b0e3e473aa": {
+  "status": "initial_failure"
+ },
+ "df7bc4c6c378e": {
+  "status": "conforming_on_grid"
+ },
+ "df7d224d27163": {
+  "status": "initial_failure"
+ },
+ "df7dcc0a22d92": {
+  "status": "initial_failure"
+ },
+ "df7ee6cebe0b0": {
+  "status": "initial_failure"
+ },
+ "df8369629d949": {
+  "status": "initial_failure"
+ },
+ "df844affdc9bd": {
+  "status": "initial_failure"
+ },
+ "df845c856d442": {
+  "status": "initial_failure"
+ },
+ "df864c8f21ecd": {
+  "status": "initial_failure"
+ },
+ "df86f47c7f877": {
+  "status": "conforming_on_grid"
+ },
+ "df890f6507176": {
+  "status": "initial_failure"
+ },
+ "df8a5bf6855ae": {
+  "status": "initial_failure"
+ },
+ "df8ad6aebd67a": {
+  "status": "initial_failure"
+ },
+ "df8dadf379cf7": {
+  "status": "initial_failure"
+ },
+ "df8fa10563cb9": {
+  "status": "initial_failure"
+ },
+ "df90cf008437b": {
+  "status": "initial_failure"
+ },
+ "df926cdbd460e": {
+  "status": "initial_failure"
+ },
+ "df92e11675b90": {
+  "status": "initial_failure"
+ },
+ "df945d43c7dee": {
+  "status": "conforming_on_grid"
+ },
+ "df947b9db9a26": {
+  "status": "initial_failure"
+ },
+ "df989cfeccd40": {
+  "status": "initial_failure"
+ },
+ "df99341377c2a": {
+  "status": "conforming_on_grid"
+ },
+ "df9c192478718": {
+  "status": "initial_failure"
+ },
+ "dfa04ed360d99": {
+  "status": "initial_failure"
+ },
+ "dfa1c1ccc3ad1": {
+  "status": "initial_failure"
+ },
+ "dfa2d54b448bd": {
+  "status": "initial_failure"
+ },
+ "dfa4d4cf54614": {
+  "status": "initial_failure"
+ },
+ "dfa5c8b9ed53c": {
+  "status": "initial_failure"
+ },
+ "dfa71769916f2": {
+  "status": "conforming_on_grid"
+ },
+ "dfab7aea47058": {
+  "status": "initial_failure"
+ },
+ "dfad43aaf8ca3": {
+  "status": "initial_failure"
+ },
+ "dfb3ba7378574": {
+  "status": "initial_failure"
+ },
+ "dfb88ccae24b0": {
+  "status": "initial_failure"
+ },
+ "dfbd315cc128d": {
+  "status": "initial_failure"
+ },
+ "dfbfd86adf50c": {
+  "status": "initial_failure"
+ },
+ "dfc108e94cd8e": {
+  "status": "initial_failure"
+ },
+ "dfc7a3ae101be": {
+  "status": "conforming_on_grid"
+ },
+ "dfc884ee0adb7": {
+  "status": "initial_failure"
+ },
+ "dfc9fc75a53c5": {
+  "status": "initial_failure"
+ },
+ "dfd0c6786847d": {
+  "status": "initial_failure"
+ },
+ "dfd26d2a9286d": {
+  "status": "initial_failure"
+ },
+ "dfd8dfcad5964": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32353,
+   "clearance": 0.000517136982,
+   "cost_us": 82730,
+   "gain": 0.462517136982,
+   "hz": 47620,
+   "recipe": "quick",
+   "ties": 20
+  }
+ },
+ "dfde860a578a4": {
+  "status": "initial_failure"
+ },
+ "dfdfd5a87acb3": {
+  "status": "initial_failure"
+ },
+ "dfe1d7319813f": {
+  "status": "initial_failure"
+ },
+ "dfe2eb1069bda": {
+  "status": "initial_failure"
+ },
+ "dfe3b9f969219": {
+  "status": "initial_failure"
+ },
+ "dfe823f0b6504": {
+  "status": "initial_failure"
+ },
+ "dfea017d5ad36": {
+  "status": "conforming_on_grid"
+ },
+ "dfec36a6c22b6": {
+  "status": "conforming_on_grid"
+ },
+ "dfefa89b5efdf": {
+  "status": "initial_failure"
+ },
+ "dff168d0ce7e0": {
+  "status": "initial_failure"
+ },
+ "dff1ea7d667a5": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "outside_center": true,
+  "path": "bridge",
+  "retain": {
+   "hz": 45874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 31662,
+   "clearance": 0.000636411829,
+   "cost_us": 82706,
+   "gain": 0.462636411829,
+   "hz": 48310,
+   "recipe": "quick",
+   "ties": 27
+  }
+ },
+ "dff44a9e9f519": {
+  "status": "initial_failure"
+ },
+ "dff676d2dfa4a": {
+  "status": "initial_failure"
+ },
+ "dff7a03b4edf2": {
+  "status": "initial_failure"
+ },
+ "dff87c2a2b27e": {
+  "status": "initial_failure"
+ },
+ "dff915e895642": {
+  "status": "initial_failure"
+ },
+ "dffbab000ccaf": {
+  "status": "initial_failure"
+ },
+ "dffe1bd04bf8d": {
+  "status": "initial_failure"
+ },
+ "dfff71e5c4d83": {
+  "status": "conforming_on_grid"
+ }
+}

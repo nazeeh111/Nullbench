@@ -1,0 +1,34 @@
+.lesson-tabs{margin:10px 0 0;gap:22px}
+.intro-outcome{justify-content:space-between}
+.intro-outcome .primary{width:100%;min-height:44px}
+.intro-chart .line:first-child{margin-bottom:4px}
+#driftRead .line{margin-bottom:18px}
+#driftPlot{margin-top:11px}
+#driftMap{margin-top:6px;cursor:crosshair}
+.selected-probe{stroke:var(--ink);stroke-width:1.4;fill:none}
+.picked-line{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap;padding:11px 0;border-block:1px solid var(--rule)}
+.picked-line strong{font:400 16px var(--mono)}
+#probeList{gap:6px}
+.probe-at{font:12px var(--mono);min-height:36px;border-radius:5px;gap:10px;padding:0 9px;background:transparent;border-color:var(--rule)}
+.probe-at[aria-pressed=true]{border-color:var(--control);background:var(--raised)}
+.probe-at:hover{border-color:var(--sub)}
+.probe-at .status{font-family:var(--sans)}
+.keyline{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;color:var(--sub)}
+.keyline>span{display:inline-flex;align-items:center;gap:7px}
+.marker{width:12px;height:8px;display:inline-block}
+.cell-pass{fill:#54cabe;background:#54cabe}
+.cell-uncertain{fill:#d5a45e;background:#d5a45e}
+.cell-fail{fill:#7d394e;background:#7d394e}
+.map-halo{stroke:#18171a;stroke-width:5;fill:none}
+.map-spot{stroke:white;stroke-width:2;fill:none}
+.limit-box{border-top:1px solid var(--rule);padding-top:14px;color:var(--sub)}
+.limit-box a{display:block;margin-top:9px}
+.limit-box button{display:inline-flex}
+#toleranceVerdict .rowflex:last-child{border-bottom:1px solid var(--rule)}
+#tolAction{margin:0}
+#driftRead .values{gap:14px}
+#driftRead .values>div:not(:first-child){padding-left:14px}
+#driftRead .kpi{font-size:30px}
+#trialSwitch{margin:0}
+@media(min-width:961px) and (max-width:1320px){.adjust{grid-template-columns:1fr auto;gap:0 8px}.adjust input{grid-column:1/-1;grid-row:2}.adjust+.adjust{margin-top:8px}}
+@media(max-width:660px){.lesson-tabs{gap:18px;margin-top:4px}.lesson-tabs a{font-size:12px}.picked-line{gap:6px 12px}.probe-at{font-size:11px;min-height:35px;padding:0 7px}.keyline{gap:8px 14px}.keyline>span{gap:4px}.marker{width:9px}.intro-outcome{gap:14px}}

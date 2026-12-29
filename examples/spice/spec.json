@@ -1,0 +1,46 @@
+{
+  "bands": [
+    {
+      "hi": 42000,
+      "label": "audio",
+      "lo": 1000,
+      "maximum": 1.04,
+      "minimum": 0.93
+    }
+  ],
+  "fixed_us": 20000,
+  "legacy": [
+    {
+      "hz": 1000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 8000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 32000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 42000,
+      "recipe": "quick"
+    }
+  ],
+  "name": "ridge",
+  "recipes": [
+    {
+      "guard": 0.012,
+      "name": "quick",
+      "records": 2
+    },
+    {
+      "guard": 0.004,
+      "name": "fine",
+      "records": 6
+    }
+  ],
+  "settle_cycles": 80,
+  "title": "Damped shunt trap",
+  "transfer_us": 30000
+}

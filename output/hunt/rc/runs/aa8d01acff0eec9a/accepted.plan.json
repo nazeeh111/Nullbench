@@ -1,0 +1,128 @@
+{
+  "binding": "05ab52545d1d41a7fa7b539fca0b6fc8d0b2869092d327c51b3683390789a2c5",
+  "fixed": [
+    {
+      "band": "rejection",
+      "buffer_s": 0.004194304,
+      "burst_cycles": 1372,
+      "cost_us": 112778,
+      "decimation": 32,
+      "guard": 0.012,
+      "hz": 5000,
+      "maximum": 0.35,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.016
+    },
+    {
+      "band": "rejection",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 7612,
+      "cost_us": 84765,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 30000,
+      "maximum": 0.35,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0026666666666666666
+    },
+    {
+      "band": "rejection",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 6939,
+      "cost_us": 85027,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 27318,
+      "maximum": 0.35,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0029284720696976354
+    },
+    {
+      "band": "rejection",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 5552,
+      "cost_us": 87882,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 21704,
+      "maximum": 0.35,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.003685956505713233
+    },
+    {
+      "band": "rejection",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 3786,
+      "cost_us": 89639,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 14698,
+      "maximum": 0.35,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.005442917403728398
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "935c6d0ed64729d7f7a79513fa17f7da04eced96def6c53d0c20741b7b68dde3",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "regression",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 30000,
+        "label": "rejection",
+        "lo": 5000,
+        "maximum": 0.35,
+        "minimum": 0
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 5000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 30000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "rcstop",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Low-pass rejection above 5 kHz",
+    "transfer_us": 30000
+  }
+}

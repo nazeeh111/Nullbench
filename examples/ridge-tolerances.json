@@ -1,0 +1,14 @@
+{
+  "format": "nullbench-ridge-box/1",
+  "build": "d0ecc83aa7f77",
+  "frequency_error_hz": 1,
+  "relative_tolerance": {
+    "R1": 0.01,
+    "R2": 0.01,
+    "R3": 0.05,
+    "L1": 0.02,
+    "C1": 0.02,
+    "R99": 0.01,
+    "C99": 0.125
+  }
+}

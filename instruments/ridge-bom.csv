@@ -1,0 +1,11 @@
+Reference,Connection,Reference value,Example candidate,Modeled allowance,Qualification
+R1,in to out,33 ohm,33 ohm,1%,Measure total in-circuit resistance with fixture disconnected
+R2,out to common,22 kohm,22 kohm,1%,Shunt load separate from probe
+L1,out to n1,10 mH,10 mH,2%,Select at operating frequency and include its loss in R3
+C1,n1 to n2,6.8 nF,8.2 nF,2%,Characterize at the operating frequency
+R3,n2 to common,4700 ohm,39 ohm,5%,Total equivalent branch loss including coil ESR and capacitor ESR
+R99,out to common,1 Mohm,1 Mohm,1%,Model of channel 2 loading only
+C99,out to common,40 pF,40 pF,12.5%,Measured total input and lead capacitance
+CH1,in to common,monitor,monitor,site calibration,Read voltage at the terminals
+CH2,out to common,monitor,monitor,site calibration,Keep the same cable and load across controls
+OUT1,drive to in,75 mV peak,75 mV peak,readback required,Isolated low-energy fixture with reviewed external current limiting

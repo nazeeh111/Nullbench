@@ -1,0 +1,1253 @@
+{
+  "builds": {
+    "d05275886f6fe": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d0fbd75804c01": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d15d7950c6c53": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 82129,
+        "guard": 0.012,
+        "hz": 74205,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 25,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d172e4ef90693": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d1952fb4a6aca": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d1a0868354907": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d299d262e152b": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 218303,
+        "guard": 0.004,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "fine"
+      }
+    },
+    "d31a560d2ac1e": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d34297399381b": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": true,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 82031,
+        "guard": 0.012,
+        "hz": 81567,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 14,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d3599e0f9677c": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d47fa9c13d2a3": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d51a201a50b3a": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": true,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 82041,
+        "guard": 0.012,
+        "hz": 80736,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 11,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d55f558d58b53": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d7429b96d8867": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 218303,
+        "guard": 0.004,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 128392,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "fine"
+      }
+    },
+    "d7c03d196e699": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": true,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 81939,
+        "guard": 0.012,
+        "hz": 90072,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 553,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d7f9b410185a9": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d800f12a2c2f7": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 218303,
+        "guard": 0.004,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "fine"
+      }
+    },
+    "d87dccd22fe61": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": true,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 81942,
+        "guard": 0.012,
+        "hz": 89741,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 12,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "d8fa5f955739b": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "da90fadb3e259": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "db48926016ab0": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "db7e5fc883f1a": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "dcb7512bcddb8": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "dcb96b135f63e": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 82138,
+        "guard": 0.012,
+        "hz": 73531,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 18,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "dcce55d015aad": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "ddabf5278711d": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "ddea834d79285": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "de2329ebc2152": {
+      "caught_by": [
+        {
+          "hz": 72337,
+          "proof": {
+            "certified": true,
+            "direction": "high",
+            "leaves": 1
+          },
+          "recipe": "quick"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "stop",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 82156,
+        "guard": 0.012,
+        "hz": 72337,
+        "maximum": 0.25,
+        "minimum": 0,
+        "premium_us": 39,
+        "proof": {
+          "certified": true,
+          "direction": "high",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "de291b246f921": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "df37da01e6e5e": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 0,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "quick"
+      }
+    },
+    "dfab69650d9bb": {
+      "caught_by": [
+        {
+          "hz": 13999,
+          "proof": {
+            "certified": true,
+            "direction": "low",
+            "leaves": 1
+          },
+          "recipe": "fine"
+        }
+      ],
+      "nominal_suite_catches": false,
+      "nominal_witness_robust": false,
+      "original_not_guaranteed": [],
+      "status": "guaranteed",
+      "witness": {
+        "band": "pass",
+        "control": {
+          "certified": true,
+          "direction": "pass",
+          "leaves": 1
+        },
+        "cost_us": 218303,
+        "guard": 0.004,
+        "hz": 13999,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "premium_us": 128392,
+        "proof": {
+          "certified": true,
+          "direction": "low",
+          "leaves": 1
+        },
+        "recipe": "fine"
+      }
+    }
+  },
+  "format": "nullbench-reserve/1",
+  "frequency_error_hz": 1,
+  "input_id": "302359b22d6cff3bb6862d61d7f1dfd50ad2ac1ef6ac6604aaf67261aa201662",
+  "measurement_error_in_guards": 1,
+  "nominal_report": "98d232cc684931b58ceb98bef5aea61a70f886ca5a25d6145c5dcc0a72c4abe3",
+  "reference_original_not_guaranteed": [],
+  "refinements": [],
+  "search_states": 4,
+  "shared": [
+    {
+      "band": "stop",
+      "control": {
+        "certified": true,
+        "direction": "pass",
+        "leaves": 1
+      },
+      "cost_us": 82156,
+      "covers": [
+        "d15d7950c6c53",
+        "d34297399381b",
+        "d51a201a50b3a",
+        "d7c03d196e699",
+        "d87dccd22fe61",
+        "dcb96b135f63e",
+        "de2329ebc2152"
+      ],
+      "guard": 0.012,
+      "hz": 72337,
+      "maximum": 0.25,
+      "minimum": 0,
+      "recipe": "quick"
+    },
+    {
+      "band": "pass",
+      "control": {
+        "certified": true,
+        "direction": "pass",
+        "leaves": 1
+      },
+      "cost_us": 218303,
+      "covers": [
+        "d05275886f6fe",
+        "d0fbd75804c01",
+        "d172e4ef90693",
+        "d1952fb4a6aca",
+        "d1a0868354907",
+        "d299d262e152b",
+        "d31a560d2ac1e",
+        "d3599e0f9677c",
+        "d47fa9c13d2a3",
+        "d55f558d58b53",
+        "d7429b96d8867",
+        "d7f9b410185a9",
+        "d800f12a2c2f7",
+        "d8fa5f955739b",
+        "da90fadb3e259",
+        "db48926016ab0",
+        "db7e5fc883f1a",
+        "dcb7512bcddb8",
+        "dcce55d015aad",
+        "ddabf5278711d",
+        "ddea834d79285",
+        "de291b246f921",
+        "df37da01e6e5e",
+        "dfab69650d9bb"
+      ],
+      "guard": 0.004,
+      "hz": 13999,
+      "maximum": 0.76,
+      "minimum": 0.5,
+      "recipe": "fine"
+    }
+  ],
+  "suite": {
+    "added": [
+      {
+        "hz": 72337,
+        "recipe": "quick"
+      },
+      {
+        "hz": 13999,
+        "recipe": "fine"
+      }
+    ],
+    "binding": "4001d2bcf3321393ecddcc8f4215c0e1000dd728707768e1f97fc364bc7198dc",
+    "format": "nullbench-suite/1",
+    "legacy": [
+      {
+        "hz": 250,
+        "recipe": "quick"
+      },
+      {
+        "hz": 5000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 100000,
+        "recipe": "quick"
+      }
+    ]
+  },
+  "suite_us": 300459
+}

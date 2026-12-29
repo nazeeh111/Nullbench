@@ -1,0 +1,278 @@
+{
+  "cases": {
+    "coupling": {
+      "audit": {
+        "eligible": 22,
+        "integer_settings": 1164096,
+        "minimum_us": 1350845,
+        "window_checks": 2057
+      },
+      "metrics": {
+        "conditional": 1,
+        "extra_us_individual": 672885,
+        "feasible": 22,
+        "guaranteed": 21,
+        "no_robust_setting": 1,
+        "nominal": 23,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 13,
+        "refinements": 0,
+        "suite_us": 1350845,
+        "tests": 2
+      },
+      "plan_id": "3aedda1e2a9d93d0d55d4faabbd22b5aefac5b2b7a4d430267337fdb71900cf8",
+      "report_id": "bfecb0013e46ceb7ee7b1e06519085862b98b343ef01500ca1f4a28d6982c05c"
+    },
+    "duet": {
+      "audit": {
+        "eligible": 79,
+        "integer_settings": 7654178,
+        "minimum_us": 808960,
+        "window_checks": 9282
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 2579,
+        "feasible": 79,
+        "guaranteed": 79,
+        "no_robust_setting": 9,
+        "nominal": 88,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 59,
+        "refinements": 0,
+        "suite_us": 808960,
+        "tests": 9
+      },
+      "plan_id": "23fa0d1d30ad1961b49cc614006020d4d05e81db8b0b0f667d5cb8ae05910e21",
+      "report_id": "fdf6b004e3624c8c82729077c8b7b8ca7184159e2496435e460d59ce353238ec"
+    },
+    "ladder": {
+      "audit": {
+        "eligible": 31,
+        "integer_settings": 2800128,
+        "minimum_us": 300459,
+        "window_checks": 2754
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 257456,
+        "feasible": 31,
+        "guaranteed": 31,
+        "no_robust_setting": 0,
+        "nominal": 31,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 4,
+        "refinements": 0,
+        "suite_us": 300459,
+        "tests": 2
+      },
+      "plan_id": "f97e3a30a74b3bbcb60dc00c9a73cc0cb417f5bff073b50ae47824a7ccc89360",
+      "report_id": "d4ec59d4ebfa68c7bc24c7eeaaab7fb0d274d995236814c67130613d053f77ae"
+    },
+    "match": {
+      "audit": {
+        "eligible": 18,
+        "integer_settings": 1546714,
+        "minimum_us": 530981,
+        "window_checks": 1496
+      },
+      "metrics": {
+        "conditional": 7,
+        "extra_us_individual": 287838,
+        "feasible": 18,
+        "guaranteed": 11,
+        "no_robust_setting": 0,
+        "nominal": 18,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 10,
+        "refinements": 0,
+        "suite_us": 530981,
+        "tests": 3
+      },
+      "plan_id": "e29003875cb55450d8d8fc63c34d7c60c0c8679622f91cdfb1dae95d0dd6d5e3",
+      "report_id": "82656833c94825858d5516583a4ca90cf5ffac76be63f3a77c83d54a38102c8f"
+    },
+    "ridge": {
+      "audit": {
+        "eligible": 33,
+        "integer_settings": 2788068,
+        "minimum_us": 1293568,
+        "window_checks": 4386
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 1830,
+        "feasible": 33,
+        "guaranteed": 33,
+        "no_robust_setting": 0,
+        "nominal": 33,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 28,
+        "refinements": 0,
+        "suite_us": 1293568,
+        "tests": 6
+      },
+      "plan_id": "e80b0a9ee91dba4f8c8485945377461c51210a31e2d8eba6e8316245b8eae7bf",
+      "report_id": "8cc8af221976b1241f49ffda1a213bef3746ff75de073376874aee16d726b8fc"
+    },
+    "sense": {
+      "audit": {
+        "eligible": 20,
+        "integer_settings": 1271688,
+        "minimum_us": 321345,
+        "window_checks": 1513
+      },
+      "metrics": {
+        "conditional": 2,
+        "extra_us_individual": 244525,
+        "feasible": 20,
+        "guaranteed": 18,
+        "no_robust_setting": 1,
+        "nominal": 21,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 4,
+        "refinements": 0,
+        "suite_us": 321345,
+        "tests": 2
+      },
+      "plan_id": "541e41d771e8e73901e78e6598caa718b16a942b599a17f28f47a5b5b846b887",
+      "report_id": "f0b09f44c27efafbdd446e7f869b493d69aca2c485fed659e0bed50ec4ae668c"
+    },
+    "shelf": {
+      "audit": {
+        "eligible": 14,
+        "integer_settings": 2839034,
+        "minimum_us": 204140,
+        "window_checks": 646
+      },
+      "metrics": {
+        "conditional": 11,
+        "extra_us_individual": 976848,
+        "feasible": 14,
+        "guaranteed": 3,
+        "no_robust_setting": 2,
+        "nominal": 16,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 0,
+        "refinements": 0,
+        "suite_us": 204140,
+        "tests": 1
+      },
+      "plan_id": "4bf2775e36e62012fd7f1d56c255288d28f7bd10f0c40169245a4fc0a0f5f03d",
+      "report_id": "40fb842911cea5616ddc0f56c8193777ce5ea456507e47509f0662d76c7ce89d"
+    },
+    "snubber": {
+      "audit": {
+        "eligible": 41,
+        "integer_settings": 2058084,
+        "minimum_us": 297273,
+        "window_checks": 3400
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 126451,
+        "feasible": 41,
+        "guaranteed": 41,
+        "no_robust_setting": 0,
+        "nominal": 41,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 34,
+        "refinements": 0,
+        "suite_us": 297273,
+        "tests": 2
+      },
+      "plan_id": "ea47beace1e69d8b8ec7e177988fb9eab3ec1399c67618bed9a192721a34b0cc",
+      "report_id": "0a2d679445a500b5cec99615f2e986899d2318283faff3f38826cd56b5fa09e0"
+    },
+    "tank": {
+      "audit": {
+        "eligible": 45,
+        "integer_settings": 4370092,
+        "minimum_us": 362112,
+        "window_checks": 5627
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 14005,
+        "feasible": 45,
+        "guaranteed": 45,
+        "no_robust_setting": 0,
+        "nominal": 45,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 36,
+        "refinements": 0,
+        "suite_us": 362112,
+        "tests": 4
+      },
+      "plan_id": "f44f16955dc40300f908221b3b75b980ade5b6b172e443344d375dc6caca4f3c",
+      "report_id": "b57f4d1d41cd74a4730665bfb2a046ac67ea2dc37a8dcc310b91b715b287b798"
+    },
+    "twin": {
+      "audit": {
+        "eligible": 0,
+        "integer_settings": 43006,
+        "minimum_us": 0,
+        "window_checks": 0
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 0,
+        "feasible": 0,
+        "guaranteed": 0,
+        "no_robust_setting": 0,
+        "nominal": 0,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 0,
+        "refinements": 0,
+        "suite_us": 0,
+        "tests": 0
+      },
+      "plan_id": "7a711ebdb4e41a1106962d0bc7e3dd6630a89ed35e420dd0167c466667e87191",
+      "report_id": "024e32f6ba0d0edc1ff68e624ae34918ec91b6cde4002d1c300ff473b3108ddd"
+    },
+    "window": {
+      "audit": {
+        "eligible": 38,
+        "integer_settings": 3780240,
+        "minimum_us": 1096413,
+        "window_checks": 3213
+      },
+      "metrics": {
+        "conditional": 0,
+        "extra_us_individual": 199602,
+        "feasible": 38,
+        "guaranteed": 38,
+        "no_robust_setting": 1,
+        "nominal": 39,
+        "nominal_probe_survives": 0,
+        "nominal_suite_catches": 0,
+        "refinements": 0,
+        "suite_us": 1096413,
+        "tests": 4
+      },
+      "plan_id": "1296db04b1124e9ffeb4b7d19c6d1f89597cf42d68bac4f5e26fa6ace6314e82",
+      "report_id": "9ae3c7300d93d4b0bd5fe08a1723a15864b65c05037970f0f32bc9174b0bf4a7"
+    }
+  },
+  "format": "nullbench-reserve-study/1",
+  "independent": {
+    "eligible": 341,
+    "integer_settings": 30315328,
+    "minimum_us": 6566096,
+    "window_checks": 34374
+  },
+  "protocol_sha256": "5ecb50f8003767c5566d8694c610e91c9e6b6ed7cb2f718f38fd1ada0749f2af",
+  "totals": {
+    "conditional": 21,
+    "extra_us_individual": 2784019,
+    "feasible": 341,
+    "guaranteed": 320,
+    "no_robust_setting": 14,
+    "nominal": 355,
+    "nominal_probe_survives": 0,
+    "nominal_suite_catches": 188,
+    "refinements": 0,
+    "suite_us": 6566096,
+    "tests": 35
+  }
+}

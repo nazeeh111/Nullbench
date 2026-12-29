@@ -1,0 +1,2491 @@
+{
+  "cases": {
+    "coupling": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 23,
+            "control_trials": 3,
+            "cost_per_verified_us": 1150220,
+            "episodes": 31,
+            "ever": 23,
+            "hit_rate": 1.0,
+            "mean_calls": 2.8276,
+            "mean_positive_calls": 1.5217,
+            "mean_spend_us": 912244,
+            "outcomes": {
+              "abstained": 1,
+              "exhausted": 5,
+              "legacy_blocked": 2,
+              "verified": 23
+            },
+            "positive_designs": 23,
+            "positive_trials": 23,
+            "unsupported": 0,
+            "verified": 23
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 9,
+            "control_trials": 3,
+            "cost_per_verified_us": 8026382,
+            "episodes": 31,
+            "ever": 9,
+            "hit_rate": 0.391304,
+            "mean_calls": 6.1379,
+            "mean_positive_calls": 5.6522,
+            "mean_spend_us": 2490946,
+            "outcomes": {
+              "exhausted": 20,
+              "legacy_blocked": 2,
+              "verified": 9
+            },
+            "positive_designs": 23,
+            "positive_trials": 23,
+            "unsupported": 0,
+            "verified": 9
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 24,
+            "cost_per_verified_us": 6230252,
+            "episodes": 248,
+            "ever": 20,
+            "hit_rate": 0.48913,
+            "mean_calls": 6.2155,
+            "mean_positive_calls": 5.9783,
+            "mean_spend_us": 2416908,
+            "outcomes": {
+              "abstained": 83,
+              "exhausted": 59,
+              "legacy_blocked": 16,
+              "verified": 90
+            },
+            "positive_designs": 23,
+            "positive_trials": 184,
+            "unsupported": 0,
+            "verified": 90
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 23,
+            "control_trials": 3,
+            "cost_per_verified_us": 1077770,
+            "episodes": 31,
+            "ever": 23,
+            "hit_rate": 1.0,
+            "mean_calls": 2.4138,
+            "mean_positive_calls": 1.0,
+            "mean_spend_us": 854783,
+            "outcomes": {
+              "abstained": 1,
+              "exhausted": 5,
+              "legacy_blocked": 2,
+              "verified": 23
+            },
+            "positive_designs": 23,
+            "positive_trials": 23,
+            "unsupported": 0,
+            "verified": 23
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 22,
+            "control_trials": 9,
+            "cost_per_verified_us": 1148990,
+            "episodes": 93,
+            "ever": 23,
+            "hit_rate": 0.985507,
+            "mean_calls": 2.8161,
+            "mean_positive_calls": 1.5072,
+            "mean_spend_us": 898061,
+            "outcomes": {
+              "abstained": 3,
+              "exhausted": 15,
+              "legacy_blocked": 6,
+              "not_robust": 1,
+              "verified": 68
+            },
+            "positive_designs": 23,
+            "positive_trials": 69,
+            "unsupported": 1,
+            "verified": 68
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 9,
+            "control_trials": 9,
+            "cost_per_verified_us": 8026382,
+            "episodes": 93,
+            "ever": 9,
+            "hit_rate": 0.391304,
+            "mean_calls": 6.1379,
+            "mean_positive_calls": 5.6522,
+            "mean_spend_us": 2490946,
+            "outcomes": {
+              "exhausted": 60,
+              "legacy_blocked": 6,
+              "verified": 27
+            },
+            "positive_designs": 23,
+            "positive_trials": 69,
+            "unsupported": 0,
+            "verified": 27
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 9,
+            "cost_per_verified_us": 8774089,
+            "episodes": 93,
+            "ever": 15,
+            "hit_rate": 0.376812,
+            "mean_calls": 5.8851,
+            "mean_positive_calls": 5.6812,
+            "mean_spend_us": 2622142,
+            "outcomes": {
+              "abstained": 45,
+              "exhausted": 16,
+              "legacy_blocked": 6,
+              "verified": 26
+            },
+            "positive_designs": 23,
+            "positive_trials": 69,
+            "unsupported": 0,
+            "verified": 26
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 23,
+            "control_trials": 9,
+            "cost_per_verified_us": 1089517,
+            "episodes": 93,
+            "ever": 23,
+            "hit_rate": 1.0,
+            "mean_calls": 2.4483,
+            "mean_positive_calls": 1.0435,
+            "mean_spend_us": 864100,
+            "outcomes": {
+              "abstained": 3,
+              "exhausted": 15,
+              "legacy_blocked": 6,
+              "verified": 69
+            },
+            "positive_designs": 23,
+            "positive_trials": 69,
+            "unsupported": 0,
+            "verified": 69
+          }
+        }
+      },
+      "builds": 31,
+      "catalogue": 48504,
+      "counts": {
+        "conforming_on_grid": 3,
+        "counterexample": 23,
+        "legacy_failure": 2,
+        "unresolved": 3
+      },
+      "input_id": "2731c85385566bde10a5defcd5fc61ca27d37d405a3e4449facfc6a29bffe9a9",
+      "naive_us": 8177607,
+      "split": "development",
+      "suite_us": 1504041,
+      "tests": 2,
+      "title": "AC coupling stage",
+      "topology": "568b5f27a062dfa39b2e8046885684e8a7f20d483920c819a45349c4c538bbff"
+    },
+    "duet": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 7,
+            "control_trials": 27,
+            "cost_per_verified_us": 15525646,
+            "episodes": 124,
+            "ever": 7,
+            "hit_rate": 0.079545,
+            "mean_calls": 7.7419,
+            "mean_positive_calls": 7.6364,
+            "mean_spend_us": 876448,
+            "outcomes": {
+              "exhausted": 117,
+              "verified": 7
+            },
+            "positive_designs": 88,
+            "positive_trials": 88,
+            "unsupported": 0,
+            "verified": 7
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 6,
+            "control_trials": 27,
+            "cost_per_verified_us": 19601425,
+            "episodes": 124,
+            "ever": 6,
+            "hit_rate": 0.068182,
+            "mean_calls": 7.9032,
+            "mean_positive_calls": 7.8636,
+            "mean_spend_us": 948456,
+            "outcomes": {
+              "exhausted": 118,
+              "verified": 6
+            },
+            "positive_designs": 88,
+            "positive_trials": 88,
+            "unsupported": 0,
+            "verified": 6
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 216,
+            "cost_per_verified_us": 8195409,
+            "episodes": 992,
+            "ever": 77,
+            "hit_rate": 0.144886,
+            "mean_calls": 7.5917,
+            "mean_positive_calls": 7.4247,
+            "mean_spend_us": 842673,
+            "outcomes": {
+              "exhausted": 890,
+              "verified": 102
+            },
+            "positive_designs": 88,
+            "positive_trials": 704,
+            "unsupported": 0,
+            "verified": 102
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 88,
+            "control_trials": 27,
+            "cost_per_verified_us": 580359,
+            "episodes": 124,
+            "ever": 88,
+            "hit_rate": 1.0,
+            "mean_calls": 3.7016,
+            "mean_positive_calls": 1.9432,
+            "mean_spend_us": 411868,
+            "outcomes": {
+              "exhausted": 36,
+              "verified": 88
+            },
+            "positive_designs": 88,
+            "positive_trials": 88,
+            "unsupported": 0,
+            "verified": 88
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 7,
+            "control_trials": 81,
+            "cost_per_verified_us": 15530835,
+            "episodes": 372,
+            "ever": 7,
+            "hit_rate": 0.079545,
+            "mean_calls": 7.7419,
+            "mean_positive_calls": 7.6364,
+            "mean_spend_us": 876741,
+            "outcomes": {
+              "exhausted": 351,
+              "verified": 21
+            },
+            "positive_designs": 88,
+            "positive_trials": 264,
+            "unsupported": 0,
+            "verified": 21
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 6,
+            "control_trials": 81,
+            "cost_per_verified_us": 19601425,
+            "episodes": 372,
+            "ever": 6,
+            "hit_rate": 0.068182,
+            "mean_calls": 7.9032,
+            "mean_positive_calls": 7.8636,
+            "mean_spend_us": 948456,
+            "outcomes": {
+              "exhausted": 354,
+              "verified": 18
+            },
+            "positive_designs": 88,
+            "positive_trials": 264,
+            "unsupported": 0,
+            "verified": 18
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 81,
+            "cost_per_verified_us": 26330406,
+            "episodes": 372,
+            "ever": 9,
+            "hit_rate": 0.045455,
+            "mean_calls": 7.9543,
+            "mean_positive_calls": 7.9356,
+            "mean_spend_us": 849368,
+            "outcomes": {
+              "exhausted": 360,
+              "verified": 12
+            },
+            "positive_designs": 88,
+            "positive_trials": 264,
+            "unsupported": 0,
+            "verified": 12
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 78,
+            "control_trials": 81,
+            "cost_per_verified_us": 826971,
+            "episodes": 372,
+            "ever": 87,
+            "hit_rate": 0.950758,
+            "mean_calls": 4.8844,
+            "mean_positive_calls": 3.6098,
+            "mean_spend_us": 557983,
+            "outcomes": {
+              "exhausted": 119,
+              "not_robust": 2,
+              "verified": 251
+            },
+            "positive_designs": 88,
+            "positive_trials": 264,
+            "unsupported": 2,
+            "verified": 251
+          }
+        }
+      },
+      "builds": 124,
+      "catalogue": 86002,
+      "counts": {
+        "conforming_on_grid": 27,
+        "counterexample": 88,
+        "unresolved": 9
+      },
+      "input_id": "bdf562a59f2eda4240148034271564f550431412d4b3c6755beb1d703a0bc023",
+      "naive_us": 8898165,
+      "split": "heldout",
+      "suite_us": 1314131,
+      "tests": 9,
+      "title": "Two independently damped traps",
+      "topology": "6eb113209fa8821aca5c3b4151fad23f66e76139503a3f235b6fd0ece557ecae"
+    },
+    "ladder": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 31,
+            "control_trials": 30,
+            "cost_per_verified_us": 2042965,
+            "episodes": 69,
+            "ever": 31,
+            "hit_rate": 1.0,
+            "mean_calls": 5.1912,
+            "mean_positive_calls": 1.8387,
+            "mean_spend_us": 931352,
+            "outcomes": {
+              "exhausted": 37,
+              "legacy_blocked": 1,
+              "verified": 31
+            },
+            "positive_designs": 31,
+            "positive_trials": 31,
+            "unsupported": 0,
+            "verified": 31
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 8,
+            "control_trials": 30,
+            "cost_per_verified_us": 9368596,
+            "episodes": 69,
+            "ever": 8,
+            "hit_rate": 0.258065,
+            "mean_calls": 7.3676,
+            "mean_positive_calls": 6.6129,
+            "mean_spend_us": 1102188,
+            "outcomes": {
+              "exhausted": 60,
+              "legacy_blocked": 1,
+              "verified": 8
+            },
+            "positive_designs": 31,
+            "positive_trials": 31,
+            "unsupported": 0,
+            "verified": 8
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 240,
+            "cost_per_verified_us": 8738528,
+            "episodes": 552,
+            "ever": 28,
+            "hit_rate": 0.262097,
+            "mean_calls": 7.4963,
+            "mean_positive_calls": 6.8952,
+            "mean_spend_us": 1044126,
+            "outcomes": {
+              "exhausted": 479,
+              "legacy_blocked": 8,
+              "verified": 65
+            },
+            "positive_designs": 31,
+            "positive_trials": 248,
+            "unsupported": 0,
+            "verified": 65
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 31,
+            "control_trials": 30,
+            "cost_per_verified_us": 1996850,
+            "episodes": 69,
+            "ever": 31,
+            "hit_rate": 1.0,
+            "mean_calls": 4.8529,
+            "mean_positive_calls": 1.0968,
+            "mean_spend_us": 910329,
+            "outcomes": {
+              "exhausted": 37,
+              "legacy_blocked": 1,
+              "verified": 31
+            },
+            "positive_designs": 31,
+            "positive_trials": 31,
+            "unsupported": 0,
+            "verified": 31
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 30,
+            "control_trials": 90,
+            "cost_per_verified_us": 2063714,
+            "episodes": 207,
+            "ever": 31,
+            "hit_rate": 0.989247,
+            "mean_calls": 5.1863,
+            "mean_positive_calls": 1.828,
+            "mean_spend_us": 930695,
+            "outcomes": {
+              "exhausted": 111,
+              "legacy_blocked": 3,
+              "not_robust": 1,
+              "verified": 92
+            },
+            "positive_designs": 31,
+            "positive_trials": 93,
+            "unsupported": 1,
+            "verified": 92
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 8,
+            "control_trials": 90,
+            "cost_per_verified_us": 9368596,
+            "episodes": 207,
+            "ever": 8,
+            "hit_rate": 0.258065,
+            "mean_calls": 7.3676,
+            "mean_positive_calls": 6.6129,
+            "mean_spend_us": 1102188,
+            "outcomes": {
+              "exhausted": 180,
+              "legacy_blocked": 3,
+              "verified": 24
+            },
+            "positive_designs": 31,
+            "positive_trials": 93,
+            "unsupported": 0,
+            "verified": 24
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 90,
+            "cost_per_verified_us": 17981620,
+            "episodes": 207,
+            "ever": 8,
+            "hit_rate": 0.129032,
+            "mean_calls": 7.6961,
+            "mean_positive_calls": 7.3333,
+            "mean_spend_us": 1057742,
+            "outcomes": {
+              "exhausted": 191,
+              "legacy_blocked": 3,
+              "not_robust": 1,
+              "verified": 12
+            },
+            "positive_designs": 31,
+            "positive_trials": 93,
+            "unsupported": 1,
+            "verified": 12
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 30,
+            "control_trials": 90,
+            "cost_per_verified_us": 1984417,
+            "episodes": 207,
+            "ever": 31,
+            "hit_rate": 0.989247,
+            "mean_calls": 4.8627,
+            "mean_positive_calls": 1.1183,
+            "mean_spend_us": 894933,
+            "outcomes": {
+              "exhausted": 111,
+              "legacy_blocked": 3,
+              "not_robust": 1,
+              "verified": 92
+            },
+            "positive_designs": 31,
+            "positive_trials": 93,
+            "unsupported": 1,
+            "verified": 92
+          }
+        }
+      },
+      "builds": 69,
+      "catalogue": 87504,
+      "counts": {
+        "conforming_on_grid": 30,
+        "counterexample": 31,
+        "legacy_failure": 1,
+        "unresolved": 7
+      },
+      "input_id": "302359b22d6cff3bb6862d61d7f1dfd50ad2ac1ef6ac6604aaf67261aa201662",
+      "naive_us": 2988352,
+      "split": "heldout",
+      "suite_us": 300423,
+      "tests": 2,
+      "title": "Terminated LC ladder",
+      "topology": "130263432ae543888c1636be677c05d168f39eb8ec101b0a64d43a3d4e2cf15d"
+    },
+    "match": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 18,
+            "control_trials": 30,
+            "cost_per_verified_us": 6286320,
+            "episodes": 79,
+            "ever": 18,
+            "hit_rate": 1.0,
+            "mean_calls": 6.1786,
+            "mean_positive_calls": 2.3333,
+            "mean_spend_us": 2020603,
+            "outcomes": {
+              "exhausted": 38,
+              "legacy_blocked": 23,
+              "verified": 18
+            },
+            "positive_designs": 18,
+            "positive_trials": 18,
+            "unsupported": 0,
+            "verified": 18
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 10,
+            "control_trials": 30,
+            "cost_per_verified_us": 11300973,
+            "episodes": 79,
+            "ever": 10,
+            "hit_rate": 0.555556,
+            "mean_calls": 7.125,
+            "mean_positive_calls": 5.2778,
+            "mean_spend_us": 2018031,
+            "outcomes": {
+              "exhausted": 46,
+              "legacy_blocked": 23,
+              "verified": 10
+            },
+            "positive_designs": 18,
+            "positive_trials": 18,
+            "unsupported": 0,
+            "verified": 10
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 240,
+            "cost_per_verified_us": 10782954,
+            "episodes": 632,
+            "ever": 17,
+            "hit_rate": 0.444444,
+            "mean_calls": 7.4196,
+            "mean_positive_calls": 6.1944,
+            "mean_spend_us": 1540422,
+            "outcomes": {
+              "exhausted": 384,
+              "legacy_blocked": 184,
+              "verified": 64
+            },
+            "positive_designs": 18,
+            "positive_trials": 144,
+            "unsupported": 0,
+            "verified": 64
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 18,
+            "control_trials": 30,
+            "cost_per_verified_us": 6193563,
+            "episodes": 79,
+            "ever": 18,
+            "hit_rate": 1.0,
+            "mean_calls": 5.6964,
+            "mean_positive_calls": 1.0556,
+            "mean_spend_us": 1990788,
+            "outcomes": {
+              "abstained": 4,
+              "exhausted": 34,
+              "legacy_blocked": 23,
+              "verified": 18
+            },
+            "positive_designs": 18,
+            "positive_trials": 18,
+            "unsupported": 0,
+            "verified": 18
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 17,
+            "control_trials": 90,
+            "cost_per_verified_us": 6360792,
+            "episodes": 237,
+            "ever": 18,
+            "hit_rate": 0.981481,
+            "mean_calls": 6.1429,
+            "mean_positive_calls": 2.3148,
+            "mean_spend_us": 2006679,
+            "outcomes": {
+              "exhausted": 113,
+              "legacy_blocked": 69,
+              "legacy_mismatch": 1,
+              "not_robust": 1,
+              "verified": 53
+            },
+            "positive_designs": 18,
+            "positive_trials": 54,
+            "unsupported": 2,
+            "verified": 53
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 9,
+            "control_trials": 90,
+            "cost_per_verified_us": 11549488,
+            "episodes": 237,
+            "ever": 10,
+            "hit_rate": 0.537037,
+            "mean_calls": 7.006,
+            "mean_positive_calls": 4.9074,
+            "mean_spend_us": 1993662,
+            "outcomes": {
+              "exhausted": 135,
+              "legacy_blocked": 69,
+              "legacy_mismatch": 1,
+              "not_robust": 3,
+              "verified": 29
+            },
+            "positive_designs": 18,
+            "positive_trials": 54,
+            "unsupported": 4,
+            "verified": 29
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 90,
+            "cost_per_verified_us": 10146697,
+            "episodes": 237,
+            "ever": 16,
+            "hit_rate": 0.444444,
+            "mean_calls": 7.2083,
+            "mean_positive_calls": 5.537,
+            "mean_spend_us": 1449528,
+            "outcomes": {
+              "exhausted": 143,
+              "legacy_blocked": 69,
+              "legacy_mismatch": 1,
+              "verified": 24
+            },
+            "positive_designs": 18,
+            "positive_trials": 54,
+            "unsupported": 1,
+            "verified": 24
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 17,
+            "control_trials": 90,
+            "cost_per_verified_us": 6177421,
+            "episodes": 237,
+            "ever": 18,
+            "hit_rate": 0.981481,
+            "mean_calls": 5.631,
+            "mean_positive_calls": 1.0556,
+            "mean_spend_us": 1948829,
+            "outcomes": {
+              "abstained": 7,
+              "exhausted": 104,
+              "legacy_blocked": 69,
+              "legacy_mismatch": 1,
+              "not_robust": 3,
+              "verified": 53
+            },
+            "positive_designs": 18,
+            "positive_trials": 54,
+            "unsupported": 4,
+            "verified": 53
+          }
+        }
+      },
+      "builds": 79,
+      "catalogue": 81406,
+      "counts": {
+        "conforming_on_grid": 30,
+        "counterexample": 18,
+        "legacy_failure": 15,
+        "legacy_uncertain": 8,
+        "unresolved": 8
+      },
+      "input_id": "5bfbf20c74c4d3130b34d95f2c27b7b44cb5739584de26f03eb526c6862f25b3",
+      "naive_us": 1585411,
+      "split": "heldout",
+      "suite_us": 265844,
+      "tests": 3,
+      "title": "Loaded series matching section",
+      "topology": "37a8b3c53c36a95eaedfa2f4ca8c62e7e1ea04bba2e894e174b29809f2664009"
+    },
+    "ridge": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 11,
+            "control_trials": 20,
+            "cost_per_verified_us": 5036531,
+            "episodes": 74,
+            "ever": 11,
+            "hit_rate": 0.333333,
+            "mean_calls": 7.2623,
+            "mean_positive_calls": 6.6364,
+            "mean_spend_us": 908227,
+            "outcomes": {
+              "exhausted": 50,
+              "legacy_blocked": 13,
+              "verified": 11
+            },
+            "positive_designs": 33,
+            "positive_trials": 33,
+            "unsupported": 0,
+            "verified": 11
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 11,
+            "control_trials": 20,
+            "cost_per_verified_us": 5232255,
+            "episodes": 74,
+            "ever": 11,
+            "hit_rate": 0.333333,
+            "mean_calls": 7.8197,
+            "mean_positive_calls": 7.6667,
+            "mean_spend_us": 943521,
+            "outcomes": {
+              "exhausted": 50,
+              "legacy_blocked": 13,
+              "verified": 11
+            },
+            "positive_designs": 33,
+            "positive_trials": 33,
+            "unsupported": 0,
+            "verified": 11
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 160,
+            "cost_per_verified_us": 6291689,
+            "episodes": 592,
+            "ever": 25,
+            "hit_rate": 0.246212,
+            "mean_calls": 7.5041,
+            "mean_positive_calls": 7.0833,
+            "mean_spend_us": 838032,
+            "outcomes": {
+              "exhausted": 423,
+              "legacy_blocked": 104,
+              "verified": 65
+            },
+            "positive_designs": 33,
+            "positive_trials": 264,
+            "unsupported": 0,
+            "verified": 65
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 33,
+            "control_trials": 20,
+            "cost_per_verified_us": 963927,
+            "episodes": 74,
+            "ever": 33,
+            "hit_rate": 1.0,
+            "mean_calls": 4.2131,
+            "mean_positive_calls": 1.0,
+            "mean_spend_us": 521469,
+            "outcomes": {
+              "exhausted": 28,
+              "legacy_blocked": 13,
+              "verified": 33
+            },
+            "positive_designs": 33,
+            "positive_trials": 33,
+            "unsupported": 0,
+            "verified": 33
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 11,
+            "control_trials": 60,
+            "cost_per_verified_us": 5036308,
+            "episodes": 222,
+            "ever": 11,
+            "hit_rate": 0.333333,
+            "mean_calls": 7.2623,
+            "mean_positive_calls": 6.6364,
+            "mean_spend_us": 908187,
+            "outcomes": {
+              "exhausted": 150,
+              "legacy_blocked": 39,
+              "verified": 33
+            },
+            "positive_designs": 33,
+            "positive_trials": 99,
+            "unsupported": 0,
+            "verified": 33
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 11,
+            "control_trials": 60,
+            "cost_per_verified_us": 5232255,
+            "episodes": 222,
+            "ever": 11,
+            "hit_rate": 0.333333,
+            "mean_calls": 7.8197,
+            "mean_positive_calls": 7.6667,
+            "mean_spend_us": 943521,
+            "outcomes": {
+              "exhausted": 150,
+              "legacy_blocked": 39,
+              "verified": 33
+            },
+            "positive_designs": 33,
+            "positive_trials": 99,
+            "unsupported": 0,
+            "verified": 33
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 60,
+            "cost_per_verified_us": 4640322,
+            "episodes": 222,
+            "ever": 20,
+            "hit_rate": 0.323232,
+            "mean_calls": 7.5847,
+            "mean_positive_calls": 7.2323,
+            "mean_spend_us": 811422,
+            "outcomes": {
+              "exhausted": 150,
+              "legacy_blocked": 39,
+              "not_robust": 1,
+              "verified": 32
+            },
+            "positive_designs": 33,
+            "positive_trials": 99,
+            "unsupported": 1,
+            "verified": 32
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 32,
+            "control_trials": 60,
+            "cost_per_verified_us": 1079286,
+            "episodes": 222,
+            "ever": 33,
+            "hit_rate": 0.989899,
+            "mean_calls": 4.541,
+            "mean_positive_calls": 1.6061,
+            "mean_spend_us": 577978,
+            "outcomes": {
+              "exhausted": 84,
+              "legacy_blocked": 39,
+              "not_robust": 1,
+              "verified": 98
+            },
+            "positive_designs": 33,
+            "positive_trials": 99,
+            "unsupported": 1,
+            "verified": 98
+          }
+        }
+      },
+      "builds": 74,
+      "catalogue": 82002,
+      "counts": {
+        "conforming_on_grid": 20,
+        "counterexample": 33,
+        "legacy_failure": 13,
+        "unresolved": 8
+      },
+      "input_id": "6c4140b11774ddc18ba65f960c509078960f8d086c5358cb30fafe25874cdcfd",
+      "naive_us": 3793102,
+      "split": "development",
+      "suite_us": 860063,
+      "tests": 4,
+      "title": "Damped shunt trap",
+      "topology": "cacdb06e4706edf30e70589ca25569196bd636bd0302fc35ff2e4760b287d423"
+    },
+    "sense": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 21,
+            "control_trials": 7,
+            "cost_per_verified_us": 1821598,
+            "episodes": 39,
+            "ever": 21,
+            "hit_rate": 1.0,
+            "mean_calls": 4.0303,
+            "mean_positive_calls": 1.7619,
+            "mean_spend_us": 1159198,
+            "outcomes": {
+              "exhausted": 12,
+              "legacy_blocked": 6,
+              "verified": 21
+            },
+            "positive_designs": 21,
+            "positive_trials": 21,
+            "unsupported": 0,
+            "verified": 21
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 9,
+            "control_trials": 7,
+            "cost_per_verified_us": 7693497,
+            "episodes": 39,
+            "ever": 9,
+            "hit_rate": 0.428571,
+            "mean_calls": 7.1212,
+            "mean_positive_calls": 6.619,
+            "mean_spend_us": 2098226,
+            "outcomes": {
+              "exhausted": 24,
+              "legacy_blocked": 6,
+              "verified": 9
+            },
+            "positive_designs": 21,
+            "positive_trials": 21,
+            "unsupported": 0,
+            "verified": 9
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 56,
+            "cost_per_verified_us": 10285836,
+            "episodes": 312,
+            "ever": 19,
+            "hit_rate": 0.267857,
+            "mean_calls": 7.3523,
+            "mean_positive_calls": 6.9821,
+            "mean_spend_us": 1753267,
+            "outcomes": {
+              "exhausted": 219,
+              "legacy_blocked": 48,
+              "verified": 45
+            },
+            "positive_designs": 21,
+            "positive_trials": 168,
+            "unsupported": 0,
+            "verified": 45
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 21,
+            "control_trials": 7,
+            "cost_per_verified_us": 1762919,
+            "episodes": 39,
+            "ever": 21,
+            "hit_rate": 1.0,
+            "mean_calls": 3.5455,
+            "mean_positive_calls": 1.0,
+            "mean_spend_us": 1121857,
+            "outcomes": {
+              "exhausted": 12,
+              "legacy_blocked": 6,
+              "verified": 21
+            },
+            "positive_designs": 21,
+            "positive_trials": 21,
+            "unsupported": 0,
+            "verified": 21
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 20,
+            "control_trials": 21,
+            "cost_per_verified_us": 1877268,
+            "episodes": 117,
+            "ever": 21,
+            "hit_rate": 0.968254,
+            "mean_calls": 4.0101,
+            "mean_positive_calls": 1.7302,
+            "mean_spend_us": 1156701,
+            "outcomes": {
+              "exhausted": 36,
+              "legacy_blocked": 20,
+              "verified": 61
+            },
+            "positive_designs": 21,
+            "positive_trials": 63,
+            "unsupported": 0,
+            "verified": 61
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 8,
+            "control_trials": 21,
+            "cost_per_verified_us": 8088763,
+            "episodes": 117,
+            "ever": 9,
+            "hit_rate": 0.396825,
+            "mean_calls": 6.899,
+            "mean_positive_calls": 6.2698,
+            "mean_spend_us": 2042617,
+            "outcomes": {
+              "exhausted": 69,
+              "legacy_blocked": 20,
+              "not_robust": 3,
+              "verified": 25
+            },
+            "positive_designs": 21,
+            "positive_trials": 63,
+            "unsupported": 3,
+            "verified": 25
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 21,
+            "cost_per_verified_us": 16655577,
+            "episodes": 117,
+            "ever": 10,
+            "hit_rate": 0.174603,
+            "mean_calls": 7.4949,
+            "mean_positive_calls": 7.2063,
+            "mean_spend_us": 1850620,
+            "outcomes": {
+              "exhausted": 86,
+              "legacy_blocked": 20,
+              "verified": 11
+            },
+            "positive_designs": 21,
+            "positive_trials": 63,
+            "unsupported": 0,
+            "verified": 11
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 20,
+            "control_trials": 21,
+            "cost_per_verified_us": 1821863,
+            "episodes": 117,
+            "ever": 21,
+            "hit_rate": 0.968254,
+            "mean_calls": 3.5455,
+            "mean_positive_calls": 1.0,
+            "mean_spend_us": 1122562,
+            "outcomes": {
+              "exhausted": 36,
+              "legacy_blocked": 20,
+              "verified": 61
+            },
+            "positive_designs": 21,
+            "positive_trials": 63,
+            "unsupported": 0,
+            "verified": 61
+          }
+        }
+      },
+      "builds": 39,
+      "catalogue": 57804,
+      "counts": {
+        "conforming_on_grid": 7,
+        "counterexample": 21,
+        "legacy_failure": 4,
+        "legacy_uncertain": 2,
+        "unresolved": 5
+      },
+      "input_id": "f8f797eef9c2b7ac4bcf00bb26f0be9560a80e86e27c0c175d6d45591ed6712a",
+      "naive_us": 2399356,
+      "split": "development",
+      "suite_us": 352823,
+      "tests": 2,
+      "title": "RC sensor low-pass",
+      "topology": "2df2b70eda2a7e2e6aef0fc96898beb62c7ea7766a0c8f96dc8e65a64870d6e5"
+    },
+    "shelf": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 16,
+            "control_trials": 20,
+            "cost_per_verified_us": 1943439,
+            "episodes": 69,
+            "ever": 16,
+            "hit_rate": 1.0,
+            "mean_calls": 5.82,
+            "mean_positive_calls": 1.1875,
+            "mean_spend_us": 621900,
+            "outcomes": {
+              "exhausted": 34,
+              "legacy_blocked": 19,
+              "verified": 16
+            },
+            "positive_designs": 16,
+            "positive_trials": 16,
+            "unsupported": 0,
+            "verified": 16
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 7,
+            "control_trials": 20,
+            "cost_per_verified_us": 5911864,
+            "episodes": 69,
+            "ever": 7,
+            "hit_rate": 0.4375,
+            "mean_calls": 8.0,
+            "mean_positive_calls": 8.0,
+            "mean_spend_us": 827661,
+            "outcomes": {
+              "exhausted": 43,
+              "legacy_blocked": 19,
+              "verified": 7
+            },
+            "positive_designs": 16,
+            "positive_trials": 16,
+            "unsupported": 0,
+            "verified": 7
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 160,
+            "cost_per_verified_us": 9621817,
+            "episodes": 552,
+            "ever": 11,
+            "hit_rate": 0.25,
+            "mean_calls": 7.7075,
+            "mean_positive_calls": 7.0859,
+            "mean_spend_us": 769745,
+            "outcomes": {
+              "exhausted": 368,
+              "legacy_blocked": 152,
+              "verified": 32
+            },
+            "positive_designs": 16,
+            "positive_trials": 128,
+            "unsupported": 0,
+            "verified": 32
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 16,
+            "control_trials": 20,
+            "cost_per_verified_us": 1946030,
+            "episodes": 69,
+            "ever": 16,
+            "hit_rate": 1.0,
+            "mean_calls": 5.8,
+            "mean_positive_calls": 1.125,
+            "mean_spend_us": 622730,
+            "outcomes": {
+              "exhausted": 34,
+              "legacy_blocked": 19,
+              "verified": 16
+            },
+            "positive_designs": 16,
+            "positive_trials": 16,
+            "unsupported": 0,
+            "verified": 16
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 12,
+            "control_trials": 60,
+            "cost_per_verified_us": 2163032,
+            "episodes": 207,
+            "ever": 16,
+            "hit_rate": 0.895833,
+            "mean_calls": 5.78,
+            "mean_positive_calls": 1.3125,
+            "mean_spend_us": 620069,
+            "outcomes": {
+              "exhausted": 101,
+              "legacy_blocked": 60,
+              "legacy_mismatch": 1,
+              "not_robust": 2,
+              "verified": 43
+            },
+            "positive_designs": 16,
+            "positive_trials": 48,
+            "unsupported": 3,
+            "verified": 43
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 3,
+            "control_trials": 60,
+            "cost_per_verified_us": 7552407,
+            "episodes": 207,
+            "ever": 7,
+            "hit_rate": 0.333333,
+            "mean_calls": 7.7867,
+            "mean_positive_calls": 7.3333,
+            "mean_spend_us": 805590,
+            "outcomes": {
+              "exhausted": 130,
+              "legacy_blocked": 60,
+              "legacy_mismatch": 1,
+              "verified": 16
+            },
+            "positive_designs": 16,
+            "positive_trials": 48,
+            "unsupported": 1,
+            "verified": 16
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 60,
+            "cost_per_verified_us": 9671434,
+            "episodes": 207,
+            "ever": 9,
+            "hit_rate": 0.229167,
+            "mean_calls": 7.3467,
+            "mean_positive_calls": 5.9583,
+            "mean_spend_us": 709238,
+            "outcomes": {
+              "exhausted": 132,
+              "legacy_blocked": 60,
+              "legacy_mismatch": 1,
+              "not_robust": 3,
+              "verified": 11
+            },
+            "positive_designs": 16,
+            "positive_trials": 48,
+            "unsupported": 4,
+            "verified": 11
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 13,
+            "control_trials": 60,
+            "cost_per_verified_us": 2126078,
+            "episodes": 207,
+            "ever": 16,
+            "hit_rate": 0.916667,
+            "mean_calls": 5.72,
+            "mean_positive_calls": 1.1667,
+            "mean_spend_us": 623649,
+            "outcomes": {
+              "exhausted": 100,
+              "legacy_blocked": 60,
+              "legacy_mismatch": 1,
+              "not_robust": 2,
+              "verified": 44
+            },
+            "positive_designs": 16,
+            "positive_trials": 48,
+            "unsupported": 3,
+            "verified": 44
+          }
+        }
+      },
+      "builds": 69,
+      "catalogue": 167002,
+      "counts": {
+        "conforming_on_grid": 20,
+        "counterexample": 16,
+        "legacy_failure": 2,
+        "legacy_uncertain": 17,
+        "unresolved": 14
+      },
+      "input_id": "196a5b2cbc3ce6795c36ccb4d6028889a758c1762d616be03e7e32e1e49b6b5c",
+      "naive_us": 1678172,
+      "split": "heldout",
+      "suite_us": 204092,
+      "tests": 1,
+      "title": "Compensated divider with two taps",
+      "topology": "d733b11d2faf4bcda61c9d04ed0bf95632228048e6130669a9d76d4774d172a5"
+    },
+    "snubber": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 41,
+            "control_trials": 6,
+            "cost_per_verified_us": 265348,
+            "episodes": 47,
+            "ever": 41,
+            "hit_rate": 1.0,
+            "mean_calls": 1.9787,
+            "mean_positive_calls": 1.0976,
+            "mean_spend_us": 231474,
+            "outcomes": {
+              "exhausted": 6,
+              "verified": 41
+            },
+            "positive_designs": 41,
+            "positive_trials": 41,
+            "unsupported": 0,
+            "verified": 41
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 30,
+            "control_trials": 6,
+            "cost_per_verified_us": 1920124,
+            "episodes": 47,
+            "ever": 30,
+            "hit_rate": 0.731707,
+            "mean_calls": 7.617,
+            "mean_positive_calls": 7.561,
+            "mean_spend_us": 1225611,
+            "outcomes": {
+              "exhausted": 17,
+              "verified": 30
+            },
+            "positive_designs": 41,
+            "positive_trials": 41,
+            "unsupported": 0,
+            "verified": 30
+          },
+          "random": {
+            "alarms": 0,
+            "always": 10,
+            "control_trials": 48,
+            "cost_per_verified_us": 1562237,
+            "episodes": 376,
+            "ever": 40,
+            "hit_rate": 0.603659,
+            "mean_calls": 5.8085,
+            "mean_positive_calls": 5.4878,
+            "mean_spend_us": 822667,
+            "outcomes": {
+              "exhausted": 178,
+              "verified": 198
+            },
+            "positive_designs": 41,
+            "positive_trials": 328,
+            "unsupported": 0,
+            "verified": 198
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 41,
+            "control_trials": 6,
+            "cost_per_verified_us": 257807,
+            "episodes": 47,
+            "ever": 41,
+            "hit_rate": 1.0,
+            "mean_calls": 1.9149,
+            "mean_positive_calls": 1.0244,
+            "mean_spend_us": 224895,
+            "outcomes": {
+              "exhausted": 6,
+              "verified": 41
+            },
+            "positive_designs": 41,
+            "positive_trials": 41,
+            "unsupported": 0,
+            "verified": 41
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 41,
+            "control_trials": 18,
+            "cost_per_verified_us": 265348,
+            "episodes": 141,
+            "ever": 41,
+            "hit_rate": 1.0,
+            "mean_calls": 1.9787,
+            "mean_positive_calls": 1.0976,
+            "mean_spend_us": 231474,
+            "outcomes": {
+              "exhausted": 18,
+              "verified": 123
+            },
+            "positive_designs": 41,
+            "positive_trials": 123,
+            "unsupported": 0,
+            "verified": 123
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 29,
+            "control_trials": 18,
+            "cost_per_verified_us": 1961698,
+            "episodes": 141,
+            "ever": 30,
+            "hit_rate": 0.715447,
+            "mean_calls": 7.6028,
+            "mean_positive_calls": 7.5447,
+            "mean_spend_us": 1224322,
+            "outcomes": {
+              "exhausted": 49,
+              "not_robust": 4,
+              "verified": 88
+            },
+            "positive_designs": 41,
+            "positive_trials": 123,
+            "unsupported": 4,
+            "verified": 88
+          },
+          "random": {
+            "alarms": 0,
+            "always": 10,
+            "control_trials": 18,
+            "cost_per_verified_us": 1438251,
+            "episodes": 141,
+            "ever": 40,
+            "hit_rate": 0.617886,
+            "mean_calls": 5.5248,
+            "mean_positive_calls": 5.1626,
+            "mean_spend_us": 775227,
+            "outcomes": {
+              "exhausted": 64,
+              "not_robust": 1,
+              "verified": 76
+            },
+            "positive_designs": 41,
+            "positive_trials": 123,
+            "unsupported": 1,
+            "verified": 76
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 41,
+            "control_trials": 18,
+            "cost_per_verified_us": 261638,
+            "episodes": 141,
+            "ever": 41,
+            "hit_rate": 1.0,
+            "mean_calls": 1.922,
+            "mean_positive_calls": 1.0325,
+            "mean_spend_us": 228238,
+            "outcomes": {
+              "exhausted": 18,
+              "verified": 123
+            },
+            "positive_designs": 41,
+            "positive_trials": 123,
+            "unsupported": 0,
+            "verified": 123
+          }
+        }
+      },
+      "builds": 47,
+      "catalogue": 49002,
+      "counts": {
+        "conforming_on_grid": 6,
+        "counterexample": 41
+      },
+      "input_id": "02a8c89cfc8c816cbf45c5b27530438745e2cb9b6be33913f67b1a850287c224",
+      "naive_us": 3497483,
+      "split": "development",
+      "suite_us": 170861,
+      "tests": 2,
+      "title": "Damped LC input",
+      "topology": "3605202ffc046df888d0ec03b6d10a81569fb3b519eb937f166e8bfb0930eebf"
+    },
+    "tank": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 40,
+            "control_trials": 42,
+            "cost_per_verified_us": 2094417,
+            "episodes": 96,
+            "ever": 40,
+            "hit_rate": 0.888889,
+            "mean_calls": 6.2812,
+            "mean_positive_calls": 4.3333,
+            "mean_spend_us": 872674,
+            "outcomes": {
+              "exhausted": 56,
+              "verified": 40
+            },
+            "positive_designs": 45,
+            "positive_trials": 45,
+            "unsupported": 0,
+            "verified": 40
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 32,
+            "control_trials": 42,
+            "cost_per_verified_us": 3430087,
+            "episodes": 96,
+            "ever": 32,
+            "hit_rate": 0.711111,
+            "mean_calls": 7.5208,
+            "mean_positive_calls": 6.9778,
+            "mean_spend_us": 1143362,
+            "outcomes": {
+              "exhausted": 64,
+              "verified": 32
+            },
+            "positive_designs": 45,
+            "positive_trials": 45,
+            "unsupported": 0,
+            "verified": 32
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 336,
+            "cost_per_verified_us": 3653687,
+            "episodes": 768,
+            "ever": 44,
+            "hit_rate": 0.527778,
+            "mean_calls": 7.0182,
+            "mean_positive_calls": 5.9056,
+            "mean_spend_us": 903907,
+            "outcomes": {
+              "exhausted": 578,
+              "verified": 190
+            },
+            "positive_designs": 45,
+            "positive_trials": 360,
+            "unsupported": 0,
+            "verified": 190
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 45,
+            "control_trials": 42,
+            "cost_per_verified_us": 1352722,
+            "episodes": 96,
+            "ever": 45,
+            "hit_rate": 1.0,
+            "mean_calls": 4.7188,
+            "mean_positive_calls": 1.0,
+            "mean_spend_us": 634088,
+            "outcomes": {
+              "exhausted": 51,
+              "verified": 45
+            },
+            "positive_designs": 45,
+            "positive_trials": 45,
+            "unsupported": 0,
+            "verified": 45
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 40,
+            "control_trials": 126,
+            "cost_per_verified_us": 2077107,
+            "episodes": 288,
+            "ever": 41,
+            "hit_rate": 0.896296,
+            "mean_calls": 6.2812,
+            "mean_positive_calls": 4.3333,
+            "mean_spend_us": 872674,
+            "outcomes": {
+              "exhausted": 167,
+              "verified": 121
+            },
+            "positive_designs": 45,
+            "positive_trials": 135,
+            "unsupported": 0,
+            "verified": 121
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 31,
+            "control_trials": 126,
+            "cost_per_verified_us": 3468008,
+            "episodes": 288,
+            "ever": 32,
+            "hit_rate": 0.703704,
+            "mean_calls": 7.5278,
+            "mean_positive_calls": 6.9926,
+            "mean_spend_us": 1143961,
+            "outcomes": {
+              "exhausted": 193,
+              "verified": 95
+            },
+            "positive_designs": 45,
+            "positive_trials": 135,
+            "unsupported": 0,
+            "verified": 95
+          },
+          "random": {
+            "alarms": 0,
+            "always": 7,
+            "control_trials": 126,
+            "cost_per_verified_us": 3437893,
+            "episodes": 288,
+            "ever": 39,
+            "hit_rate": 0.540741,
+            "mean_calls": 7.3611,
+            "mean_positive_calls": 6.637,
+            "mean_spend_us": 871410,
+            "outcomes": {
+              "exhausted": 215,
+              "verified": 73
+            },
+            "positive_designs": 45,
+            "positive_trials": 135,
+            "unsupported": 0,
+            "verified": 73
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 45,
+            "control_trials": 126,
+            "cost_per_verified_us": 1410592,
+            "episodes": 288,
+            "ever": 45,
+            "hit_rate": 1.0,
+            "mean_calls": 4.8507,
+            "mean_positive_calls": 1.2815,
+            "mean_spend_us": 661215,
+            "outcomes": {
+              "exhausted": 153,
+              "verified": 135
+            },
+            "positive_designs": 45,
+            "positive_trials": 135,
+            "unsupported": 0,
+            "verified": 135
+          }
+        }
+      },
+      "builds": 96,
+      "catalogue": 95002,
+      "counts": {
+        "conforming_on_grid": 42,
+        "counterexample": 45,
+        "unresolved": 9
+      },
+      "input_id": "7a85f4bd9a17fccf22f10228038ade6ee31b63e2197096461f8d54b16df4c1ff",
+      "naive_us": 3957496,
+      "split": "heldout",
+      "suite_us": 265485,
+      "tests": 3,
+      "title": "Parallel resonator in a series feed",
+      "topology": "bf3ed0d3bec123bfafa1bb64271ba9084c8a07b9c1c6bdbbbafb331d85b1ddd0"
+    },
+    "twin": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 26,
+            "cost_per_verified_us": null,
+            "episodes": 100,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 8.0,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 2088298,
+            "outcomes": {
+              "exhausted": 30,
+              "legacy_blocked": 70
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 26,
+            "cost_per_verified_us": null,
+            "episodes": 100,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 8.0,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 2270342,
+            "outcomes": {
+              "exhausted": 30,
+              "legacy_blocked": 70
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 208,
+            "cost_per_verified_us": null,
+            "episodes": 800,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 7.75,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 1868631,
+            "outcomes": {
+              "abstained": 30,
+              "exhausted": 210,
+              "legacy_blocked": 560
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 26,
+            "cost_per_verified_us": null,
+            "episodes": 100,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 8.0,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 2088298,
+            "outcomes": {
+              "exhausted": 30,
+              "legacy_blocked": 70
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 78,
+            "cost_per_verified_us": null,
+            "episodes": 300,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 7.8222,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 2037822,
+            "outcomes": {
+              "exhausted": 92,
+              "legacy_blocked": 208
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 78,
+            "cost_per_verified_us": null,
+            "episodes": 300,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 7.8222,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 2219890,
+            "outcomes": {
+              "exhausted": 92,
+              "legacy_blocked": 208
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          },
+          "random": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 78,
+            "cost_per_verified_us": null,
+            "episodes": 300,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 7.8222,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 1752088,
+            "outcomes": {
+              "exhausted": 92,
+              "legacy_blocked": 208
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 0,
+            "control_trials": 78,
+            "cost_per_verified_us": null,
+            "episodes": 300,
+            "ever": 0,
+            "hit_rate": 0.0,
+            "mean_calls": 7.8222,
+            "mean_positive_calls": 0.0,
+            "mean_spend_us": 2037822,
+            "outcomes": {
+              "exhausted": 92,
+              "legacy_blocked": 208
+            },
+            "positive_designs": 0,
+            "positive_trials": 0,
+            "unsupported": 0,
+            "verified": 0
+          }
+        }
+      },
+      "builds": 100,
+      "catalogue": 43006,
+      "counts": {
+        "conforming_on_grid": 26,
+        "legacy_failure": 36,
+        "legacy_uncertain": 34,
+        "unresolved": 4
+      },
+      "input_id": "c97c99cc15fdcfea9d1f21dda6b76acad8ca93df2899307274056813b7525905",
+      "naive_us": 0,
+      "split": "heldout",
+      "suite_us": 0,
+      "tests": 0,
+      "title": "Twin-T rejection network",
+      "topology": "aca223197a397eeac64f36ab9d002a69859e040f11dbf5b31a7d97e2428b518f"
+    },
+    "window": {
+      "agents": {
+        "ideal": {
+          "edges": {
+            "alarms": 0,
+            "always": 39,
+            "control_trials": 28,
+            "cost_per_verified_us": 2492460,
+            "episodes": 79,
+            "ever": 39,
+            "hit_rate": 1.0,
+            "mean_calls": 5.4853,
+            "mean_positive_calls": 3.6154,
+            "mean_spend_us": 1429499,
+            "outcomes": {
+              "exhausted": 29,
+              "legacy_blocked": 11,
+              "verified": 39
+            },
+            "positive_designs": 39,
+            "positive_trials": 39,
+            "unsupported": 0,
+            "verified": 39
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 16,
+            "control_trials": 28,
+            "cost_per_verified_us": 10346798,
+            "episodes": 79,
+            "ever": 16,
+            "hit_rate": 0.410256,
+            "mean_calls": 6.8824,
+            "mean_positive_calls": 6.0513,
+            "mean_spend_us": 2434541,
+            "outcomes": {
+              "exhausted": 52,
+              "legacy_blocked": 11,
+              "verified": 16
+            },
+            "positive_designs": 39,
+            "positive_trials": 39,
+            "unsupported": 0,
+            "verified": 16
+          },
+          "random": {
+            "alarms": 0,
+            "always": 2,
+            "control_trials": 224,
+            "cost_per_verified_us": 8111687,
+            "episodes": 632,
+            "ever": 37,
+            "hit_rate": 0.467949,
+            "mean_calls": 6.8676,
+            "mean_positive_calls": 6.0256,
+            "mean_spend_us": 2177034,
+            "outcomes": {
+              "exhausted": 398,
+              "legacy_blocked": 88,
+              "verified": 146
+            },
+            "positive_designs": 39,
+            "positive_trials": 312,
+            "unsupported": 0,
+            "verified": 146
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 39,
+            "control_trials": 28,
+            "cost_per_verified_us": 2253701,
+            "episodes": 79,
+            "ever": 39,
+            "hit_rate": 1.0,
+            "mean_calls": 3.9853,
+            "mean_positive_calls": 1.0,
+            "mean_spend_us": 1292564,
+            "outcomes": {
+              "exhausted": 29,
+              "legacy_blocked": 11,
+              "verified": 39
+            },
+            "positive_designs": 39,
+            "positive_trials": 39,
+            "unsupported": 0,
+            "verified": 39
+          }
+        },
+        "perturbed": {
+          "edges": {
+            "alarms": 0,
+            "always": 38,
+            "control_trials": 84,
+            "cost_per_verified_us": 2532203,
+            "episodes": 237,
+            "ever": 39,
+            "hit_rate": 0.991453,
+            "mean_calls": 5.5,
+            "mean_positive_calls": 3.641,
+            "mean_spend_us": 1439880,
+            "outcomes": {
+              "exhausted": 88,
+              "legacy_blocked": 33,
+              "verified": 116
+            },
+            "positive_designs": 39,
+            "positive_trials": 117,
+            "unsupported": 0,
+            "verified": 116
+          },
+          "log_grid": {
+            "alarms": 0,
+            "always": 16,
+            "control_trials": 84,
+            "cost_per_verified_us": 10346798,
+            "episodes": 237,
+            "ever": 16,
+            "hit_rate": 0.410256,
+            "mean_calls": 6.8824,
+            "mean_positive_calls": 6.0513,
+            "mean_spend_us": 2434541,
+            "outcomes": {
+              "exhausted": 156,
+              "legacy_blocked": 33,
+              "verified": 48
+            },
+            "positive_designs": 39,
+            "positive_trials": 117,
+            "unsupported": 0,
+            "verified": 48
+          },
+          "random": {
+            "alarms": 0,
+            "always": 2,
+            "control_trials": 84,
+            "cost_per_verified_us": 9755928,
+            "episodes": 237,
+            "ever": 30,
+            "hit_rate": 0.418803,
+            "mean_calls": 7.0588,
+            "mean_positive_calls": 6.359,
+            "mean_spend_us": 2343336,
+            "outcomes": {
+              "exhausted": 155,
+              "legacy_blocked": 33,
+              "verified": 49
+            },
+            "positive_designs": 39,
+            "positive_trials": 117,
+            "unsupported": 0,
+            "verified": 49
+          },
+          "rational": {
+            "alarms": 0,
+            "always": 38,
+            "control_trials": 84,
+            "cost_per_verified_us": 2301375,
+            "episodes": 237,
+            "ever": 39,
+            "hit_rate": 0.991453,
+            "mean_calls": 4.0343,
+            "mean_positive_calls": 1.0855,
+            "mean_spend_us": 1308625,
+            "outcomes": {
+              "exhausted": 88,
+              "legacy_blocked": 33,
+              "verified": 116
+            },
+            "positive_designs": 39,
+            "positive_trials": 117,
+            "unsupported": 0,
+            "verified": 116
+          }
+        }
+      },
+      "builds": 79,
+      "catalogue": 94506,
+      "counts": {
+        "conforming_on_grid": 28,
+        "counterexample": 39,
+        "legacy_failure": 1,
+        "legacy_uncertain": 10,
+        "unresolved": 1
+      },
+      "input_id": "c68b2378f4583a22343624eea41713ccafba80d7f97884c6c5b8e41a87316bdd",
+      "naive_us": 10778160,
+      "split": "heldout",
+      "suite_us": 1097306,
+      "tests": 4,
+      "title": "Loaded RC band-pass",
+      "topology": "c4bb69e2d370e1bf28b913d9fea80d792b84d97cbe88b77bd7f8134ef1e170a4"
+    }
+  },
+  "development": {
+    "ideal": {
+      "edges": {
+        "alarms": 0,
+        "always": 96,
+        "control_trials": 36,
+        "cost_per_verified_us": 1364476,
+        "episodes": 191,
+        "ever": 96,
+        "hit_rate": 0.813559,
+        "mean_calls": 4.4176,
+        "mean_positive_calls": 2.8475,
+        "mean_spend_us": 770528,
+        "outcomes": {
+          "abstained": 1,
+          "exhausted": 73,
+          "legacy_blocked": 21,
+          "verified": 96
+        },
+        "positive_designs": 118,
+        "positive_trials": 118,
+        "unsupported": 0,
+        "verified": 96
+      },
+      "log_grid": {
+        "alarms": 0,
+        "always": 59,
+        "control_trials": 36,
+        "cost_per_verified_us": 4349787,
+        "episodes": 191,
+        "ever": 59,
+        "hit_rate": 0.5,
+        "mean_calls": 7.3412,
+        "mean_positive_calls": 7.0508,
+        "mean_spend_us": 1509632,
+        "outcomes": {
+          "exhausted": 111,
+          "legacy_blocked": 21,
+          "verified": 59
+        },
+        "positive_designs": 118,
+        "positive_trials": 118,
+        "unsupported": 0,
+        "verified": 59
+      },
+      "random": {
+        "alarms": 0,
+        "always": 10,
+        "control_trials": 288,
+        "cost_per_verified_us": 4376553,
+        "episodes": 1528,
+        "ever": 104,
+        "hit_rate": 0.42161,
+        "mean_calls": 6.786,
+        "mean_positive_calls": 6.2956,
+        "mean_spend_us": 1280785,
+        "outcomes": {
+          "abstained": 83,
+          "exhausted": 879,
+          "legacy_blocked": 168,
+          "verified": 398
+        },
+        "positive_designs": 118,
+        "positive_trials": 944,
+        "unsupported": 0,
+        "verified": 398
+      },
+      "rational": {
+        "alarms": 0,
+        "always": 118,
+        "control_trials": 36,
+        "cost_per_verified_us": 882963,
+        "episodes": 191,
+        "ever": 118,
+        "hit_rate": 1.0,
+        "mean_calls": 3.1412,
+        "mean_positive_calls": 1.0085,
+        "mean_spend_us": 612880,
+        "outcomes": {
+          "abstained": 1,
+          "exhausted": 51,
+          "legacy_blocked": 21,
+          "verified": 118
+        },
+        "positive_designs": 118,
+        "positive_trials": 118,
+        "unsupported": 0,
+        "verified": 118
+      }
+    },
+    "perturbed": {
+      "edges": {
+        "alarms": 0,
+        "always": 94,
+        "control_trials": 108,
+        "cost_per_verified_us": 1373617,
+        "episodes": 573,
+        "ever": 96,
+        "hit_rate": 0.805085,
+        "mean_calls": 4.4118,
+        "mean_positive_calls": 2.839,
+        "mean_spend_us": 767609,
+        "outcomes": {
+          "abstained": 3,
+          "exhausted": 219,
+          "legacy_blocked": 65,
+          "not_robust": 1,
+          "verified": 285
+        },
+        "positive_designs": 118,
+        "positive_trials": 354,
+        "unsupported": 1,
+        "verified": 285
+      },
+      "log_grid": {
+        "alarms": 0,
+        "always": 57,
+        "control_trials": 108,
+        "cost_per_verified_us": 4417487,
+        "episodes": 573,
+        "ever": 59,
+        "hit_rate": 0.488701,
+        "mean_calls": 7.2941,
+        "mean_positive_calls": 6.9831,
+        "mean_spend_us": 1498481,
+        "outcomes": {
+          "exhausted": 328,
+          "legacy_blocked": 65,
+          "not_robust": 7,
+          "verified": 173
+        },
+        "positive_designs": 118,
+        "positive_trials": 354,
+        "unsupported": 7,
+        "verified": 173
+      },
+      "random": {
+        "alarms": 0,
+        "always": 10,
+        "control_trials": 108,
+        "cost_per_verified_us": 4614724,
+        "episodes": 573,
+        "ever": 85,
+        "hit_rate": 0.409605,
+        "mean_calls": 6.7078,
+        "mean_positive_calls": 6.2062,
+        "mean_spend_us": 1312029,
+        "outcomes": {
+          "abstained": 45,
+          "exhausted": 316,
+          "legacy_blocked": 65,
+          "not_robust": 2,
+          "verified": 145
+        },
+        "positive_designs": 118,
+        "positive_trials": 354,
+        "unsupported": 2,
+        "verified": 145
+      },
+      "rational": {
+        "alarms": 0,
+        "always": 116,
+        "control_trials": 108,
+        "cost_per_verified_us": 923823,
+        "episodes": 573,
+        "ever": 118,
+        "hit_rate": 0.991525,
+        "mean_calls": 3.2667,
+        "mean_positive_calls": 1.1893,
+        "mean_spend_us": 635808,
+        "outcomes": {
+          "abstained": 3,
+          "exhausted": 153,
+          "legacy_blocked": 65,
+          "not_robust": 1,
+          "verified": 351
+        },
+        "positive_designs": 118,
+        "positive_trials": 354,
+        "unsupported": 1,
+        "verified": 351
+      }
+    }
+  },
+  "format": "nullbench-benchmark/1",
+  "heldout": {
+    "ideal": {
+      "edges": {
+        "alarms": 0,
+        "always": 151,
+        "control_trials": 203,
+        "cost_per_verified_us": 3707892,
+        "episodes": 616,
+        "ever": 151,
+        "hit_rate": 0.637131,
+        "mean_calls": 6.435,
+        "mean_positive_calls": 4.7511,
+        "mean_spend_us": 1137991,
+        "outcomes": {
+          "exhausted": 341,
+          "legacy_blocked": 124,
+          "verified": 151
+        },
+        "positive_designs": 237,
+        "positive_trials": 237,
+        "unsupported": 0,
+        "verified": 151
+      },
+      "log_grid": {
+        "alarms": 0,
+        "always": 79,
+        "control_trials": 203,
+        "cost_per_verified_us": 8738885,
+        "episodes": 616,
+        "ever": 79,
+        "hit_rate": 0.333333,
+        "mean_calls": 7.5407,
+        "mean_positive_calls": 7.0464,
+        "mean_spend_us": 1403195,
+        "outcomes": {
+          "exhausted": 413,
+          "legacy_blocked": 124,
+          "verified": 79
+        },
+        "positive_designs": 237,
+        "positive_trials": 237,
+        "unsupported": 0,
+        "verified": 79
+      },
+      "random": {
+        "alarms": 0,
+        "always": 2,
+        "control_trials": 1624,
+        "cost_per_verified_us": 7894694,
+        "episodes": 4928,
+        "ever": 214,
+        "hit_rate": 0.315928,
+        "mean_calls": 7.3684,
+        "mean_positive_calls": 6.7205,
+        "mean_spend_us": 1201454,
+        "outcomes": {
+          "abstained": 30,
+          "exhausted": 3307,
+          "legacy_blocked": 992,
+          "verified": 599
+        },
+        "positive_designs": 237,
+        "positive_trials": 1896,
+        "unsupported": 0,
+        "verified": 599
+      },
+      "rational": {
+        "alarms": 0,
+        "always": 237,
+        "control_trials": 203,
+        "cost_per_verified_us": 1970508,
+        "episodes": 616,
+        "ever": 237,
+        "hit_rate": 1.0,
+        "mean_calls": 4.8008,
+        "mean_positive_calls": 1.3755,
+        "mean_spend_us": 949208,
+        "outcomes": {
+          "abstained": 4,
+          "exhausted": 251,
+          "legacy_blocked": 124,
+          "verified": 237
+        },
+        "positive_designs": 237,
+        "positive_trials": 237,
+        "unsupported": 0,
+        "verified": 237
+      }
+    },
+    "perturbed": {
+      "edges": {
+        "alarms": 0,
+        "always": 144,
+        "control_trials": 609,
+        "cost_per_verified_us": 3754733,
+        "episodes": 1848,
+        "ever": 152,
+        "hit_rate": 0.627286,
+        "mean_calls": 6.4173,
+        "mean_positive_calls": 4.7609,
+        "mean_spend_us": 1134560,
+        "outcomes": {
+          "exhausted": 1023,
+          "legacy_blocked": 373,
+          "legacy_mismatch": 2,
+          "not_robust": 4,
+          "verified": 446
+        },
+        "positive_designs": 237,
+        "positive_trials": 711,
+        "unsupported": 6,
+        "verified": 446
+      },
+      "log_grid": {
+        "alarms": 0,
+        "always": 73,
+        "control_trials": 609,
+        "cost_per_verified_us": 8953665,
+        "episodes": 1848,
+        "ever": 79,
+        "hit_rate": 0.323488,
+        "mean_calls": 7.4959,
+        "mean_positive_calls": 6.9761,
+        "mean_spend_us": 1395219,
+        "outcomes": {
+          "exhausted": 1240,
+          "legacy_blocked": 373,
+          "legacy_mismatch": 2,
+          "not_robust": 3,
+          "verified": 230
+        },
+        "positive_designs": 237,
+        "positive_trials": 711,
+        "unsupported": 5,
+        "verified": 230
+      },
+      "random": {
+        "alarms": 0,
+        "always": 9,
+        "control_trials": 609,
+        "cost_per_verified_us": 9769864,
+        "episodes": 1848,
+        "ever": 111,
+        "hit_rate": 0.254571,
+        "mean_calls": 7.5244,
+        "mean_positive_calls": 7.0352,
+        "mean_spend_us": 1198066,
+        "outcomes": {
+          "exhausted": 1288,
+          "legacy_blocked": 373,
+          "legacy_mismatch": 2,
+          "not_robust": 4,
+          "verified": 181
+        },
+        "positive_designs": 237,
+        "positive_trials": 711,
+        "unsupported": 6,
+        "verified": 181
+      },
+      "rational": {
+        "alarms": 0,
+        "always": 221,
+        "control_trials": 609,
+        "cost_per_verified_us": 2101129,
+        "episodes": 1848,
+        "ever": 236,
+        "hit_rate": 0.971871,
+        "mean_calls": 5.1064,
+        "mean_positive_calls": 2.0675,
+        "mean_spend_us": 983659,
+        "outcomes": {
+          "abstained": 7,
+          "exhausted": 767,
+          "legacy_blocked": 373,
+          "legacy_mismatch": 2,
+          "not_robust": 8,
+          "verified": 691
+        },
+        "positive_designs": 237,
+        "positive_trials": 711,
+        "unsupported": 10,
+        "verified": 691
+      }
+    }
+  },
+  "lock": "a0665372c2e95d8da84915ab82cbb97b62d9b40dbcecfa7b7d1a79620d2189c6",
+  "totals": {
+    "builds": 807,
+    "counts": {
+      "conforming_on_grid": 239,
+      "counterexample": 355,
+      "legacy_failure": 74,
+      "legacy_uncertain": 71,
+      "unresolved": 68
+    },
+    "episodes": 18561,
+    "naive_us": 47753304,
+    "suite_us": 6335069,
+    "tests": 32
+  }
+}

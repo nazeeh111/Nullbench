@@ -1,0 +1,20 @@
+{
+  "lab": "replace-lab",
+  "operator": "replace-operator",
+  "asset": "replace-asset",
+  "dut": "replace-device",
+  "role": "control",
+  "host": "192.0.2.1",
+  "idn": "replace-with-idn-reply",
+  "board": "STEMlab 125-14 v1.0",
+  "board_id": "1",
+  "firmware": "2.07-651",
+  "fixture": "replace-fixture",
+  "calibration": "replace-calibration",
+  "valid_until": "2000-01-01",
+  "ratio_re": 1,
+  "ratio_im": 0,
+  "systematic": 0.02,
+  "approval": "replace after the physical checks in docs/BENCH.md",
+  "plan": "replace-with-the-exact-plan-id"
+}

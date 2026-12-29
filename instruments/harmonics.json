@@ -1,0 +1,49 @@
+{
+  "added": [
+    "harmonic_ratio_vector_distance"
+  ],
+  "boundary": "a paired file comparison, operator must verify the fixture and drive",
+  "extra_waveforms": 0,
+  "format": "nullbench-paired-scope/1",
+  "harmonics": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "input": {
+    "frequency_hz": 100,
+    "offset_v": 0,
+    "peak_v": 1,
+    "type": "Sine"
+  },
+  "instrument": "Digilent Analog Discovery 3, WaveForms scope export",
+  "legacy": [
+    "fundamental_level_ratio"
+  ],
+  "limits": {
+    "level_db": 1,
+    "level_guard_db": 0.1,
+    "shape": 0.05,
+    "shape_guard": 0.005
+  },
+  "mode": "read_only",
+  "observed": {
+    "channel": 1,
+    "minimum_periods": 10,
+    "minimum_samples_per_period": 32,
+    "range_mv_per_div": [
+      200,
+      500
+    ],
+    "sample_mode": "Average",
+    "samples": 32768,
+    "time": "s",
+    "unit": "V"
+  },
+  "purpose": "waveform substitution at one documented setting",
+  "reference": "known-good earlier capture under the same drive and fixture",
+  "windows": "first and last five periods"
+}

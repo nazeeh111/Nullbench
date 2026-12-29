@@ -1,0 +1,7586 @@
+{
+ "d00ef773a18fa": {
+  "admissible_commands": 4299,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5053,
+    "lo": 3219,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 5409,
+    "lo": 2946,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 79260,
+   "clearance": 3.5228849e-05,
+   "cost_us": 102328,
+   "gain": 0.127964771151,
+   "hz": 5740,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79947,
+   "cost_us": 112611,
+   "hz": 5053,
+   "recipe": "quick"
+  }
+ },
+ "d0255997f31fc": {
+  "admissible_commands": 10987,
+  "guaranteed_prior": true,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12883,
+    "lo": 8299,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13830,
+    "lo": 7429,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70348,
+   "clearance": 3.9004903e-05,
+   "cost_us": 89657,
+   "gain": 0.127960995097,
+   "hz": 14650,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "guaranteed",
+  "witness": {
+   "cheaper_excluded": 72116,
+   "cost_us": 90406,
+   "hz": 12883,
+   "recipe": "quick"
+  }
+ },
+ "d05c41e7c8e1b": {
+  "admissible_commands": 2865,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9205,
+    "lo": 8096,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9471,
+    "lo": 7717,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74882,
+   "clearance": 2.7924883e-05,
+   "cost_us": 96297,
+   "gain": 0.127972075117,
+   "hz": 10118,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75795,
+   "cost_us": 97081,
+   "hz": 9205,
+   "recipe": "quick"
+  }
+ },
+ "d07f8af93ff73": {
+  "admissible_commands": 12183,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8933,
+    "lo": 3714,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 10112,
+    "lo": 3150,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74376,
+   "clearance": 7.688763e-06,
+   "cost_us": 95921,
+   "gain": 0.127992311237,
+   "hz": 10623,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76067,
+   "cost_us": 97346,
+   "hz": 8933,
+   "recipe": "quick"
+  }
+ },
+ "d081504dc42bc": {
+  "admissible_commands": 8333,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10577,
+    "lo": 7003,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11151,
+    "lo": 6394,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73154,
+   "clearance": 6.796522e-06,
+   "cost_us": 90950,
+   "gain": 0.127993203478,
+   "hz": 11845,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74423,
+   "cost_us": 95954,
+   "hz": 10577,
+   "recipe": "quick"
+  }
+ },
+ "d0d457eb0daee": {
+  "admissible_commands": 1534,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13045,
+    "lo": 12607,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13264,
+    "lo": 12170,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70798,
+   "clearance": 1.2843494e-05,
+   "cost_us": 89830,
+   "gain": 0.127987156506,
+   "hz": 14200,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71954,
+   "cost_us": 90329,
+   "hz": 13045,
+   "recipe": "quick"
+  }
+ },
+ "d0f195560632c": {
+  "admissible_commands": 2221,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16018,
+    "lo": 15406,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16386,
+    "lo": 14779,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67476,
+   "clearance": 0.000148448696,
+   "cost_us": 88762,
+   "gain": 0.127851551304,
+   "hz": 17521,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68981,
+   "cost_us": 89191,
+   "hz": 16018,
+   "recipe": "quick"
+  }
+ },
+ "d0f91b79a737c": {
+  "admissible_commands": 17123,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18883,
+    "lo": 11384,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19779,
+    "lo": 10157,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 64009,
+   "clearance": 5.9100411e-05,
+   "cost_us": 88008,
+   "gain": 0.127940899589,
+   "hz": 20987,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66115,
+   "cost_us": 88433,
+   "hz": 18883,
+   "recipe": "quick"
+  }
+ },
+ "d1036e0f6a992": {
+  "admissible_commands": 2495,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13249,
+    "lo": 12402,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13547,
+    "lo": 11901,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70505,
+   "clearance": 0.000138335822,
+   "cost_us": 89716,
+   "gain": 0.127861664178,
+   "hz": 14493,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71751,
+   "cost_us": 90235,
+   "hz": 13249,
+   "recipe": "quick"
+  }
+ },
+ "d1069da543686": {
+  "admissible_commands": 3272,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9298,
+    "lo": 8011,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9595,
+    "lo": 7612,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74749,
+   "clearance": 2.9241333e-05,
+   "cost_us": 96195,
+   "gain": 0.127970758667,
+   "hz": 10250,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75702,
+   "cost_us": 96995,
+   "hz": 9298,
+   "recipe": "quick"
+  }
+ },
+ "d143d3f81a1db": {
+  "admissible_commands": 702,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15725,
+    "lo": 15712,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15924,
+    "lo": 15237,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67939,
+   "clearance": 0.000197512253,
+   "cost_us": 88886,
+   "gain": 0.127802487747,
+   "hz": 17058,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69274,
+   "cost_us": 89284,
+   "hz": 15725,
+   "recipe": "quick"
+  }
+ },
+ "d1492d9bb34d2": {
+  "admissible_commands": 10407,
+  "guaranteed_prior": true,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14681,
+    "lo": 10402,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15562,
+    "lo": 9436,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 68478,
+   "clearance": 3.4955837e-05,
+   "cost_us": 89039,
+   "gain": 0.127965044163,
+   "hz": 16519,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "guaranteed",
+  "witness": {
+   "cheaper_excluded": 70319,
+   "cost_us": 89646,
+   "hz": 14681,
+   "recipe": "quick"
+  }
+ },
+ "d14ec1a911d1a": {
+  "admissible_commands": 9125,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9336,
+    "lo": 5376,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9995,
+    "lo": 4832,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74404,
+   "clearance": 4.633112e-06,
+   "cost_us": 95941,
+   "gain": 0.127995366888,
+   "hz": 10595,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75663,
+   "cost_us": 96959,
+   "hz": 9336,
+   "recipe": "quick"
+  }
+ },
+ "d15c495de2993": {
+  "admissible_commands": 23666,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18273,
+    "lo": 7997,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20142,
+    "lo": 6754,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63820,
+   "clearance": 8.437119e-06,
+   "cost_us": 87974,
+   "gain": 0.127991562881,
+   "hz": 21176,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66727,
+   "cost_us": 88575,
+   "hz": 18273,
+   "recipe": "quick"
+  }
+ },
+ "d1aac897e242e": {
+  "admissible_commands": 4148,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8117,
+    "lo": 6428,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8484,
+    "lo": 6027,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75953,
+   "clearance": 2.3090975e-05,
+   "cost_us": 97233,
+   "gain": 0.127976909025,
+   "hz": 9047,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76883,
+   "cost_us": 98246,
+   "hz": 8117,
+   "recipe": "quick"
+  }
+ },
+ "d1bb6237d54c6": {
+  "admissible_commands": 29621,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18774,
+    "lo": 5016,
+    "recipe": "quick",
+    "side": "high"
+   },
+   {
+    "hi": 20183,
+    "lo": 4322,
+    "recipe": "fine",
+    "side": "high"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63718,
+   "clearance": 4.0587153e-05,
+   "cost_us": 87956,
+   "gain": 0.222040587153,
+   "hz": 21277,
+   "recipe": "quick",
+   "ties": 5
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66226,
+   "cost_us": 88458,
+   "hz": 18774,
+   "recipe": "quick"
+  }
+ },
+ "d21e6b858f728": {
+  "admissible_commands": 20493,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13939,
+    "lo": 4758,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15346,
+    "lo": 4036,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 68836,
+   "clearance": 2.0846724e-05,
+   "cost_us": 89146,
+   "gain": 0.127979153276,
+   "hz": 16162,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71061,
+   "cost_us": 89936,
+   "hz": 13939,
+   "recipe": "quick"
+  }
+ },
+ "d24b7da386294": {
+  "admissible_commands": 1633,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13067,
+    "lo": 12585,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13292,
+    "lo": 12143,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70771,
+   "clearance": 9.3463246e-05,
+   "cost_us": 89819,
+   "gain": 0.127906536754,
+   "hz": 14228,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71933,
+   "cost_us": 90319,
+   "hz": 13067,
+   "recipe": "quick"
+  }
+ },
+ "d2837545dfbd7": {
+  "admissible_commands": 3741,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9400,
+    "lo": 7919,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9745,
+    "lo": 7487,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74595,
+   "clearance": 3.3949224e-05,
+   "cost_us": 96079,
+   "gain": 0.127966050776,
+   "hz": 10405,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75600,
+   "cost_us": 96901,
+   "hz": 9400,
+   "recipe": "quick"
+  }
+ },
+ "d2e067f323ec5": {
+  "admissible_commands": 22241,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14491,
+    "lo": 4561,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16132,
+    "lo": 3823,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 68026,
+   "clearance": 7.755652e-06,
+   "cost_us": 88910,
+   "gain": 0.127992244348,
+   "hz": 16971,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70508,
+   "cost_us": 89717,
+   "hz": 14491,
+   "recipe": "quick"
+  }
+ },
+ "d2f54fe297e4b": {
+  "admissible_commands": 19075,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15120,
+    "lo": 6617,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16302,
+    "lo": 5732,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67781,
+   "clearance": 3.1461286e-05,
+   "cost_us": 88843,
+   "gain": 0.127968538714,
+   "hz": 17216,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69880,
+   "cost_us": 89488,
+   "hz": 15120,
+   "recipe": "quick"
+  }
+ },
+ "d2fed014ef7c6": {
+  "admissible_commands": 3678,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8012,
+    "lo": 6518,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8328,
+    "lo": 6146,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 76114,
+   "clearance": 3.2404254e-05,
+   "cost_us": 97393,
+   "gain": 0.127967595746,
+   "hz": 8886,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76988,
+   "cost_us": 98376,
+   "hz": 8012,
+   "recipe": "quick"
+  }
+ },
+ "d325431b76bbc": {
+  "admissible_commands": 1763,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13095,
+    "lo": 12556,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13329,
+    "lo": 12107,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70730,
+   "clearance": 9.100785e-05,
+   "cost_us": 89803,
+   "gain": 0.12790899215,
+   "hz": 14268,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71905,
+   "cost_us": 90306,
+   "hz": 13095,
+   "recipe": "quick"
+  }
+ },
+ "d3333e34854b7": {
+  "admissible_commands": 9161,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14434,
+    "lo": 10601,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15089,
+    "lo": 9763,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 68927,
+   "clearance": 1.504674e-05,
+   "cost_us": 89174,
+   "gain": 0.12798495326,
+   "hz": 16071,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70565,
+   "cost_us": 89739,
+   "hz": 14434,
+   "recipe": "quick"
+  }
+ },
+ "d3573bbca4d1f": {
+  "admissible_commands": 19028,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19404,
+    "lo": 11047,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20457,
+    "lo": 9788,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63291,
+   "clearance": 4.8219987e-05,
+   "cost_us": 87882,
+   "gain": 0.127951780013,
+   "hz": 21704,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65592,
+   "cost_us": 88319,
+   "hz": 19404,
+   "recipe": "quick"
+  }
+ },
+ "d3586f12a24cc": {
+  "admissible_commands": 8252,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12259,
+    "lo": 8759,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 12817,
+    "lo": 8067,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 71358,
+   "clearance": 2.3681773e-05,
+   "cost_us": 90061,
+   "gain": 0.127976318227,
+   "hz": 13641,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 72740,
+   "cost_us": 90722,
+   "hz": 12259,
+   "recipe": "quick"
+  }
+ },
+ "d3659080d4d44": {
+  "admissible_commands": 4497,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 7006,
+    "lo": 5138,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7395,
+    "lo": 4768,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77126,
+   "clearance": 2.0608167e-05,
+   "cost_us": 98551,
+   "gain": 0.127979391833,
+   "hz": 7874,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 77994,
+   "cost_us": 99809,
+   "hz": 7006,
+   "recipe": "quick"
+  }
+ },
+ "d37a65394f330": {
+  "admissible_commands": 7363,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19914,
+    "lo": 17017,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20448,
+    "lo": 15984,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63155,
+   "clearance": 7.2063035e-05,
+   "cost_us": 87859,
+   "gain": 0.127927936965,
+   "hz": 21841,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65085,
+   "cost_us": 88214,
+   "hz": 19914,
+   "recipe": "quick"
+  }
+ },
+ "d381a9f11cfcb": {
+  "admissible_commands": 58531,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": "85000",
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 77162,
+    "lo": 52394,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 78116,
+    "lo": 44355,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 1580,
+   "clearance": 0.000605841322,
+   "cost_us": 82010,
+   "gain": 0.127394158678,
+   "hz": 83334,
+   "recipe": "quick",
+   "ties": 37
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 7780,
+   "cost_us": 82087,
+   "hz": 77162,
+   "recipe": "quick"
+  }
+ },
+ "d3bf2a2104c50": {
+  "admissible_commands": 18589,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13320,
+    "lo": 4995,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14538,
+    "lo": 4276,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69692,
+   "clearance": 5.99667e-06,
+   "cost_us": 89423,
+   "gain": 0.12799400333,
+   "hz": 15306,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71680,
+   "cost_us": 90203,
+   "hz": 13320,
+   "recipe": "quick"
+  }
+ },
+ "d3c8a89b1a68c": {
+  "admissible_commands": 4103,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5002,
+    "lo": 3254,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 5339,
+    "lo": 2986,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 79334,
+   "clearance": 1.2553017e-05,
+   "cost_us": 110898,
+   "gain": 0.127987446983,
+   "hz": 5666,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79998,
+   "cost_us": 112772,
+   "hz": 5002,
+   "recipe": "quick"
+  }
+ },
+ "d3f1e12c379ca": {
+  "admissible_commands": 6464,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19721,
+    "lo": 17199,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20168,
+    "lo": 16228,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63443,
+   "clearance": 0.000174867271,
+   "cost_us": 87908,
+   "gain": 0.127825132729,
+   "hz": 21552,
+   "recipe": "quick",
+   "ties": 6
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65277,
+   "cost_us": 88253,
+   "hz": 19721,
+   "recipe": "quick"
+  }
+ },
+ "d401570656050": {
+  "admissible_commands": 1161,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15822,
+    "lo": 15609,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16053,
+    "lo": 15107,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67800,
+   "clearance": 5.6315557e-05,
+   "cost_us": 88848,
+   "gain": 0.127943684443,
+   "hz": 17197,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69178,
+   "cost_us": 89253,
+   "hz": 15822,
+   "recipe": "quick"
+  }
+ },
+ "d419fc2d94f3e": {
+  "admissible_commands": 7856,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12159,
+    "lo": 8835,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 12686,
+    "lo": 8156,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 71498,
+   "clearance": 5.8439963e-05,
+   "cost_us": 90122,
+   "gain": 0.127941560037,
+   "hz": 13500,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 72841,
+   "cost_us": 90776,
+   "hz": 12159,
+   "recipe": "quick"
+  }
+ },
+ "d41f8784accca": {
+  "admissible_commands": 2230,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10984,
+    "lo": 10194,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11225,
+    "lo": 9787,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72994,
+   "clearance": 5.4717916e-05,
+   "cost_us": 90860,
+   "gain": 0.127945282084,
+   "hz": 12005,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74016,
+   "cost_us": 95674,
+   "hz": 10984,
+   "recipe": "quick"
+  }
+ },
+ "d45b43946dfc6": {
+  "admissible_commands": 8730,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9227,
+    "lo": 5443,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9851,
+    "lo": 4907,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74559,
+   "clearance": 2.2526128e-05,
+   "cost_us": 96053,
+   "gain": 0.127977473872,
+   "hz": 10440,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75773,
+   "cost_us": 97061,
+   "hz": 9227,
+   "recipe": "quick"
+  }
+ },
+ "d4e886b47a48e": {
+  "admissible_commands": 18322,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14889,
+    "lo": 6728,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16005,
+    "lo": 5846,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 68098,
+   "clearance": 2.4357971e-05,
+   "cost_us": 88930,
+   "gain": 0.127975642029,
+   "hz": 16900,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70111,
+   "cost_us": 89570,
+   "hz": 14889,
+   "recipe": "quick"
+  }
+ },
+ "d5202a753a402": {
+  "admissible_commands": 6432,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16537,
+    "lo": 13954,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16964,
+    "lo": 13117,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66885,
+   "clearance": 1.1987346e-05,
+   "cost_us": 88613,
+   "gain": 0.127988012654,
+   "hz": 18112,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68461,
+   "cost_us": 89034,
+   "hz": 16537,
+   "recipe": "quick"
+  }
+ },
+ "d520fcb4b8444": {
+  "admissible_commands": 6496,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16552,
+    "lo": 13940,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16983,
+    "lo": 13101,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66868,
+   "clearance": 0.00012783531,
+   "cost_us": 88609,
+   "gain": 0.12787216469,
+   "hz": 18129,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68448,
+   "cost_us": 89030,
+   "hz": 16552,
+   "recipe": "quick"
+  }
+ },
+ "d56ba7d14aee2": {
+  "admissible_commands": 29648,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18783,
+    "lo": 5013,
+    "recipe": "quick",
+    "side": "high"
+   },
+   {
+    "hi": 20195,
+    "lo": 4319,
+    "recipe": "fine",
+    "side": "high"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63707,
+   "clearance": 5.7375401e-05,
+   "cost_us": 87954,
+   "gain": 0.222057375401,
+   "hz": 21288,
+   "recipe": "quick",
+   "ties": 6
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66217,
+   "cost_us": 88456,
+   "hz": 18783,
+   "recipe": "quick"
+  }
+ },
+ "d5703ccdc2e4c": {
+  "admissible_commands": 3523,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6775,
+    "lo": 5323,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7069,
+    "lo": 5000,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77468,
+   "clearance": 5.635535e-06,
+   "cost_us": 99012,
+   "gain": 0.127994364465,
+   "hz": 7532,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78225,
+   "cost_us": 100199,
+   "hz": 6775,
+   "recipe": "quick"
+  }
+ },
+ "d58bf1bc916b5": {
+  "admissible_commands": 17839,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16730,
+    "lo": 8841,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17738,
+    "lo": 7790,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66217,
+   "clearance": 1.3414432e-05,
+   "cost_us": 88456,
+   "gain": 0.127986585568,
+   "hz": 18780,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68268,
+   "cost_us": 88978,
+   "hz": 16730,
+   "recipe": "quick"
+  }
+ },
+ "d59ff5f953969": {
+  "admissible_commands": 7690,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14088,
+    "lo": 10882,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14599,
+    "lo": 10117,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69436,
+   "clearance": 3.7048753e-05,
+   "cost_us": 89337,
+   "gain": 0.127962951247,
+   "hz": 15562,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70911,
+   "cost_us": 89875,
+   "hz": 14088,
+   "recipe": "quick"
+  }
+ },
+ "d5b344c353511": {
+  "admissible_commands": 5486,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19499,
+    "lo": 17409,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19878,
+    "lo": 16484,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63747,
+   "clearance": 5.6943896e-05,
+   "cost_us": 87961,
+   "gain": 0.127943056104,
+   "hz": 21249,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65498,
+   "cost_us": 88299,
+   "hz": 19499,
+   "recipe": "quick"
+  }
+ },
+ "d5c6b10f790c7": {
+  "admissible_commands": 8543,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 20124,
+    "lo": 16815,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20861,
+    "lo": 15629,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 62766,
+   "clearance": 1.9230023e-05,
+   "cost_us": 87795,
+   "gain": 0.127980769977,
+   "hz": 22229,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 64875,
+   "cost_us": 88172,
+   "hz": 20124,
+   "recipe": "quick"
+  }
+ },
+ "d5f42e18e4f32": {
+  "admissible_commands": 2295,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10999,
+    "lo": 10180,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11244,
+    "lo": 9770,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72974,
+   "clearance": 7.2604037e-05,
+   "cost_us": 90849,
+   "gain": 0.127927395963,
+   "hz": 12025,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74001,
+   "cost_us": 95664,
+   "hz": 10999,
+   "recipe": "quick"
+  }
+ },
+ "d61795838d691": {
+  "admissible_commands": 2799,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9190,
+    "lo": 8110,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9451,
+    "lo": 7734,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74903,
+   "clearance": 7.8745036e-05,
+   "cost_us": 96314,
+   "gain": 0.127921254964,
+   "hz": 10096,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75810,
+   "cost_us": 97096,
+   "hz": 9190,
+   "recipe": "quick"
+  }
+ },
+ "d620d8843408e": {
+  "admissible_commands": 8666,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9209,
+    "lo": 5454,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9828,
+    "lo": 4919,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74584,
+   "clearance": 4.823289e-06,
+   "cost_us": 96071,
+   "gain": 0.127995176711,
+   "hz": 10416,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75791,
+   "cost_us": 97078,
+   "hz": 9209,
+   "recipe": "quick"
+  }
+ },
+ "d6566bf6d7c76": {
+  "admissible_commands": 18087,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16802,
+    "lo": 8800,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17830,
+    "lo": 7747,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66119,
+   "clearance": 3.1633986e-05,
+   "cost_us": 88434,
+   "gain": 0.127968366014,
+   "hz": 18877,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68197,
+   "cost_us": 88958,
+   "hz": 16802,
+   "recipe": "quick"
+  }
+ },
+ "d665f074bb163": {
+  "admissible_commands": 3174,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 7894,
+    "lo": 6620,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8170,
+    "lo": 6272,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 76283,
+   "clearance": 4.1589143e-05,
+   "cost_us": 97568,
+   "gain": 0.127958410857,
+   "hz": 8717,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 77106,
+   "cost_us": 98525,
+   "hz": 7894,
+   "recipe": "quick"
+  }
+ },
+ "d668d8cc63b1e": {
+  "admissible_commands": 58869,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": "85000",
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 77245,
+    "lo": 52315,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 78213,
+    "lo": 44276,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 1493,
+   "clearance": 0.00086292196,
+   "cost_us": 82009,
+   "gain": 0.12713707804,
+   "hz": 83421,
+   "recipe": "quick",
+   "ties": 53
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 7706,
+   "cost_us": 82086,
+   "hz": 77245,
+   "recipe": "quick"
+  }
+ },
+ "d66a4bafbc580": {
+  "admissible_commands": 4382,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9521,
+    "lo": 7811,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9974,
+    "lo": 7304,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74374,
+   "clearance": 1.9128651e-05,
+   "cost_us": 95919,
+   "gain": 0.127980871349,
+   "hz": 10626,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75479,
+   "cost_us": 96793,
+   "hz": 9521,
+   "recipe": "quick"
+  }
+ },
+ "d6b59b1141c95": {
+  "admissible_commands": 3801,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 11303,
+    "lo": 9889,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11727,
+    "lo": 9342,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72487,
+   "clearance": 4.164278e-05,
+   "cost_us": 90590,
+   "gain": 0.12795835722,
+   "hz": 12512,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 73696,
+   "cost_us": 95468,
+   "hz": 11303,
+   "recipe": "quick"
+  }
+ },
+ "d71a15f561d34": {
+  "admissible_commands": 8860,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9263,
+    "lo": 5421,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9898,
+    "lo": 4882,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74509,
+   "clearance": 1.584724e-05,
+   "cost_us": 96016,
+   "gain": 0.12798415276,
+   "hz": 10491,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75737,
+   "cost_us": 97027,
+   "hz": 9263,
+   "recipe": "quick"
+  }
+ },
+ "d731c89f7efe4": {
+  "admissible_commands": 18201,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14852,
+    "lo": 6746,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15958,
+    "lo": 5865,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 68148,
+   "clearance": 1.119872e-05,
+   "cost_us": 88944,
+   "gain": 0.12798880128,
+   "hz": 16850,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70147,
+   "cost_us": 89583,
+   "hz": 14852,
+   "recipe": "quick"
+  }
+ },
+ "d74338b754a5f": {
+  "admissible_commands": 2034,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13153,
+    "lo": 12497,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13408,
+    "lo": 12032,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70648,
+   "clearance": 0.000135699615,
+   "cost_us": 89771,
+   "gain": 0.127864300385,
+   "hz": 14350,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71847,
+   "cost_us": 90279,
+   "hz": 13153,
+   "recipe": "quick"
+  }
+ },
+ "d74778d70e12a": {
+  "admissible_commands": 7792,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12143,
+    "lo": 8848,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 12665,
+    "lo": 8170,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 71521,
+   "clearance": 4.5462022e-05,
+   "cost_us": 90132,
+   "gain": 0.127954537978,
+   "hz": 13478,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 72857,
+   "cost_us": 90785,
+   "hz": 12143,
+   "recipe": "quick"
+  }
+ },
+ "d77158054a625": {
+  "admissible_commands": 5435,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6190,
+    "lo": 3940,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6729,
+    "lo": 3546,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77874,
+   "clearance": 6.273229e-06,
+   "cost_us": 99617,
+   "gain": 0.127993726771,
+   "hz": 7126,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78810,
+   "cost_us": 101315,
+   "hz": 6190,
+   "recipe": "quick"
+  }
+ },
+ "d774c1e6286ca": {
+  "admissible_commands": 19627,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 17246,
+    "lo": 8553,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 18412,
+    "lo": 7480,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 65503,
+   "clearance": 1.121471e-06,
+   "cost_us": 88300,
+   "gain": 0.127998878529,
+   "hz": 19494,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 67752,
+   "cost_us": 88835,
+   "hz": 17246,
+   "recipe": "quick"
+  }
+ },
+ "d775ebf86097a": {
+  "admissible_commands": 4071,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 4993,
+    "lo": 3260,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 5328,
+    "lo": 2992,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 79346,
+   "clearance": 1.3194884e-05,
+   "cost_us": 110928,
+   "gain": 0.127986805116,
+   "hz": 5654,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 80007,
+   "cost_us": 112801,
+   "hz": 4993,
+   "recipe": "quick"
+  }
+ },
+ "d79b32b3b871c": {
+  "admissible_commands": 18959,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13441,
+    "lo": 4948,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14692,
+    "lo": 4228,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69527,
+   "clearance": 2.466083e-06,
+   "cost_us": 89367,
+   "gain": 0.127997533917,
+   "hz": 15471,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71557,
+   "cost_us": 90148,
+   "hz": 13441,
+   "recipe": "quick"
+  }
+ },
+ "d7b8862b67d04": {
+  "admissible_commands": 8995,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8067,
+    "lo": 4138,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8740,
+    "lo": 3676,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75763,
+   "clearance": 1.2631359e-05,
+   "cost_us": 97051,
+   "gain": 0.127987368641,
+   "hz": 9237,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76933,
+   "cost_us": 98307,
+   "hz": 8067,
+   "recipe": "quick"
+  }
+ },
+ "d7d04671ff149": {
+  "admissible_commands": 20769,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19862,
+    "lo": 10760,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 21112,
+    "lo": 9447,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 62623,
+   "clearance": 5.4398126e-05,
+   "cost_us": 87772,
+   "gain": 0.127945601874,
+   "hz": 22372,
+   "recipe": "quick",
+   "ties": 5
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65135,
+   "cost_us": 88224,
+   "hz": 19862,
+   "recipe": "quick"
+  }
+ },
+ "d7f62d30a0084": {
+  "admissible_commands": 7296,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13992,
+    "lo": 10962,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14474,
+    "lo": 10210,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69571,
+   "clearance": 8.0275099e-05,
+   "cost_us": 89382,
+   "gain": 0.127919724901,
+   "hz": 15427,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71007,
+   "cost_us": 89914,
+   "hz": 13992,
+   "recipe": "quick"
+  }
+ },
+ "d84ac0e2ec92b": {
+  "admissible_commands": 9452,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8201,
+    "lo": 4068,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8916,
+    "lo": 3599,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75574,
+   "clearance": 1.1816056e-05,
+   "cost_us": 96878,
+   "gain": 0.127988183944,
+   "hz": 9426,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76799,
+   "cost_us": 98145,
+   "hz": 8201,
+   "recipe": "quick"
+  }
+ },
+ "d84e458bfa709": {
+  "admissible_commands": 9731,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12621,
+    "lo": 8489,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13331,
+    "lo": 7734,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70824,
+   "clearance": 1.4284405e-05,
+   "cost_us": 89840,
+   "gain": 0.127985715595,
+   "hz": 14175,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 72378,
+   "cost_us": 90535,
+   "hz": 12621,
+   "recipe": "quick"
+  }
+ },
+ "d86d462a3ea66": {
+  "admissible_commands": 3917,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5838,
+    "lo": 4191,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6160,
+    "lo": 3892,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 78448,
+   "clearance": 5.48224e-07,
+   "cost_us": 100601,
+   "gain": 0.127999451776,
+   "hz": 6552,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79162,
+   "cost_us": 102094,
+   "hz": 5838,
+   "recipe": "quick"
+  }
+ },
+ "d886180718de0": {
+  "admissible_commands": 4791,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6053,
+    "lo": 4035,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6468,
+    "lo": 3697,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 78126,
+   "clearance": 1.0265306e-05,
+   "cost_us": 100029,
+   "gain": 0.127989734694,
+   "hz": 6874,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78947,
+   "cost_us": 101607,
+   "hz": 6053,
+   "recipe": "quick"
+  }
+ },
+ "d8aa2f17e2fe7": {
+  "admissible_commands": 3853,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5822,
+    "lo": 4203,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6138,
+    "lo": 3906,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 78472,
+   "clearance": 2.4831032e-05,
+   "cost_us": 100645,
+   "gain": 0.127975168968,
+   "hz": 6528,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79178,
+   "cost_us": 102131,
+   "hz": 5822,
+   "recipe": "quick"
+  }
+ },
+ "d8fece5d8011d": {
+  "admissible_commands": 10922,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8620,
+    "lo": 3859,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9519,
+    "lo": 3360,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74946,
+   "clearance": 4.833776e-06,
+   "cost_us": 96348,
+   "gain": 0.127995166224,
+   "hz": 10053,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76380,
+   "cost_us": 97671,
+   "hz": 8620,
+   "recipe": "quick"
+  }
+ },
+ "d9217426d49a3": {
+  "admissible_commands": 8342,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16973,
+    "lo": 13567,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17565,
+    "lo": 12631,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66261,
+   "clearance": 8.923674e-05,
+   "cost_us": 88466,
+   "gain": 0.12791076326,
+   "hz": 18736,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68026,
+   "cost_us": 88910,
+   "hz": 16973,
+   "recipe": "quick"
+  }
+ },
+ "d9881f94c469a": {
+  "admissible_commands": 3621,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6799,
+    "lo": 5303,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7100,
+    "lo": 4977,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77435,
+   "clearance": 2.9963208e-05,
+   "cost_us": 98966,
+   "gain": 0.127970036792,
+   "hz": 7565,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78201,
+   "cost_us": 100157,
+   "hz": 6799,
+   "recipe": "quick"
+  }
+ },
+ "d992c8cc83c94": {
+  "admissible_commands": 3404,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 7948,
+    "lo": 6573,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8241,
+    "lo": 6214,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 76206,
+   "clearance": 2.4926621e-05,
+   "cost_us": 97488,
+   "gain": 0.127975073379,
+   "hz": 8794,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 77052,
+   "cost_us": 98456,
+   "hz": 7948,
+   "recipe": "quick"
+  }
+ },
+ "d9b9062532944": {
+  "admissible_commands": 8463,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10611,
+    "lo": 6979,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11196,
+    "lo": 6367,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73106,
+   "clearance": 1.1946048e-05,
+   "cost_us": 90923,
+   "gain": 0.127988053952,
+   "hz": 11893,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74389,
+   "cost_us": 95930,
+   "hz": 10611,
+   "recipe": "quick"
+  }
+ },
+ "d9e8a6a143fec": {
+  "admissible_commands": 4167,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5019,
+    "lo": 3243,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 5362,
+    "lo": 2973,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 79310,
+   "clearance": 3.323118e-05,
+   "cost_us": 110838,
+   "gain": 0.12796676882,
+   "hz": 5690,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79981,
+   "cost_us": 112718,
+   "hz": 5019,
+   "recipe": "quick"
+  }
+ },
+ "d9f798dec3b70": {
+  "admissible_commands": 17996,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19124,
+    "lo": 11227,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20085,
+    "lo": 9988,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63679,
+   "clearance": 4.530835e-06,
+   "cost_us": 87949,
+   "gain": 0.127995469165,
+   "hz": 21317,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65875,
+   "cost_us": 88380,
+   "hz": 19124,
+   "recipe": "quick"
+  }
+ },
+ "da1ae822b5f9b": {
+  "admissible_commands": 9995,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8358,
+    "lo": 3987,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9132,
+    "lo": 3510,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75346,
+   "clearance": 9.169204e-06,
+   "cost_us": 96677,
+   "gain": 0.127990830796,
+   "hz": 9654,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76642,
+   "cost_us": 97962,
+   "hz": 8358,
+   "recipe": "quick"
+  }
+ },
+ "da3f701cc4365": {
+  "admissible_commands": 4571,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5124,
+    "lo": 3173,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 5508,
+    "lo": 2890,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 79155,
+   "clearance": 1.5619905e-05,
+   "cost_us": 102077,
+   "gain": 0.127984380095,
+   "hz": 5845,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79876,
+   "cost_us": 112391,
+   "hz": 5124,
+   "recipe": "quick"
+  }
+ },
+ "da467d67bc2fc": {
+  "admissible_commands": 19461,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13605,
+    "lo": 4884,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14903,
+    "lo": 4165,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69302,
+   "clearance": 5.953704e-06,
+   "cost_us": 89293,
+   "gain": 0.127994046296,
+   "hz": 15696,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71395,
+   "cost_us": 90077,
+   "hz": 13605,
+   "recipe": "quick"
+  }
+ },
+ "da46b9f576b4a": {
+  "admissible_commands": 29702,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18803,
+    "lo": 5008,
+    "recipe": "quick",
+    "side": "high"
+   },
+   {
+    "hi": 20219,
+    "lo": 4314,
+    "recipe": "fine",
+    "side": "high"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63679,
+   "clearance": 3.0417669e-05,
+   "cost_us": 87949,
+   "gain": 0.222030417669,
+   "hz": 21317,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66195,
+   "cost_us": 88451,
+   "hz": 18803,
+   "recipe": "quick"
+  }
+ },
+ "da57d97cef5d5": {
+  "admissible_commands": 11471,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 11337,
+    "lo": 6498,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 12357,
+    "lo": 5727,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 71941,
+   "clearance": 3.3936812e-05,
+   "cost_us": 90323,
+   "gain": 0.127966063188,
+   "hz": 13057,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 73663,
+   "cost_us": 95447,
+   "hz": 11337,
+   "recipe": "quick"
+  }
+ },
+ "da5855cb8143c": {
+  "admissible_commands": 670,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15915,
+    "lo": 15246,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67947,
+   "clearance": 3.4165397e-05,
+   "cost_us": 88888,
+   "gain": 0.127965834603,
+   "hz": 17051,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 152584,
+   "cost_us": 217615,
+   "hz": 15915,
+   "recipe": "fine"
+  }
+ },
+ "da705230c10a7": {
+  "admissible_commands": 4027,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6896,
+    "lo": 5224,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7233,
+    "lo": 4880,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77293,
+   "clearance": 1.2001053e-05,
+   "cost_us": 98771,
+   "gain": 0.127987998947,
+   "hz": 7707,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78104,
+   "cost_us": 99991,
+   "hz": 6896,
+   "recipe": "quick"
+  }
+ },
+ "da7bcee8bd41d": {
+  "admissible_commands": 7987,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12192,
+    "lo": 8810,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 12729,
+    "lo": 8126,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 71450,
+   "clearance": 4.468267e-06,
+   "cost_us": 90101,
+   "gain": 0.127995531733,
+   "hz": 13548,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 72807,
+   "cost_us": 90758,
+   "hz": 12192,
+   "recipe": "quick"
+  }
+ },
+ "da9aa46dd99f8": {
+  "admissible_commands": 17245,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18917,
+    "lo": 11361,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19821,
+    "lo": 10134,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63964,
+   "clearance": 8.0927504e-05,
+   "cost_us": 88000,
+   "gain": 0.127919072496,
+   "hz": 21031,
+   "recipe": "quick",
+   "ties": 5
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66083,
+   "cost_us": 88426,
+   "hz": 18917,
+   "recipe": "quick"
+  }
+ },
+ "dad095a0a2772": {
+  "admissible_commands": 1566,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13052,
+    "lo": 12600,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13273,
+    "lo": 12161,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70791,
+   "clearance": 0.000117027954,
+   "cost_us": 89827,
+   "gain": 0.127882972046,
+   "hz": 14208,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71948,
+   "cost_us": 90326,
+   "hz": 13052,
+   "recipe": "quick"
+  }
+ },
+ "db2026420556d": {
+  "admissible_commands": 9670,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9485,
+    "lo": 5287,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 10200,
+    "lo": 4730,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74190,
+   "clearance": 1.7047652e-05,
+   "cost_us": 95791,
+   "gain": 0.127982952348,
+   "hz": 10810,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75515,
+   "cost_us": 96825,
+   "hz": 9485,
+   "recipe": "quick"
+  }
+ },
+ "db29a5140ced5": {
+  "admissible_commands": 3820,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5814,
+    "lo": 4210,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6127,
+    "lo": 3913,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 78483,
+   "clearance": 5.042931e-06,
+   "cost_us": 100666,
+   "gain": 0.127994957069,
+   "hz": 6517,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79186,
+   "cost_us": 102150,
+   "hz": 5814,
+   "recipe": "quick"
+  }
+ },
+ "db34883b27ac4": {
+  "admissible_commands": 8234,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14219,
+    "lo": 10775,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14775,
+    "lo": 9987,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69249,
+   "clearance": 9.076159e-06,
+   "cost_us": 89276,
+   "gain": 0.127990923841,
+   "hz": 15749,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70781,
+   "cost_us": 89823,
+   "hz": 14219,
+   "recipe": "quick"
+  }
+ },
+ "db7f71d2ff7ef": {
+  "admissible_commands": 5549,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19514,
+    "lo": 17396,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19897,
+    "lo": 16468,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63730,
+   "clearance": 0.000150189428,
+   "cost_us": 87958,
+   "gain": 0.127849810572,
+   "hz": 21266,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65484,
+   "cost_us": 88296,
+   "hz": 19514,
+   "recipe": "quick"
+  }
+ },
+ "db90a813f877b": {
+  "admissible_commands": 20109,
+  "guaranteed_prior": true,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15435,
+    "lo": 6471,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16720,
+    "lo": 5577,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67340,
+   "clearance": 2.3975393e-05,
+   "cost_us": 88727,
+   "gain": 0.127976024607,
+   "hz": 17657,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "guaranteed",
+  "witness": {
+   "cheaper_excluded": 69565,
+   "cost_us": 89380,
+   "hz": 15435,
+   "recipe": "quick"
+  }
+ },
+ "db97f5f767cc0": {
+  "admissible_commands": 4791,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8243,
+    "lo": 6324,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8722,
+    "lo": 5852,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75723,
+   "clearance": 1.7988402e-05,
+   "cost_us": 97014,
+   "gain": 0.127982011598,
+   "hz": 9277,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76757,
+   "cost_us": 98096,
+   "hz": 8243,
+   "recipe": "quick"
+  }
+ },
+ "db9a2822efa92": {
+  "admissible_commands": 11866,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10028,
+    "lo": 4979,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11125,
+    "lo": 4310,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73275,
+   "clearance": 1.0011302e-05,
+   "cost_us": 91020,
+   "gain": 0.127989988698,
+   "hz": 11724,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74972,
+   "cost_us": 96368,
+   "hz": 10028,
+   "recipe": "quick"
+  }
+ },
+ "dbafdfd5ef1ab": {
+  "admissible_commands": 3204,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 7901,
+    "lo": 6614,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8179,
+    "lo": 6264,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 76272,
+   "clearance": 2.2964762e-05,
+   "cost_us": 97556,
+   "gain": 0.127977035238,
+   "hz": 8728,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 77099,
+   "cost_us": 98516,
+   "hz": 7901,
+   "recipe": "quick"
+  }
+ },
+ "dbb470ef1ea76": {
+  "admissible_commands": 766,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15738,
+    "lo": 15697,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15942,
+    "lo": 15219,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67921,
+   "clearance": 0.000259749656,
+   "cost_us": 88881,
+   "gain": 0.127740250344,
+   "hz": 17076,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69262,
+   "cost_us": 89280,
+   "hz": 15738,
+   "recipe": "quick"
+  }
+ },
+ "dbc60aef82ce0": {
+  "admissible_commands": 24163,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16539,
+    "lo": 5981,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 18564,
+    "lo": 4961,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 65536,
+   "clearance": 4.988579e-06,
+   "cost_us": 88307,
+   "gain": 0.127995011421,
+   "hz": 19460,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68461,
+   "cost_us": 89034,
+   "hz": 16539,
+   "recipe": "quick"
+  }
+ },
+ "dbf7bf19193d5": {
+  "admissible_commands": 24547,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15120,
+    "lo": 4343,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17303,
+    "lo": 3535,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66917,
+   "clearance": 2.3787765e-05,
+   "cost_us": 88621,
+   "gain": 0.127976212235,
+   "hz": 18080,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69880,
+   "cost_us": 89488,
+   "hz": 15120,
+   "recipe": "quick"
+  }
+ },
+ "dc0aae7f38e52": {
+  "admissible_commands": 8729,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10681,
+    "lo": 6930,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11288,
+    "lo": 6312,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73008,
+   "clearance": 1.9659666e-05,
+   "cost_us": 90868,
+   "gain": 0.127980340334,
+   "hz": 11991,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74318,
+   "cost_us": 95880,
+   "hz": 10681,
+   "recipe": "quick"
+  }
+ },
+ "dc1a32ffea1cd": {
+  "admissible_commands": 9059,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8086,
+    "lo": 4128,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8764,
+    "lo": 3665,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75737,
+   "clearance": 1.5941224e-05,
+   "cost_us": 97027,
+   "gain": 0.127984058776,
+   "hz": 9263,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76914,
+   "cost_us": 98284,
+   "hz": 8086,
+   "recipe": "quick"
+  }
+ },
+ "dc39be867da25": {
+  "admissible_commands": 10602,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9734,
+    "lo": 5143,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 10565,
+    "lo": 4556,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73813,
+   "clearance": 2.8484434e-05,
+   "cost_us": 95542,
+   "gain": 0.127971515566,
+   "hz": 11186,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75266,
+   "cost_us": 96609,
+   "hz": 9734,
+   "recipe": "quick"
+  }
+ },
+ "dc66e237c67a8": {
+  "admissible_commands": 18592,
+  "guaranteed_prior": true,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16948,
+    "lo": 8717,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 18018,
+    "lo": 7659,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 65921,
+   "clearance": 5.9572341e-05,
+   "cost_us": 88390,
+   "gain": 0.127940427659,
+   "hz": 19075,
+   "recipe": "quick",
+   "ties": 5
+  },
+  "robust_at_nominal": false,
+  "status": "guaranteed",
+  "witness": {
+   "cheaper_excluded": 68051,
+   "cost_us": 88917,
+   "hz": 16948,
+   "recipe": "quick"
+  }
+ },
+ "dc710b3f812dc": {
+  "admissible_commands": 30077,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18937,
+    "lo": 4971,
+    "recipe": "quick",
+    "side": "high"
+   },
+   {
+    "hi": 20387,
+    "lo": 4278,
+    "recipe": "fine",
+    "side": "high"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63501,
+   "clearance": 5.7278791e-05,
+   "cost_us": 87918,
+   "gain": 0.222057278791,
+   "hz": 21494,
+   "recipe": "quick",
+   "ties": 6
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66061,
+   "cost_us": 88421,
+   "hz": 18937,
+   "recipe": "quick"
+  }
+ },
+ "dc714fd1bfeaf": {
+  "admissible_commands": 2197,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10977,
+    "lo": 10201,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11215,
+    "lo": 9796,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73005,
+   "clearance": 5.8274685e-05,
+   "cost_us": 90866,
+   "gain": 0.127941725315,
+   "hz": 11995,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74022,
+   "cost_us": 95678,
+   "hz": 10977,
+   "recipe": "quick"
+  }
+ },
+ "dc880658cdeb0": {
+  "admissible_commands": 59550,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": "85000",
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 77409,
+    "lo": 52155,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 78410,
+    "lo": 44116,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 1318,
+   "clearance": 0.001362177341,
+   "cost_us": 82007,
+   "gain": 0.126637822659,
+   "hz": 83595,
+   "recipe": "quick",
+   "ties": 87
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 7556,
+   "cost_us": 82084,
+   "hz": 77409,
+   "recipe": "quick"
+  }
+ },
+ "dc88868d4163c": {
+  "admissible_commands": 17493,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18985,
+    "lo": 11317,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19908,
+    "lo": 10085,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63870,
+   "clearance": 5.8553201e-05,
+   "cost_us": 87983,
+   "gain": 0.127941446799,
+   "hz": 21125,
+   "recipe": "quick",
+   "ties": 4
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66012,
+   "cost_us": 88410,
+   "hz": 18985,
+   "recipe": "quick"
+  }
+ },
+ "dca9f11b4d0a3": {
+  "admissible_commands": 1615,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15915,
+    "lo": 15514,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16187,
+    "lo": 14975,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67662,
+   "clearance": 1.3156532e-05,
+   "cost_us": 88811,
+   "gain": 0.127986843468,
+   "hz": 17335,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69083,
+   "cost_us": 89223,
+   "hz": 15915,
+   "recipe": "quick"
+  }
+ },
+ "dcae526344b8d": {
+  "admissible_commands": 2998,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9236,
+    "lo": 8068,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9511,
+    "lo": 7683,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74839,
+   "clearance": 2.2584947e-05,
+   "cost_us": 96264,
+   "gain": 0.127977415053,
+   "hz": 10161,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75764,
+   "cost_us": 97052,
+   "hz": 9236,
+   "recipe": "quick"
+  }
+ },
+ "dd20d011d1c10": {
+  "admissible_commands": 21860,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15954,
+    "lo": 6240,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17462,
+    "lo": 5318,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66580,
+   "clearance": 2.4787562e-05,
+   "cost_us": 88540,
+   "gain": 0.127975212438,
+   "hz": 18417,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69045,
+   "cost_us": 89211,
+   "hz": 15954,
+   "recipe": "quick"
+  }
+ },
+ "dd2e52f0643e5": {
+  "admissible_commands": 3119,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13360,
+    "lo": 12292,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13756,
+    "lo": 11707,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 70303,
+   "clearance": 2.5495415e-05,
+   "cost_us": 89640,
+   "gain": 0.127974504585,
+   "hz": 14696,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71640,
+   "cost_us": 90185,
+   "hz": 13360,
+   "recipe": "quick"
+  }
+ },
+ "dd3117d51a4c5": {
+  "admissible_commands": 3754,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6831,
+    "lo": 5277,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7143,
+    "lo": 4945,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77389,
+   "clearance": 2.6537808e-05,
+   "cost_us": 98902,
+   "gain": 0.127973462192,
+   "hz": 7611,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78169,
+   "cost_us": 100102,
+   "hz": 6831,
+   "recipe": "quick"
+  }
+ },
+ "dd60b6ffcb07e": {
+  "admissible_commands": 9275,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10823,
+    "lo": 6833,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11482,
+    "lo": 6199,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72804,
+   "clearance": 1.2094913e-05,
+   "cost_us": 90756,
+   "gain": 0.127987905087,
+   "hz": 12196,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74177,
+   "cost_us": 95782,
+   "hz": 10823,
+   "recipe": "quick"
+  }
+ },
+ "ddc1b40cef358": {
+  "admissible_commands": 3272,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 7917,
+    "lo": 6600,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8200,
+    "lo": 6247,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 76250,
+   "clearance": 9.901641e-06,
+   "cost_us": 97533,
+   "gain": 0.127990098359,
+   "hz": 8750,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 77083,
+   "cost_us": 98495,
+   "hz": 7917,
+   "recipe": "quick"
+  }
+ },
+ "ddc3297130721": {
+  "admissible_commands": 8798,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 12395,
+    "lo": 8656,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 13001,
+    "lo": 7944,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 71164,
+   "clearance": 6.5961751e-05,
+   "cost_us": 89979,
+   "gain": 0.127934038249,
+   "hz": 13834,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 72605,
+   "cost_us": 90651,
+   "hz": 12395,
+   "recipe": "quick"
+  }
+ },
+ "dde0a38b845bb": {
+  "admissible_commands": 2427,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 11028,
+    "lo": 10151,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11282,
+    "lo": 9734,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72932,
+   "clearance": 3.7027295e-05,
+   "cost_us": 90826,
+   "gain": 0.127962972705,
+   "hz": 12067,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 73972,
+   "cost_us": 95645,
+   "hz": 11028,
+   "recipe": "quick"
+  }
+ },
+ "de0598447ac7a": {
+  "admissible_commands": 7231,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13976,
+    "lo": 10975,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14454,
+    "lo": 10226,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69592,
+   "clearance": 6.529859e-05,
+   "cost_us": 89389,
+   "gain": 0.12793470141,
+   "hz": 15406,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71024,
+   "cost_us": 89921,
+   "hz": 13976,
+   "recipe": "quick"
+  }
+ },
+ "de080beb0adab": {
+  "admissible_commands": 7426,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14024,
+    "lo": 10935,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14515,
+    "lo": 10180,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69527,
+   "clearance": 7.8567214e-05,
+   "cost_us": 89367,
+   "gain": 0.127921432786,
+   "hz": 15471,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70975,
+   "cost_us": 89901,
+   "hz": 14024,
+   "recipe": "quick"
+  }
+ },
+ "de57e74035953": {
+  "admissible_commands": 2700,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 11088,
+    "lo": 10093,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11364,
+    "lo": 9661,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72846,
+   "clearance": 3.0547153e-05,
+   "cost_us": 90779,
+   "gain": 0.127969452847,
+   "hz": 12153,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 73912,
+   "cost_us": 95606,
+   "hz": 11088,
+   "recipe": "quick"
+  }
+ },
+ "de7228d05dce6": {
+  "admissible_commands": 21376,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 17733,
+    "lo": 8291,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19110,
+    "lo": 7178,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 64788,
+   "clearance": 1.547248e-06,
+   "cost_us": 88155,
+   "gain": 0.127998452752,
+   "hz": 20208,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 67266,
+   "cost_us": 88708,
+   "hz": 17733,
+   "recipe": "quick"
+  }
+ },
+ "de74dd93a9ca4": {
+  "admissible_commands": 18572,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 14966,
+    "lo": 6691,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 16103,
+    "lo": 5808,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67994,
+   "clearance": 2.7463932e-05,
+   "cost_us": 88901,
+   "gain": 0.127972536068,
+   "hz": 17004,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 70033,
+   "cost_us": 89542,
+   "hz": 14966,
+   "recipe": "quick"
+  }
+ },
+ "de7862a0390bb": {
+  "admissible_commands": 4050,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5872,
+    "lo": 4166,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6204,
+    "lo": 3862,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 78401,
+   "clearance": 3.4914912e-05,
+   "cost_us": 100514,
+   "gain": 0.127965085088,
+   "hz": 6599,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79128,
+   "cost_us": 102014,
+   "hz": 5872,
+   "recipe": "quick"
+  }
+ },
+ "de8c4341ab142": {
+  "admissible_commands": 18710,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 13360,
+    "lo": 4980,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 14588,
+    "lo": 4260,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 69640,
+   "clearance": 1.8985577e-05,
+   "cost_us": 89405,
+   "gain": 0.127981014423,
+   "hz": 15359,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 71640,
+   "cost_us": 90185,
+   "hz": 13360,
+   "recipe": "quick"
+  }
+ },
+ "de9c370c1c260": {
+  "admissible_commands": 5676,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19543,
+    "lo": 17368,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 19934,
+    "lo": 16435,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63690,
+   "clearance": 0.000174326593,
+   "cost_us": 87951,
+   "gain": 0.127825673407,
+   "hz": 21305,
+   "recipe": "quick",
+   "ties": 5
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65455,
+   "cost_us": 88290,
+   "hz": 19543,
+   "recipe": "quick"
+  }
+ },
+ "dea13516df6a4": {
+  "admissible_commands": 3556,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 6783,
+    "lo": 5316,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7079,
+    "lo": 4992,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 77457,
+   "clearance": 6.202119e-06,
+   "cost_us": 98996,
+   "gain": 0.127993797881,
+   "hz": 7543,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 78217,
+   "cost_us": 100185,
+   "hz": 6783,
+   "recipe": "quick"
+  }
+ },
+ "deb6fc5d20370": {
+  "admissible_commands": 2768,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 9183,
+    "lo": 8117,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 9442,
+    "lo": 7742,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 74913,
+   "clearance": 6.316504e-05,
+   "cost_us": 96322,
+   "gain": 0.12793683496,
+   "hz": 10086,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 75817,
+   "cost_us": 97102,
+   "hz": 9183,
+   "recipe": "quick"
+  }
+ },
+ "deb8802de7c82": {
+  "admissible_commands": 5935,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 19602,
+    "lo": 17312,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 20010,
+    "lo": 16367,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63610,
+   "clearance": 0.000194678413,
+   "cost_us": 87937,
+   "gain": 0.127805321587,
+   "hz": 21385,
+   "recipe": "quick",
+   "ties": 6
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 65397,
+   "cost_us": 88278,
+   "hz": 19602,
+   "recipe": "quick"
+  }
+ },
+ "dec7976775698": {
+  "admissible_commands": 6887,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16644,
+    "lo": 13858,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17102,
+    "lo": 13003,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66740,
+   "clearance": 8.3975168e-05,
+   "cost_us": 88578,
+   "gain": 0.127916024832,
+   "hz": 18257,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68355,
+   "cost_us": 89003,
+   "hz": 16644,
+   "recipe": "quick"
+  }
+ },
+ "decdc073ed934": {
+  "admissible_commands": 9562,
+  "guaranteed_prior": true,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 17202,
+    "lo": 13364,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 18008,
+    "lo": 12286,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 65843,
+   "clearance": 7.7784477e-05,
+   "cost_us": 88373,
+   "gain": 0.127922215523,
+   "hz": 19153,
+   "recipe": "quick",
+   "ties": 5
+  },
+  "robust_at_nominal": false,
+  "status": "guaranteed",
+  "witness": {
+   "cheaper_excluded": 67796,
+   "cost_us": 88847,
+   "hz": 17202,
+   "recipe": "quick"
+  }
+ },
+ "dee18dc42e140": {
+  "admissible_commands": 3167,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 11187,
+    "lo": 9998,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11508,
+    "lo": 9532,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72698,
+   "clearance": 7.4836038e-05,
+   "cost_us": 90700,
+   "gain": 0.127925163962,
+   "hz": 12301,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 73813,
+   "cost_us": 95542,
+   "hz": 11187,
+   "recipe": "quick"
+  }
+ },
+ "def7510735961": {
+  "admissible_commands": 895,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 15766,
+    "lo": 15668,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 15978,
+    "lo": 15183,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 67881,
+   "clearance": 0.000148861618,
+   "cost_us": 88870,
+   "gain": 0.127851138382,
+   "hz": 17116,
+   "recipe": "quick",
+   "ties": 3
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 69234,
+   "cost_us": 89271,
+   "hz": 15766,
+   "recipe": "quick"
+  }
+ },
+ "df00aa00e8c3e": {
+  "admissible_commands": 4323,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 5940,
+    "lo": 4116,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 6299,
+    "lo": 3802,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 78301,
+   "clearance": 2.2340577e-05,
+   "cost_us": 100333,
+   "gain": 0.127977659423,
+   "hz": 6699,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 79060,
+   "cost_us": 101859,
+   "hz": 5940,
+   "recipe": "quick"
+  }
+ },
+ "df037fb8dbffc": {
+  "admissible_commands": 8268,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 10560,
+    "lo": 7015,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11129,
+    "lo": 6408,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 73178,
+   "clearance": 1.7309891e-05,
+   "cost_us": 90964,
+   "gain": 0.127982690109,
+   "hz": 11821,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 74439,
+   "cost_us": 95966,
+   "hz": 10560,
+   "recipe": "quick"
+  }
+ },
+ "df4b0175ba166": {
+  "admissible_commands": 5141,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 7137,
+    "lo": 5038,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 7644,
+    "lo": 4604,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 76886,
+   "clearance": 2.3360777e-05,
+   "cost_us": 98250,
+   "gain": 0.127976639223,
+   "hz": 8114,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 77863,
+   "cost_us": 99600,
+   "hz": 7137,
+   "recipe": "quick"
+  }
+ },
+ "df65d22915af4": {
+  "admissible_commands": 10208,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 11060,
+    "lo": 6677,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 11828,
+    "lo": 6005,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 72446,
+   "clearance": 9.224206e-06,
+   "cost_us": 90569,
+   "gain": 0.127990775794,
+   "hz": 12553,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 73940,
+   "cost_us": 95624,
+   "hz": 11060,
+   "recipe": "quick"
+  }
+ },
+ "df78a42e8d6c8": {
+  "admissible_commands": 9189,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 8124,
+    "lo": 4108,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 8814,
+    "lo": 3643,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 75683,
+   "clearance": 6.325687e-06,
+   "cost_us": 96977,
+   "gain": 0.127993674313,
+   "hz": 9317,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 76876,
+   "cost_us": 98238,
+   "hz": 8124,
+   "recipe": "quick"
+  }
+ },
+ "df9f21d094a1f": {
+  "admissible_commands": 29818,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": "2200",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 18844,
+    "lo": 4996,
+    "recipe": "quick",
+    "side": "high"
+   },
+   {
+    "hi": 20271,
+    "lo": 4303,
+    "recipe": "fine",
+    "side": "high"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 63622,
+   "clearance": 1.561969e-05,
+   "cost_us": 87939,
+   "gain": 0.22201561969,
+   "hz": 21374,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 66155,
+   "cost_us": 88442,
+   "hz": 18844,
+   "recipe": "quick"
+  }
+ },
+ "dfa1dbd016fca": {
+  "admissible_commands": 6624,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16582,
+    "lo": 13913,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17022,
+    "lo": 13069,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66823,
+   "clearance": 1.9952972e-05,
+   "cost_us": 88598,
+   "gain": 0.127980047028,
+   "hz": 18174,
+   "recipe": "quick",
+   "ties": 1
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68417,
+   "cost_us": 89021,
+   "hz": 16582,
+   "recipe": "quick"
+  }
+ },
+ "dfd181a74bfe8": {
+  "admissible_commands": 17716,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16695,
+    "lo": 8862,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17693,
+    "lo": 7812,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66265,
+   "clearance": 2.6649663e-05,
+   "cost_us": 88467,
+   "gain": 0.127973350337,
+   "hz": 18731,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68303,
+   "cost_us": 88988,
+   "hz": 16695,
+   "recipe": "quick"
+  }
+ },
+ "dfe5127855076": {
+  "admissible_commands": 7426,
+  "guaranteed_prior": false,
+  "installed": [
+   {
+    "control_exception_hz": null,
+    "hz": 2200,
+    "installed_exception_hz": null,
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 25000,
+    "installed_exception_hz": "25000",
+    "recipe": "quick"
+   },
+   {
+    "control_exception_hz": null,
+    "hz": 85000,
+    "installed_exception_hz": null,
+    "recipe": "fine"
+   }
+  ],
+  "intervals": [
+   {
+    "hi": 16769,
+    "lo": 13747,
+    "recipe": "quick",
+    "side": "low"
+   },
+   {
+    "hi": 17269,
+    "lo": 12867,
+    "recipe": "fine",
+    "side": "low"
+   }
+  ],
+  "nominal": {
+   "cheaper_excluded": 66563,
+   "clearance": 5.3569237e-05,
+   "cost_us": 88536,
+   "gain": 0.127946430763,
+   "hz": 18434,
+   "recipe": "quick",
+   "ties": 2
+  },
+  "robust_at_nominal": false,
+  "status": "conditional",
+  "witness": {
+   "cheaper_excluded": 68229,
+   "cost_us": 88967,
+   "hz": 16769,
+   "recipe": "quick"
+  }
+ }
+}

@@ -1,0 +1,483 @@
+{
+  "altered": {
+    "supported": 3,
+    "unavailable": 1
+  },
+  "captures": {
+    "quarantine": 6,
+    "valid": 42
+  },
+  "cases": {
+    "in-T00-L10-D00/1f-1r": {
+      "result": "not_a_scope_miss",
+      "scope": "legacy_blocked",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "uncertain",
+          "level_db": [
+            -0.9110079,
+            -0.91094063
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.15970884,
+            0.15969773
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "pass",
+          "level_db": [
+            -0.158733,
+            -0.15870573
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.22823348,
+            0.22822834
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -3.29079836,
+            -3.29078184
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.17909539,
+            0.17908203
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -1.34048397,
+            -1.34046931
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.69388539,
+            0.69388072
+          ]
+        }
+      }
+    },
+    "in-T00-L10-D00/2f-1r": {
+      "result": "not_a_scope_miss",
+      "scope": "legacy_blocked",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            1.5125154,
+            1.51251806
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.12249599,
+            0.12249495
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            2.5580052,
+            2.55801448
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.15184361,
+            0.15184608
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            1.63836698,
+            1.6383793
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.25531338,
+            0.25531014
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            2.67248794,
+            2.67249656
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.10333056,
+            0.10333053
+          ]
+        }
+      }
+    },
+    "in-T00-L10-D00/4f-1r": {
+      "result": "not_a_scope_miss",
+      "scope": "legacy_blocked",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            1.34721028,
+            1.34728381
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.10567491,
+            0.10567554
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            2.38700352,
+            2.38703303
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.15258436,
+            0.15257833
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -3.25077136,
+            -3.25074889
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.17857446,
+            0.17856014
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -1.31240857,
+            -1.31239646
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.69411534,
+            0.69410328
+          ]
+        }
+      }
+    },
+    "in-T10-L10-D00/1f-1r": {
+      "result": "supported",
+      "scope": "application_miss",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "pass",
+          "level_db": [
+            0.59608541,
+            0.596141
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.14198627,
+            0.1419726
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            1.14186531,
+            1.1418789
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.13287658,
+            0.13287578
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -2.85418236,
+            -2.85415693
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.61707099,
+            0.61705404
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -3.82751295,
+            -3.8275041
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.58119664,
+            0.581172
+          ]
+        }
+      }
+    },
+    "in-T10-L10-D00/2f-1r": {
+      "result": "unavailable",
+      "scope": "application_miss",
+      "settings": {
+        "100Hz-1V": {
+          "available": false
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            1.15704324,
+            1.15705555
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.13335852,
+            0.13335707
+          ]
+        },
+        "1kHz-1V": {
+          "available": false
+        },
+        "1kHz-2V": {
+          "available": false
+        }
+      }
+    },
+    "in-T10-L10-D00/4f-1r": {
+      "result": "supported",
+      "scope": "application_miss",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "pass",
+          "level_db": [
+            0.44477694,
+            0.4448217
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.12917366,
+            0.12915049
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "uncertain",
+          "level_db": [
+            0.97805155,
+            0.97805737
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.12288986,
+            0.12288255
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -2.82150253,
+            -2.82148796
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.6184861,
+            0.61847593
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -3.85089941,
+            -3.85082075
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.58114485,
+            0.58113521
+          ]
+        }
+      }
+    },
+    "out/1f-1r": {
+      "result": "not_a_scope_miss",
+      "scope": "legacy_blocked",
+      "settings": {
+        "100Hz-1V": {
+          "available": false
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "pass",
+          "level_db": [
+            -0.57580465,
+            -0.57577532
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.06621495,
+            0.06625649
+          ]
+        },
+        "1kHz-1V": {
+          "available": false
+        },
+        "1kHz-2V": {
+          "available": false
+        }
+      }
+    },
+    "out/2f-1r": {
+      "result": "supported",
+      "scope": "application_miss",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "pass",
+          "level_db": [
+            -0.55846898,
+            -0.55813517
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.18934958,
+            0.18935673
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            2.017338,
+            2.0173683
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.2223031,
+            0.2222819
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -10.31615026,
+            -10.31609155
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.17449545,
+            0.17283099
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -5.53414274,
+            -5.53406948
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.27042662,
+            0.2701492
+          ]
+        }
+      }
+    },
+    "out/4f-1r": {
+      "result": "supported",
+      "scope": "application_miss",
+      "settings": {
+        "100Hz-1V": {
+          "available": true,
+          "level": "pass",
+          "level_db": [
+            -0.10163092,
+            -0.10147208
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.17991566,
+            0.17981616
+          ]
+        },
+        "100Hz-2V": {
+          "available": true,
+          "level": "high",
+          "level_db": [
+            1.73045303,
+            1.73047068
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.2258273,
+            0.22574986
+          ]
+        },
+        "1kHz-1V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -10.06283809,
+            -10.06268013
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.17250746,
+            0.17207591
+          ]
+        },
+        "1kHz-2V": {
+          "available": true,
+          "level": "low",
+          "level_db": [
+            -5.31363686,
+            -5.31362911
+          ],
+          "shape": "high",
+          "shape_distance": [
+            0.26368169,
+            0.26360076
+          ]
+        }
+      }
+    }
+  },
+  "distinct_files": 45,
+  "format": "nullbench-spectrum-study/1",
+  "independence": "separate instrument modes and timestamps from one published study, no independent laboratory receipt",
+  "paired_instrument_matches": 48,
+  "regular": {
+    "supported": 1
+  },
+  "scope": "c7383dd6fece87296c4061f9ff6e01fea1c1eb13459c4bc5abb6c8b8b6126e99",
+  "source": "838f9d192ba2ef23f45e5c09dedcd57f1c4142adf29480644a05ef3f6e8cd458"
+}

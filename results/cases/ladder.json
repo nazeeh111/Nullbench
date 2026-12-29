@@ -1,0 +1,8207 @@
+{
+  "builds": {
+    "d0341474b662e": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.622577054304542,
+          "gain": 0.6225770543045418,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6274699847089134,
+          "gain": 0.6274699847089135,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.020236791394732407,
+          "gain": 0.020236791394732414,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "0341474b662e5fec4fa3ac6bf87819f8bc5d73528d707cbe0d837bd048792399",
+      "proof": {
+        "P_s": [
+          "8250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "13251650000000000000000000000",
+          "139987400000000000000000",
+          "852180450000000000",
+          "1997461950000",
+          "2000493"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d05275886f6fe": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224732773851255,
+          "gain": 0.6224732773851257,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5887265365583211,
+          "gain": 0.5887265365583211,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.04666350977554987,
+          "gain": 0.046663509775549894,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "05275886f6fedbe5e5081c79da8eba07ae4f603377157e10033806488e5e656e",
+      "proof": {
+        "P_s": [
+          "41250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "66258250000000000000000000000",
+          "1019104887500000000000000",
+          "3924163025000000000",
+          "4125826850000",
+          "4403289"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              10310,
+              "pass"
+            ],
+            [
+              10311,
+              10759,
+              "uncertain"
+            ],
+            [
+              10760,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              9859,
+              "pass"
+            ],
+            [
+              9860,
+              11206,
+              "uncertain"
+            ],
+            [
+              11207,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 92
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4385315772766713,
+        "gain": 0.43853157727667136,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d0fbd75804c01": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6223507484632463,
+          "gain": 0.6223507484632467,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.553932719443447,
+          "gain": 0.5539327194434471,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.005929069008448476,
+          "gain": 0.005929069008448479,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "0fbd75804c01b1740ec6422e6020fdb7b458feea4feb6cd227fb70c1e3452ce2",
+      "proof": {
+        "P_s": [
+          "4125000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "6625825000000000000000000000",
+          "137297162500000000000000",
+          "502179975000000000",
+          "2896857150000",
+          "3091671"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              7231,
+              "pass"
+            ],
+            [
+              7232,
+              7600,
+              "uncertain"
+            ],
+            [
+              7601,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              6868,
+              "pass"
+            ],
+            [
+              6869,
+              7976,
+              "uncertain"
+            ],
+            [
+              7977,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 96
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.39209556972023174,
+        "gain": 0.39209556972023174,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d104fbccbe8fe": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225212519498723,
+          "gain": 0.6225212519498723,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6089221214546253,
+          "gain": 0.6089221214546251,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.0028817635463807456,
+          "gain": 0.0028817635463807474,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "104fbccbe8fe4c5698dee67b4ae3007b211e4bc008441c40950c86d97f8a8e3f",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "4800408000000000000000000",
+          "36097013700000000000",
+          "224428035150000",
+          "234057681"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d143d203c5a29": {
+      "after": "fail",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225487511256698,
+          "gain": 0.6225487511256695,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6165704810380092,
+          "gain": 0.6165704810380093,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.35267079677413365,
+          "gain": 0.35267079677413365,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "fail"
+        }
+      ],
+      "net_id": "143d203c5a29569bc5661a6cb5ba83cd65098340c39c84481e2454d45fea9625",
+      "status": "legacy_failure"
+    },
+    "d1570b7dfcf80": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225241068583113,
+          "gain": 0.6225241068583112,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6072409028278167,
+          "gain": 0.6072409028278167,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.09154373385109359,
+          "gain": 0.0915437338510936,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "1570b7dfcf80f73c4309581d791df8a960ae7fcf4162490d78977181d96a6b03",
+      "proof": {
+        "P_s": [
+          "41250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "66258250000000000000000000000",
+          "696357125000000000000000",
+          "1939103600000000000",
+          "3503467950000",
+          "3653793"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              70393,
+              "uncertain"
+            ],
+            [
+              70394,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 30
+      },
+      "status": "unresolved"
+    },
+    "d15d7950c6c53": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 24027,
+      "control_gain": 0.13028136707023444,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225578138023482,
+          "gain": 0.6225578138023482,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.620094378520114,
+          "gain": 0.6200943785201138,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.12006231868873402,
+          "gain": 0.120062318688734,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "15d7950c6c53e423e5721d577391d8dbf785075dd6e491412473de14a8371782",
+      "proof": {
+        "P_s": [
+          "41250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "66258250000000000000000000000",
+          "487679575000000000000000",
+          "1528648150000000000",
+          "2481695150000",
+          "2485461"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              77141,
+              "fail"
+            ],
+            [
+              77142,
+              78314,
+              "uncertain"
+            ],
+            [
+              78315,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              75968,
+              "fail"
+            ],
+            [
+              75969,
+              79492,
+              "uncertain"
+            ],
+            [
+              79493,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 106
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 82104,
+        "forest_gain": 0.2620056835051247,
+        "gain": 0.26200568350512465,
+        "guard": 0.012,
+        "hz": 75968,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d172e4ef90693": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224730955819496,
+          "gain": 0.6224730955819494,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5888599023851463,
+          "gain": 0.5888599023851462,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.016123150523881562,
+          "gain": 0.016123150523881576,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "172e4ef9069318012009286a0e901f029738a422773c959aac9c7ad61f5016fb",
+      "proof": {
+        "P_s": [
+          "825000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "1325165000000000000000000000",
+          "22532535000000000000000",
+          "113145375000000000",
+          "263350650000",
+          "281061"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              10426,
+              "pass"
+            ],
+            [
+              10427,
+              10890,
+              "uncertain"
+            ],
+            [
+              10891,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              9961,
+              "pass"
+            ],
+            [
+              9962,
+              11353,
+              "uncertain"
+            ],
+            [
+              11354,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 102
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4430257787832458,
+        "gain": 0.4430257787832457,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d1952fb4a6aca": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225381486833449,
+          "gain": 0.6225381486833443,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6089143776834697,
+          "gain": 0.6089143776834696,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.0064427733905403515,
+          "gain": 0.006442773390540354,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "1952fb4a6acade139e080c45fd2dccdfb618003a10fbfc17101c0772d14569d4",
+      "proof": {
+        "P_s": [
+          "4125000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "6625825000000000000000000000",
+          "127512675000000000000000",
+          "1115641725000000000",
+          "2896857150000",
+          "3091671"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              11538,
+              "pass"
+            ],
+            [
+              11539,
+              11852,
+              "uncertain"
+            ],
+            [
+              11853,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              11216,
+              "pass"
+            ],
+            [
+              11217,
+              12159,
+              "uncertain"
+            ],
+            [
+              12160,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 84
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4377763782913079,
+        "gain": 0.43777637829130794,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d1a0868354907": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224604920715003,
+          "gain": 0.6224604920714999,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5847530472446564,
+          "gain": 0.5847530472446563,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.03531541956668553,
+          "gain": 0.03531541956668555,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "1a086835490778f31c8c2269871f1c4963f104bbb849ca10400be789a4768ce2",
+      "proof": {
+        "P_s": [
+          "20625000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "33129125000000000000000000000",
+          "531434662500000000000000",
+          "2029956575000000000",
+          "3599125550000",
+          "3841167"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              9872,
+              "pass"
+            ],
+            [
+              9873,
+              10320,
+              "uncertain"
+            ],
+            [
+              10321,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              9423,
+              "pass"
+            ],
+            [
+              9424,
+              10770,
+              "uncertain"
+            ],
+            [
+              10771,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 88
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.43252488978320713,
+        "gain": 0.432524889783207,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d23cdedf76041": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225425641599908,
+          "gain": 0.6225425641599908,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.613999099475072,
+          "gain": 0.6139990994750718,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.08309900964159854,
+          "gain": 0.08309900964159854,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "23cdedf760416265bed0653d1ecf00056cc95402f477d9a6270e8081c4a06dcd",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "2625941050000000000000000",
+          "9313462100000000000",
+          "9686058450000",
+          "10101663"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d299d262e152b": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 72879,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225072486692688,
+          "gain": 0.6225072486692685,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6008654452523858,
+          "gain": 0.6008654452523858,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.019696163077007594,
+          "gain": 0.019696163077007604,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "299d262e152b139f71738d8b1a699304bb2ea57f6aff35583d3c90b2c56c3758",
+      "proof": {
+        "P_s": [
+          "412500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "662582500000000000000000000",
+          "9765772500000000000000",
+          "47494387500000000",
+          "109167900000",
+          "115731"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              13049,
+              "pass"
+            ],
+            [
+              13050,
+              13616,
+              "uncertain"
+            ],
+            [
+              13617,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              12478,
+              "pass"
+            ],
+            [
+              12479,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 70
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 218303,
+        "forest_gain": 0.4905770012726621,
+        "gain": 0.490577001272662,
+        "guard": 0.004,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "verdict": "fail"
+      }
+    },
+    "d2a371262ec3d": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.622576163739392,
+          "gain": 0.622576163739392,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6262469530808403,
+          "gain": 0.6262469530808403,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.011311327792782138,
+          "gain": 0.011311327792782145,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "2a371262ec3d7b43ef0161de0ba5aa356d0a8ed3089d4e28ebeabe030c3950fa",
+      "proof": {
+        "P_s": [
+          "16500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "26503300000000000000000000000",
+          "365002850000000000000000",
+          "2723697900000000000",
+          "6800849550000",
+          "7092657"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d31a560d2ac1e": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224465125764391,
+          "gain": 0.6224465125764389,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5803817746426708,
+          "gain": 0.580381774642671,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.036734749915833365,
+          "gain": 0.03673474991583339,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "31a560d2ac1ea7d6e26ef48631f35cea4de0d7f809846f55e0d92dede7b2dc2b",
+      "proof": {
+        "P_s": [
+          "20625000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "33129125000000000000000000000",
+          "535263375000000000000000",
+          "1789906325000000000",
+          "3599125550000",
+          "3841167"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              9369,
+              "pass"
+            ],
+            [
+              9370,
+              9805,
+              "uncertain"
+            ],
+            [
+              9806,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              8934,
+              "pass"
+            ],
+            [
+              8935,
+              10243,
+              "uncertain"
+            ],
+            [
+              10244,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 88
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.42340804862290615,
+        "gain": 0.42340804862290615,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d34297399381b": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 17185,
+      "control_gain": 0.09910455744786369,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225532851424495,
+          "gain": 0.6225532851424493,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6183418428638878,
+          "gain": 0.6183418428638877,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.12935691848689662,
+          "gain": 0.12935691848689662,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "34297399381b7dbfe93f53b100de8b69b09b797fe5f0fee63139801eb3c37109",
+      "proof": {
+        "P_s": [
+          "41250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "66258250000000000000000000000",
+          "495337000000000000000000",
+          "1390097650000000000",
+          "2481695150000",
+          "2485461"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              83637,
+              "fail"
+            ],
+            [
+              83638,
+              84478,
+              "uncertain"
+            ],
+            [
+              84479,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              82805,
+              "fail"
+            ],
+            [
+              82806,
+              85330,
+              "uncertain"
+            ],
+            [
+              85331,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 108
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 82017,
+        "forest_gain": 0.2620050397353674,
+        "gain": 0.26200503973536726,
+        "guard": 0.012,
+        "hz": 82805,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d3599e0f9677c": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224035311920348,
+          "gain": 0.6224035311920347,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5687247806353786,
+          "gain": 0.5687247806353786,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.007261009246322634,
+          "gain": 0.007261009246322638,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "3599e0f9677ccc685928e6d356f3b8cc0a4966cc6090e328fd9a0b9ab5c97941",
+      "proof": {
+        "P_s": [
+          "2062500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "3312912500000000000000000000",
+          "61146106250000000000000",
+          "218073487500000000",
+          "1200846900000",
+          "1273041"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              8455,
+              "pass"
+            ],
+            [
+              8456,
+              8903,
+              "uncertain"
+            ],
+            [
+              8904,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              8018,
+              "pass"
+            ],
+            [
+              8019,
+              9362,
+              "uncertain"
+            ],
+            [
+              9363,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 94
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4236472817065159,
+        "gain": 0.42364728170651594,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d38bff2d4dfbd": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225357007919797,
+          "gain": 0.6225357007919797,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6114647426423897,
+          "gain": 0.6114647426423896,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.11226686071703508,
+          "gain": 0.11226686071703505,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "38bff2d4dfbd102c94c7818ca1c38eb778bb7787988207b67f577a4cb54d01e1",
+      "proof": {
+        "P_s": [
+          "4125000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "6625825000000000000000000000000",
+          "63008526250000000000000000",
+          "177595311700000000000",
+          "164662993650000",
+          "171728271"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d38d0368b1e41": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225353250661579,
+          "gain": 0.6225353250661576,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6113594352606937,
+          "gain": 0.6113594352606935,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.06380522017681689,
+          "gain": 0.06380522017681692,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "38d0368b1e414c36c4c0b4631089a7cfb45fc860e2da93d75701de83f7db1e78",
+      "proof": {
+        "P_s": [
+          "82500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "132516500000000000000000000000",
+          "1400499400000000000000000",
+          "4928231300000000000",
+          "8449540350000",
+          "8812089"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d4071bea160d5": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225103851652516,
+          "gain": 0.6225103851652515,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6026917006649145,
+          "gain": 0.6026917006649143,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.01985316704618595,
+          "gain": 0.01985316704618595,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "4071bea160d514232bc48ead956550cb76eff689ce3df5986fe247163732b5d4",
+      "proof": {
+        "P_s": [
+          "8250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "13251650000000000000000000000",
+          "159556375000000000000000",
+          "498106950000000000",
+          "1997461950000",
+          "2000493"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d47fa9c13d2a3": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224536563398946,
+          "gain": 0.6224536563398942,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5826657029308413,
+          "gain": 0.5826657029308411,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.027516179053281468,
+          "gain": 0.02751617905328148,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "47fa9c13d2a305d7b24c92dab41624fa7e2521465ae0fc228bc5299f0c07aad2",
+      "proof": {
+        "P_s": [
+          "412500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "662582500000000000000000000",
+          "10853767500000000000000",
+          "41297275000000000",
+          "87783550000",
+          "93687"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              9649,
+              "pass"
+            ],
+            [
+              9650,
+              10096,
+              "uncertain"
+            ],
+            [
+              10097,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              9203,
+              "pass"
+            ],
+            [
+              9204,
+              10545,
+              "uncertain"
+            ],
+            [
+              10546,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 98
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4294610157879353,
+        "gain": 0.4294610157879353,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d4a3953dd9172": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225481556211232,
+          "gain": 0.622548155621123,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6164202075569509,
+          "gain": 0.6164202075569509,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.05362900749048387,
+          "gain": 0.053629007490483875,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "4a3953dd917240b38c9ebcd78f3db22ccdbc205d1d8be5ca64ce83b92776733a",
+      "proof": {
+        "P_s": [
+          "1650000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "2650330000000000000000000000",
+          "22908305000000000000000",
+          "71695650000000000",
+          "181587450000",
+          "181863"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d4c2c5c0673ba": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225782838811843,
+          "gain": 0.6225782838811842,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6274725126037263,
+          "gain": 0.6274725126037262,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.013402083963178138,
+          "gain": 0.013402083963178145,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "4c2c5c0673ba04acf7cc9e18d65eb059ff48096518740e9f6b771727a078c61e",
+      "proof": {
+        "P_s": [
+          "16500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "26503300000000000000000000000",
+          "334992950000000000000000",
+          "2363931900000000000",
+          "5810522850000",
+          "6001479"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d4e7f0d50842f": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225792412626625,
+          "gain": 0.6225792412626625,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6272629614650317,
+          "gain": 0.6272629614650316,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.014159410415495493,
+          "gain": 0.0141594104154955,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "4e7f0d50842f795a4bf63eb9fea1b2fde255f41aa7a6aa2e053824c13dc912eb",
+      "proof": {
+        "P_s": [
+          "825000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "1325165000000000000000000000000",
+          "17799994000000000000000000",
+          "132717924900000000000",
+          "278834831550000",
+          "290798937"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d4fda8ed204ea": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225193461377285,
+          "gain": 0.6225193461377285,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6056698004494313,
+          "gain": 0.6056698004494312,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.028554601676890407,
+          "gain": 0.028554601676890414,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "4fda8ed204ea9a03476e33abffe4532a2b0a993eebe9f0bc164a4d4102d3d471",
+      "proof": {
+        "P_s": [
+          "3300000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "5300660000000000000000000000",
+          "62822220000000000000000",
+          "218228700000000000",
+          "618259050000",
+          "644787"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d51a201a50b3a": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 18284,
+      "control_gain": 0.10383514781987131,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225066517301383,
+          "gain": 0.6225066517301383,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6009512717554298,
+          "gain": 0.6009512717554297,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.0948090307069459,
+          "gain": 0.09480903070694592,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "51a201a50b3a600451b4a49ff9a7f62e0ae46cb1f256b2300da2247637798c4d",
+      "proof": {
+        "P_s": [
+          "330000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "530066000000000000000000000000",
+          "5932422000000000000000000",
+          "13411245300000000000",
+          "29058175350000",
+          "30304989"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              13680,
+              "pass"
+            ],
+            [
+              13681,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              82266,
+              "fail"
+            ],
+            [
+              82267,
+              82878,
+              "uncertain"
+            ],
+            [
+              82879,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              13020,
+              "pass"
+            ],
+            [
+              13021,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              81657,
+              "fail"
+            ],
+            [
+              81658,
+              83494,
+              "uncertain"
+            ],
+            [
+              83495,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 152
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 82030,
+        "forest_gain": 0.2620027502902763,
+        "gain": 0.26200275029027625,
+        "guard": 0.012,
+        "hz": 81657,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d53f85ee96545": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225382772328211,
+          "gain": 0.622538277232821,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.612556288364931,
+          "gain": 0.612556288364931,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.08098929762601983,
+          "gain": 0.08098929762601985,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "53f85ee96545be412f4af9e4be65f2833bd3b4c337cbe23e4e266b1a627e4ed0",
+      "proof": {
+        "P_s": [
+          "82500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "132516500000000000000000000000",
+          "1265764750000000000000000",
+          "3827450300000000000",
+          "7219134450000",
+          "7456383"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              70181,
+              "uncertain"
+            ],
+            [
+              70182,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              71457,
+              "uncertain"
+            ],
+            [
+              71458,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 62
+      },
+      "status": "unresolved"
+    },
+    "d55f558d58b53": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224747366674798,
+          "gain": 0.6224747366674797,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5900612095729528,
+          "gain": 0.5900612095729529,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.019424073434649178,
+          "gain": 0.019424073434649185,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "55f558d58b5311f713a0eb8f20b9cceb6ee238632309dd9bd44df0b30bfbe547",
+      "proof": {
+        "P_s": [
+          "412500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "662582500000000000000000000",
+          "9978478750000000000000",
+          "36633262500000000",
+          "109167900000",
+          "115731"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              11059,
+              "pass"
+            ],
+            [
+              11060,
+              11608,
+              "uncertain"
+            ],
+            [
+              11609,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              10517,
+              "pass"
+            ],
+            [
+              10518,
+              12165,
+              "uncertain"
+            ],
+            [
+              12166,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 96
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4627638436928197,
+        "gain": 0.46276384369281975,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d57f8f27b77e3": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225151098145094,
+          "gain": 0.6225151098145095,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6040929370484808,
+          "gain": 0.6040929370484809,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.037513088963391554,
+          "gain": 0.03751308896339156,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "57f8f27b77e39fd063e7144b5c3a3464f406af70fbfb78a6943b33df1edb9d7e",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "3081711000000000000000000",
+          "9483045900000000000",
+          "25348621050000",
+          "26436267"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d5eb8ccc0b3c5": {
+      "after": "uncertain",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225594592909696,
+          "gain": 0.6225594592909695,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6182510111729838,
+          "gain": 0.6182510111729836,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.007839953801089419,
+          "gain": 0.007839953801089422,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "5eb8ccc0b3c52cd41cd4b34729f43c1f9d9ca621d738a921f818727c2fec346d",
+      "proof": {
+        "P_s": [
+          "2062500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "3312912500000000000000000000",
+          "56253862500000000000000",
+          "467879362500000000",
+          "1200846900000",
+          "1273041"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              13776,
+              "pass"
+            ],
+            [
+              13777,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              13444,
+              "pass"
+            ],
+            [
+              13445,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 54
+      },
+      "status": "unresolved"
+    },
+    "d6a0367abbb15": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225416739339814,
+          "gain": 0.6225416739339815,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6138435598795365,
+          "gain": 0.6138435598795365,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.05965376610785435,
+          "gain": 0.059653766107854375,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "6a0367abbb15a11126dd459d437aae59b7c4cad8c285605b2e6c45d711b21ce7",
+      "proof": {
+        "P_s": [
+          "1650000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "2650330000000000000000000000",
+          "25909295000000000000000",
+          "88150600000000000",
+          "176076450000",
+          "181863"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d6e2af8eba624": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225273019398574,
+          "gain": 0.6225273019398572,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6084257622961842,
+          "gain": 0.6084257622961841,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.06717297785870925,
+          "gain": 0.06717297785870925,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "6e2af8eba624ecda9c4a38433ed7885160e840fb980a192b9a2ba634d7ce4cfa",
+      "proof": {
+        "P_s": [
+          "82500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "132516500000000000000000000000",
+          "1415814250000000000000000",
+          "4398680300000000000",
+          "8449540350000",
+          "8812089"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d72f8c3ac8ecb": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225117615724776,
+          "gain": 0.6225117615724776,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6028480383112809,
+          "gain": 0.6028480383112806,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.04957446565995024,
+          "gain": 0.04957446565995026,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "72f8c3ac8ecb043eaa47ceb776c101e81856c56d3c8052857bcad9d44d0e9cab",
+      "proof": {
+        "P_s": [
+          "82500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "132516500000000000000000000000",
+          "1517755500000000000000000",
+          "4186038300000000000",
+          "10510403850000",
+          "10961379"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              13858,
+              "pass"
+            ],
+            [
+              13859,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 28
+      },
+      "status": "unresolved"
+    },
+    "d7429b96d8867": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224970325520506,
+          "gain": 0.6224970325520507,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5973019948024132,
+          "gain": 0.5973019948024132,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.04333121255616599,
+          "gain": 0.04333121255616601,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "7429b96d8867a5b1093b14c1f9add026cda36c00bee9c8e1e965dc5ad3adf6f3",
+      "proof": {
+        "P_s": [
+          "10312500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "16564562500000000000000000000",
+          "228204956250000000000000",
+          "849895787500000000",
+          "1491961300000",
+          "1581657"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              12223,
+              "pass"
+            ],
+            [
+              12224,
+              12774,
+              "uncertain"
+            ],
+            [
+              12775,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              11671,
+              "pass"
+            ],
+            [
+              11672,
+              13326,
+              "uncertain"
+            ],
+            [
+              13327,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 94
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.47828690640913424,
+        "gain": 0.47828690640913424,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d7a6caad8f6e7": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225527999872396,
+          "gain": 0.6225527999872398,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6177606136744138,
+          "gain": 0.6177606136744139,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.054259397600990814,
+          "gain": 0.05425939760099083,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "7a6caad8f6e78f0d25f9f3412231b6210ae6dbc58f6ad6f6e031652e4569f450",
+      "proof": {
+        "P_s": [
+          "330000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "530066000000000000000000000000",
+          "5581882100000000000000000",
+          "25532079300000000000",
+          "29058175350000",
+          "30304989"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d7c03d196e699": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 6869,
+      "control_gain": 0.0653849127230044,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225314516953582,
+          "gain": 0.6225314516953583,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6099705527312577,
+          "gain": 0.6099705527312577,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.21828957902440416,
+          "gain": 0.21828957902440413,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "7c03d196e6990d705734a41c542704f9ccc66e8e54358e178c06ca48608f5db5",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "2416029500000000000000000",
+          "5399035100000000000",
+          "8275593150000",
+          "8547561"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              94582,
+              "fail"
+            ],
+            [
+              94583,
+              95941,
+              "uncertain"
+            ],
+            [
+              95942,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              93046,
+              "fail"
+            ],
+            [
+              93047,
+              97189,
+              "uncertain"
+            ],
+            [
+              97190,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 104
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 81386,
+        "forest_gain": 0.26200127107835247,
+        "gain": 0.26200127107835247,
+        "guard": 0.012,
+        "hz": 93046,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d7ef2b5e1e54d": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225307089740483,
+          "gain": 0.6225307089740484,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6099038950666587,
+          "gain": 0.6099038950666587,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.0171520733851605,
+          "gain": 0.017152073385160508,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "7ef2b5e1e54dc048032a90bfb8ff7feb7bbdd906eaa686142d8ac08baf4121ba",
+      "proof": {
+        "P_s": [
+          "6600000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "10601320000000000000000000000",
+          "132244440000000000000000",
+          "595167300000000000",
+          "1854777150000",
+          "1934361"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d7f9b410185a9": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224500703150085,
+          "gain": 0.6224500703150087,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5819982776648523,
+          "gain": 0.5819982776648523,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.028050910839886593,
+          "gain": 0.028050910839886593,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "7f9b410185a99e98a1373c4a2c88af58ff9ec10ae28760cc2fdd3eded6f60b50",
+      "proof": {
+        "P_s": [
+          "1650000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "2650330000000000000000000000000",
+          "38665080000000000000000000",
+          "85438818300000000000",
+          "319639928850000",
+          "333354879"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              9750,
+              "pass"
+            ],
+            [
+              9751,
+              10230,
+              "uncertain"
+            ],
+            [
+              10231,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              9276,
+              "pass"
+            ],
+            [
+              9277,
+              10717,
+              "uncertain"
+            ],
+            [
+              10718,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 100
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.43829540130242856,
+        "gain": 0.43829540130242867,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d800f12a2c2f7": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 72879,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224827256749456,
+          "gain": 0.6224827256749456,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5933193486683149,
+          "gain": 0.5933193486683147,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.012734947199810573,
+          "gain": 0.01273494719981058,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "800f12a2c2f77bfd73373ca0efe82adb743ee691a36b6913458969cd7fa4b814",
+      "proof": {
+        "P_s": [
+          "16500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "26503300000000000000000000000",
+          "374130900000000000000000",
+          "1238334900000000000",
+          "5810522850000",
+          "6001479"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              12529,
+              "pass"
+            ],
+            [
+              12530,
+              13307,
+              "uncertain"
+            ],
+            [
+              13308,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              11794,
+              "pass"
+            ],
+            [
+              11795,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 70
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 218303,
+        "forest_gain": 0.4893248770100989,
+        "gain": 0.48932487701009886,
+        "guard": 0.004,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "verdict": "fail"
+      }
+    },
+    "d87dccd22fe61": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 8988,
+      "control_gain": 0.07114834386869047,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225515065405519,
+          "gain": 0.6225515065405517,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.617646812400812,
+          "gain": 0.617646812400812,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.18068809610637704,
+          "gain": 0.18068809610637715,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "87dccd22fe61cf523769a6866ef8ca8f1e4cd385a72c8d9e34eb80cbc2329aa9",
+      "proof": {
+        "P_s": [
+          "20625000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "33129125000000000000000000000",
+          "241893500000000000000000",
+          "614018050000000000",
+          "1028995550000",
+          "1030557"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              91757,
+              "fail"
+            ],
+            [
+              91758,
+              92576,
+              "uncertain"
+            ],
+            [
+              92577,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              90947,
+              "fail"
+            ],
+            [
+              90948,
+              93407,
+              "uncertain"
+            ],
+            [
+              93408,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 110
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 81930,
+        "forest_gain": 0.26200187577066497,
+        "gain": 0.26200187577066497,
+        "guard": 0.012,
+        "hz": 90947,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d8fa5f955739b": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.622485516842793,
+          "gain": 0.6224855168427931,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5934282972666964,
+          "gain": 0.5934282972666964,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.045226007684859015,
+          "gain": 0.04522600768485901,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "8fa5f955739bca33cd2787245716dfdbb471661a474ccae836bcc3ff9ce0d5e8",
+      "proof": {
+        "P_s": [
+          "10312500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "16564562500000000000000000000",
+          "230119312500000000000000",
+          "752145662500000000",
+          "1491961300000",
+          "1581657"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              11491,
+              "pass"
+            ],
+            [
+              11492,
+              12028,
+              "uncertain"
+            ],
+            [
+              12029,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              10955,
+              "pass"
+            ],
+            [
+              10956,
+              12569,
+              "uncertain"
+            ],
+            [
+              12570,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 86
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.46722588536838033,
+        "gain": 0.4672258853683804,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "d974aad76b682": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225313565696697,
+          "gain": 0.6225313565696694,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.609889956999466,
+          "gain": 0.6098899569994658,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.08605109141676438,
+          "gain": 0.0860510914167644,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "974aad76b68282ec229ea945b48d3ddab4f49477207682d29f98a9e7e16e5c5d",
+      "proof": {
+        "P_s": [
+          "4125000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "6625825000000000000000000000000",
+          "68539970000000000000000000",
+          "213762847300000000000",
+          "346431154350000",
+          "361295649"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "d9d4ecc4ab44b": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225387335189458,
+          "gain": 0.6225387335189463,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.612585364365089,
+          "gain": 0.612585364365089,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.09887113086736114,
+          "gain": 0.09887113086736113,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "9d4ecc4ab44bef21f9dbc4bfe192b15dcf3104db2473efb94b70aed703087aa1",
+      "proof": {
+        "P_s": [
+          "8250000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "13251650000000000000000000000000",
+          "128327052500000000000000000",
+          "403526709100000000000",
+          "397128396450000",
+          "414168183"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "da7b19681f099": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225310641962823,
+          "gain": 0.6225310641962825,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6097500919513533,
+          "gain": 0.6097500919513537,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.12751671938672976,
+          "gain": 0.12751671938672976,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "a7b19681f0996a30fa6e83493bcab77114a08ab5ca7384ff3955602856c9d96f",
+      "proof": {
+        "P_s": [
+          "16500000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "26503300000000000000000000000000",
+          "245104105000000000000000000",
+          "565372989700000000000",
+          "455244747150000",
+          "474778161"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "da90fadb3e259": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224739023177192,
+          "gain": 0.6224739023177193,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5894471206698148,
+          "gain": 0.5894471206698148,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.1170773935411442,
+          "gain": 0.11707739354114423,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "a90fadb3e2599eae2c001150a1c2d2f010ec7ecf26078c575cc2dbf03c952547",
+      "proof": {
+        "P_s": [
+          "20625000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "33129125000000000000000000000",
+          "445801125000000000000000",
+          "1056276887500000000",
+          "1710297100000",
+          "1813119"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              10710,
+              "pass"
+            ],
+            [
+              10711,
+              11210,
+              "uncertain"
+            ],
+            [
+              11211,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              10212,
+              "pass"
+            ],
+            [
+              10213,
+              11713,
+              "uncertain"
+            ],
+            [
+              11714,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 90
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.45266031306680743,
+        "gain": 0.4526603130668073,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "da926dbdfadd4": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.622545067192019,
+          "gain": 0.6225450671920189,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.615097371413214,
+          "gain": 0.615097371413214,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.07652048337994327,
+          "gain": 0.0765204833799433,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "a926dbdfadd4e0dfb3a440104495ed8a5a29e727cf63c6b70d1c83ef65f7a54f",
+      "proof": {
+        "P_s": [
+          "82500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "132516500000000000000000000000",
+          "1250449900000000000000000",
+          "4267901300000000000",
+          "7219134450000",
+          "7456383"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dabb2ac80523a": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225507044017141,
+          "gain": 0.622550704401714,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6172614972732157,
+          "gain": 0.6172614972732156,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.034193166485384306,
+          "gain": 0.03419316648538432,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "abb2ac80523aea9bae4e4a1125b1662d3734d16a532195c372e39388447238b5",
+      "proof": {
+        "P_s": [
+          "3300000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "5300660000000000000000000000",
+          "55118590000000000000000",
+          "240754500000000000",
+          "528229350000",
+          "545589"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dae285f6511e4": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224781838130046,
+          "gain": 0.6224781838130045,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5925035450619389,
+          "gain": 0.592503545061939,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.006713423559672963,
+          "gain": 0.006713423559672965,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "ae285f6511e4ea2201f2aec2417058aa996279e3a50f74de5c014a4fd4c46572",
+      "proof": {
+        "P_s": [
+          "33000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "53006600000000000000000000000",
+          "841281600000000000000000",
+          "3714410700000000000",
+          "20402548650000",
+          "21277971"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              12868,
+              "pass"
+            ],
+            [
+              12869,
+              14000,
+              "uncertain"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 26
+      },
+      "status": "unresolved"
+    },
+    "db48926016ab0": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224648517634453,
+          "gain": 0.6224648517634455,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5874905198108229,
+          "gain": 0.5874905198108228,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.010644643320514754,
+          "gain": 0.010644643320514758,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "b48926016ab0b6d3c7378c230a34f37f8dd5a6b0f5d6809b6bcd383dcd8cb07d",
+      "proof": {
+        "P_s": [
+          "16500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "26503300000000000000000000000",
+          "404140800000000000000000",
+          "1370400900000000000",
+          "6800849550000",
+          "7092657"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              11134,
+              "pass"
+            ],
+            [
+              11135,
+              11784,
+              "uncertain"
+            ],
+            [
+              11785,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              10511,
+              "pass"
+            ],
+            [
+              10512,
+              12469,
+              "uncertain"
+            ],
+            [
+              12470,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 98
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.47189296379530804,
+        "gain": 0.47189296379530815,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "db6c371abd38f": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225847182649686,
+          "gain": 0.6225847182649686,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6290839092079443,
+          "gain": 0.6290839092079442,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.0224979796051556,
+          "gain": 0.022497979605155607,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "b6c371abd38fb8a55d6c924cc30b8bf5af6f6f5956d792529bee4e207efc762f",
+      "proof": {
+        "P_s": [
+          "1650000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "2650330000000000000000000000000",
+          "33849410500000000000000000",
+          "251953188300000000000",
+          "319639928850000",
+          "333354879"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "db7e5fc883f1a": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224913765017628,
+          "gain": 0.6224913765017628,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5954367217496277,
+          "gain": 0.5954367217496278,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.033762577855445376,
+          "gain": 0.03376257785544539,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "b7e5fc883f1a66e54d04829a92ae7411a0edbd972bf3917269d4b7b53267d9dd",
+      "proof": {
+        "P_s": [
+          "206250000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "331291250000000000000000000",
+          "4676636250000000000000",
+          "17346987500000000",
+          "36389300000",
+          "38577"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              11913,
+              "pass"
+            ],
+            [
+              11914,
+              12467,
+              "uncertain"
+            ],
+            [
+              12468,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              11361,
+              "pass"
+            ],
+            [
+              11362,
+              13024,
+              "uncertain"
+            ],
+            [
+              13025,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 96
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4741475698764223,
+        "gain": 0.47414756987642237,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "dc9001b8c132e": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225421570850151,
+          "gain": 0.6225421570850151,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6139296599386341,
+          "gain": 0.6139296599386341,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.028692635096140694,
+          "gain": 0.028692635096140708,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "c9001b8c132eaee4e7ee69f7a791f2aaa7b5116a7d84bb75bc5fade1576b791a",
+      "proof": {
+        "P_s": [
+          "3300000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "5300660000000000000000000000",
+          "61120570000000000000000",
+          "277067700000000000",
+          "618259050000",
+          "644787"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dcb7512bcddb8": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224809060167846,
+          "gain": 0.6224809060167844,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5918475607865348,
+          "gain": 0.5918475607865347,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.060997623964821494,
+          "gain": 0.06099762396482149,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "cb7512bcddb8a354f41671aedde8e20b220bd224b17e6cdcf417cbb08066f8af",
+      "proof": {
+        "P_s": [
+          "5156250000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "8282281250000000000000000000",
+          "113615906250000000000000",
+          "331271387500000000",
+          "618618100000",
+          "655809"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              11170,
+              "pass"
+            ],
+            [
+              11171,
+              11693,
+              "uncertain"
+            ],
+            [
+              11694,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              10649,
+              "pass"
+            ],
+            [
+              10650,
+              12220,
+              "uncertain"
+            ],
+            [
+              12221,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 96
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.46155488189146726,
+        "gain": 0.46155488189146726,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "dcb867e53ffaa": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225282166270726,
+          "gain": 0.6225282166270724,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.608726872837486,
+          "gain": 0.608726872837486,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.11532865200926971,
+          "gain": 0.11532865200926974,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "cb867e53ffaa8694e1d4fb001f3cec883e85db63520ef8874c84cc89a219c552",
+      "proof": {
+        "P_s": [
+          "2062500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "3312912500000000000000000000000",
+          "33692485000000000000000000",
+          "94184700100000000000",
+          "143642185950000",
+          "149805513"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dcb96b135f63e": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 25164,
+      "control_gain": 0.13645165560733127,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225555033332284,
+          "gain": 0.6225555033332283,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6192086159858248,
+          "gain": 0.6192086159858248,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.09375792094020166,
+          "gain": 0.09375792094020167,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "cb96b135f63ed76e822bf4dd51df3493a2db2fdc00ef3cc557bcf5a6d9ee173f",
+      "proof": {
+        "P_s": [
+          "825000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "1325165000000000000000000000",
+          "10203740000000000000000",
+          "31969250000000000",
+          "60529150000",
+          "60621"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              75609,
+              "fail"
+            ],
+            [
+              75610,
+              76457,
+              "uncertain"
+            ],
+            [
+              76458,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              74772,
+              "fail"
+            ],
+            [
+              74773,
+              77318,
+              "uncertain"
+            ],
+            [
+              77319,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 100
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 82120,
+        "forest_gain": 0.2620077871851518,
+        "gain": 0.2620077871851518,
+        "guard": 0.012,
+        "hz": 74772,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "dcc8f2cd72d54": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225234192167451,
+          "gain": 0.622523419216745,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6069500060114815,
+          "gain": 0.6069500060114812,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.18802213317441316,
+          "gain": 0.18802213317441316,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "cc8f2cd72d54d93505587936be1b97f961ad22b5f19557b0c665abc22135d1c6",
+      "proof": {
+        "P_s": [
+          "8250000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "13251650000000000000000000000000",
+          "131304940000000000000000000",
+          "300558459100000000000",
+          "397128396450000",
+          "414168183"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dcce55d015aad": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224409030195055,
+          "gain": 0.6224409030195055,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.57858707123554,
+          "gain": 0.5785870712355398,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.04933710418910444,
+          "gain": 0.049337104189104475,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "cce55d015aad591fabd66cb44e74dcce37199e0f34b258dff2c038bcd3615e47",
+      "proof": {
+        "P_s": [
+          "10312500000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "16564562500000000000000000000",
+          "264744187500000000000000",
+          "788025275000000000",
+          "1492320350000",
+          "1592679"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              9156,
+              "pass"
+            ],
+            [
+              9157,
+              9582,
+              "uncertain"
+            ],
+            [
+              9583,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              8730,
+              "pass"
+            ],
+            [
+              8731,
+              10011,
+              "uncertain"
+            ],
+            [
+              10012,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 92
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4183572166743066,
+        "gain": 0.4183572166743067,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "ddabf5278711d": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224599065954058,
+          "gain": 0.6224599065954061,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5856448312026954,
+          "gain": 0.5856448312026953,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.01348767310173887,
+          "gain": 0.01348767310173887,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "dabf5278711df8590ef76db716fe0582e50fa3d8623081efe551f6dc2b8f060c",
+      "proof": {
+        "P_s": [
+          "825000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "1325165000000000000000000000000",
+          "19910040000000000000000000",
+          "59757564900000000000",
+          "278834831550000",
+          "290798937"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              10578,
+              "pass"
+            ],
+            [
+              10579,
+              11149,
+              "uncertain"
+            ],
+            [
+              11150,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              10022,
+              "pass"
+            ],
+            [
+              10023,
+              11739,
+              "uncertain"
+            ],
+            [
+              11740,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 94
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.46023434773694555,
+        "gain": 0.46023434773694555,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "ddae5fb730a45": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225313187569528,
+          "gain": 0.6225313187569529,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.610070900685732,
+          "gain": 0.6100709006857319,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.034218557714559644,
+          "gain": 0.03421855771455966,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "dae5fb730a45ef7b13ef55ad90b6738376d0bc1f55d279b130b29f6f27587fc6",
+      "proof": {
+        "P_s": [
+          "3300000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "5300660000000000000000000000",
+          "56820240000000000000000",
+          "191815500000000000",
+          "528229350000",
+          "545589"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dddd44ce61cb0": {
+      "after": "uncertain",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225192267440959,
+          "gain": 0.6225192267440958,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6054321265692849,
+          "gain": 0.6054321265692847,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.17875540603255508,
+          "gain": 0.17875540603255508,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "ddd44ce61cb09d29860d000965cf8b119b8718a0186068926dddee09a707a4ad",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "2716128500000000000000000",
+          "6194995100000000000",
+          "9686058450000",
+          "10101663"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              81368,
+              "uncertain"
+            ],
+            [
+              81369,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              87340,
+              "uncertain"
+            ],
+            [
+              87341,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 50
+      },
+      "status": "unresolved"
+    },
+    "ddea834d79285": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224560070567869,
+          "gain": 0.6224560070567868,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5841951410388064,
+          "gain": 0.5841951410388065,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.01702364675775185,
+          "gain": 0.017023646757751854,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "dea834d79285e1764aa4e467f01695870b9c869b852c69f0c885c17adcbf3eda",
+      "proof": {
+        "P_s": [
+          "412500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "662582500000000000000000000000",
+          "9839520000000000000000000",
+          "26471151300000000000",
+          "115614442350000",
+          "120575169"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              10215,
+              "pass"
+            ],
+            [
+              10216,
+              10743,
+              "uncertain"
+            ],
+            [
+              10744,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              9697,
+              "pass"
+            ],
+            [
+              9698,
+              11284,
+              "uncertain"
+            ],
+            [
+              11285,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 92
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.45133548539193813,
+        "gain": 0.45133548539193813,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "de03882e2a77e": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225617990918791,
+          "gain": 0.622561799091879,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6216331322710139,
+          "gain": 0.6216331322710138,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.15173913444018422,
+          "gain": 0.1517391344401842,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "e03882e2a77e3ccd9b68756b6931f8c0644981522edee4fa6747afb1f12d19b6",
+      "proof": {
+        "P_s": [
+          "82500000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "132516500000000000000000000000",
+          "887830275000000000000000",
+          "2785796050000000000",
+          "2844870050000",
+          "2849187"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              70138,
+              "uncertain"
+            ],
+            [
+              70139,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              71941,
+              "uncertain"
+            ],
+            [
+              71942,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 62
+      },
+      "status": "unresolved"
+    },
+    "de1ac1b1eef7f": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225511580432027,
+          "gain": 0.6225511580432024,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6173711582803071,
+          "gain": 0.6173711582803069,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.09899954702411741,
+          "gain": 0.09899954702411741,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "e1ac1b1eef7fe4aa230b13fd62d14ae9675179072f6f21fd4f8d6a2a9af8cad9",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "2325842050000000000000000",
+          "7992802100000000000",
+          "8275593150000",
+          "8547561"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "de2329ebc2152": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 74772,
+          "recipe": "quick"
+        }
+      ],
+      "cheaper_excluded": 24954,
+      "control_gain": 0.13534874695084978,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225355820179729,
+          "gain": 0.6225355820179728,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6115349331844602,
+          "gain": 0.6115349331844602,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.11105140746409586,
+          "gain": 0.11105140746409589,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "e2329ebc21524d532cb4e07c9faae4fc550fdcc56004585af9b793f627a9f4c5",
+      "proof": {
+        "P_s": [
+          "41250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "66258250000000000000000000000",
+          "621332375000000000000000",
+          "1688138600000000000",
+          "2993299650000",
+          "3091671"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              76533,
+              "fail"
+            ],
+            [
+              76534,
+              77966,
+              "uncertain"
+            ],
+            [
+              77967,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              74983,
+              "fail"
+            ],
+            [
+              74984,
+              79312,
+              "uncertain"
+            ],
+            [
+              79313,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 108
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "stop",
+        "cost_us": 82117,
+        "forest_gain": 0.2620025393326511,
+        "gain": 0.26200253933265105,
+        "guard": 0.012,
+        "hz": 74983,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "de291b246f921": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224324012535528,
+          "gain": 0.6224324012535523,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5758664879052566,
+          "gain": 0.5758664879052566,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.09388865981216044,
+          "gain": 0.0938886598121605,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "e291b246f92104e5b99e49bbff9c49c9c82057aa88c4bbabac4eca534ac2ec70",
+      "proof": {
+        "P_s": [
+          "41250000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "66258250000000000000000000000",
+          "1041651750000000000000000",
+          "2510533775000000000",
+          "4125826850000",
+          "4403289"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              8847,
+              "pass"
+            ],
+            [
+              8848,
+              9258,
+              "uncertain"
+            ],
+            [
+              9259,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              8437,
+              "pass"
+            ],
+            [
+              8438,
+              9671,
+              "uncertain"
+            ],
+            [
+              9672,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 92
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.410309412135189,
+        "gain": 0.410309412135189,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "df37da01e6e5e": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6224337402243828,
+          "gain": 0.6224337402243826,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.5767237410421261,
+          "gain": 0.5767237410421262,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.015843276858740374,
+          "gain": 0.015843276858740384,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "f37da01e6e5e5a80b0e43367b50d1180d8b549f2ceb431a9095a2fe1efc9110f",
+      "proof": {
+        "P_s": [
+          "825000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "1325165000000000000000000000",
+          "22957947500000000000000",
+          "86473125000000000",
+          "263350650000",
+          "281061"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              9049,
+              "pass"
+            ],
+            [
+              9050,
+              9486,
+              "uncertain"
+            ],
+            [
+              9487,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              8616,
+              "pass"
+            ],
+            [
+              8617,
+              9928,
+              "uncertain"
+            ],
+            [
+              9929,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 92
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4210474548091553,
+        "gain": 0.4210474548091552,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "df8ebc8b43846": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225666857416002,
+          "gain": 0.6225666857416002,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6231494795891127,
+          "gain": 0.6231494795891126,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.007030905240274135,
+          "gain": 0.007030905240274137,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "f8ebc8b43846161389936dc73f0b248c7a21281dc1851418ae31d401c9d6082c",
+      "proof": {
+        "P_s": [
+          "33000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "53006600000000000000000000000",
+          "780022200000000000000000",
+          "5832614700000000000",
+          "20402548650000",
+          "21277971"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "df98253db75ac": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225612601241719,
+          "gain": 0.6225612601241718,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6214547363813312,
+          "gain": 0.6214547363813311,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.05260286148608411,
+          "gain": 0.052602861486084125,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "f98253db75ac8ab0eb543b0d60142f6b39812fba48c3fb77180b1aa26c28073d",
+      "proof": {
+        "P_s": [
+          "1650000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "2650330000000000000000000000",
+          "22057480000000000000000",
+          "87090150000000000",
+          "181587450000",
+          "181863"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    },
+    "dfab69650d9bb": {
+      "after": "fail",
+      "caught_by": [
+        {
+          "hz": 14000,
+          "recipe": "fine"
+        }
+      ],
+      "cheaper_excluded": 30001,
+      "control_gain": 0.5409449394395656,
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225075237238112,
+          "gain": 0.6225075237238116,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6008158594046233,
+          "gain": 0.6008158594046233,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.05702668216156833,
+          "gain": 0.05702668216156833,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "fab69650d9bba1217d3637c5dd453e1f23f33759f319727acaf00af618971f88",
+      "proof": {
+        "P_s": [
+          "20625000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "33129125000000000000000000000",
+          "434527693750000000000000",
+          "1631916512500000000",
+          "1710297100000",
+          "1813119"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              12818,
+              "pass"
+            ],
+            [
+              12819,
+              13356,
+              "uncertain"
+            ],
+            [
+              13357,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              12274,
+              "pass"
+            ],
+            [
+              12275,
+              13892,
+              "uncertain"
+            ],
+            [
+              13893,
+              14000,
+              "fail"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 84
+      },
+      "status": "counterexample",
+      "witness": {
+        "band": "pass",
+        "cost_us": 89911,
+        "forest_gain": 0.4863860718448658,
+        "gain": 0.4863860718448658,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "verdict": "fail"
+      }
+    },
+    "dfb3e71343428": {
+      "after": "pass",
+      "legacy": [
+        {
+          "band": "pass",
+          "cost_us": 668436,
+          "forest_gain": 0.6225459438639624,
+          "gain": 0.6225459438639623,
+          "guard": 0.012,
+          "hz": 250,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "pass",
+          "cost_us": 112778,
+          "forest_gain": 0.6152824680768553,
+          "gain": 0.6152824680768552,
+          "guard": 0.012,
+          "hz": 5000,
+          "maximum": 0.76,
+          "minimum": 0.5,
+          "recipe": "quick",
+          "verdict": "pass"
+        },
+        {
+          "band": "stop",
+          "cost_us": 81326,
+          "forest_gain": 0.03648428047197582,
+          "gain": 0.036484280471975834,
+          "guard": 0.012,
+          "hz": 100000,
+          "maximum": 0.25,
+          "minimum": 0,
+          "recipe": "quick",
+          "verdict": "pass"
+        }
+      ],
+      "net_id": "fb3e71343428ffaab1cbcabd5347fa0ed7486b70b0dcf34705a9e67e09ebcf96",
+      "proof": {
+        "P_s": [
+          "165000000000000000000000000000",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "Q_s": [
+          "265033000000000000000000000000",
+          "2965998800000000000000000",
+          "13484097900000000000",
+          "25348621050000",
+          "26436267"
+        ],
+        "forests": 23,
+        "ranges": {
+          "fine": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ],
+          "quick": [
+            [
+              250,
+              14000,
+              "pass"
+            ],
+            [
+              70000,
+              100000,
+              "pass"
+            ]
+          ]
+        },
+        "subintervals": 4
+      },
+      "status": "conforming_on_grid"
+    }
+  },
+  "catalogue_size": 87504,
+  "contract": "ladder",
+  "control": {
+    "P_s": [
+      "1650000000000000000000000000",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "Q_s": [
+      "2650330000000000000000000000",
+      "28910285000000000000000",
+      "101357200000000000",
+      "206086350000",
+      "214929"
+    ],
+    "forests": 23,
+    "ranges": {
+      "fine": [
+        [
+          250,
+          14000,
+          "pass"
+        ],
+        [
+          70000,
+          100000,
+          "pass"
+        ]
+      ],
+      "quick": [
+        [
+          250,
+          14000,
+          "pass"
+        ],
+        [
+          70000,
+          100000,
+          "pass"
+        ]
+      ]
+    },
+    "subintervals": 4
+  },
+  "evidence": "model",
+  "format": "nullbench-report/1",
+  "input_id": "302359b22d6cff3bb6862d61d7f1dfd50ad2ac1ef6ac6604aaf67261aa201662",
+  "selection": {
+    "choices": [
+      {
+        "band": "stop",
+        "catches": [
+          "d7c03d196e699"
+        ],
+        "cost_us": 81386,
+        "guard": 0.012,
+        "hz": 93046,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "stop",
+        "catches": [
+          "d7c03d196e699",
+          "d87dccd22fe61"
+        ],
+        "cost_us": 81930,
+        "guard": 0.012,
+        "hz": 90947,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "stop",
+        "catches": [
+          "d34297399381b",
+          "d7c03d196e699",
+          "d87dccd22fe61"
+        ],
+        "cost_us": 82017,
+        "guard": 0.012,
+        "hz": 82805,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "stop",
+        "catches": [
+          "d34297399381b",
+          "d51a201a50b3a",
+          "d7c03d196e699",
+          "d87dccd22fe61"
+        ],
+        "cost_us": 82030,
+        "guard": 0.012,
+        "hz": 81657,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "stop",
+        "catches": [
+          "d15d7950c6c53",
+          "d34297399381b",
+          "d51a201a50b3a",
+          "d7c03d196e699",
+          "d87dccd22fe61"
+        ],
+        "cost_us": 82104,
+        "guard": 0.012,
+        "hz": 75968,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "stop",
+        "catches": [
+          "d15d7950c6c53",
+          "d34297399381b",
+          "d51a201a50b3a",
+          "d7c03d196e699",
+          "d87dccd22fe61",
+          "de2329ebc2152"
+        ],
+        "cost_us": 82117,
+        "guard": 0.012,
+        "hz": 74983,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "stop",
+        "catches": [
+          "d15d7950c6c53",
+          "d34297399381b",
+          "d51a201a50b3a",
+          "d7c03d196e699",
+          "d87dccd22fe61",
+          "dcb96b135f63e",
+          "de2329ebc2152"
+        ],
+        "cost_us": 82120,
+        "guard": 0.012,
+        "hz": 74772,
+        "maximum": 0.25,
+        "minimum": 0,
+        "recipe": "quick",
+        "selected": true
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7429b96d8867",
+          "d7f9b410185a9",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "db7e5fc883f1a",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e",
+          "dfab69650d9bb"
+        ],
+        "cost_us": 89911,
+        "guard": 0.012,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7429b96d8867",
+          "d7f9b410185a9",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "db7e5fc883f1a",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 89955,
+        "guard": 0.012,
+        "hz": 13892,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "db7e5fc883f1a",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90200,
+        "guard": 0.012,
+        "hz": 13326,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90339,
+        "guard": 0.012,
+        "hz": 13024,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90561,
+        "guard": 0.012,
+        "hz": 12569,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90612,
+        "guard": 0.012,
+        "hz": 12469,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90743,
+        "guard": 0.012,
+        "hz": 12220,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90773,
+        "guard": 0.012,
+        "hz": 12165,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 90776,
+        "guard": 0.012,
+        "hz": 12159,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcce55d015aad",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 91011,
+        "guard": 0.012,
+        "hz": 11739,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 91027,
+        "guard": 0.012,
+        "hz": 11713,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 95437,
+        "guard": 0.012,
+        "hz": 11353,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 95480,
+        "guard": 0.012,
+        "hz": 11284,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 95530,
+        "guard": 0.012,
+        "hz": 11206,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 95819,
+        "guard": 0.012,
+        "hz": 10770,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "dcce55d015aad",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 95855,
+        "guard": 0.012,
+        "hz": 10717,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "dcce55d015aad",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 95977,
+        "guard": 0.012,
+        "hz": 10545,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d3599e0f9677c",
+          "dcce55d015aad",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 96201,
+        "guard": 0.012,
+        "hz": 10243,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d3599e0f9677c",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 96382,
+        "guard": 0.012,
+        "hz": 10011,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d3599e0f9677c",
+          "de291b246f921"
+        ],
+        "cost_us": 96449,
+        "guard": 0.012,
+        "hz": 9928,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d3599e0f9677c"
+        ],
+        "cost_us": 96663,
+        "guard": 0.012,
+        "hz": 9671,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01"
+        ],
+        "cost_us": 96936,
+        "guard": 0.012,
+        "hz": 9362,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "quick",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d299d262e152b",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7429b96d8867",
+          "d7f9b410185a9",
+          "d800f12a2c2f7",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "db7e5fc883f1a",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e",
+          "dfab69650d9bb"
+        ],
+        "cost_us": 218303,
+        "guard": 0.004,
+        "hz": 14000,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": true
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7429b96d8867",
+          "d7f9b410185a9",
+          "d800f12a2c2f7",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "db7e5fc883f1a",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e",
+          "dfab69650d9bb"
+        ],
+        "cost_us": 218464,
+        "guard": 0.004,
+        "hz": 13616,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1952fb4a6aca",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7429b96d8867",
+          "d7f9b410185a9",
+          "d800f12a2c2f7",
+          "d8fa5f955739b",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "db7e5fc883f1a",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 218578,
+        "guard": 0.004,
+        "hz": 13356,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "db48926016ab0",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 219338,
+        "guard": 0.004,
+        "hz": 11852,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcb7512bcddb8",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 219377,
+        "guard": 0.004,
+        "hz": 11784,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d55f558d58b53",
+          "d7f9b410185a9",
+          "da90fadb3e259",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 219430,
+        "guard": 0.004,
+        "hz": 11693,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d05275886f6fe",
+          "d0fbd75804c01",
+          "d172e4ef90693",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "ddabf5278711d",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 232307,
+        "guard": 0.004,
+        "hz": 11210,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      },
+      {
+        "band": "pass",
+        "catches": [
+          "d0fbd75804c01",
+          "d1a0868354907",
+          "d31a560d2ac1e",
+          "d3599e0f9677c",
+          "d47fa9c13d2a3",
+          "d7f9b410185a9",
+          "dcce55d015aad",
+          "ddea834d79285",
+          "de291b246f921",
+          "df37da01e6e5e"
+        ],
+        "cost_us": 232606,
+        "guard": 0.004,
+        "hz": 10759,
+        "maximum": 0.76,
+        "minimum": 0.5,
+        "recipe": "fine",
+        "selected": false
+      }
+    ],
+    "standalone_us": 2988352,
+    "states": 3,
+    "total_us": 300423
+  },
+  "suite": {
+    "added": [
+      {
+        "hz": 74772,
+        "recipe": "quick"
+      },
+      {
+        "hz": 14000,
+        "recipe": "fine"
+      }
+    ],
+    "binding": "4001d2bcf3321393ecddcc8f4215c0e1000dd728707768e1f97fc364bc7198dc",
+    "format": "nullbench-suite/1",
+    "legacy": [
+      {
+        "hz": 250,
+        "recipe": "quick"
+      },
+      {
+        "hz": 5000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 100000,
+        "recipe": "quick"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "challenge_seed": 839651,
+  "files": {
+    "bench/specs/development/coupling.json": "b3329a669dafe823235cf48e723641f73404ac912bbd24aa68e55be477a7f868",
+    "bench/specs/development/ridge.json": "b70090aca1ac237f2757df852891267712ee1b5f0abcf200e0e259ef52c9b5b9",
+    "bench/specs/development/sense.json": "3c4ea5749c165bd2271d676a78d1e96e3dfeb8c5c59dd919b595832f6cd21b45",
+    "bench/specs/development/snubber.json": "76dacc0a9306586ad9b61056425744b8cb76242f6bcfde54c2c8cd212b018e32",
+    "docs/CHALLENGE.md": "8b05883ae0b2636f174b77136f92edae96926eafeff14620023023744385953d",
+    "docs/PROTOCOL.md": "92dc9b6e826c166f27f5441ae56c0191068f0836527dbf55b3a8e629ae90885c",
+    "nullbench/agent.py": "8d695ab4350defdc705599e14598a3308ff40bd646cb4d87d1db17752c9e7eac",
+    "nullbench/sandbox.py": "dbbad66803fa69bda4d518fdebb09406705038bfd9c2ccdedb38b79b733b41bc",
+    "tools/development.py": "00d4e094670535a05fc27b17d48cd96acab55e6c5940fbc672b34ffa581a64c3"
+  },
+  "random_baseline_seeds": [
+    17,
+    313,
+    2027,
+    5779,
+    9127,
+    10289,
+    22307,
+    38111
+  ],
+  "robustness_seeds": [
+    17,
+    313,
+    2027
+  ]
+}

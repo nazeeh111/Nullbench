@@ -1,0 +1,22 @@
+{
+  "armv6m_bytecode_compiled": true,
+  "compared_unix_micropython": true,
+  "cross_format": "mpy-cross emitting mpy v6.3",
+  "live_board": false,
+  "micropython": "(1, 25, 0, '')",
+  "observations": [
+    "rp2040adc1 fail 4002 4050",
+    "rp2040adc2 fail 3986 4034",
+    "rp2040adc3 fail 3976 4024",
+    "rp2040adc4 fail 3970 4018",
+    "rp2040adc5 fail 3954 4002",
+    "rp2350adc1 pass 4106 4154",
+    "rp2350adc2 pass 4112 4160",
+    "rp2350adc3 pass 4122 4170",
+    "rp2350adc4 pass 4036 4084",
+    "rp2350adc5 pass 4138 4186",
+    "interrupted and off"
+  ],
+  "program_sha256": "2bca63e124936c7b171924aefc155c135f12c865d054d1a2080caf42124e25f3",
+  "target": "armv6m"
+}

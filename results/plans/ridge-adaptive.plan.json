@@ -1,0 +1,120 @@
+{
+  "binding": "b812be96a0bffb649f7ed77c88f5349d5d5a80276e2feeef51a31f0ffa382a95",
+  "fixed": [
+    {
+      "band": "audio",
+      "buffer_s": 0.016777216,
+      "burst_cycles": 364,
+      "cost_us": 227110,
+      "decimation": 128,
+      "guard": 0.012,
+      "hz": 1000,
+      "maximum": 1.04,
+      "minimum": 0.93,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.08
+    },
+    {
+      "band": "audio",
+      "buffer_s": 0.002097152,
+      "burst_cycles": 2114,
+      "cost_us": 98390,
+      "decimation": 16,
+      "guard": 0.012,
+      "hz": 8000,
+      "maximum": 1.04,
+      "minimum": 0.93,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.01
+    },
+    {
+      "band": "audio",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 8114,
+      "cost_us": 84598,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 32000,
+      "maximum": 1.04,
+      "minimum": 0.93,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0025
+    },
+    {
+      "band": "audio",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 10625,
+      "cost_us": 84003,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 42000,
+      "maximum": 1.04,
+      "minimum": 0.93,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0019047619047619048
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "939e47191e3f74398521631358ac9c79d3ad1193fd6bcca43fe8f01d03a1ad67",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "adaptive",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 42000,
+        "label": "audio",
+        "lo": 1000,
+        "maximum": 1.04,
+        "minimum": 0.93
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 1000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 8000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 32000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 42000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "ridge",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Damped shunt trap",
+    "transfer_us": 30000
+  }
+}

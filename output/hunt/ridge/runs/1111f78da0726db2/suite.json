@@ -1,0 +1,36 @@
+{
+  "added": [
+    {
+      "hz": 4165,
+      "recipe": "quick"
+    },
+    {
+      "hz": 2870,
+      "recipe": "quick"
+    },
+    {
+      "hz": 2252,
+      "recipe": "quick"
+    }
+  ],
+  "binding": "ca35cac4be57aba55d09b479d0db166c0af3fc69b5c1cc8d25b98a391904fb08",
+  "format": "nullbench-suite/1",
+  "legacy": [
+    {
+      "hz": 1000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 8000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 32000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 42000,
+      "recipe": "quick"
+    }
+  ]
+}

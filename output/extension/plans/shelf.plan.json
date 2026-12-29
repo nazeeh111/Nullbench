@@ -1,0 +1,112 @@
+{
+  "binding": "1db2747d571c8a213e8c6e0576c36056ca2790d5201ff803df75e1aab4e007be",
+  "fixed": [
+    {
+      "band": "read",
+      "buffer_s": 0.008388608,
+      "burst_cycles": 667,
+      "cost_us": 149920,
+      "decimation": 64,
+      "guard": 0.012,
+      "hz": 2200,
+      "maximum": 0.21,
+      "minimum": 0.14,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.03636363636363636
+    },
+    {
+      "band": "read",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 6357,
+      "cost_us": 85298,
+      "decimation": 4,
+      "guard": 0.012,
+      "hz": 25000,
+      "maximum": 0.21,
+      "minimum": 0.14,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0032
+    },
+    {
+      "band": "read",
+      "buffer_s": 0.000262144,
+      "burst_cycles": 21375,
+      "cost_us": 204092,
+      "decimation": 2,
+      "guard": 0.004,
+      "hz": 85000,
+      "maximum": 0.21,
+      "minimum": 0.14,
+      "peak_v": 0.075,
+      "recipe": "fine",
+      "records": 6,
+      "samples": 16384,
+      "settle_s": 0.0009411764705882353
+    },
+    {
+      "band": "read",
+      "buffer_s": 0.000262144,
+      "burst_cycles": 20337,
+      "cost_us": 204140,
+      "decimation": 2,
+      "guard": 0.004,
+      "hz": 80854,
+      "maximum": 0.21,
+      "minimum": 0.14,
+      "peak_v": 0.075,
+      "recipe": "fine",
+      "records": 6,
+      "samples": 16384,
+      "settle_s": 0.0009894377519974276
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "79597121df76f194f4368cefec71edd5735a189a71d16578326f590a3c420cdf",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "regression",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 85000,
+        "label": "read",
+        "lo": 1500,
+        "maximum": 0.21,
+        "minimum": 0.14
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 2200,
+        "recipe": "quick"
+      },
+      {
+        "hz": 25000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "shelf",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Compensated divider with two taps",
+    "transfer_us": 30000
+  }
+}

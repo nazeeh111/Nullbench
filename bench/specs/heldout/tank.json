@@ -1,0 +1,112 @@
+{
+  "changes": 2,
+  "format": "nullbench-space/1",
+  "reference": [
+    [
+      "R1",
+      "in",
+      "out",
+      47
+    ],
+    [
+      "L1",
+      "in",
+      "out",
+      0.001
+    ],
+    [
+      "C1",
+      "in",
+      "out",
+      1e-07
+    ],
+    [
+      "R2",
+      "out",
+      "0",
+      1000
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1000000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4e-11
+    ]
+  ],
+  "replace": {
+    "C1": [
+      4.7e-08,
+      6.8e-08,
+      1.5e-07,
+      2.2e-07
+    ],
+    "L1": [
+      0.00056,
+      0.00082,
+      0.0012,
+      0.0022
+    ],
+    "R1": [
+      56,
+      82,
+      100,
+      150,
+      220,
+      330,
+      470,
+      2200
+    ]
+  },
+  "spec": {
+    "bands": [
+      {
+        "hi": 48000,
+        "label": "flat",
+        "lo": 500,
+        "maximum": 1.025,
+        "minimum": 0.9
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 500,
+        "recipe": "quick"
+      },
+      {
+        "hz": 2500,
+        "recipe": "quick"
+      },
+      {
+        "hz": 40000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 48000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "tank",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Parallel resonator in a series feed",
+    "transfer_us": 30000
+  }
+}

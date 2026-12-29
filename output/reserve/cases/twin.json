@@ -1,0 +1,40 @@
+{
+  "builds": {},
+  "format": "nullbench-reserve/1",
+  "frequency_error_hz": 1,
+  "input_id": "c97c99cc15fdcfea9d1f21dda6b76acad8ca93df2899307274056813b7525905",
+  "measurement_error_in_guards": 1,
+  "nominal_report": "1768da71e248d5e6db7f07db2778bc59edf8da067029fc0f04a6ccae5bdb6eaa",
+  "reference_original_not_guaranteed": [
+    {
+      "certified": false,
+      "frequency": "99",
+      "hz": 100,
+      "reason": "source window disproved",
+      "recipe": "quick"
+    }
+  ],
+  "refinements": [],
+  "search_states": 1,
+  "shared": [],
+  "suite": {
+    "added": [],
+    "binding": "f9695c3279876796a23798852a0481e83f46cdf009ca0897976b7d2e2d9382f6",
+    "format": "nullbench-suite/1",
+    "legacy": [
+      {
+        "hz": 100,
+        "recipe": "quick"
+      },
+      {
+        "hz": 9947,
+        "recipe": "quick"
+      },
+      {
+        "hz": 93000,
+        "recipe": "quick"
+      }
+    ]
+  },
+  "suite_us": 0
+}

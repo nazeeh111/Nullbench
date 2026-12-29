@@ -1,0 +1,892 @@
+{
+  "acquisitions": {
+    "quarantine": 4,
+    "valid": 44
+  },
+  "all_orders": [
+    {
+      "hits_at_budget": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "order": [
+        "1kHz-1V",
+        "1kHz-2V",
+        "100Hz-2V"
+      ],
+      "spent": 0
+    },
+    {
+      "hits_at_budget": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "order": [
+        "1kHz-1V",
+        "100Hz-2V",
+        "1kHz-2V"
+      ],
+      "spent": 0
+    },
+    {
+      "hits_at_budget": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "order": [
+        "1kHz-2V",
+        "1kHz-1V",
+        "100Hz-2V"
+      ],
+      "spent": 0
+    },
+    {
+      "hits_at_budget": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "order": [
+        "1kHz-2V",
+        "100Hz-2V",
+        "1kHz-1V"
+      ],
+      "spent": 0
+    },
+    {
+      "hits_at_budget": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "order": [
+        "100Hz-2V",
+        "1kHz-1V",
+        "1kHz-2V"
+      ],
+      "spent": 0
+    },
+    {
+      "hits_at_budget": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "order": [
+        "100Hz-2V",
+        "1kHz-2V",
+        "1kHz-1V"
+      ],
+      "spent": 0
+    }
+  ],
+  "altered_pairs": {
+    "application_miss": 4,
+    "legacy_blocked": 2
+  },
+  "cases": {
+    "in-T00-L10-D00/1f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "uncertain",
+          "level_range_db": [
+            -0.91075063,
+            -0.89999622
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.16000255,
+            0.16065469
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            -0.15499998,
+            -0.12969726
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.23107572,
+            0.23433011
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -3.31008717,
+            -3.28282021
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.17382024,
+            0.18039273
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -1.48730442,
+            -1.30033779
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.67571898,
+            0.69101053
+          ]
+        }
+      },
+      "extra_acquisitions": null,
+      "legacy": "uncertain",
+      "status": "legacy_blocked",
+      "unavailable": 0,
+      "witness": null
+    },
+    "in-T00-L10-D00/2f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.51135698,
+            1.51920279
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.12200511,
+            0.12232768
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            2.56061001,
+            2.56804058
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.15127367,
+            0.15160905
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.584381,
+            1.62812476
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.24015201,
+            0.24337166
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            2.70314013,
+            2.71669836
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.11626968,
+            0.11981559
+          ]
+        }
+      },
+      "extra_acquisitions": null,
+      "legacy": "high",
+      "status": "legacy_blocked",
+      "unavailable": 0,
+      "witness": null
+    },
+    "in-T00-L10-D00/4f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.3570866,
+            1.36164546
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.10476133,
+            0.10757329
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            2.37963968,
+            2.38234447
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.15308797,
+            0.15332068
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -3.22452829,
+            -3.16261503
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.17866776,
+            0.1816657
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -1.32740259,
+            -1.30958936
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.68082674,
+            0.68455812
+          ]
+        }
+      },
+      "extra_acquisitions": null,
+      "legacy": "high",
+      "status": "legacy_blocked",
+      "unavailable": 0,
+      "witness": null
+    },
+    "in-T10-L10-D00/1f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            0.5961631,
+            0.60987242
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.14007844,
+            0.14186164
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.14422051,
+            1.16895038
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.13029371,
+            0.13285403
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -3.00066813,
+            -2.95228181
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.61648868,
+            0.62479226
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -4.11894986,
+            -4.08880723
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.56361122,
+            0.56874772
+          ]
+        }
+      },
+      "extra_acquisitions": 0,
+      "legacy": "pass",
+      "status": "application_miss",
+      "unavailable": 0,
+      "witness": "100Hz-1V"
+    },
+    "in-T10-L10-D00/2f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            0.64969915,
+            0.65376321
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.14074818,
+            0.14402346
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.16188424,
+            1.1753308
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.13077831,
+            0.13196117
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "unavailable",
+          "level": "unavailable",
+          "shape": "unavailable"
+        },
+        "1kHz-2V": {
+          "decision": "unavailable",
+          "level": "unavailable",
+          "shape": "unavailable"
+        }
+      },
+      "extra_acquisitions": 0,
+      "legacy": "pass",
+      "status": "application_miss",
+      "unavailable": 2,
+      "witness": "100Hz-1V"
+    },
+    "in-T10-L10-D00/4f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            0.45073273,
+            0.46339728
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.12775833,
+            0.13242595
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "uncertain",
+          "level_range_db": [
+            0.97966502,
+            0.98583622
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.12240932,
+            0.1228622
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            13.12916845,
+            13.13455178
+          ],
+          "shape": "high",
+          "shape_range": [
+            1.21379596,
+            1.21760906
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -4.04834015,
+            -4.03046734
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.55711258,
+            0.56564901
+          ]
+        }
+      },
+      "extra_acquisitions": 0,
+      "legacy": "pass",
+      "status": "application_miss",
+      "unavailable": 0,
+      "witness": "100Hz-1V"
+    },
+    "out/1f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "uncertain",
+          "level_range_db": [
+            -0.94040145,
+            -0.93468002
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.05684504,
+            0.05974511
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            -0.58045651,
+            -0.57239512
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.06610518,
+            0.0668908
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "unavailable",
+          "level": "unavailable",
+          "shape": "unavailable"
+        },
+        "1kHz-2V": {
+          "decision": "unavailable",
+          "level": "unavailable",
+          "shape": "unavailable"
+        }
+      },
+      "extra_acquisitions": null,
+      "legacy": "uncertain",
+      "status": "legacy_blocked",
+      "unavailable": 2,
+      "witness": null
+    },
+    "out/2f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            -0.44425216,
+            -0.41092851
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.18404649,
+            0.1896231
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.96642801,
+            1.97973994
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.230905,
+            0.23960414
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -10.66342049,
+            -10.20409919
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.16104602,
+            0.16256122
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -5.60733074,
+            -5.57086107
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.25889367,
+            0.265704
+          ]
+        }
+      },
+      "extra_acquisitions": 0,
+      "legacy": "pass",
+      "status": "application_miss",
+      "unavailable": 0,
+      "witness": "100Hz-1V"
+    },
+    "out/4f-1r": {
+      "conditions": {
+        "100Hz-1V": {
+          "decision": "fail",
+          "level": "pass",
+          "level_range_db": [
+            -0.66530401,
+            -0.66154499
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.20527682,
+            0.21201076
+          ]
+        },
+        "100Hz-2V": {
+          "decision": "fail",
+          "level": "high",
+          "level_range_db": [
+            1.62934248,
+            1.67078781
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.24626092,
+            0.25222266
+          ]
+        },
+        "1kHz-1V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -10.17807974,
+            -10.09239
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.16354057,
+            0.16619936
+          ]
+        },
+        "1kHz-2V": {
+          "decision": "fail",
+          "level": "low",
+          "level_range_db": [
+            -5.19822175,
+            -5.13577694
+          ],
+          "shape": "high",
+          "shape_range": [
+            0.2611226,
+            0.26379088
+          ]
+        }
+      },
+      "extra_acquisitions": 0,
+      "legacy": "pass",
+      "status": "application_miss",
+      "unavailable": 0,
+      "witness": "100Hz-1V"
+    }
+  },
+  "controls": {
+    "in-T00-L10-D00": {
+      "100Hz-1V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          0.00233775,
+          0.00235217
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00010068,
+          0.00010884
+        ]
+      },
+      "100Hz-2V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00061656,
+          -0.00053381
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00016615,
+          0.00017487
+        ]
+      },
+      "1kHz-1V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00523274,
+          -0.00494511
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00055272,
+          0.000555
+        ]
+      },
+      "1kHz-2V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          0.00142148,
+          0.0027523
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00164499,
+          0.00203308
+        ]
+      }
+    },
+    "in-T10-L10-D00": {
+      "100Hz-1V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00354811,
+          -0.00265394
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00067469,
+          0.00085855
+        ]
+      },
+      "100Hz-2V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          6.858e-05,
+          7.871e-05
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.0002308,
+          0.00024528
+        ]
+      },
+      "1kHz-1V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00282476,
+          -0.0018075
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00022876,
+          0.00023843
+        ]
+      },
+      "1kHz-2V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00712869,
+          -0.00467696
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00137784,
+          0.00153037
+        ]
+      }
+    },
+    "out": {
+      "100Hz-1V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00229458,
+          -0.00222993
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00010792,
+          0.00011369
+        ]
+      },
+      "100Hz-2V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          -0.00168381,
+          -0.00153693
+        ],
+        "shape": "pass",
+        "shape_range": [
+          5.498e-05,
+          6.522e-05
+        ]
+      },
+      "1kHz-1V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          0.00031049,
+          0.00031595
+        ],
+        "shape": "pass",
+        "shape_range": [
+          0.00016053,
+          0.00016172
+        ]
+      },
+      "1kHz-2V": {
+        "decision": "pass",
+        "level": "pass",
+        "level_range_db": [
+          0.00081783,
+          0.0008389
+        ],
+        "shape": "pass",
+        "shape_range": [
+          9.769e-05,
+          9.842e-05
+        ]
+      }
+    }
+  },
+  "format": "nullbench-diode-study/1",
+  "independence": "one cited hardware study, separate conditions, no field promotion",
+  "limits": {
+    "level_db": 1,
+    "level_guard_db": 0.1,
+    "shape": 0.05,
+    "shape_guard": 0.005
+  },
+  "policy": {
+    "hits_at_budget": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "order": [
+      "1kHz-1V",
+      "1kHz-2V",
+      "100Hz-2V"
+    ],
+    "paths": {
+      "in-T10-L10-D00/1f-1r": {
+        "path": [
+          "100Hz-1V"
+        ],
+        "spent": 0,
+        "witness": "100Hz-1V"
+      },
+      "in-T10-L10-D00/2f-1r": {
+        "path": [
+          "100Hz-1V"
+        ],
+        "spent": 0,
+        "witness": "100Hz-1V"
+      },
+      "in-T10-L10-D00/4f-1r": {
+        "path": [
+          "100Hz-1V"
+        ],
+        "spent": 0,
+        "witness": "100Hz-1V"
+      },
+      "out/2f-1r": {
+        "path": [
+          "100Hz-1V"
+        ],
+        "spent": 0,
+        "witness": "100Hz-1V"
+      },
+      "out/4f-1r": {
+        "path": [
+          "100Hz-1V"
+        ],
+        "spent": 0,
+        "witness": "100Hz-1V"
+      }
+    },
+    "spent": 0
+  },
+  "regular_pair": {
+    "application_miss": 1,
+    "legacy_blocked": 2
+  },
+  "source": "362e11ac1edafd62257df916c0d3012951fa4c85970d1e72e90d7d0ff3bf643d",
+  "suites": {
+    "in-T00-L10-D00": {
+      "outcomes": {
+        "1f-1r": "fail",
+        "2f-1r": "fail",
+        "4f-1r": "fail"
+      },
+      "paid": 0,
+      "settings": [
+        "100Hz-1V"
+      ],
+      "targets": []
+    },
+    "in-T10-L10-D00": {
+      "outcomes": {
+        "1f-1r": "fail",
+        "2f-1r": "fail",
+        "4f-1r": "fail"
+      },
+      "paid": 0,
+      "settings": [
+        "100Hz-1V"
+      ],
+      "targets": [
+        "1f-1r",
+        "2f-1r",
+        "4f-1r"
+      ]
+    },
+    "out": {
+      "outcomes": {
+        "1f-1r": "fail",
+        "2f-1r": "fail",
+        "4f-1r": "fail"
+      },
+      "paid": 0,
+      "settings": [
+        "100Hz-1V"
+      ],
+      "targets": [
+        "2f-1r",
+        "4f-1r"
+      ]
+    }
+  },
+  "total": {
+    "application_miss": 5,
+    "legacy_blocked": 4
+  }
+}

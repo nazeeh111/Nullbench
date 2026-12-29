@@ -1,0 +1,111 @@
+{
+  "pad6": {
+    "file": "Mini-circuits_VAT-6+.s2p",
+    "title": "6 dB attenuator",
+    "guard_db": 0.1,
+    "legacy_hz": [
+      600900000,
+      1200800000,
+      1800700000
+    ],
+    "bands": [
+      {
+        "label": "flat",
+        "lo": 100000000,
+        "hi": 6000000000,
+        "minimum_db": -6.5,
+        "maximum_db": -5.5
+      }
+    ]
+  },
+  "pad10": {
+    "file": "Mini-circuits_VAT-10+.s2p",
+    "title": "10 dB attenuator",
+    "guard_db": 0.1,
+    "legacy_hz": [
+      600900000,
+      1200800000,
+      1800700000
+    ],
+    "bands": [
+      {
+        "label": "flat",
+        "lo": 100000000,
+        "hi": 6000000000,
+        "minimum_db": -10.5,
+        "maximum_db": -9.5
+      }
+    ]
+  },
+  "bandpass": {
+    "file": "Murata_RF1419D.s2p",
+    "title": "403 MHz band-pass assembly",
+    "guard_db": 0.5,
+    "legacy_hz": [
+      343000000,
+      403000000,
+      463000000
+    ],
+    "bands": [
+      {
+        "label": "lower",
+        "lo": 303000000,
+        "hi": 398000000,
+        "minimum_db": -200,
+        "maximum_db": -30
+      },
+      {
+        "label": "channel",
+        "lo": 401000000,
+        "hi": 406000000,
+        "minimum_db": -3.5,
+        "maximum_db": 0
+      },
+      {
+        "label": "upper",
+        "lo": 408000000,
+        "hi": 503000000,
+        "minimum_db": -200,
+        "maximum_db": -30
+      }
+    ]
+  },
+  "isolation": {
+    "file": "Prototype_Isolation_SOLT.s2p",
+    "title": "Isolation without correction",
+    "guard_db": 1,
+    "legacy_hz": [
+      600900000,
+      1800700000,
+      3000500000
+    ],
+    "bands": [
+      {
+        "label": "isolation",
+        "lo": 100000000,
+        "hi": 6000000000,
+        "minimum_db": -200,
+        "maximum_db": -60
+      }
+    ]
+  },
+  "compensated": {
+    "file": "Prototype_Isolation_SOLT+iso.s2p",
+    "title": "Isolation with correction",
+    "guard_db": 1,
+    "legacy_hz": [
+      600900000,
+      1800700000,
+      3000500000
+    ],
+    "bands": [
+      {
+        "label": "isolation",
+        "lo": 100000000,
+        "hi": 6000000000,
+        "minimum_db": -200,
+        "maximum_db": -60
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Mini-circuits_VAT-10+.s2p": {
+    "blob": "8509d511676c2c052231ecc039e02b4471941dd5",
+    "sha256": "52c0294b2a24f3119de88d49fc64d6c0f69b42e6f77087c528b919acbe765eb3",
+    "source": "https://raw.githubusercontent.com/jankae/LibreVNA/c813f1c193f40e271c90a1124acc6b20f6c529ef/Documentation/Measurements/Mini-circuits_VAT-10+.s2p"
+  },
+  "Mini-circuits_VAT-6+.s2p": {
+    "blob": "aec2c0f5c014469760714985bfac192537b067f6",
+    "sha256": "5d679bdf0e58e19b8149624f41d6e332cad260360253723f95da4aab1c86a892",
+    "source": "https://raw.githubusercontent.com/jankae/LibreVNA/c813f1c193f40e271c90a1124acc6b20f6c529ef/Documentation/Measurements/Mini-circuits_VAT-6+.s2p"
+  },
+  "Murata_RF1419D.s2p": {
+    "blob": "3f90cf2832db8f7135303fa2253b98ac16df2671",
+    "sha256": "2189e434305316fa460bf11cafcf6e6031a5e0b2f713f0a9f1d01a4a18358851",
+    "source": "https://raw.githubusercontent.com/jankae/LibreVNA/c813f1c193f40e271c90a1124acc6b20f6c529ef/Documentation/Measurements/Murata_RF1419D.s2p"
+  },
+  "Prototype_Isolation_SOLT+iso.s2p": {
+    "blob": "e40b47230812613544a5d38abe6505bf186d56ac",
+    "sha256": "b4324cd135fd29ab5d50385be94868d660cc5b59b979a714a1d2e5e9a4e4340c",
+    "source": "https://raw.githubusercontent.com/jankae/LibreVNA/c813f1c193f40e271c90a1124acc6b20f6c529ef/Documentation/Measurements/Prototype_Isolation_SOLT+iso.s2p"
+  },
+  "Prototype_Isolation_SOLT.s2p": {
+    "blob": "73f51e901748ae99093f62807b9acf29ca379152",
+    "sha256": "326da02fe7012c171ce9e78b983e02f66ff1f2756fa021183e662fffa584a696",
+    "source": "https://raw.githubusercontent.com/jankae/LibreVNA/c813f1c193f40e271c90a1124acc6b20f6c529ef/Documentation/Measurements/Prototype_Isolation_SOLT.s2p"
+  }
+}

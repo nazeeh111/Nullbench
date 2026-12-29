@@ -1,0 +1,6428 @@
+{
+ "d0012c69ead4d": {
+  "status": "initial_failure"
+ },
+ "d0023103e3497": {
+  "status": "conforming_on_grid"
+ },
+ "d004b0fa6eed6": {
+  "status": "initial_failure"
+ },
+ "d008c887d77f9": {
+  "status": "initial_failure"
+ },
+ "d00ac507dbca5": {
+  "status": "initial_failure"
+ },
+ "d00e2e138cbbb": {
+  "status": "initial_failure"
+ },
+ "d01445310261d": {
+  "status": "initial_failure"
+ },
+ "d014c74cd6ee8": {
+  "status": "initial_failure"
+ },
+ "d01bc3810d1c9": {
+  "status": "initial_failure"
+ },
+ "d01bc474e0f1d": {
+  "status": "initial_failure"
+ },
+ "d01c710715b50": {
+  "status": "initial_failure"
+ },
+ "d0239d561c687": {
+  "status": "initial_failure"
+ },
+ "d02663f9e294b": {
+  "status": "initial_failure"
+ },
+ "d026e8481de91": {
+  "status": "initial_failure"
+ },
+ "d0276e79f2ba0": {
+  "status": "initial_failure"
+ },
+ "d027c3730e8f8": {
+  "status": "initial_failure"
+ },
+ "d031ba2e2e47c": {
+  "status": "initial_failure"
+ },
+ "d03350c14f0fd": {
+  "status": "initial_failure"
+ },
+ "d03bfa491fd64": {
+  "status": "initial_failure"
+ },
+ "d03c503a3e321": {
+  "status": "initial_failure"
+ },
+ "d03d1d7e38780": {
+  "status": "initial_failure"
+ },
+ "d03dc7181caea": {
+  "status": "initial_failure"
+ },
+ "d040c4b924858": {
+  "status": "initial_failure"
+ },
+ "d040da50127b0": {
+  "status": "initial_uncertain"
+ },
+ "d043425cd0315": {
+  "status": "initial_failure"
+ },
+ "d04396f0d933f": {
+  "status": "initial_failure"
+ },
+ "d044d2c74218b": {
+  "status": "initial_failure"
+ },
+ "d044f0e2230a9": {
+  "status": "initial_failure"
+ },
+ "d045344a24fc4": {
+  "status": "initial_failure"
+ },
+ "d04582baffd65": {
+  "status": "initial_failure"
+ },
+ "d048e89d2e331": {
+  "status": "initial_failure"
+ },
+ "d0494960d8ee0": {
+  "status": "initial_failure"
+ },
+ "d04952d8bce63": {
+  "status": "conforming_on_grid"
+ },
+ "d049c1058637e": {
+  "status": "initial_failure"
+ },
+ "d04abe657e956": {
+  "status": "initial_failure"
+ },
+ "d04c114653bf6": {
+  "status": "initial_failure"
+ },
+ "d04d90e91ddbd": {
+  "status": "initial_uncertain"
+ },
+ "d04e40ff488b3": {
+  "status": "initial_failure"
+ },
+ "d04f7de11cd11": {
+  "status": "initial_failure"
+ },
+ "d04f9ebe057be": {
+  "status": "initial_failure"
+ },
+ "d0544a0fe6bdc": {
+  "status": "initial_failure"
+ },
+ "d056226f87c21": {
+  "status": "initial_failure"
+ },
+ "d05bd682c0bce": {
+  "status": "initial_failure"
+ },
+ "d05df5d588b41": {
+  "status": "initial_failure"
+ },
+ "d060048898a94": {
+  "status": "initial_failure"
+ },
+ "d06006d872035": {
+  "status": "initial_failure"
+ },
+ "d06028f165162": {
+  "status": "initial_failure"
+ },
+ "d061a5c973ab8": {
+  "status": "initial_failure"
+ },
+ "d0690f8c67c19": {
+  "status": "conforming_on_grid"
+ },
+ "d06d12f9ddb90": {
+  "status": "initial_failure"
+ },
+ "d06dfcafed34a": {
+  "status": "unresolved"
+ },
+ "d0723946297ef": {
+  "status": "unresolved"
+ },
+ "d072e53c97c54": {
+  "beyond_q": false,
+  "forecast": true,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7424,
+   "clearance": 6.141518e-05,
+   "cost_us": 88085,
+   "gain": 1.03206141518,
+   "hz": 20571,
+   "recipe": "quick",
+   "ties": 5
+  }
+ },
+ "d07394d8a80ad": {
+  "status": "initial_failure"
+ },
+ "d078a7e7d1d5a": {
+  "status": "initial_failure"
+ },
+ "d079dd6c9a51e": {
+  "status": "initial_failure"
+ },
+ "d07b86b31f03c": {
+  "status": "initial_failure"
+ },
+ "d084f2d45206f": {
+  "status": "initial_failure"
+ },
+ "d086641526b29": {
+  "status": "initial_failure"
+ },
+ "d086fcc187784": {
+  "status": "initial_uncertain"
+ },
+ "d0881a15ef94a": {
+  "status": "initial_failure"
+ },
+ "d08c289e0bb35": {
+  "status": "initial_failure"
+ },
+ "d08f86d5f5e96": {
+  "status": "initial_failure"
+ },
+ "d090d2f816a3d": {
+  "status": "initial_failure"
+ },
+ "d090f8e759d63": {
+  "status": "initial_failure"
+ },
+ "d091454bcdde9": {
+  "status": "unresolved"
+ },
+ "d09166ecc26ad": {
+  "status": "initial_failure"
+ },
+ "d096493775a84": {
+  "status": "initial_failure"
+ },
+ "d098ab009196d": {
+  "status": "conforming_on_grid"
+ },
+ "d09c410c699f2": {
+  "status": "initial_failure"
+ },
+ "d09e01c3d0eaf": {
+  "status": "initial_failure"
+ },
+ "d09e2c5bd8344": {
+  "status": "initial_failure"
+ },
+ "d09fbe2af42a1": {
+  "status": "conforming_on_grid"
+ },
+ "d0a484eb00b1b": {
+  "status": "initial_failure"
+ },
+ "d0a652e622842": {
+  "status": "initial_failure"
+ },
+ "d0a8960edf032": {
+  "status": "initial_failure"
+ },
+ "d0ae7cb116ad8": {
+  "status": "initial_failure"
+ },
+ "d0af19258f6c5": {
+  "status": "initial_failure"
+ },
+ "d0b1a754605be": {
+  "status": "initial_failure"
+ },
+ "d0b2c6ddc7fa2": {
+  "status": "initial_failure"
+ },
+ "d0b48714ba00e": {
+  "status": "initial_failure"
+ },
+ "d0b48aa71dc33": {
+  "status": "initial_failure"
+ },
+ "d0bc557cfc094": {
+  "status": "initial_failure"
+ },
+ "d0c018babb035": {
+  "status": "initial_uncertain"
+ },
+ "d0c1c57808f2c": {
+  "status": "initial_failure"
+ },
+ "d0c2b1a5f324c": {
+  "status": "initial_failure"
+ },
+ "d0c3eb99cb950": {
+  "status": "initial_failure"
+ },
+ "d0c43a4241974": {
+  "status": "initial_failure"
+ },
+ "d0c44c8fb66fd": {
+  "status": "initial_failure"
+ },
+ "d0c532873610b": {
+  "status": "initial_failure"
+ },
+ "d0cb0fa3dd26d": {
+  "status": "initial_failure"
+ },
+ "d0cb696e27530": {
+  "status": "initial_failure"
+ },
+ "d0cbe1eff6a28": {
+  "status": "initial_failure"
+ },
+ "d0cbf48d0e630": {
+  "status": "initial_uncertain"
+ },
+ "d0ccc0f401bce": {
+  "status": "initial_failure"
+ },
+ "d0d16ad43eed5": {
+  "status": "initial_failure"
+ },
+ "d0d1cdb74eee4": {
+  "status": "initial_failure"
+ },
+ "d0d2448c40e86": {
+  "status": "initial_failure"
+ },
+ "d0d800ae10e55": {
+  "status": "initial_failure"
+ },
+ "d0d92e0d61d8e": {
+  "status": "initial_failure"
+ },
+ "d0db3e69b78ec": {
+  "status": "initial_failure"
+ },
+ "d0de0b6a85402": {
+  "status": "initial_failure"
+ },
+ "d0decfb079dad": {
+  "status": "initial_failure"
+ },
+ "d0e3d670f396d": {
+  "status": "initial_failure"
+ },
+ "d0e7e620a45fe": {
+  "status": "initial_failure"
+ },
+ "d0e82cd06e86f": {
+  "status": "initial_failure"
+ },
+ "d0ea9cb46631f": {
+  "status": "conforming_on_grid"
+ },
+ "d0ecf8af2f6bf": {
+  "status": "initial_uncertain"
+ },
+ "d0f0b948cb001": {
+  "status": "initial_failure"
+ },
+ "d0f33d7f8d31b": {
+  "status": "initial_failure"
+ },
+ "d0f4572a5a4b9": {
+  "status": "initial_failure"
+ },
+ "d0f57adc748ed": {
+  "status": "initial_failure"
+ },
+ "d0f7e9b10b135": {
+  "status": "conforming_on_grid"
+ },
+ "d0fb36f15e61a": {
+  "status": "initial_failure"
+ },
+ "d0fed21dc0fcb": {
+  "status": "initial_failure"
+ },
+ "d0ffc5097b0dd": {
+  "status": "initial_failure"
+ },
+ "d100b7554fb32": {
+  "status": "initial_failure"
+ },
+ "d1058d37198bd": {
+  "status": "initial_failure"
+ },
+ "d106951e68716": {
+  "status": "initial_failure"
+ },
+ "d10aa62c29765": {
+  "status": "initial_failure"
+ },
+ "d10b7527f5223": {
+  "status": "initial_failure"
+ },
+ "d10defde48f15": {
+  "status": "initial_failure"
+ },
+ "d10e448e08079": {
+  "status": "initial_failure"
+ },
+ "d113dee18472e": {
+  "status": "initial_failure"
+ },
+ "d11851a5902c0": {
+  "status": "initial_failure"
+ },
+ "d11b6a5d8259b": {
+  "status": "initial_failure"
+ },
+ "d11d792c1005b": {
+  "status": "initial_failure"
+ },
+ "d11ddcf45779f": {
+  "status": "initial_failure"
+ },
+ "d11f41708bef7": {
+  "status": "initial_failure"
+ },
+ "d12183a193659": {
+  "status": "initial_failure"
+ },
+ "d125871c49f48": {
+  "status": "initial_failure"
+ },
+ "d1259987d6739": {
+  "status": "initial_failure"
+ },
+ "d126509faf5cd": {
+  "status": "initial_failure"
+ },
+ "d12b6c9f9580c": {
+  "status": "initial_failure"
+ },
+ "d12cbf5c9c246": {
+  "status": "initial_uncertain"
+ },
+ "d12cc2ac1acf3": {
+  "status": "initial_failure"
+ },
+ "d12ecb8d6754f": {
+  "status": "initial_failure"
+ },
+ "d1309b937fb3c": {
+  "status": "initial_uncertain"
+ },
+ "d132ac3dca0f6": {
+  "status": "initial_failure"
+ },
+ "d133e04af77cb": {
+  "status": "initial_failure"
+ },
+ "d136704434859": {
+  "status": "initial_uncertain"
+ },
+ "d136c2339ec6a": {
+  "status": "initial_failure"
+ },
+ "d13a04e306123": {
+  "status": "initial_failure"
+ },
+ "d13ab7a470020": {
+  "status": "initial_failure"
+ },
+ "d14209df522af": {
+  "status": "initial_failure"
+ },
+ "d14846956c442": {
+  "status": "initial_failure"
+ },
+ "d14a2132aa9d6": {
+  "status": "initial_uncertain"
+ },
+ "d14b258562641": {
+  "status": "conforming_on_grid"
+ },
+ "d14b71ab9db5c": {
+  "status": "initial_failure"
+ },
+ "d14c6c14fa05d": {
+  "status": "unresolved"
+ },
+ "d14d7c64279bd": {
+  "status": "initial_failure"
+ },
+ "d154d961e0357": {
+  "status": "initial_failure"
+ },
+ "d157f07a2571d": {
+  "status": "initial_failure"
+ },
+ "d159b08cb3066": {
+  "status": "initial_failure"
+ },
+ "d15ea1b07342a": {
+  "status": "initial_failure"
+ },
+ "d1659ff45bffb": {
+  "status": "initial_failure"
+ },
+ "d169731e76f70": {
+  "status": "initial_failure"
+ },
+ "d16a3c449e466": {
+  "status": "conforming_on_grid"
+ },
+ "d16a7f5118f59": {
+  "status": "initial_failure"
+ },
+ "d16c76880c74e": {
+  "status": "initial_failure"
+ },
+ "d16e3cac4be50": {
+  "status": "initial_failure"
+ },
+ "d171904685f91": {
+  "status": "initial_failure"
+ },
+ "d1724f6f5a289": {
+  "status": "initial_failure"
+ },
+ "d1737772506be": {
+  "status": "initial_failure"
+ },
+ "d174de766a514": {
+  "status": "initial_failure"
+ },
+ "d175cb57ca854": {
+  "status": "initial_failure"
+ },
+ "d17605ea53e1d": {
+  "status": "initial_failure"
+ },
+ "d17789e559861": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 8125,
+   "clearance": 0.000528975673,
+   "cost_us": 88222,
+   "gain": 0.827471024327,
+   "hz": 19871,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "d1793434e3ba9": {
+  "status": "initial_failure"
+ },
+ "d179931c0ca31": {
+  "status": "initial_failure"
+ },
+ "d17df74627948": {
+  "status": "initial_failure"
+ },
+ "d17e8f80db503": {
+  "status": "initial_failure"
+ },
+ "d182c792f7a55": {
+  "status": "initial_failure"
+ },
+ "d18473bcf648e": {
+  "status": "initial_failure"
+ },
+ "d18d4d6a98803": {
+  "status": "initial_failure"
+ },
+ "d190c3165054d": {
+  "status": "initial_failure"
+ },
+ "d19533ac36479": {
+  "status": "initial_failure"
+ },
+ "d1974a721c56e": {
+  "status": "initial_failure"
+ },
+ "d1987f01111ea": {
+  "status": "initial_failure"
+ },
+ "d1a140413d93c": {
+  "status": "initial_failure"
+ },
+ "d1a3b87f5b347": {
+  "status": "initial_failure"
+ },
+ "d1a515e05c33a": {
+  "status": "initial_failure"
+ },
+ "d1a6be6900aa7": {
+  "status": "initial_failure"
+ },
+ "d1a758e292bff": {
+  "status": "initial_failure"
+ },
+ "d1ab131d0529c": {
+  "status": "initial_failure"
+ },
+ "d1b0864764ea0": {
+  "status": "initial_failure"
+ },
+ "d1b1296b64612": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 16396,
+   "clearance": 0.00073605471,
+   "cost_us": 91091,
+   "gain": 0.82726394529,
+   "hz": 11603,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "d1b2ad6d09032": {
+  "status": "initial_failure"
+ },
+ "d1b811ea1081f": {
+  "status": "initial_failure"
+ },
+ "d1bcefefe94c5": {
+  "status": "initial_failure"
+ },
+ "d1c16c08d7418": {
+  "status": "initial_failure"
+ },
+ "d1c241d26db75": {
+  "status": "initial_failure"
+ },
+ "d1c55e910fc34": {
+  "status": "initial_failure"
+ },
+ "d1c743205f13c": {
+  "status": "conforming_on_grid"
+ },
+ "d1cd3a9d921df": {
+  "status": "initial_failure"
+ },
+ "d1ce3f81d8696": {
+  "status": "initial_failure"
+ },
+ "d1cf0095e4aaa": {
+  "status": "initial_failure"
+ },
+ "d1cfdb380f88e": {
+  "status": "initial_failure"
+ },
+ "d1d5f1bed4765": {
+  "status": "initial_failure"
+ },
+ "d1d70dda7134a": {
+  "status": "initial_failure"
+ },
+ "d1d70e2345caa": {
+  "status": "initial_failure"
+ },
+ "d1d735bf37bce": {
+  "status": "conforming_on_grid"
+ },
+ "d1d75bea76c08": {
+  "status": "initial_failure"
+ },
+ "d1d77d08d7039": {
+  "status": "initial_failure"
+ },
+ "d1d7bfd552f0c": {
+  "status": "initial_failure"
+ },
+ "d1d9b9da1aa80": {
+  "status": "initial_failure"
+ },
+ "d1da3d1f8d485": {
+  "status": "initial_failure"
+ },
+ "d1dae53c72aa3": {
+  "status": "initial_failure"
+ },
+ "d1de82bb2acf0": {
+  "status": "initial_failure"
+ },
+ "d1e313e0c1292": {
+  "status": "initial_failure"
+ },
+ "d1e3cb3b94022": {
+  "status": "initial_failure"
+ },
+ "d1e7baaaec7c9": {
+  "status": "initial_failure"
+ },
+ "d1eacb7bb4d0a": {
+  "status": "conforming_on_grid"
+ },
+ "d1ebbc6ce5ea7": {
+  "status": "initial_failure"
+ },
+ "d1ec1857e7d62": {
+  "status": "initial_failure"
+ },
+ "d1edb449f3624": {
+  "status": "initial_failure"
+ },
+ "d1f44feb401cb": {
+  "status": "conforming_on_grid"
+ },
+ "d1f52b4ee6c1d": {
+  "status": "initial_failure"
+ },
+ "d1f7eef5ccd6f": {
+  "status": "unresolved"
+ },
+ "d1f935ba2f2b5": {
+  "status": "conforming_on_grid"
+ },
+ "d1fd8e6769ad7": {
+  "status": "initial_failure"
+ },
+ "d1fe0f7434013": {
+  "status": "initial_failure"
+ },
+ "d1fe38634639e": {
+  "status": "initial_failure"
+ },
+ "d2022bc535e65": {
+  "status": "initial_failure"
+ },
+ "d20462db496aa": {
+  "status": "initial_failure"
+ },
+ "d205015d5680a": {
+  "status": "initial_failure"
+ },
+ "d20501f6ff558": {
+  "status": "conforming_on_grid"
+ },
+ "d20913f4e7135": {
+  "status": "initial_failure"
+ },
+ "d20caae55f14c": {
+  "status": "unresolved"
+ },
+ "d20e22642bc9b": {
+  "status": "initial_failure"
+ },
+ "d210c91440304": {
+  "status": "initial_failure"
+ },
+ "d213e0daa30a8": {
+  "status": "initial_failure"
+ },
+ "d214258342782": {
+  "status": "initial_failure"
+ },
+ "d214dd4d75528": {
+  "status": "conforming_on_grid"
+ },
+ "d216240e28a01": {
+  "status": "initial_failure"
+ },
+ "d219478cdcee7": {
+  "status": "initial_failure"
+ },
+ "d21a71bd2bda0": {
+  "status": "initial_failure"
+ },
+ "d2216e7d31565": {
+  "status": "initial_failure"
+ },
+ "d221f52c3ae8e": {
+  "status": "conforming_on_grid"
+ },
+ "d2226c60b265e": {
+  "status": "unresolved"
+ },
+ "d225d665cf5d1": {
+  "status": "initial_failure"
+ },
+ "d2286759e7c26": {
+  "status": "initial_failure"
+ },
+ "d22af76cf6513": {
+  "status": "initial_uncertain"
+ },
+ "d22c4c7ecbc44": {
+  "status": "initial_failure"
+ },
+ "d22d7f72abcfb": {
+  "status": "initial_failure"
+ },
+ "d22ec7dd73876": {
+  "status": "initial_failure"
+ },
+ "d22fb28175e00": {
+  "status": "conforming_on_grid"
+ },
+ "d230a1c85fc29": {
+  "status": "initial_failure"
+ },
+ "d23269219fafa": {
+  "status": "initial_failure"
+ },
+ "d235d737ebf78": {
+  "status": "initial_failure"
+ },
+ "d23645c419798": {
+  "status": "initial_failure"
+ },
+ "d236ffc44ff71": {
+  "status": "initial_failure"
+ },
+ "d23944c5e2671": {
+  "status": "initial_failure"
+ },
+ "d23ac159d0c69": {
+  "status": "initial_failure"
+ },
+ "d23ae28137794": {
+  "status": "initial_failure"
+ },
+ "d23d922525385": {
+  "status": "initial_failure"
+ },
+ "d23de2ef72fb6": {
+  "status": "conforming_on_grid"
+ },
+ "d23e130e5f64b": {
+  "status": "initial_failure"
+ },
+ "d241d0ba314e2": {
+  "status": "initial_failure"
+ },
+ "d2445f48336fc": {
+  "status": "conforming_on_grid"
+ },
+ "d2478509ce078": {
+  "status": "initial_failure"
+ },
+ "d248a3f0c9864": {
+  "status": "conforming_on_grid"
+ },
+ "d24a6790bcbea": {
+  "status": "initial_failure"
+ },
+ "d24e8ca7d9ed1": {
+  "status": "initial_failure"
+ },
+ "d24f19da81775": {
+  "status": "initial_failure"
+ },
+ "d258877a47245": {
+  "status": "initial_failure"
+ },
+ "d25c3b422ab47": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 20692,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7259,
+   "clearance": 4.8076218e-05,
+   "cost_us": 88054,
+   "gain": 1.032048076218,
+   "hz": 20737,
+   "recipe": "quick",
+   "ties": 4
+  }
+ },
+ "d25dd0470f9f8": {
+  "status": "initial_failure"
+ },
+ "d25e6ad34be14": {
+  "status": "initial_failure"
+ },
+ "d262f0c3fd7c1": {
+  "status": "initial_failure"
+ },
+ "d267e3de06b47": {
+  "status": "initial_failure"
+ },
+ "d26cf2d5f81c1": {
+  "status": "initial_failure"
+ },
+ "d2703e894b024": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11553,
+   "clearance": 0.00035747405,
+   "cost_us": 89061,
+   "gain": 0.82764252595,
+   "hz": 16444,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d272697b2fc66": {
+  "status": "initial_failure"
+ },
+ "d272c8f716240": {
+  "status": "initial_uncertain"
+ },
+ "d274252f8ab92": {
+  "status": "initial_failure"
+ },
+ "d2742873561e6": {
+  "status": "initial_uncertain"
+ },
+ "d274384d72cc9": {
+  "status": "initial_uncertain"
+ },
+ "d27756f13d38e": {
+  "status": "initial_failure"
+ },
+ "d277c273fb097": {
+  "status": "initial_failure"
+ },
+ "d27964a091346": {
+  "status": "initial_failure"
+ },
+ "d27a2ad70513f": {
+  "status": "initial_failure"
+ },
+ "d27ae1c7abd3c": {
+  "status": "initial_failure"
+ },
+ "d27f6b667dd24": {
+  "status": "initial_failure"
+ },
+ "d28286ba8816c": {
+  "status": "initial_failure"
+ },
+ "d283383b4e426": {
+  "status": "initial_failure"
+ },
+ "d28a3bf995fa2": {
+  "status": "initial_uncertain"
+ },
+ "d28ca538d13f1": {
+  "status": "initial_uncertain"
+ },
+ "d29cf7812d4ff": {
+  "status": "initial_failure"
+ },
+ "d29dcc785467a": {
+  "status": "initial_failure"
+ },
+ "d2a12ecdfee41": {
+  "status": "initial_failure"
+ },
+ "d2a1c503796af": {
+  "status": "initial_failure"
+ },
+ "d2a248f133e89": {
+  "status": "initial_failure"
+ },
+ "d2aac1eeedf3f": {
+  "status": "initial_failure"
+ },
+ "d2af3180e1b33": {
+  "status": "initial_failure"
+ },
+ "d2afa8df2ef8f": {
+  "status": "initial_failure"
+ },
+ "d2b2a27739ff2": {
+  "status": "initial_failure"
+ },
+ "d2b99bea81b3a": {
+  "status": "initial_failure"
+ },
+ "d2b9f50e69382": {
+  "status": "initial_failure"
+ },
+ "d2bc46fa58260": {
+  "status": "initial_failure"
+ },
+ "d2be5e4451b66": {
+  "status": "initial_failure"
+ },
+ "d2beda45e9ff7": {
+  "status": "initial_failure"
+ },
+ "d2bee12bee413": {
+  "status": "initial_failure"
+ },
+ "d2c093669c4b3": {
+  "status": "initial_uncertain"
+ },
+ "d2c24014c7080": {
+  "status": "initial_failure"
+ },
+ "d2c3fc854e857": {
+  "status": "initial_failure"
+ },
+ "d2c51b21cdfb3": {
+  "status": "initial_failure"
+ },
+ "d2c6efda598ae": {
+  "status": "initial_failure"
+ },
+ "d2cbb6c1f46b9": {
+  "status": "initial_failure"
+ },
+ "d2cfe5dee9d56": {
+  "status": "initial_failure"
+ },
+ "d2d49be479ae5": {
+  "status": "initial_failure"
+ },
+ "d2d52aa29cf0b": {
+  "status": "initial_failure"
+ },
+ "d2d72d5d2d062": {
+  "status": "initial_failure"
+ },
+ "d2d9429e07c1c": {
+  "status": "conforming_on_grid"
+ },
+ "d2de56db3b6ea": {
+  "status": "initial_failure"
+ },
+ "d2e1e772b0877": {
+  "status": "initial_failure"
+ },
+ "d2e3d3b8a3014": {
+  "status": "initial_failure"
+ },
+ "d2e63f43d2d77": {
+  "status": "initial_failure"
+ },
+ "d2e736064cf90": {
+  "status": "initial_uncertain"
+ },
+ "d2eafe0b47669": {
+  "status": "initial_failure"
+ },
+ "d2eb04dd0c73f": {
+  "status": "initial_failure"
+ },
+ "d2eb7f77119d5": {
+  "status": "initial_failure"
+ },
+ "d2edd32848f73": {
+  "status": "initial_failure"
+ },
+ "d2f1708204b47": {
+  "status": "initial_failure"
+ },
+ "d2f38ff4ac7c4": {
+  "status": "initial_failure"
+ },
+ "d2f484eec7972": {
+  "status": "initial_failure"
+ },
+ "d2f9bcdb588c1": {
+  "status": "initial_failure"
+ },
+ "d2f9f6fe10262": {
+  "status": "initial_failure"
+ },
+ "d2fb70cf5e136": {
+  "status": "initial_failure"
+ },
+ "d302a4221681b": {
+  "status": "initial_failure"
+ },
+ "d303bc5b050fb": {
+  "status": "initial_failure"
+ },
+ "d304a7fd748da": {
+  "status": "initial_failure"
+ },
+ "d304e153bf9c2": {
+  "status": "initial_failure"
+ },
+ "d30928aa8f901": {
+  "status": "initial_failure"
+ },
+ "d30957a16a715": {
+  "status": "initial_failure"
+ },
+ "d313dcce66dde": {
+  "status": "initial_failure"
+ },
+ "d315810ddef4f": {
+  "status": "initial_failure"
+ },
+ "d31701f31af58": {
+  "status": "initial_failure"
+ },
+ "d3180e4b9aac7": {
+  "status": "initial_uncertain"
+ },
+ "d319021cc7b77": {
+  "status": "initial_failure"
+ },
+ "d31a33b4d8990": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 24248,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 24248,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 3751,
+   "clearance": 0.000475533164,
+   "cost_us": 85398,
+   "gain": 0.827524466836,
+   "hz": 24243,
+   "recipe": "quick",
+   "ties": 6
+  }
+ },
+ "d31b1a51e33db": {
+  "status": "unresolved"
+ },
+ "d31ba2fea225a": {
+  "status": "conforming_on_grid"
+ },
+ "d31d7dbfdd400": {
+  "status": "initial_failure"
+ },
+ "d321371cbef7d": {
+  "status": "initial_failure"
+ },
+ "d3225aa23b3e9": {
+  "status": "initial_failure"
+ },
+ "d32348fafab01": {
+  "status": "initial_failure"
+ },
+ "d323f21f6f123": {
+  "status": "initial_failure"
+ },
+ "d3260257e1e07": {
+  "status": "initial_failure"
+ },
+ "d3279b43e28fa": {
+  "status": "initial_failure"
+ },
+ "d328f35c7cf97": {
+  "status": "initial_failure"
+ },
+ "d32990f6bac18": {
+  "status": "initial_failure"
+ },
+ "d32a57f392740": {
+  "status": "initial_failure"
+ },
+ "d3315d18b2f21": {
+  "status": "initial_failure"
+ },
+ "d3396631d76b1": {
+  "status": "initial_failure"
+ },
+ "d33a7f5858d9b": {
+  "status": "initial_uncertain"
+ },
+ "d33ae7c5d648b": {
+  "status": "initial_failure"
+ },
+ "d33b47b0fa661": {
+  "status": "initial_failure"
+ },
+ "d33b947e4fb48": {
+  "status": "initial_failure"
+ },
+ "d33e563ccd478": {
+  "status": "initial_failure"
+ },
+ "d33ec1fa72f11": {
+  "status": "initial_failure"
+ },
+ "d33f6b3df6685": {
+  "status": "initial_uncertain"
+ },
+ "d34118bac0dbf": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 8135,
+   "clearance": 0.001366598754,
+   "cost_us": 88224,
+   "gain": 0.826633401246,
+   "hz": 19861,
+   "recipe": "quick",
+   "ties": 4
+  }
+ },
+ "d342623858e91": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 16381,
+   "clearance": 0.000320542614,
+   "cost_us": 91082,
+   "gain": 0.827679457386,
+   "hz": 11618,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "d3432c9389844": {
+  "status": "initial_failure"
+ },
+ "d343cc59a15cf": {
+  "status": "initial_failure"
+ },
+ "d344d60e0e2ad": {
+  "status": "initial_uncertain"
+ },
+ "d3517fc016f55": {
+  "status": "initial_failure"
+ },
+ "d353448676a19": {
+  "status": "initial_failure"
+ },
+ "d3547be45aa58": {
+  "status": "initial_failure"
+ },
+ "d356c56ef2568": {
+  "status": "unresolved"
+ },
+ "d35715fd395b0": {
+  "status": "initial_failure"
+ },
+ "d358bc131273b": {
+  "status": "initial_failure"
+ },
+ "d359ed4d57592": {
+  "status": "initial_failure"
+ },
+ "d35a77bc0ca8c": {
+  "status": "initial_failure"
+ },
+ "d35b8694b3f18": {
+  "status": "initial_uncertain"
+ },
+ "d35db1562bbad": {
+  "status": "initial_failure"
+ },
+ "d3635d1380d7f": {
+  "status": "initial_failure"
+ },
+ "d363882bd7443": {
+  "status": "initial_failure"
+ },
+ "d3648cbae6320": {
+  "status": "initial_failure"
+ },
+ "d364e871873ea": {
+  "status": "initial_failure"
+ },
+ "d365d3769a430": {
+  "status": "initial_failure"
+ },
+ "d367282a9c8c7": {
+  "status": "initial_failure"
+ },
+ "d368d0d0e7cdd": {
+  "status": "initial_failure"
+ },
+ "d368d6596a250": {
+  "status": "initial_failure"
+ },
+ "d368ea8340311": {
+  "status": "initial_failure"
+ },
+ "d36af6b7bc743": {
+  "status": "initial_failure"
+ },
+ "d36b00b74342c": {
+  "status": "initial_failure"
+ },
+ "d36ce4bbfd126": {
+  "status": "initial_uncertain"
+ },
+ "d36dbbf23f4c7": {
+  "status": "initial_failure"
+ },
+ "d37ed92f54f35": {
+  "status": "initial_failure"
+ },
+ "d3807780bc76e": {
+  "status": "initial_failure"
+ },
+ "d383213798f91": {
+  "status": "initial_failure"
+ },
+ "d386c02165628": {
+  "status": "initial_failure"
+ },
+ "d38887008aea6": {
+  "status": "initial_failure"
+ },
+ "d389d7fcbf116": {
+  "status": "initial_failure"
+ },
+ "d38c4b3e9a6ca": {
+  "status": "initial_failure"
+ },
+ "d38ee2c0f49fd": {
+  "status": "initial_failure"
+ },
+ "d39484a029fb1": {
+  "status": "initial_failure"
+ },
+ "d394c12f3cd29": {
+  "status": "initial_failure"
+ },
+ "d399812e2a14c": {
+  "status": "initial_failure"
+ },
+ "d39c7985ee8ed": {
+  "status": "initial_failure"
+ },
+ "d39d24f23e119": {
+  "status": "initial_failure"
+ },
+ "d3a3fb616d290": {
+  "status": "initial_failure"
+ },
+ "d3a4ac0997ddb": {
+  "status": "initial_failure"
+ },
+ "d3a6ad5e472ac": {
+  "status": "conforming_on_grid"
+ },
+ "d3aa0699f3466": {
+  "status": "initial_failure"
+ },
+ "d3adf4900cc72": {
+  "status": "initial_failure"
+ },
+ "d3ae883233542": {
+  "status": "initial_failure"
+ },
+ "d3b4c9c33d141": {
+  "status": "initial_failure"
+ },
+ "d3b71654e4e67": {
+  "status": "initial_failure"
+ },
+ "d3b734862e7cb": {
+  "status": "initial_failure"
+ },
+ "d3b776616104c": {
+  "status": "conforming_on_grid"
+ },
+ "d3b7ed427ad02": {
+  "status": "initial_failure"
+ },
+ "d3b80eda34462": {
+  "status": "initial_failure"
+ },
+ "d3bad7e4fe362": {
+  "status": "initial_uncertain"
+ },
+ "d3baef356533e": {
+  "status": "initial_failure"
+ },
+ "d3c25efab410f": {
+  "status": "initial_failure"
+ },
+ "d3c33dc1f1805": {
+  "status": "initial_failure"
+ },
+ "d3c8c9567e020": {
+  "status": "unresolved"
+ },
+ "d3c937d3b6292": {
+  "status": "initial_failure"
+ },
+ "d3ce693c305cb": {
+  "status": "initial_failure"
+ },
+ "d3cea81756ef8": {
+  "status": "initial_failure"
+ },
+ "d3d59cdf5fc30": {
+  "status": "initial_failure"
+ },
+ "d3db14edfeb4e": {
+  "status": "initial_failure"
+ },
+ "d3dc257b5a585": {
+  "status": "initial_failure"
+ },
+ "d3ddd78c55b4b": {
+  "status": "initial_failure"
+ },
+ "d3de3fff8ba46": {
+  "status": "initial_failure"
+ },
+ "d3dedc521e4ce": {
+  "status": "initial_failure"
+ },
+ "d3e88d94d5242": {
+  "status": "initial_failure"
+ },
+ "d3e910fceee6e": {
+  "status": "initial_failure"
+ },
+ "d3f38d07cc20e": {
+  "beyond_q": false,
+  "forecast": true,
+  "joint": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7773,
+   "clearance": 3.0792509e-05,
+   "cost_us": 88152,
+   "gain": 1.032030792509,
+   "hz": 20223,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "d3f4621b9bfde": {
+  "status": "initial_failure"
+ },
+ "d3f4fbac1d740": {
+  "status": "initial_failure"
+ },
+ "d3f624f0f585d": {
+  "status": "initial_failure"
+ },
+ "d3f751cac4713": {
+  "status": "initial_failure"
+ },
+ "d3f8cb21b392a": {
+  "status": "conforming_on_grid"
+ },
+ "d3f9964ba6da1": {
+  "status": "initial_failure"
+ },
+ "d3fcd41642469": {
+  "status": "conforming_on_grid"
+ },
+ "d400c91acf84e": {
+  "status": "initial_uncertain"
+ },
+ "d404b21d035fc": {
+  "status": "initial_failure"
+ },
+ "d40a7b99b697e": {
+  "status": "initial_failure"
+ },
+ "d40b1642eed45": {
+  "status": "initial_failure"
+ },
+ "d40beafa8635b": {
+  "status": "unresolved"
+ },
+ "d40f224f908d9": {
+  "status": "initial_failure"
+ },
+ "d4115e229ba36": {
+  "status": "initial_failure"
+ },
+ "d4138a9ebab76": {
+  "status": "initial_uncertain"
+ },
+ "d413cbd723f6e": {
+  "status": "initial_failure"
+ },
+ "d416e72514d4c": {
+  "status": "initial_failure"
+ },
+ "d417f69120611": {
+  "status": "initial_uncertain"
+ },
+ "d418b00e63404": {
+  "status": "initial_failure"
+ },
+ "d4198e9e092e1": {
+  "status": "initial_failure"
+ },
+ "d41997c107958": {
+  "status": "initial_failure"
+ },
+ "d41adc8c85d76": {
+  "status": "initial_failure"
+ },
+ "d41b3539c83ac": {
+  "status": "initial_failure"
+ },
+ "d41da0b783e8a": {
+  "status": "initial_failure"
+ },
+ "d41f32af965db": {
+  "status": "initial_failure"
+ },
+ "d41f38d09e2ce": {
+  "status": "initial_failure"
+ },
+ "d420eeb4ad896": {
+  "status": "initial_failure"
+ },
+ "d420f6c854ac9": {
+  "status": "initial_failure"
+ },
+ "d422f28005bd7": {
+  "status": "initial_failure"
+ },
+ "d42a4c1da5f7c": {
+  "status": "initial_failure"
+ },
+ "d42a92958701d": {
+  "status": "initial_failure"
+ },
+ "d42b4620d58d9": {
+  "status": "conforming_on_grid"
+ },
+ "d42bb5001ac59": {
+  "status": "initial_failure"
+ },
+ "d42be90b5919a": {
+  "status": "initial_failure"
+ },
+ "d42bf8227b6d5": {
+  "status": "initial_failure"
+ },
+ "d42ca7dfef9a4": {
+  "status": "initial_failure"
+ },
+ "d42d287f2847f": {
+  "status": "initial_failure"
+ },
+ "d42ef94056e14": {
+  "status": "initial_failure"
+ },
+ "d42f45725fc38": {
+  "status": "initial_failure"
+ },
+ "d42f5ffea0b7a": {
+  "status": "initial_failure"
+ },
+ "d4324d90c0e41": {
+  "status": "initial_failure"
+ },
+ "d434cb71046fe": {
+  "status": "initial_uncertain"
+ },
+ "d4376aa4dbf40": {
+  "status": "initial_failure"
+ },
+ "d4388dcdf404c": {
+  "status": "initial_failure"
+ },
+ "d439cd1c98363": {
+  "status": "initial_failure"
+ },
+ "d43cc65679e0d": {
+  "status": "initial_failure"
+ },
+ "d4428da32791d": {
+  "status": "initial_failure"
+ },
+ "d44336368f58a": {
+  "status": "initial_failure"
+ },
+ "d4435fd9c1d9e": {
+  "status": "initial_failure"
+ },
+ "d443ecd7809e1": {
+  "status": "initial_failure"
+ },
+ "d4446016c74cf": {
+  "status": "unresolved"
+ },
+ "d447710652a33": {
+  "status": "initial_failure"
+ },
+ "d449324387a06": {
+  "status": "initial_failure"
+ },
+ "d44b7e3e4c6c7": {
+  "status": "initial_failure"
+ },
+ "d44c8df631b6d": {
+  "status": "initial_failure"
+ },
+ "d44e6422c00e8": {
+  "status": "initial_failure"
+ },
+ "d44f14a062b0e": {
+  "status": "initial_failure"
+ },
+ "d44f3a32483a7": {
+  "status": "conforming_on_grid"
+ },
+ "d45048acc75e9": {
+  "status": "initial_failure"
+ },
+ "d451ae571fac2": {
+  "status": "conforming_on_grid"
+ },
+ "d4527226f47e8": {
+  "status": "initial_failure"
+ },
+ "d45491b1dbaef": {
+  "status": "unresolved"
+ },
+ "d45cb8b1b01b5": {
+  "status": "initial_failure"
+ },
+ "d45edead3674c": {
+  "status": "initial_failure"
+ },
+ "d45fa88bf6f13": {
+  "status": "initial_failure"
+ },
+ "d4608837f3c67": {
+  "status": "initial_failure"
+ },
+ "d461ac90dee5e": {
+  "status": "initial_failure"
+ },
+ "d466afaca5f01": {
+  "status": "initial_uncertain"
+ },
+ "d466f23dcb27f": {
+  "status": "initial_failure"
+ },
+ "d46a4f866132f": {
+  "status": "initial_failure"
+ },
+ "d46ad7f7e7951": {
+  "status": "initial_failure"
+ },
+ "d46bcde6e1a44": {
+  "status": "initial_failure"
+ },
+ "d46d32a580024": {
+  "status": "conforming_on_grid"
+ },
+ "d46e503b66110": {
+  "status": "initial_failure"
+ },
+ "d47229c37d426": {
+  "status": "initial_failure"
+ },
+ "d472c515b48f1": {
+  "status": "initial_failure"
+ },
+ "d47359325a459": {
+  "status": "initial_failure"
+ },
+ "d4746374f2b6a": {
+  "status": "initial_failure"
+ },
+ "d47a2b6fb2611": {
+  "status": "unresolved"
+ },
+ "d47cff66e2bae": {
+  "status": "initial_failure"
+ },
+ "d483c46bdc961": {
+  "status": "initial_failure"
+ },
+ "d48865e49c742": {
+  "status": "initial_failure"
+ },
+ "d489efc503c1b": {
+  "status": "initial_failure"
+ },
+ "d48bfc0fc1e8d": {
+  "status": "initial_failure"
+ },
+ "d48da2e081756": {
+  "status": "initial_failure"
+ },
+ "d48e30d818b29": {
+  "status": "initial_failure"
+ },
+ "d48eb84e535fb": {
+  "status": "initial_failure"
+ },
+ "d493868a142f3": {
+  "status": "initial_failure"
+ },
+ "d4950663adf1c": {
+  "status": "initial_failure"
+ },
+ "d4952e07c5fd7": {
+  "status": "initial_failure"
+ },
+ "d49883b5ea521": {
+  "status": "initial_uncertain"
+ },
+ "d4994066ef60d": {
+  "status": "initial_uncertain"
+ },
+ "d4997d5af66df": {
+  "status": "initial_failure"
+ },
+ "d49cd8d3a2907": {
+  "status": "initial_failure"
+ },
+ "d49d7d376520a": {
+  "status": "initial_failure"
+ },
+ "d4a2410bc58af": {
+  "status": "initial_failure"
+ },
+ "d4a6909fe9a26": {
+  "status": "initial_failure"
+ },
+ "d4a6d813e4575": {
+  "status": "initial_failure"
+ },
+ "d4aaaa64d641a": {
+  "status": "initial_failure"
+ },
+ "d4ac6e8ab82be": {
+  "status": "initial_failure"
+ },
+ "d4acc788d36c8": {
+  "status": "initial_failure"
+ },
+ "d4aec3c1f2613": {
+  "status": "initial_failure"
+ },
+ "d4b02b9ffbe2d": {
+  "status": "initial_failure"
+ },
+ "d4b0a8f51ae43": {
+  "status": "conforming_on_grid"
+ },
+ "d4b6e1954f5f9": {
+  "status": "initial_failure"
+ },
+ "d4bb12c0b4488": {
+  "status": "conforming_on_grid"
+ },
+ "d4bc067a863f9": {
+  "status": "initial_failure"
+ },
+ "d4bd1b6bfc6c9": {
+  "status": "initial_failure"
+ },
+ "d4be77bf752b8": {
+  "status": "conforming_on_grid"
+ },
+ "d4bf277835424": {
+  "status": "initial_failure"
+ },
+ "d4c0c704866a1": {
+  "status": "initial_failure"
+ },
+ "d4c1b00b756e8": {
+  "status": "initial_failure"
+ },
+ "d4c31974d86d2": {
+  "status": "initial_failure"
+ },
+ "d4c3a82879e4b": {
+  "status": "initial_failure"
+ },
+ "d4c47c33ff6e6": {
+  "status": "initial_failure"
+ },
+ "d4c66a134c23a": {
+  "status": "initial_failure"
+ },
+ "d4c89a7a588b1": {
+  "status": "initial_failure"
+ },
+ "d4d108332e6c4": {
+  "status": "initial_failure"
+ },
+ "d4d2cd5c1eacc": {
+  "status": "initial_failure"
+ },
+ "d4d34601a3a8a": {
+  "status": "initial_failure"
+ },
+ "d4d47240325af": {
+  "status": "initial_failure"
+ },
+ "d4d62e0d68cd7": {
+  "status": "initial_failure"
+ },
+ "d4d6618295c64": {
+  "status": "initial_failure"
+ },
+ "d4e0e5bb273d9": {
+  "status": "initial_failure"
+ },
+ "d4e571cd2787b": {
+  "status": "initial_failure"
+ },
+ "d4e57e535442f": {
+  "status": "initial_failure"
+ },
+ "d4e7d933e1623": {
+  "status": "initial_failure"
+ },
+ "d4e87836a2e6f": {
+  "status": "conforming_on_grid"
+ },
+ "d4e90a44aa7e0": {
+  "status": "initial_failure"
+ },
+ "d4eae911dc147": {
+  "status": "initial_failure"
+ },
+ "d4ede37a3db8e": {
+  "status": "initial_failure"
+ },
+ "d4f13fce67d4a": {
+  "status": "initial_uncertain"
+ },
+ "d4f19e43c772b": {
+  "status": "initial_failure"
+ },
+ "d4f215c7a5ff0": {
+  "status": "initial_failure"
+ },
+ "d4fc6a6b8542b": {
+  "status": "conforming_on_grid"
+ },
+ "d4feb52a36551": {
+  "status": "initial_failure"
+ },
+ "d5023cf57a894": {
+  "status": "initial_failure"
+ },
+ "d502d9ac1810d": {
+  "status": "initial_failure"
+ },
+ "d50566bcce02a": {
+  "status": "initial_failure"
+ },
+ "d5081405f4442": {
+  "status": "initial_failure"
+ },
+ "d5089014f79ae": {
+  "status": "initial_failure"
+ },
+ "d50ad537bfa0f": {
+  "status": "initial_failure"
+ },
+ "d50c3ce976094": {
+  "status": "initial_failure"
+ },
+ "d5120649691c7": {
+  "status": "initial_uncertain"
+ },
+ "d5125124b2eae": {
+  "status": "initial_failure"
+ },
+ "d512e01f71e9c": {
+  "status": "initial_failure"
+ },
+ "d5152a66880ff": {
+  "status": "initial_failure"
+ },
+ "d51549ddffb8e": {
+  "status": "initial_failure"
+ },
+ "d516b5aa47cc3": {
+  "status": "initial_uncertain"
+ },
+ "d5186b6ab42c8": {
+  "status": "initial_failure"
+ },
+ "d52285d7f813a": {
+  "status": "initial_failure"
+ },
+ "d52414647ebcf": {
+  "status": "conforming_on_grid"
+ },
+ "d524adaa19c88": {
+  "status": "initial_failure"
+ },
+ "d524c66c4107f": {
+  "status": "initial_failure"
+ },
+ "d526ac6f56c6c": {
+  "status": "initial_failure"
+ },
+ "d52801044137e": {
+  "status": "initial_failure"
+ },
+ "d52faf318f493": {
+  "status": "initial_failure"
+ },
+ "d52fd95944e8c": {
+  "beyond_q": false,
+  "forecast": true,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 20692,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7307,
+   "clearance": 7.0219429e-05,
+   "cost_us": 88063,
+   "gain": 1.032070219429,
+   "hz": 20688,
+   "recipe": "quick",
+   "ties": 5
+  }
+ },
+ "d5319897ef25d": {
+  "status": "initial_uncertain"
+ },
+ "d531c012b4e62": {
+  "status": "initial_failure"
+ },
+ "d532ab8f797ff": {
+  "status": "initial_failure"
+ },
+ "d535a525646f9": {
+  "status": "conforming_on_grid"
+ },
+ "d5378605d9059": {
+  "status": "initial_failure"
+ },
+ "d53ae4db7429c": {
+  "status": "initial_failure"
+ },
+ "d53b6477d5801": {
+  "status": "initial_failure"
+ },
+ "d53b6d7f5432c": {
+  "status": "initial_failure"
+ },
+ "d53e6f2282014": {
+  "status": "initial_failure"
+ },
+ "d542c434d7173": {
+  "status": "initial_failure"
+ },
+ "d5430a852f667": {
+  "status": "initial_failure"
+ },
+ "d543b0746fbcc": {
+  "status": "initial_failure"
+ },
+ "d54535c7a2911": {
+  "status": "initial_failure"
+ },
+ "d5456bb81ccba": {
+  "status": "initial_failure"
+ },
+ "d5464e13f790a": {
+  "status": "initial_failure"
+ },
+ "d5480deaedca7": {
+  "status": "initial_failure"
+ },
+ "d548a5036f47a": {
+  "status": "initial_failure"
+ },
+ "d54bb05d922a3": {
+  "status": "conforming_on_grid"
+ },
+ "d54d1553c6ca2": {
+  "status": "initial_failure"
+ },
+ "d54dde560cc86": {
+  "status": "initial_failure"
+ },
+ "d54ffe0e82e0a": {
+  "status": "initial_failure"
+ },
+ "d5517f3f048d0": {
+  "status": "initial_failure"
+ },
+ "d5548b533eca7": {
+  "status": "initial_failure"
+ },
+ "d559768b66ac2": {
+  "status": "initial_failure"
+ },
+ "d559853ec0c41": {
+  "status": "initial_failure"
+ },
+ "d55a144722ba9": {
+  "status": "initial_failure"
+ },
+ "d55ac83a60080": {
+  "status": "initial_failure"
+ },
+ "d55bb779e1b4f": {
+  "status": "initial_failure"
+ },
+ "d55d1f50a6388": {
+  "status": "initial_failure"
+ },
+ "d55eade9d6dd7": {
+  "status": "initial_failure"
+ },
+ "d562467a25c28": {
+  "status": "initial_failure"
+ },
+ "d566b5c0cc1d1": {
+  "status": "initial_failure"
+ },
+ "d5680a89f7266": {
+  "status": "initial_failure"
+ },
+ "d5694730e8fba": {
+  "status": "initial_failure"
+ },
+ "d5723b20ded7f": {
+  "status": "initial_failure"
+ },
+ "d57255605630b": {
+  "status": "initial_failure"
+ },
+ "d5730010196ff": {
+  "status": "initial_failure"
+ },
+ "d57558f49de47": {
+  "status": "conforming_on_grid"
+ },
+ "d576323806f24": {
+  "status": "conforming_on_grid"
+ },
+ "d57673a203fdd": {
+  "status": "initial_failure"
+ },
+ "d57a832b903f1": {
+  "status": "initial_failure"
+ },
+ "d57aa3aa3e5cb": {
+  "status": "initial_failure"
+ },
+ "d57eb2e3f238f": {
+  "status": "conforming_on_grid"
+ },
+ "d585541e490bf": {
+  "status": "initial_failure"
+ },
+ "d5855a5458a99": {
+  "status": "initial_failure"
+ },
+ "d5868c1b2e544": {
+  "status": "initial_failure"
+ },
+ "d5870e53a2f02": {
+  "status": "conforming_on_grid"
+ },
+ "d58b3acf3d8da": {
+  "status": "initial_uncertain"
+ },
+ "d58b3c2476544": {
+  "status": "initial_failure"
+ },
+ "d58b78dcf11b6": {
+  "status": "initial_failure"
+ },
+ "d58e167010e68": {
+  "status": "initial_failure"
+ },
+ "d591185c7652e": {
+  "status": "initial_failure"
+ },
+ "d594a3ba64dbd": {
+  "status": "initial_failure"
+ },
+ "d595b5ef39d3d": {
+  "status": "initial_failure"
+ },
+ "d59602cdb86c1": {
+  "status": "initial_failure"
+ },
+ "d59872a238344": {
+  "status": "initial_failure"
+ },
+ "d59d881d52b1c": {
+  "status": "initial_uncertain"
+ },
+ "d5a07d5c72810": {
+  "status": "initial_uncertain"
+ },
+ "d5a3d6f8fe61a": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 14302,
+   "clearance": 7.2272216e-05,
+   "cost_us": 90037,
+   "gain": 0.827927727784,
+   "hz": 13697,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d5a455a3769ef": {
+  "status": "initial_failure"
+ },
+ "d5a6768f421b1": {
+  "status": "initial_failure"
+ },
+ "d5abefeaa1248": {
+  "status": "initial_failure"
+ },
+ "d5ac529bbb736": {
+  "status": "unresolved"
+ },
+ "d5ad86cf6f176": {
+  "status": "initial_failure"
+ },
+ "d5b5ddd175425": {
+  "status": "initial_failure"
+ },
+ "d5b7ac85bb667": {
+  "status": "conforming_on_grid"
+ },
+ "d5bdacec7e59b": {
+  "status": "initial_failure"
+ },
+ "d5c068d3b993f": {
+  "status": "initial_failure"
+ },
+ "d5c0e4114e253": {
+  "status": "initial_failure"
+ },
+ "d5c253e7b2c52": {
+  "status": "initial_failure"
+ },
+ "d5c526f368816": {
+  "status": "initial_failure"
+ },
+ "d5c7def0c4a02": {
+  "status": "unresolved"
+ },
+ "d5c8be60fbc1a": {
+  "status": "initial_failure"
+ },
+ "d5ca2136acb39": {
+  "status": "initial_failure"
+ },
+ "d5ccee32f8b41": {
+  "status": "initial_failure"
+ },
+ "d5cf168d2a7ff": {
+  "status": "initial_failure"
+ },
+ "d5d022b465db3": {
+  "status": "initial_failure"
+ },
+ "d5d1bdc9b33fb": {
+  "status": "initial_failure"
+ },
+ "d5d57fcefa40e": {
+  "status": "initial_failure"
+ },
+ "d5d5b1a83f283": {
+  "status": "initial_failure"
+ },
+ "d5d6ff75f1c73": {
+  "status": "initial_failure"
+ },
+ "d5d8c86a5b344": {
+  "status": "initial_failure"
+ },
+ "d5d94780f084f": {
+  "status": "initial_failure"
+ },
+ "d5d996e0468a7": {
+  "status": "initial_failure"
+ },
+ "d5dd798ca909d": {
+  "status": "initial_uncertain"
+ },
+ "d5e4a15783f42": {
+  "status": "initial_failure"
+ },
+ "d5e525c4dacca": {
+  "status": "initial_failure"
+ },
+ "d5e6857452b4b": {
+  "status": "initial_failure"
+ },
+ "d5e6c19d7c225": {
+  "status": "initial_failure"
+ },
+ "d5e76028b9ace": {
+  "status": "initial_failure"
+ },
+ "d5e76deb80d5a": {
+  "status": "initial_failure"
+ },
+ "d5ebbcbd45f5a": {
+  "status": "initial_uncertain"
+ },
+ "d5ec3b5d2786e": {
+  "status": "initial_uncertain"
+ },
+ "d5ee36e7d4e91": {
+  "status": "initial_failure"
+ },
+ "d5f07536bc2e8": {
+  "status": "initial_failure"
+ },
+ "d5f3fec69a24a": {
+  "status": "initial_failure"
+ },
+ "d5f8613501910": {
+  "status": "initial_failure"
+ },
+ "d5fa483dc52ca": {
+  "status": "initial_failure"
+ },
+ "d5faefa0dffcb": {
+  "status": "conforming_on_grid"
+ },
+ "d5fb55936471b": {
+  "status": "initial_failure"
+ },
+ "d5fcea8cde2d9": {
+  "status": "conforming_on_grid"
+ },
+ "d5fd773e029ed": {
+  "status": "initial_failure"
+ },
+ "d600b631b1aef": {
+  "status": "initial_failure"
+ },
+ "d602b079f6574": {
+  "status": "conforming_on_grid"
+ },
+ "d603d136a92f2": {
+  "status": "initial_failure"
+ },
+ "d60a6197d29a0": {
+  "status": "initial_failure"
+ },
+ "d60a6f4d2f9a6": {
+  "status": "initial_failure"
+ },
+ "d60b60e4314ef": {
+  "status": "initial_failure"
+ },
+ "d60be860d474c": {
+  "status": "initial_failure"
+ },
+ "d60c78125aea1": {
+  "status": "initial_failure"
+ },
+ "d60cb18ecd222": {
+  "status": "initial_failure"
+ },
+ "d60f2c0d350cb": {
+  "status": "initial_failure"
+ },
+ "d60fa822c7968": {
+  "status": "initial_failure"
+ },
+ "d6154b262dcaa": {
+  "status": "initial_failure"
+ },
+ "d61848bdf9f1c": {
+  "status": "initial_failure"
+ },
+ "d61a679f69290": {
+  "status": "initial_failure"
+ },
+ "d61b8f9a7b143": {
+  "status": "initial_failure"
+ },
+ "d61ba9f1f103e": {
+  "status": "initial_failure"
+ },
+ "d61e481a213d8": {
+  "status": "initial_failure"
+ },
+ "d61f9e35aab7e": {
+  "status": "initial_failure"
+ },
+ "d626451fbd648": {
+  "status": "initial_failure"
+ },
+ "d627549cd6b31": {
+  "status": "initial_failure"
+ },
+ "d6295fed9ffee": {
+  "status": "initial_failure"
+ },
+ "d62b567d2443c": {
+  "status": "initial_failure"
+ },
+ "d62c4739c4ef0": {
+  "status": "initial_failure"
+ },
+ "d62f53d8f8063": {
+  "status": "initial_failure"
+ },
+ "d62fafe4fc424": {
+  "status": "initial_failure"
+ },
+ "d62fb5f500c4e": {
+  "status": "initial_failure"
+ },
+ "d634d737ae8ac": {
+  "status": "initial_uncertain"
+ },
+ "d6433d6fe500a": {
+  "status": "initial_failure"
+ },
+ "d64491df6940b": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11536,
+   "clearance": 0.001172438706,
+   "cost_us": 89056,
+   "gain": 0.826827561294,
+   "hz": 16461,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "d64943511e686": {
+  "status": "initial_failure"
+ },
+ "d6495589f290b": {
+  "status": "initial_failure"
+ },
+ "d64b43b3ba271": {
+  "status": "initial_failure"
+ },
+ "d64b71ff62fa5": {
+  "status": "initial_failure"
+ },
+ "d64d953812957": {
+  "status": "initial_failure"
+ },
+ "d64f1857e19c9": {
+  "status": "initial_failure"
+ },
+ "d65132e3b402a": {
+  "status": "initial_failure"
+ },
+ "d6517dc2e9bf6": {
+  "status": "initial_failure"
+ },
+ "d657e751a1636": {
+  "status": "initial_failure"
+ },
+ "d65c0ed66df8a": {
+  "status": "initial_failure"
+ },
+ "d65e26a214683": {
+  "status": "initial_failure"
+ },
+ "d65e321dd9212": {
+  "status": "initial_failure"
+ },
+ "d6623c9f052af": {
+  "status": "initial_failure"
+ },
+ "d664e782a2772": {
+  "status": "initial_failure"
+ },
+ "d665d8e43416d": {
+  "status": "initial_failure"
+ },
+ "d66800c5f0105": {
+  "status": "initial_failure"
+ },
+ "d6683cd52db1b": {
+  "status": "initial_failure"
+ },
+ "d6686524ee6a8": {
+  "status": "initial_failure"
+ },
+ "d6686d726ecef": {
+  "status": "initial_failure"
+ },
+ "d668a2cdeb1ad": {
+  "status": "initial_failure"
+ },
+ "d6695139f656c": {
+  "status": "initial_failure"
+ },
+ "d66a3bcb80374": {
+  "status": "initial_uncertain"
+ },
+ "d66d018b01f31": {
+  "status": "conforming_on_grid"
+ },
+ "d66d130247e2c": {
+  "status": "initial_failure"
+ },
+ "d66d7294a1a1e": {
+  "status": "unresolved"
+ },
+ "d66df667dc906": {
+  "status": "initial_failure"
+ },
+ "d66fb8e983dfb": {
+  "status": "initial_uncertain"
+ },
+ "d66fc5cb10da2": {
+  "status": "initial_failure"
+ },
+ "d672f3bf48994": {
+  "status": "initial_failure"
+ },
+ "d673bc694a36b": {
+  "status": "initial_failure"
+ },
+ "d6761cd9d80e0": {
+  "status": "initial_failure"
+ },
+ "d678bcd8b61fd": {
+  "status": "initial_failure"
+ },
+ "d678c84f70b65": {
+  "status": "initial_failure"
+ },
+ "d679ac2ae9823": {
+  "status": "initial_failure"
+ },
+ "d67d1c8e6a39e": {
+  "status": "initial_failure"
+ },
+ "d67e69732e146": {
+  "status": "initial_failure"
+ },
+ "d68219cca8457": {
+  "status": "initial_uncertain"
+ },
+ "d6830cc55d81b": {
+  "status": "conforming_on_grid"
+ },
+ "d686b03e00367": {
+  "status": "initial_failure"
+ },
+ "d68ce14678723": {
+  "status": "initial_failure"
+ },
+ "d68d97ae1d35b": {
+  "status": "initial_failure"
+ },
+ "d68f8cf334a05": {
+  "status": "initial_failure"
+ },
+ "d6934ad3c6e44": {
+  "status": "initial_failure"
+ },
+ "d6956c0bbac5b": {
+  "status": "initial_failure"
+ },
+ "d697404ccb3a3": {
+  "status": "initial_failure"
+ },
+ "d69982cc181f3": {
+  "status": "initial_failure"
+ },
+ "d69b19783578d": {
+  "status": "initial_failure"
+ },
+ "d6a1e69a15bf0": {
+  "status": "initial_failure"
+ },
+ "d6a1e82c0a4ad": {
+  "status": "initial_failure"
+ },
+ "d6a3807b9c993": {
+  "status": "initial_failure"
+ },
+ "d6a77773a52ca": {
+  "status": "initial_failure"
+ },
+ "d6ab61e4008cb": {
+  "status": "initial_failure"
+ },
+ "d6af34e0ed2f4": {
+  "status": "initial_failure"
+ },
+ "d6b0487e622f5": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 8159,
+   "clearance": 0.000874118742,
+   "cost_us": 88229,
+   "gain": 0.827125881258,
+   "hz": 19837,
+   "recipe": "quick",
+   "ties": 4
+  }
+ },
+ "d6b27e48c805e": {
+  "status": "initial_failure"
+ },
+ "d6b2d610e5293": {
+  "status": "initial_failure"
+ },
+ "d6b335e7fb669": {
+  "status": "initial_failure"
+ },
+ "d6b3ad18a3c17": {
+  "status": "initial_failure"
+ },
+ "d6b6f948d857e": {
+  "status": "initial_failure"
+ },
+ "d6b858b40d43d": {
+  "status": "initial_failure"
+ },
+ "d6be4e3d7a927": {
+  "status": "conforming_on_grid"
+ },
+ "d6be651e9301e": {
+  "status": "initial_failure"
+ },
+ "d6c0b635ef89f": {
+  "status": "initial_failure"
+ },
+ "d6c0f53ef7352": {
+  "status": "initial_failure"
+ },
+ "d6c9f1d3e4589": {
+  "status": "initial_failure"
+ },
+ "d6ca035fdef7e": {
+  "status": "initial_failure"
+ },
+ "d6d27622e6b2a": {
+  "status": "initial_failure"
+ },
+ "d6d2e8ee30f08": {
+  "status": "initial_failure"
+ },
+ "d6d4e15225b12": {
+  "status": "initial_failure"
+ },
+ "d6d73b47ab323": {
+  "status": "initial_failure"
+ },
+ "d6d8e6451cc8f": {
+  "status": "initial_failure"
+ },
+ "d6d92aaa86459": {
+  "status": "initial_failure"
+ },
+ "d6da95a0a43b2": {
+  "status": "initial_uncertain"
+ },
+ "d6dbd7e0a07a3": {
+  "status": "initial_failure"
+ },
+ "d6dd1b8194db4": {
+  "status": "initial_failure"
+ },
+ "d6de89ff37552": {
+  "status": "initial_failure"
+ },
+ "d6e290362a04e": {
+  "status": "initial_failure"
+ },
+ "d6e2f8cc34cac": {
+  "status": "initial_failure"
+ },
+ "d6e9df07736ac": {
+  "status": "initial_failure"
+ },
+ "d6ebd20a02d77": {
+  "status": "initial_failure"
+ },
+ "d6f09a4e949f1": {
+  "status": "initial_failure"
+ },
+ "d6f160db385e7": {
+  "status": "initial_failure"
+ },
+ "d6f3495ffff21": {
+  "status": "initial_failure"
+ },
+ "d6f46911e75c8": {
+  "status": "initial_failure"
+ },
+ "d6f50366f078f": {
+  "status": "initial_failure"
+ },
+ "d6f6b5df706ae": {
+  "status": "initial_failure"
+ },
+ "d6f9f3fd655e4": {
+  "status": "conforming_on_grid"
+ },
+ "d6fe179a3cc6b": {
+  "status": "initial_failure"
+ },
+ "d6ff0cd4d73ef": {
+  "status": "conforming_on_grid"
+ },
+ "d6ffef5cbde5c": {
+  "status": "initial_failure"
+ },
+ "d70148c4c0331": {
+  "status": "initial_failure"
+ },
+ "d701b1d482b9d": {
+  "status": "initial_failure"
+ },
+ "d7036481926f1": {
+  "status": "unresolved"
+ },
+ "d703c634a1c1b": {
+  "status": "initial_failure"
+ },
+ "d7049c89deded": {
+  "status": "initial_failure"
+ },
+ "d704c1cf15ea2": {
+  "status": "initial_failure"
+ },
+ "d70c73a2ecb94": {
+  "status": "initial_failure"
+ },
+ "d70fd42369f98": {
+  "status": "unresolved"
+ },
+ "d7103b0df307d": {
+  "status": "initial_failure"
+ },
+ "d7106fd69e060": {
+  "status": "initial_failure"
+ },
+ "d710de37b747c": {
+  "status": "initial_failure"
+ },
+ "d712500c67066": {
+  "status": "initial_failure"
+ },
+ "d712cf78f9cce": {
+  "status": "conforming_on_grid"
+ },
+ "d719248fc1c20": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 23874,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 23874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 4120,
+   "clearance": 0.000132141811,
+   "cost_us": 85449,
+   "gain": 0.827867858189,
+   "hz": 23874,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d71a5af8bb870": {
+  "status": "initial_failure"
+ },
+ "d71b230d8779d": {
+  "status": "initial_failure"
+ },
+ "d71c1a18c9df8": {
+  "status": "conforming_on_grid"
+ },
+ "d71fa1d2eb1e0": {
+  "status": "initial_failure"
+ },
+ "d7206d6936fc2": {
+  "status": "initial_failure"
+ },
+ "d720ac32971e5": {
+  "status": "initial_failure"
+ },
+ "d722df86a6804": {
+  "status": "initial_failure"
+ },
+ "d7262d98aacf9": {
+  "status": "initial_failure"
+ },
+ "d726feb9b2af3": {
+  "status": "initial_uncertain"
+ },
+ "d728b4dff2358": {
+  "status": "initial_failure"
+ },
+ "d7299a8c2195b": {
+  "status": "initial_failure"
+ },
+ "d729b5543c432": {
+  "status": "initial_failure"
+ },
+ "d72ced8501635": {
+  "status": "initial_failure"
+ },
+ "d72de7c225794": {
+  "status": "initial_failure"
+ },
+ "d72f287fa9738": {
+  "status": "initial_failure"
+ },
+ "d72f55ca02d2a": {
+  "status": "initial_failure"
+ },
+ "d72f7e3e91dea": {
+  "status": "initial_failure"
+ },
+ "d72fd7d060410": {
+  "status": "initial_failure"
+ },
+ "d7315ab4124b9": {
+  "status": "initial_failure"
+ },
+ "d733a8ada69cf": {
+  "status": "initial_failure"
+ },
+ "d73b1084b8b02": {
+  "status": "initial_failure"
+ },
+ "d73c51d5f440e": {
+  "status": "initial_failure"
+ },
+ "d73e58e0b93cc": {
+  "status": "conforming_on_grid"
+ },
+ "d7414b879371d": {
+  "status": "initial_failure"
+ },
+ "d742703e5c5fc": {
+  "status": "initial_failure"
+ },
+ "d742cdf09343a": {
+  "status": "initial_failure"
+ },
+ "d7430c35b8fef": {
+  "status": "initial_failure"
+ },
+ "d7435947a9391": {
+  "status": "initial_failure"
+ },
+ "d74360f3f2cda": {
+  "status": "initial_failure"
+ },
+ "d7454a65ae38f": {
+  "status": "initial_failure"
+ },
+ "d745c55f392e3": {
+  "status": "initial_failure"
+ },
+ "d7492afa75e5b": {
+  "status": "initial_failure"
+ },
+ "d74b6309ccd51": {
+  "status": "initial_failure"
+ },
+ "d74b9efe3705d": {
+  "status": "initial_failure"
+ },
+ "d74bc7bb2b262": {
+  "status": "initial_failure"
+ },
+ "d750f6ea39d2f": {
+  "status": "initial_failure"
+ },
+ "d751549a06c04": {
+  "status": "initial_uncertain"
+ },
+ "d7557053c1f28": {
+  "status": "initial_failure"
+ },
+ "d757cd55c883e": {
+  "status": "initial_uncertain"
+ },
+ "d758c6c5baec7": {
+  "status": "initial_uncertain"
+ },
+ "d75968431fcd0": {
+  "status": "initial_failure"
+ },
+ "d75b1b999f4ea": {
+  "status": "initial_failure"
+ },
+ "d75b384ae6692": {
+  "status": "initial_failure"
+ },
+ "d75eb88a69ff1": {
+  "status": "initial_failure"
+ },
+ "d76435d790ca5": {
+  "status": "initial_failure"
+ },
+ "d76450ee13073": {
+  "status": "conforming_on_grid"
+ },
+ "d7670ea18d619": {
+  "status": "initial_failure"
+ },
+ "d7671813eea8d": {
+  "status": "initial_failure"
+ },
+ "d76752a2aa7c2": {
+  "status": "initial_failure"
+ },
+ "d76a30c283ed6": {
+  "status": "initial_failure"
+ },
+ "d7707ac678712": {
+  "status": "conforming_on_grid"
+ },
+ "d77204400b349": {
+  "status": "initial_failure"
+ },
+ "d7734eeb31d1c": {
+  "status": "initial_failure"
+ },
+ "d77481bc36e3b": {
+  "status": "initial_failure"
+ },
+ "d775466ee0c4e": {
+  "status": "initial_failure"
+ },
+ "d7765539a6d4e": {
+  "status": "initial_failure"
+ },
+ "d777fffca4906": {
+  "status": "initial_failure"
+ },
+ "d77b547cd5bfc": {
+  "status": "initial_failure"
+ },
+ "d77d3436b72f2": {
+  "status": "conforming_on_grid"
+ },
+ "d77ea403e8326": {
+  "status": "initial_failure"
+ },
+ "d77f6c0e8dab4": {
+  "status": "conforming_on_grid"
+ },
+ "d78239aecd1fc": {
+  "status": "initial_uncertain"
+ },
+ "d7825093ab025": {
+  "status": "initial_failure"
+ },
+ "d7836dbe526ab": {
+  "status": "initial_failure"
+ },
+ "d783cc4a95870": {
+  "status": "initial_failure"
+ },
+ "d784e56fd4f0e": {
+  "status": "initial_failure"
+ },
+ "d785d24a9edb1": {
+  "status": "initial_failure"
+ },
+ "d786346597052": {
+  "status": "conforming_on_grid"
+ },
+ "d78b94e698b7b": {
+  "status": "initial_failure"
+ },
+ "d78d8e6372281": {
+  "status": "initial_failure"
+ },
+ "d78e29e970f62": {
+  "status": "initial_failure"
+ },
+ "d78e824449690": {
+  "status": "initial_failure"
+ },
+ "d793f404b0f83": {
+  "status": "unresolved"
+ },
+ "d7968212a4d7a": {
+  "status": "initial_failure"
+ },
+ "d7982854a7d14": {
+  "status": "initial_failure"
+ },
+ "d799c0cdaf001": {
+  "status": "initial_failure"
+ },
+ "d79a70e316f32": {
+  "status": "initial_failure"
+ },
+ "d79d8e55ebb6c": {
+  "status": "initial_failure"
+ },
+ "d79dc9ca94054": {
+  "status": "initial_failure"
+ },
+ "d79e158a31d9d": {
+  "status": "initial_failure"
+ },
+ "d7a140303aed7": {
+  "status": "unresolved"
+ },
+ "d7a2ddff00de7": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 20692,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7232,
+   "clearance": 6.315462e-05,
+   "cost_us": 88049,
+   "gain": 1.03206315462,
+   "hz": 20764,
+   "recipe": "quick",
+   "ties": 5
+  }
+ },
+ "d7a6119f48c97": {
+  "status": "initial_failure"
+ },
+ "d7a779f9c8bfb": {
+  "status": "initial_failure"
+ },
+ "d7a888090f60c": {
+  "status": "initial_failure"
+ },
+ "d7a8c7cd490be": {
+  "status": "initial_failure"
+ },
+ "d7a919f1aad83": {
+  "status": "initial_uncertain"
+ },
+ "d7a96272f7f1f": {
+  "status": "initial_failure"
+ },
+ "d7a99cd8d0686": {
+  "status": "initial_failure"
+ },
+ "d7ab92570ebc3": {
+  "status": "initial_failure"
+ },
+ "d7ac14c635ab6": {
+  "status": "initial_failure"
+ },
+ "d7ad01a120c03": {
+  "status": "initial_failure"
+ },
+ "d7afd4ff8fcdf": {
+  "status": "initial_failure"
+ },
+ "d7b557c8c0c49": {
+  "status": "initial_uncertain"
+ },
+ "d7b5cc68e348f": {
+  "status": "initial_failure"
+ },
+ "d7b5d64c38b6c": {
+  "status": "initial_failure"
+ },
+ "d7b72a1c7e7f5": {
+  "status": "initial_failure"
+ },
+ "d7b8928671a9e": {
+  "status": "initial_failure"
+ },
+ "d7b89abda7787": {
+  "status": "conforming_on_grid"
+ },
+ "d7b8fb9a3661b": {
+  "status": "initial_failure"
+ },
+ "d7b95aeb2d0d0": {
+  "status": "initial_failure"
+ },
+ "d7b9e84f53aca": {
+  "status": "initial_failure"
+ },
+ "d7c1ae9e248fb": {
+  "status": "initial_failure"
+ },
+ "d7c25e109b8a5": {
+  "status": "initial_failure"
+ },
+ "d7c36eda2885e": {
+  "status": "initial_uncertain"
+ },
+ "d7c493f67d9e4": {
+  "status": "initial_failure"
+ },
+ "d7c623e589c06": {
+  "status": "initial_failure"
+ },
+ "d7c6365ff6da8": {
+  "status": "initial_failure"
+ },
+ "d7c75978c0d45": {
+  "status": "initial_failure"
+ },
+ "d7c80d114b8be": {
+  "status": "initial_failure"
+ },
+ "d7c8d80b0f199": {
+  "status": "initial_failure"
+ },
+ "d7cbed7df45ed": {
+  "status": "initial_failure"
+ },
+ "d7cd618f2453f": {
+  "status": "initial_failure"
+ },
+ "d7d10e10587ad": {
+  "status": "initial_failure"
+ },
+ "d7d228c88e136": {
+  "status": "unresolved"
+ },
+ "d7d451da43ac6": {
+  "status": "initial_failure"
+ },
+ "d7d821d9c54f0": {
+  "status": "initial_failure"
+ },
+ "d7da29db25b75": {
+  "status": "initial_failure"
+ },
+ "d7dbe52068331": {
+  "status": "initial_failure"
+ },
+ "d7dca5474f4fd": {
+  "status": "initial_failure"
+ },
+ "d7dedb7b3a888": {
+  "status": "initial_failure"
+ },
+ "d7e3c93caf6a4": {
+  "status": "initial_failure"
+ },
+ "d7e9347a4b14c": {
+  "status": "initial_failure"
+ },
+ "d7ec23f02af12": {
+  "status": "initial_failure"
+ },
+ "d7f40c0a70f3e": {
+  "status": "initial_failure"
+ },
+ "d7f4a71dd8d81": {
+  "status": "initial_failure"
+ },
+ "d7f51a02deed6": {
+  "status": "initial_failure"
+ },
+ "d7f72e30c94fb": {
+  "status": "initial_failure"
+ },
+ "d7ff6c7ecb6e9": {
+  "status": "initial_failure"
+ },
+ "d8007bb7ed60a": {
+  "status": "initial_failure"
+ },
+ "d80233d72f386": {
+  "status": "initial_failure"
+ },
+ "d805fdecf09af": {
+  "status": "initial_failure"
+ },
+ "d8062dd8f7559": {
+  "status": "initial_failure"
+ },
+ "d80672d945904": {
+  "status": "initial_failure"
+ },
+ "d80b795cc086d": {
+  "status": "conforming_on_grid"
+ },
+ "d80e783d4ecda": {
+  "status": "initial_failure"
+ },
+ "d818033ea868f": {
+  "status": "initial_failure"
+ },
+ "d8192e08b3996": {
+  "status": "initial_failure"
+ },
+ "d81a85687c854": {
+  "status": "initial_failure"
+ },
+ "d81e925b8bf45": {
+  "status": "initial_failure"
+ },
+ "d81f0835ff262": {
+  "status": "initial_failure"
+ },
+ "d826443c0b17d": {
+  "status": "initial_failure"
+ },
+ "d82be8741e531": {
+  "status": "conforming_on_grid"
+ },
+ "d82e256f6d9a0": {
+  "status": "initial_uncertain"
+ },
+ "d82ec3d5bcebd": {
+  "status": "initial_failure"
+ },
+ "d8365ed11f4b2": {
+  "status": "initial_failure"
+ },
+ "d83708a54a1ca": {
+  "status": "initial_failure"
+ },
+ "d837211080281": {
+  "status": "initial_failure"
+ },
+ "d83d8c5931431": {
+  "status": "initial_failure"
+ },
+ "d841a594bc9ec": {
+  "status": "initial_failure"
+ },
+ "d84968d371144": {
+  "status": "initial_failure"
+ },
+ "d84bf25609a79": {
+  "status": "initial_failure"
+ },
+ "d84c0223a360d": {
+  "status": "initial_failure"
+ },
+ "d84df097210fc": {
+  "status": "conforming_on_grid"
+ },
+ "d84f6f259330e": {
+  "status": "initial_failure"
+ },
+ "d850b4ec05b5e": {
+  "status": "initial_failure"
+ },
+ "d850d985b6e09": {
+  "status": "initial_failure"
+ },
+ "d859be7cf7e30": {
+  "status": "initial_failure"
+ },
+ "d864dc1f24f07": {
+  "status": "initial_failure"
+ },
+ "d86ab5fcf397f": {
+  "status": "initial_failure"
+ },
+ "d86af15fbe73b": {
+  "status": "initial_failure"
+ },
+ "d86c2416be71e": {
+  "status": "initial_failure"
+ },
+ "d871af0137fc0": {
+  "status": "initial_failure"
+ },
+ "d878d08b7a76a": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 20692,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7227,
+   "clearance": 4.9805333e-05,
+   "cost_us": 88048,
+   "gain": 1.032049805333,
+   "hz": 20769,
+   "recipe": "quick",
+   "ties": 4
+  }
+ },
+ "d87903f32e137": {
+  "status": "initial_uncertain"
+ },
+ "d8798253b6210": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11536,
+   "clearance": 0.001201743505,
+   "cost_us": 89056,
+   "gain": 0.826798256495,
+   "hz": 16461,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "d880bd4b3174b": {
+  "status": "initial_failure"
+ },
+ "d88264d828cae": {
+  "status": "initial_failure"
+ },
+ "d88297ede93c7": {
+  "status": "initial_failure"
+ },
+ "d882b65c32cec": {
+  "status": "initial_failure"
+ },
+ "d883f8eb81245": {
+  "status": "initial_failure"
+ },
+ "d884692f615f6": {
+  "status": "initial_uncertain"
+ },
+ "d885ceac141f5": {
+  "status": "initial_failure"
+ },
+ "d8877b70be135": {
+  "status": "initial_failure"
+ },
+ "d8888360c8fcb": {
+  "status": "initial_uncertain"
+ },
+ "d88aca60aee69": {
+  "status": "initial_failure"
+ },
+ "d88df5fee1754": {
+  "status": "initial_failure"
+ },
+ "d88eb90bb3fb3": {
+  "status": "conforming_on_grid"
+ },
+ "d88f9ac84171e": {
+  "status": "initial_failure"
+ },
+ "d89268ae84a00": {
+  "status": "initial_failure"
+ },
+ "d8943a23ec271": {
+  "status": "initial_failure"
+ },
+ "d897d4c03c820": {
+  "status": "initial_failure"
+ },
+ "d89c288194c2e": {
+  "status": "initial_failure"
+ },
+ "d89cd426a7fc1": {
+  "status": "initial_failure"
+ },
+ "d89d5d957fdf3": {
+  "status": "initial_failure"
+ },
+ "d89f0c442e6a7": {
+  "status": "initial_failure"
+ },
+ "d8a0545abe880": {
+  "status": "conforming_on_grid"
+ },
+ "d8a6dc70a31b6": {
+  "status": "initial_failure"
+ },
+ "d8a7ab02a70d5": {
+  "status": "initial_failure"
+ },
+ "d8a89d0782dab": {
+  "status": "initial_failure"
+ },
+ "d8aa7afaa6bb2": {
+  "status": "initial_failure"
+ },
+ "d8ab1a2e1c35c": {
+  "status": "initial_failure"
+ },
+ "d8ac589f39528": {
+  "status": "initial_failure"
+ },
+ "d8aee5b446cd2": {
+  "status": "initial_failure"
+ },
+ "d8b37a96b7838": {
+  "status": "initial_failure"
+ },
+ "d8b7af742b171": {
+  "status": "initial_failure"
+ },
+ "d8b8603a61350": {
+  "status": "initial_failure"
+ },
+ "d8bca502cc61a": {
+  "status": "initial_failure"
+ },
+ "d8bd20cbacaf1": {
+  "status": "initial_failure"
+ },
+ "d8c1a4b66c1a4": {
+  "status": "initial_failure"
+ },
+ "d8c7ccbcdd4a0": {
+  "status": "initial_failure"
+ },
+ "d8ca77e54d12a": {
+  "status": "initial_failure"
+ },
+ "d8cb3b391bc8b": {
+  "status": "initial_failure"
+ },
+ "d8cd3eef8a08a": {
+  "status": "initial_failure"
+ },
+ "d8d1aa9a8cd39": {
+  "status": "initial_failure"
+ },
+ "d8d2681322c47": {
+  "status": "conforming_on_grid"
+ },
+ "d8d54d89bb187": {
+  "status": "conforming_on_grid"
+ },
+ "d8d597dc4b522": {
+  "status": "initial_failure"
+ },
+ "d8d6c9013394a": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11194,
+   "clearance": 0.000675441139,
+   "cost_us": 88957,
+   "gain": 0.827324558861,
+   "hz": 16804,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "d8db2a4feec9c": {
+  "status": "initial_failure"
+ },
+ "d8dc036c7915b": {
+  "status": "unresolved"
+ },
+ "d8de30490a436": {
+  "status": "initial_failure"
+ },
+ "d8e08e5cee191": {
+  "status": "initial_failure"
+ },
+ "d8e181c1747e2": {
+  "status": "initial_failure"
+ },
+ "d8e3d36114423": {
+  "status": "initial_failure"
+ },
+ "d8e42eb8a9233": {
+  "status": "initial_uncertain"
+ },
+ "d8e499f2325ad": {
+  "status": "conforming_on_grid"
+ },
+ "d8e4b3006fa8c": {
+  "status": "initial_failure"
+ },
+ "d8e4d78f68701": {
+  "status": "initial_uncertain"
+ },
+ "d8e4db91f568e": {
+  "status": "initial_failure"
+ },
+ "d8e7a20d2215d": {
+  "status": "initial_failure"
+ },
+ "d8ec094790f8f": {
+  "status": "initial_failure"
+ },
+ "d8ec1c347ea59": {
+  "status": "initial_failure"
+ },
+ "d8eca8b000340": {
+  "status": "initial_failure"
+ },
+ "d8eccb67ece3c": {
+  "status": "initial_failure"
+ },
+ "d8ed192e2eaab": {
+  "status": "initial_failure"
+ },
+ "d8ed829bda9a8": {
+  "status": "initial_failure"
+ },
+ "d8ef4e44919e3": {
+  "status": "initial_failure"
+ },
+ "d8f0b4ce14080": {
+  "status": "initial_failure"
+ },
+ "d8f36c4e8bfa2": {
+  "status": "initial_failure"
+ },
+ "d8f7a66da5609": {
+  "status": "initial_uncertain"
+ },
+ "d8fae64bc6bdb": {
+  "status": "initial_failure"
+ },
+ "d8fd9cdc90b91": {
+  "status": "initial_failure"
+ },
+ "d8fe6db7de19e": {
+  "status": "initial_failure"
+ },
+ "d902b053cd9a9": {
+  "status": "initial_failure"
+ },
+ "d9031c979064e": {
+  "status": "initial_failure"
+ },
+ "d90388dde9b42": {
+  "status": "initial_failure"
+ },
+ "d9044ed3a7f18": {
+  "status": "initial_failure"
+ },
+ "d9055a2b4bfc4": {
+  "status": "initial_failure"
+ },
+ "d906ed69b3802": {
+  "status": "initial_failure"
+ },
+ "d9085fe98cd36": {
+  "status": "initial_failure"
+ },
+ "d90a485fbf316": {
+  "status": "initial_failure"
+ },
+ "d90b105486a83": {
+  "status": "initial_failure"
+ },
+ "d90b8435f7fe3": {
+  "status": "initial_failure"
+ },
+ "d90c1e103f65d": {
+  "status": "initial_failure"
+ },
+ "d90f8ef903188": {
+  "status": "initial_failure"
+ },
+ "d910a540e6b18": {
+  "status": "initial_failure"
+ },
+ "d912752e63d7a": {
+  "status": "initial_failure"
+ },
+ "d91299742e54f": {
+  "status": "initial_failure"
+ },
+ "d915c0ccaab9c": {
+  "status": "initial_failure"
+ },
+ "d919429bbabab": {
+  "status": "initial_failure"
+ },
+ "d91c007f1cef3": {
+  "status": "initial_failure"
+ },
+ "d92242f2d049e": {
+  "status": "initial_failure"
+ },
+ "d922f2af73fff": {
+  "status": "initial_failure"
+ },
+ "d922ffd246e8b": {
+  "status": "initial_failure"
+ },
+ "d92352dd48809": {
+  "status": "initial_failure"
+ },
+ "d924fa43d9d0a": {
+  "status": "initial_failure"
+ },
+ "d926179c4c9ca": {
+  "status": "initial_failure"
+ },
+ "d9287e92ad7d6": {
+  "status": "conforming_on_grid"
+ },
+ "d9288b86832e5": {
+  "status": "initial_failure"
+ },
+ "d92a14d4c95c5": {
+  "status": "initial_failure"
+ },
+ "d92e90506e854": {
+  "status": "initial_failure"
+ },
+ "d92fb18000684": {
+  "status": "initial_failure"
+ },
+ "d9307d93a6cbb": {
+  "status": "initial_failure"
+ },
+ "d93105755424d": {
+  "status": "initial_failure"
+ },
+ "d931ed680ac93": {
+  "status": "initial_failure"
+ },
+ "d931f4445509b": {
+  "status": "initial_failure"
+ },
+ "d932a75cb9d15": {
+  "status": "initial_failure"
+ },
+ "d9331d32593a3": {
+  "status": "initial_failure"
+ },
+ "d933c78e0cd61": {
+  "status": "initial_failure"
+ },
+ "d93477e420f54": {
+  "status": "initial_failure"
+ },
+ "d935c73c05a46": {
+  "status": "initial_failure"
+ },
+ "d9360deecebb8": {
+  "status": "initial_failure"
+ },
+ "d9361cb621a20": {
+  "status": "conforming_on_grid"
+ },
+ "d9370ee7c43e6": {
+  "status": "initial_failure"
+ },
+ "d938c3175a71e": {
+  "status": "initial_failure"
+ },
+ "d9397ee1bebbd": {
+  "status": "initial_failure"
+ },
+ "d93a7d6b395cf": {
+  "status": "conforming_on_grid"
+ },
+ "d93efb0f6ddfa": {
+  "status": "conforming_on_grid"
+ },
+ "d940f2b29f35a": {
+  "status": "initial_failure"
+ },
+ "d942e95c1c6d4": {
+  "status": "initial_failure"
+ },
+ "d942fe81b4bfc": {
+  "status": "initial_failure"
+ },
+ "d9442d68742fe": {
+  "status": "initial_failure"
+ },
+ "d9446df4a0dd0": {
+  "status": "initial_uncertain"
+ },
+ "d9462937de69f": {
+  "status": "initial_failure"
+ },
+ "d94c55b428e14": {
+  "status": "initial_failure"
+ },
+ "d94c78e0680e2": {
+  "status": "initial_failure"
+ },
+ "d94e1d27d6dac": {
+  "status": "initial_failure"
+ },
+ "d94f85125eee1": {
+  "status": "initial_failure"
+ },
+ "d95199725a890": {
+  "status": "initial_failure"
+ },
+ "d951a8821f325": {
+  "status": "initial_failure"
+ },
+ "d954776d35b60": {
+  "status": "initial_failure"
+ },
+ "d956a181d4b86": {
+  "status": "initial_failure"
+ },
+ "d956a6d277f73": {
+  "status": "initial_uncertain"
+ },
+ "d957bfa23dbdd": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11236,
+   "clearance": 0.000146960141,
+   "cost_us": 88969,
+   "gain": 0.827853039859,
+   "hz": 16761,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d957dfbb315c0": {
+  "status": "initial_failure"
+ },
+ "d958df67b71a0": {
+  "status": "initial_failure"
+ },
+ "d959d14900c5b": {
+  "status": "initial_failure"
+ },
+ "d963f55324757": {
+  "status": "initial_failure"
+ },
+ "d964d5d10632d": {
+  "status": "initial_failure"
+ },
+ "d965513676d1c": {
+  "status": "initial_failure"
+ },
+ "d965e37d37d15": {
+  "status": "initial_failure"
+ },
+ "d96a689d2732f": {
+  "status": "initial_failure"
+ },
+ "d96a74201ad13": {
+  "status": "unresolved"
+ },
+ "d96aafb728af0": {
+  "status": "initial_failure"
+ },
+ "d970e95454d13": {
+  "status": "initial_failure"
+ },
+ "d9733c3a94110": {
+  "status": "conforming_on_grid"
+ },
+ "d9737af9130ff": {
+  "status": "initial_failure"
+ },
+ "d975a63d897ff": {
+  "status": "initial_failure"
+ },
+ "d975bfc1fe7bb": {
+  "status": "initial_failure"
+ },
+ "d975cb67ac920": {
+  "status": "initial_failure"
+ },
+ "d9781498b6d45": {
+  "status": "initial_failure"
+ },
+ "d9784f0146cd7": {
+  "status": "conforming_on_grid"
+ },
+ "d978998e5e874": {
+  "status": "initial_failure"
+ },
+ "d97e29c71d1c0": {
+  "status": "initial_uncertain"
+ },
+ "d97f9667cc688": {
+  "status": "initial_failure"
+ },
+ "d986cf49a16b5": {
+  "status": "initial_uncertain"
+ },
+ "d98844a6aae79": {
+  "status": "initial_failure"
+ },
+ "d98bdc4869845": {
+  "status": "initial_failure"
+ },
+ "d98c2c71902ae": {
+  "status": "initial_failure"
+ },
+ "d992aae546d60": {
+  "status": "initial_failure"
+ },
+ "d992d674f552d": {
+  "status": "initial_failure"
+ },
+ "d9949c8a4ac9f": {
+  "status": "initial_failure"
+ },
+ "d99544febf7eb": {
+  "status": "initial_failure"
+ },
+ "d99cc27e69c40": {
+  "status": "initial_failure"
+ },
+ "d99e443234e2f": {
+  "status": "initial_failure"
+ },
+ "d99f8dc1c9da1": {
+  "status": "initial_failure"
+ },
+ "d99fa3e921d1d": {
+  "status": "initial_failure"
+ },
+ "d9a11b81d0425": {
+  "status": "initial_failure"
+ },
+ "d9a25b6ec126d": {
+  "status": "initial_failure"
+ },
+ "d9a3500ed799d": {
+  "status": "initial_failure"
+ },
+ "d9a49803429f7": {
+  "status": "initial_failure"
+ },
+ "d9a5a78a6d4f0": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11194,
+   "clearance": 0.000900393302,
+   "cost_us": 88957,
+   "gain": 0.827099606698,
+   "hz": 16804,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "d9a8df2511414": {
+  "status": "initial_uncertain"
+ },
+ "d9b4a44099021": {
+  "status": "initial_failure"
+ },
+ "d9b924f4d0ee6": {
+  "status": "initial_uncertain"
+ },
+ "d9bc89ba1ad45": {
+  "status": "initial_failure"
+ },
+ "d9c0e056dd6b2": {
+  "status": "initial_failure"
+ },
+ "d9c15c56c7ccf": {
+  "status": "initial_failure"
+ },
+ "d9c1a6bd6d753": {
+  "status": "initial_failure"
+ },
+ "d9c1d198b8339": {
+  "status": "conforming_on_grid"
+ },
+ "d9c4b08adf34d": {
+  "status": "initial_failure"
+ },
+ "d9c5a25209d70": {
+  "status": "initial_failure"
+ },
+ "d9c78007858da": {
+  "status": "initial_failure"
+ },
+ "d9c8bff65837f": {
+  "status": "initial_failure"
+ },
+ "d9c9e53845a27": {
+  "status": "conforming_on_grid"
+ },
+ "d9cd4436c7304": {
+  "status": "initial_failure"
+ },
+ "d9d2249422fb4": {
+  "status": "initial_failure"
+ },
+ "d9d429f43b501": {
+  "status": "initial_failure"
+ },
+ "d9d73d434d517": {
+  "status": "conforming_on_grid"
+ },
+ "d9d7619bbf9f3": {
+  "status": "initial_failure"
+ },
+ "d9dd72503aa25": {
+  "status": "initial_failure"
+ },
+ "d9df3386e2aab": {
+  "status": "initial_failure"
+ },
+ "d9e1de84a623a": {
+  "status": "initial_failure"
+ },
+ "d9e2b6e379047": {
+  "status": "unresolved"
+ },
+ "d9e2ce1eb897d": {
+  "status": "initial_failure"
+ },
+ "d9e38b2c39847": {
+  "status": "conforming_on_grid"
+ },
+ "d9e3ac21c6549": {
+  "status": "initial_failure"
+ },
+ "d9e3f14afd443": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 14339,
+   "clearance": 0.000132026515,
+   "cost_us": 90053,
+   "gain": 0.827867973485,
+   "hz": 13659,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "d9ea145a691d2": {
+  "status": "initial_failure"
+ },
+ "d9ef6a9f1d575": {
+  "status": "initial_failure"
+ },
+ "d9f0f93639a1e": {
+  "status": "initial_failure"
+ },
+ "d9f599818ede7": {
+  "status": "initial_uncertain"
+ },
+ "d9f5a97d5f1d1": {
+  "status": "initial_failure"
+ },
+ "d9f7c09cf951c": {
+  "status": "initial_failure"
+ },
+ "d9f86509a5f3a": {
+  "status": "initial_failure"
+ },
+ "d9fbdd203c056": {
+  "status": "initial_failure"
+ },
+ "d9fcb440de281": {
+  "status": "unresolved"
+ },
+ "d9fdbb551d91f": {
+  "status": "initial_failure"
+ },
+ "d9fe8f36c7a0f": {
+  "status": "initial_failure"
+ },
+ "da029b9c36c0a": {
+  "status": "initial_failure"
+ },
+ "da042922444fb": {
+  "status": "unresolved"
+ },
+ "da0a449f6704c": {
+  "status": "initial_failure"
+ },
+ "da0cef688520f": {
+  "status": "initial_failure"
+ },
+ "da0f7db7f82f7": {
+  "status": "initial_failure"
+ },
+ "da11f89975c3f": {
+  "status": "initial_uncertain"
+ },
+ "da126c5c93a39": {
+  "status": "initial_failure"
+ },
+ "da1302d18b266": {
+  "status": "initial_failure"
+ },
+ "da137b15766ae": {
+  "status": "initial_uncertain"
+ },
+ "da144096a0c80": {
+  "status": "initial_failure"
+ },
+ "da14b36dbeb7c": {
+  "status": "conforming_on_grid"
+ },
+ "da15eccfb2266": {
+  "status": "initial_failure"
+ },
+ "da214f51cd749": {
+  "status": "initial_failure"
+ },
+ "da22d045542f0": {
+  "status": "unresolved"
+ },
+ "da24d3a864d33": {
+  "status": "initial_uncertain"
+ },
+ "da24e06314732": {
+  "status": "initial_failure"
+ },
+ "da2571c3098d4": {
+  "status": "initial_failure"
+ },
+ "da25bdae95e7a": {
+  "status": "initial_failure"
+ },
+ "da266219837be": {
+  "status": "initial_failure"
+ },
+ "da26a52670a46": {
+  "status": "initial_failure"
+ },
+ "da26acdb9890b": {
+  "status": "initial_failure"
+ },
+ "da288640a068b": {
+  "status": "unresolved"
+ },
+ "da2b69ce46857": {
+  "status": "initial_failure"
+ },
+ "da33751584f23": {
+  "status": "initial_failure"
+ },
+ "da36fc1d89315": {
+  "status": "initial_failure"
+ },
+ "da37abad467b6": {
+  "status": "initial_failure"
+ },
+ "da3a60343278b": {
+  "status": "initial_failure"
+ },
+ "da3c4fcbbf789": {
+  "status": "initial_failure"
+ },
+ "da3d60dce3336": {
+  "status": "initial_failure"
+ },
+ "da426ccf79bde": {
+  "status": "initial_failure"
+ },
+ "da4285ad86ce6": {
+  "status": "unresolved"
+ },
+ "da4485b7acb66": {
+  "status": "initial_failure"
+ },
+ "da473fc8c1e13": {
+  "status": "initial_failure"
+ },
+ "da48989c980d0": {
+  "status": "initial_uncertain"
+ },
+ "da4f2a1a995a7": {
+  "status": "initial_failure"
+ },
+ "da5138f21c36b": {
+  "status": "initial_failure"
+ },
+ "da520296abc01": {
+  "status": "initial_failure"
+ },
+ "da5247709914b": {
+  "status": "initial_failure"
+ },
+ "da538ff33f040": {
+  "status": "initial_failure"
+ },
+ "da545418b43df": {
+  "status": "unresolved"
+ },
+ "da55231083ba4": {
+  "status": "initial_failure"
+ },
+ "da5611ea962e6": {
+  "status": "initial_failure"
+ },
+ "da57684e3d4e7": {
+  "status": "initial_failure"
+ },
+ "da5b59f38c817": {
+  "status": "initial_failure"
+ },
+ "da605580aebbe": {
+  "status": "initial_failure"
+ },
+ "da61a5256f221": {
+  "status": "initial_failure"
+ },
+ "da61c5fc2aae1": {
+  "status": "initial_failure"
+ },
+ "da62203d34264": {
+  "status": "initial_failure"
+ },
+ "da626cd6bfcd0": {
+  "status": "initial_uncertain"
+ },
+ "da66f2d88927c": {
+  "status": "initial_failure"
+ },
+ "da6abee97adf5": {
+  "status": "initial_failure"
+ },
+ "da70abd8c68de": {
+  "status": "initial_failure"
+ },
+ "da71ec9af13b8": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 16388,
+   "clearance": 5.3395911e-05,
+   "cost_us": 91086,
+   "gain": 0.827946604089,
+   "hz": 11612,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "da74069706367": {
+  "status": "initial_uncertain"
+ },
+ "da7bce5c70f3f": {
+  "status": "initial_failure"
+ },
+ "da7f2c58fc793": {
+  "status": "initial_failure"
+ },
+ "da7f3d332d06a": {
+  "status": "conforming_on_grid"
+ },
+ "da80187f554c4": {
+  "status": "initial_failure"
+ },
+ "da80cedde1ed3": {
+  "status": "initial_failure"
+ },
+ "da80d6cb9f5a3": {
+  "status": "initial_failure"
+ },
+ "da887ef773505": {
+  "status": "initial_failure"
+ },
+ "da8ae88139303": {
+  "status": "initial_failure"
+ },
+ "da8b06a546641": {
+  "status": "initial_failure"
+ },
+ "da8b79e2dcd1e": {
+  "status": "initial_failure"
+ },
+ "da8ddd17b92af": {
+  "status": "initial_failure"
+ },
+ "da905cc97c04a": {
+  "status": "initial_failure"
+ },
+ "da95022b90293": {
+  "status": "initial_failure"
+ },
+ "da95ef984112e": {
+  "status": "initial_failure"
+ },
+ "da9716414110e": {
+  "status": "initial_failure"
+ },
+ "da974f1f6f9f4": {
+  "status": "initial_failure"
+ },
+ "da98061172a62": {
+  "status": "conforming_on_grid"
+ },
+ "da99361497fce": {
+  "status": "conforming_on_grid"
+ },
+ "daa0f1ac9f148": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 14309,
+   "clearance": 0.00071071141,
+   "cost_us": 90040,
+   "gain": 0.82728928859,
+   "hz": 13690,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "daa2873842a38": {
+  "status": "initial_failure"
+ },
+ "daa34282f8c6d": {
+  "status": "initial_failure"
+ },
+ "daa8abe2391e1": {
+  "status": "initial_failure"
+ },
+ "daab23f87f508": {
+  "status": "initial_failure"
+ },
+ "daabb60e14fb5": {
+  "status": "initial_failure"
+ },
+ "daacd8d0a976a": {
+  "status": "initial_failure"
+ },
+ "daadadc0c5927": {
+  "status": "initial_failure"
+ },
+ "daaee743e9b76": {
+  "status": "initial_failure"
+ },
+ "dab083753271f": {
+  "status": "conforming_on_grid"
+ },
+ "dab10c7d7cf82": {
+  "status": "initial_failure"
+ },
+ "dab1ae1dfc9f5": {
+  "status": "initial_failure"
+ },
+ "dab26c7e6c5ab": {
+  "status": "initial_failure"
+ },
+ "dab7d6977bb0b": {
+  "status": "initial_failure"
+ },
+ "dabb1ffbf0ca1": {
+  "status": "initial_failure"
+ },
+ "dac17294eeb42": {
+  "status": "initial_failure"
+ },
+ "dac5206563273": {
+  "status": "initial_failure"
+ },
+ "dac6f40a56341": {
+  "status": "conforming_on_grid"
+ },
+ "dad828e7d5541": {
+  "status": "initial_failure"
+ },
+ "dad96795c2efd": {
+  "status": "initial_failure"
+ },
+ "dadadff7d8bec": {
+  "status": "initial_failure"
+ },
+ "daddf41fcfbf7": {
+  "status": "initial_failure"
+ },
+ "dae1f408dff3a": {
+  "status": "initial_failure"
+ },
+ "dae29c15cd720": {
+  "status": "conforming_on_grid"
+ },
+ "dae2e88bd0930": {
+  "status": "initial_failure"
+ },
+ "dae3b39c464b0": {
+  "status": "initial_failure"
+ },
+ "dae47bfa7aa9e": {
+  "status": "initial_failure"
+ },
+ "daeb32c624991": {
+  "status": "initial_uncertain"
+ },
+ "daeb98b39059e": {
+  "status": "initial_uncertain"
+ },
+ "daedc25d2cea0": {
+  "status": "initial_failure"
+ },
+ "daf385814a84c": {
+  "status": "initial_failure"
+ },
+ "daf3c636914da": {
+  "status": "initial_failure"
+ },
+ "daf49d4410f96": {
+  "status": "initial_failure"
+ },
+ "daf7e58f0cdb1": {
+  "status": "initial_failure"
+ },
+ "daf9b6b405fe3": {
+  "status": "initial_failure"
+ },
+ "dafa7bad01e2c": {
+  "status": "initial_failure"
+ },
+ "dafe61d824838": {
+  "status": "initial_failure"
+ },
+ "db049d9d76d16": {
+  "status": "initial_failure"
+ },
+ "db06782fa7f53": {
+  "status": "initial_failure"
+ },
+ "db08ac58995b5": {
+  "status": "initial_failure"
+ },
+ "db09dcaac9c0d": {
+  "status": "initial_failure"
+ },
+ "db0b60fe3d40d": {
+  "status": "initial_failure"
+ },
+ "db0d1f83a25d7": {
+  "status": "conforming_on_grid"
+ },
+ "db156a61dd094": {
+  "status": "initial_failure"
+ },
+ "db1aa677e4b45": {
+  "status": "initial_failure"
+ },
+ "db1c2d602d6a4": {
+  "status": "initial_failure"
+ },
+ "db21342e02dc7": {
+  "status": "initial_failure"
+ },
+ "db24517530049": {
+  "status": "initial_failure"
+ },
+ "db2522edd4184": {
+  "status": "initial_failure"
+ },
+ "db26e3700560e": {
+  "status": "initial_failure"
+ },
+ "db28b0982bfad": {
+  "status": "initial_failure"
+ },
+ "db2ab9ed65527": {
+  "status": "initial_failure"
+ },
+ "db2acf2cc2b78": {
+  "status": "conforming_on_grid"
+ },
+ "db31ecd1bcd85": {
+  "status": "initial_failure"
+ },
+ "db326bbe5fec5": {
+  "status": "initial_failure"
+ },
+ "db335f72b6ee7": {
+  "status": "initial_failure"
+ },
+ "db3439286b396": {
+  "status": "initial_failure"
+ },
+ "db37904fe68fd": {
+  "status": "initial_failure"
+ },
+ "db3f4fcf61b58": {
+  "status": "initial_failure"
+ },
+ "db405ca009e86": {
+  "status": "initial_failure"
+ },
+ "db41c2fcbe668": {
+  "status": "initial_uncertain"
+ },
+ "db41fa9c62f18": {
+  "status": "initial_failure"
+ },
+ "db439fb0baa55": {
+  "status": "initial_failure"
+ },
+ "db441d28df2ee": {
+  "status": "conforming_on_grid"
+ },
+ "db4c1a947d40e": {
+  "status": "unresolved"
+ },
+ "db4c33131d102": {
+  "status": "initial_failure"
+ },
+ "db4e9af3b6dd2": {
+  "status": "initial_failure"
+ },
+ "db510fa85846d": {
+  "status": "initial_failure"
+ },
+ "db523cedf8677": {
+  "status": "initial_failure"
+ },
+ "db52e23dc9fa4": {
+  "status": "initial_failure"
+ },
+ "db58dd1d449a5": {
+  "status": "initial_failure"
+ },
+ "db5ddd8b5b4ca": {
+  "status": "initial_failure"
+ },
+ "db63475020ee7": {
+  "status": "unresolved"
+ },
+ "db669f9db6c72": {
+  "status": "initial_failure"
+ },
+ "db690a3ea704e": {
+  "status": "initial_failure"
+ },
+ "db697e32eac5e": {
+  "status": "conforming_on_grid"
+ },
+ "db6b6bb597ab9": {
+  "status": "initial_failure"
+ },
+ "db6f0232994a3": {
+  "status": "initial_failure"
+ },
+ "db70e13795be5": {
+  "status": "initial_failure"
+ },
+ "db71a59b5c5b3": {
+  "status": "initial_failure"
+ },
+ "db724bd197cfd": {
+  "status": "initial_failure"
+ },
+ "db7589b3b5b58": {
+  "status": "initial_failure"
+ },
+ "db78d2e982cd1": {
+  "status": "initial_failure"
+ },
+ "db7af074b22b1": {
+  "status": "initial_failure"
+ },
+ "db7b9ee1da483": {
+  "status": "initial_uncertain"
+ },
+ "db7e5a4368e50": {
+  "status": "initial_failure"
+ },
+ "db800ca2cf0ed": {
+  "status": "initial_failure"
+ },
+ "db80b34328a54": {
+  "status": "initial_failure"
+ },
+ "db816704cf31a": {
+  "status": "initial_failure"
+ },
+ "db83d9da96807": {
+  "status": "initial_failure"
+ },
+ "db86c74d753de": {
+  "status": "initial_failure"
+ },
+ "db8a1c932847e": {
+  "status": "initial_failure"
+ },
+ "db8a6a70ab781": {
+  "status": "initial_failure"
+ },
+ "db8d90d2253a9": {
+  "status": "initial_failure"
+ },
+ "db91da90464b9": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 16400,
+   "clearance": 0.000248592515,
+   "cost_us": 91093,
+   "gain": 0.827751407485,
+   "hz": 11600,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "db93be14d528c": {
+  "status": "initial_failure"
+ },
+ "db949fad98369": {
+  "status": "initial_failure"
+ },
+ "db98d3bb71011": {
+  "status": "conforming_on_grid"
+ },
+ "db99c408caf47": {
+  "status": "initial_failure"
+ },
+ "db9d3be2373e4": {
+  "status": "initial_failure"
+ },
+ "db9d7c30733d8": {
+  "status": "initial_failure"
+ },
+ "db9f1e7806962": {
+  "status": "initial_failure"
+ },
+ "dba0d495ad161": {
+  "status": "initial_failure"
+ },
+ "dba1759aa7519": {
+  "status": "initial_failure"
+ },
+ "dba3291681c93": {
+  "status": "initial_failure"
+ },
+ "dba620435a098": {
+  "status": "initial_failure"
+ },
+ "dba74fd8245c3": {
+  "status": "initial_failure"
+ },
+ "dba9529953810": {
+  "status": "initial_failure"
+ },
+ "dbab329d3593a": {
+  "status": "initial_failure"
+ },
+ "dbaf334f31ed0": {
+  "status": "initial_failure"
+ },
+ "dbafe9c08384f": {
+  "status": "initial_failure"
+ },
+ "dbb1b272a6414": {
+  "status": "initial_failure"
+ },
+ "dbb9db7f68142": {
+  "status": "initial_failure"
+ },
+ "dbbc52443619d": {
+  "status": "initial_failure"
+ },
+ "dbbe26ce24570": {
+  "status": "initial_failure"
+ },
+ "dbc002a280452": {
+  "status": "conforming_on_grid"
+ },
+ "dbc1d75108d3f": {
+  "status": "initial_failure"
+ },
+ "dbc2a7191f79e": {
+  "status": "initial_failure"
+ },
+ "dbc6813b832b8": {
+  "status": "initial_failure"
+ },
+ "dbc6b13740983": {
+  "status": "initial_failure"
+ },
+ "dbc74f62bcbbb": {
+  "status": "initial_failure"
+ },
+ "dbc769e02e136": {
+  "status": "initial_uncertain"
+ },
+ "dbd02ab40e0ae": {
+  "status": "conforming_on_grid"
+ },
+ "dbd15e76b6ed5": {
+  "status": "initial_failure"
+ },
+ "dbd2ae9175043": {
+  "status": "initial_failure"
+ },
+ "dbd3ab0dafe1f": {
+  "status": "initial_failure"
+ },
+ "dbd45ffdd7e20": {
+  "status": "initial_failure"
+ },
+ "dbd65064b3e03": {
+  "status": "initial_failure"
+ },
+ "dbd7f09bb3dfa": {
+  "status": "initial_failure"
+ },
+ "dbd80256fab29": {
+  "status": "initial_failure"
+ },
+ "dbd8e8ca14bde": {
+  "status": "initial_failure"
+ },
+ "dbdd55ea6f42d": {
+  "status": "initial_failure"
+ },
+ "dbddcd97983d5": {
+  "status": "initial_failure"
+ },
+ "dbde08da5cfa3": {
+  "status": "initial_failure"
+ },
+ "dbde7f7aa6a6c": {
+  "status": "initial_failure"
+ },
+ "dbe259d461783": {
+  "status": "initial_failure"
+ },
+ "dbe58623535a1": {
+  "status": "initial_failure"
+ },
+ "dbe5d468053f0": {
+  "status": "initial_failure"
+ },
+ "dbe9db0a95a57": {
+  "status": "initial_failure"
+ },
+ "dbea51bdfd27a": {
+  "status": "initial_uncertain"
+ },
+ "dbeb146212b72": {
+  "status": "initial_failure"
+ },
+ "dbed97731bff5": {
+  "status": "initial_failure"
+ },
+ "dbedaf6fc5a6a": {
+  "status": "initial_failure"
+ },
+ "dbf12f73a7244": {
+  "status": "initial_failure"
+ },
+ "dbf272f4e0d99": {
+  "status": "initial_failure"
+ },
+ "dbf68a1ba5522": {
+  "status": "initial_failure"
+ },
+ "dbf8531b199f5": {
+  "status": "initial_failure"
+ },
+ "dbfc0cc023dd5": {
+  "status": "unresolved"
+ },
+ "dbfc44e722ffd": {
+  "status": "initial_failure"
+ },
+ "dbfd1fa4fb932": {
+  "status": "initial_failure"
+ },
+ "dbfd4f93216fc": {
+  "status": "conforming_on_grid"
+ },
+ "dbff3128ceb52": {
+  "status": "initial_failure"
+ },
+ "dc005bc6c071f": {
+  "status": "initial_failure"
+ },
+ "dc039060c99d5": {
+  "status": "conforming_on_grid"
+ },
+ "dc040d18e5d97": {
+  "status": "initial_failure"
+ },
+ "dc04bebb9aee0": {
+  "status": "initial_uncertain"
+ },
+ "dc0a42ddf83d0": {
+  "status": "initial_failure"
+ },
+ "dc0a6c7cd6372": {
+  "status": "conforming_on_grid"
+ },
+ "dc0ba13cfb43d": {
+  "status": "initial_failure"
+ },
+ "dc10f57f39957": {
+  "status": "initial_failure"
+ },
+ "dc1b395607a33": {
+  "status": "initial_failure"
+ },
+ "dc1b4d7f7ec31": {
+  "status": "initial_failure"
+ },
+ "dc1d61e3d6959": {
+  "status": "initial_failure"
+ },
+ "dc21882e060ae": {
+  "status": "initial_failure"
+ },
+ "dc2223d63996d": {
+  "status": "initial_failure"
+ },
+ "dc2254e673d78": {
+  "status": "initial_failure"
+ },
+ "dc2595d4735f0": {
+  "status": "initial_failure"
+ },
+ "dc2ae30eedbab": {
+  "status": "initial_failure"
+ },
+ "dc2af75a7dcec": {
+  "status": "initial_failure"
+ },
+ "dc2cbf19953f5": {
+  "status": "initial_failure"
+ },
+ "dc2ccc94500b5": {
+  "status": "initial_failure"
+ },
+ "dc2ec8a82e97a": {
+  "status": "conforming_on_grid"
+ },
+ "dc3131da8e39f": {
+  "status": "initial_failure"
+ },
+ "dc318726c8e38": {
+  "status": "initial_failure"
+ },
+ "dc325ad8b8866": {
+  "status": "initial_failure"
+ },
+ "dc33d1ca541ea": {
+  "status": "initial_failure"
+ },
+ "dc3973239ea11": {
+  "status": "initial_failure"
+ },
+ "dc3b007b81c62": {
+  "status": "initial_failure"
+ },
+ "dc4144c3ee417": {
+  "status": "conforming_on_grid"
+ },
+ "dc440e503bff1": {
+  "status": "conforming_on_grid"
+ },
+ "dc448736ff35a": {
+  "status": "initial_failure"
+ },
+ "dc47db6fa0a3b": {
+  "status": "initial_failure"
+ },
+ "dc481b8fe51f2": {
+  "status": "initial_uncertain"
+ },
+ "dc4967991cff8": {
+  "status": "initial_failure"
+ },
+ "dc4977636aacf": {
+  "status": "initial_failure"
+ },
+ "dc4e386527f7f": {
+  "status": "initial_failure"
+ },
+ "dc504c0fa5e74": {
+  "status": "initial_failure"
+ },
+ "dc51258639d21": {
+  "status": "initial_failure"
+ },
+ "dc518d93ca068": {
+  "status": "initial_failure"
+ },
+ "dc529f3652928": {
+  "status": "initial_failure"
+ },
+ "dc5d3e2c8db13": {
+  "status": "initial_failure"
+ },
+ "dc6101ba3e5e8": {
+  "status": "initial_failure"
+ },
+ "dc679fa579491": {
+  "status": "conforming_on_grid"
+ },
+ "dc68651049a89": {
+  "status": "initial_failure"
+ },
+ "dc6abaed48994": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 14302,
+   "clearance": 0.000117877458,
+   "cost_us": 90037,
+   "gain": 0.827882122542,
+   "hz": 13697,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "dc6ac0225be6f": {
+  "status": "initial_failure"
+ },
+ "dc6af24b4cafd": {
+  "status": "initial_failure"
+ },
+ "dc6b136f65157": {
+  "status": "initial_failure"
+ },
+ "dc6b3a98e9ffb": {
+  "status": "initial_failure"
+ },
+ "dc6fe4888bbe3": {
+  "status": "initial_failure"
+ },
+ "dc70ce8bace96": {
+  "status": "initial_failure"
+ },
+ "dc7329cd07539": {
+  "status": "initial_failure"
+ },
+ "dc73314aff658": {
+  "status": "initial_failure"
+ },
+ "dc771cac67235": {
+  "status": "initial_failure"
+ },
+ "dc77c1e6b5137": {
+  "status": "initial_failure"
+ },
+ "dc796e1eb73b9": {
+  "status": "initial_failure"
+ },
+ "dc7989e279b86": {
+  "status": "initial_failure"
+ },
+ "dc7a869e6cf9a": {
+  "status": "initial_failure"
+ },
+ "dc7dec469feee": {
+  "status": "initial_failure"
+ },
+ "dc7e58a1fe2d1": {
+  "status": "initial_failure"
+ },
+ "dc7f3be6817be": {
+  "status": "conforming_on_grid"
+ },
+ "dc8083b8c9d8f": {
+  "status": "initial_failure"
+ },
+ "dc818bbbbe307": {
+  "status": "initial_failure"
+ },
+ "dc8275869b5f8": {
+  "status": "initial_uncertain"
+ },
+ "dc835d47b9b6e": {
+  "status": "initial_failure"
+ },
+ "dc83d3fd513ef": {
+  "status": "initial_failure"
+ },
+ "dc84993edbd22": {
+  "status": "initial_failure"
+ },
+ "dc88dd2df3b5e": {
+  "status": "initial_failure"
+ },
+ "dc8a27b3dc15b": {
+  "status": "initial_failure"
+ },
+ "dc8a5d924e39b": {
+  "status": "initial_failure"
+ },
+ "dc8f09138d1fc": {
+  "status": "unresolved"
+ },
+ "dc95574590eb7": {
+  "status": "initial_failure"
+ },
+ "dc965e7f267d3": {
+  "status": "conforming_on_grid"
+ },
+ "dc9957a799701": {
+  "status": "initial_failure"
+ },
+ "dc9a3b2db7925": {
+  "status": "initial_failure"
+ },
+ "dc9ca1d00f2eb": {
+  "status": "initial_failure"
+ },
+ "dc9db245fbaf2": {
+  "status": "conforming_on_grid"
+ },
+ "dc9dbb29127f5": {
+  "status": "initial_failure"
+ },
+ "dc9e26926be5e": {
+  "status": "conforming_on_grid"
+ },
+ "dca03a7564ff2": {
+  "status": "initial_failure"
+ },
+ "dca1dd7bfcadd": {
+  "status": "initial_failure"
+ },
+ "dca3b571974b0": {
+  "status": "initial_failure"
+ },
+ "dca7e7b6814d5": {
+  "status": "conforming_on_grid"
+ },
+ "dcad27d1ac2d5": {
+  "status": "conforming_on_grid"
+ },
+ "dcafc432fa2be": {
+  "status": "initial_failure"
+ },
+ "dcb097fc6dfe8": {
+  "status": "initial_failure"
+ },
+ "dcb2939abd601": {
+  "status": "initial_failure"
+ },
+ "dcb3a7e22ec05": {
+  "status": "initial_failure"
+ },
+ "dcb690ca4ae11": {
+  "status": "initial_failure"
+ },
+ "dcb8f643977c9": {
+  "status": "initial_failure"
+ },
+ "dcc20d5de21ba": {
+  "status": "initial_uncertain"
+ },
+ "dcc5ef8b2e766": {
+  "status": "initial_failure"
+ },
+ "dcc7ab13af04c": {
+  "status": "initial_failure"
+ },
+ "dcc94e1f0e391": {
+  "status": "initial_failure"
+ },
+ "dcc98e1326a24": {
+  "status": "initial_uncertain"
+ },
+ "dccaec8ab1b01": {
+  "status": "initial_failure"
+ },
+ "dccb7856d3c32": {
+  "status": "conforming_on_grid"
+ },
+ "dccce1d0fa2c3": {
+  "status": "initial_failure"
+ },
+ "dcceed4c3a62c": {
+  "status": "initial_failure"
+ },
+ "dccf21f2a1b4f": {
+  "status": "initial_failure"
+ },
+ "dcd19bc16d2bb": {
+  "status": "initial_failure"
+ },
+ "dcd2fad89420c": {
+  "status": "initial_failure"
+ },
+ "dcd5c49fda8a7": {
+  "status": "initial_failure"
+ },
+ "dcd689f6a3823": {
+  "status": "conforming_on_grid"
+ },
+ "dcd73a391fca5": {
+  "status": "initial_failure"
+ },
+ "dcd940344c7e3": {
+  "status": "initial_failure"
+ },
+ "dcddcd81c638b": {
+  "status": "initial_failure"
+ },
+ "dce0b790c95b7": {
+  "status": "initial_failure"
+ },
+ "dce21badbf4df": {
+  "status": "initial_failure"
+ },
+ "dce2aa061a2de": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11540,
+   "clearance": 0.001539494366,
+   "cost_us": 89057,
+   "gain": 0.826460505634,
+   "hz": 16458,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "dce426503b818": {
+  "status": "initial_failure"
+ },
+ "dce5a93d0fe78": {
+  "status": "initial_failure"
+ },
+ "dce7da7a1e281": {
+  "status": "initial_failure"
+ },
+ "dce84c7835d9a": {
+  "status": "initial_failure"
+ },
+ "dcead028491dd": {
+  "status": "initial_failure"
+ },
+ "dcec1c9b248e5": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 19754,
+   "recipe": "fine"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 32244,
+   "clearance": 9.2398981e-05,
+   "cost_us": 216638,
+   "gain": 0.835907601019,
+   "hz": 19754,
+   "recipe": "fine",
+   "ties": 1
+  }
+ },
+ "dcef08aa56a5d": {
+  "status": "initial_uncertain"
+ },
+ "dcf044c4547ff": {
+  "status": "initial_failure"
+ },
+ "dcf15e7a4776e": {
+  "status": "initial_failure"
+ },
+ "dcf43edaa5319": {
+  "status": "initial_failure"
+ },
+ "dcf46d199ce94": {
+  "status": "initial_failure"
+ },
+ "dcf4ebc5ef87e": {
+  "status": "initial_failure"
+ },
+ "dcf64a9e1e20e": {
+  "status": "initial_uncertain"
+ },
+ "dcf723b860e33": {
+  "status": "initial_failure"
+ },
+ "dcf7511a18504": {
+  "status": "initial_failure"
+ },
+ "dcf76ba2f83bf": {
+  "status": "unresolved"
+ },
+ "dcf8287b6f4f3": {
+  "status": "initial_failure"
+ },
+ "dcf84f2daa23b": {
+  "status": "initial_failure"
+ },
+ "dcfad3ddc1b47": {
+  "status": "initial_failure"
+ },
+ "dcfb173ca2f0c": {
+  "status": "initial_failure"
+ },
+ "dcfbf10a4560d": {
+  "status": "conforming_on_grid"
+ },
+ "dcfc3831a5a1a": {
+  "status": "initial_failure"
+ },
+ "dcfef2e174c70": {
+  "status": "initial_failure"
+ },
+ "dcff5d710cf23": {
+  "status": "initial_uncertain"
+ },
+ "dcffcfbc1db7e": {
+  "status": "initial_failure"
+ },
+ "dd0023d06992f": {
+  "status": "initial_uncertain"
+ },
+ "dd03be01e3afd": {
+  "status": "initial_failure"
+ },
+ "dd04d3bf8dd9d": {
+  "status": "initial_failure"
+ },
+ "dd0672f9701f6": {
+  "status": "unresolved"
+ },
+ "dd0b3f542c670": {
+  "status": "initial_failure"
+ },
+ "dd0f015a33303": {
+  "status": "initial_failure"
+ },
+ "dd12e3b156608": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 11201,
+   "clearance": 0.000827450689,
+   "cost_us": 88959,
+   "gain": 0.827172549311,
+   "hz": 16797,
+   "recipe": "quick",
+   "ties": 3
+  }
+ },
+ "dd135f0400dab": {
+  "status": "initial_failure"
+ },
+ "dd152081870ce": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 16378,
+   "clearance": 1.2650934e-05,
+   "cost_us": 91080,
+   "gain": 0.827987349066,
+   "hz": 11622,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "dd16574ba498c": {
+  "status": "initial_failure"
+ },
+ "dd1670498ceab": {
+  "status": "initial_uncertain"
+ },
+ "dd16fc9f6a406": {
+  "status": "initial_failure"
+ },
+ "dd18b9052924a": {
+  "status": "initial_failure"
+ },
+ "dd1d00a050d80": {
+  "status": "initial_failure"
+ },
+ "dd1d0278f4121": {
+  "status": "initial_failure"
+ },
+ "dd1d3059b95ca": {
+  "status": "initial_failure"
+ },
+ "dd1fbecb9a5ad": {
+  "status": "initial_failure"
+ },
+ "dd2165e8a1542": {
+  "status": "initial_failure"
+ },
+ "dd233c57d3553": {
+  "status": "initial_failure"
+ },
+ "dd2345ec6342e": {
+  "status": "initial_failure"
+ },
+ "dd249d1b005db": {
+  "status": "initial_failure"
+ },
+ "dd24ea806ed52": {
+  "status": "conforming_on_grid"
+ },
+ "dd294f25b6c81": {
+  "status": "initial_failure"
+ },
+ "dd29571ed85b8": {
+  "status": "initial_failure"
+ },
+ "dd2b062d93b14": {
+  "status": "initial_failure"
+ },
+ "dd2e836e08328": {
+  "status": "initial_failure"
+ },
+ "dd2f75abcfdca": {
+  "status": "initial_failure"
+ },
+ "dd361dbbef244": {
+  "status": "conforming_on_grid"
+ },
+ "dd38e49962ee5": {
+  "status": "initial_failure"
+ },
+ "dd3c60e3c8e55": {
+  "status": "initial_failure"
+ },
+ "dd3fa98c3811b": {
+  "status": "initial_failure"
+ },
+ "dd4036c52e91e": {
+  "status": "initial_failure"
+ },
+ "dd411bf9ad61a": {
+  "status": "initial_failure"
+ },
+ "dd42ce562000a": {
+  "status": "initial_uncertain"
+ },
+ "dd45cbe44ca68": {
+  "status": "initial_failure"
+ },
+ "dd47ef06b9310": {
+  "status": "initial_uncertain"
+ },
+ "dd4bc5822fb3b": {
+  "status": "initial_failure"
+ },
+ "dd4db375a7ddb": {
+  "status": "initial_failure"
+ },
+ "dd4db82b7e2c5": {
+  "status": "initial_failure"
+ },
+ "dd50f67a26252": {
+  "status": "initial_failure"
+ },
+ "dd532a823792a": {
+  "status": "initial_failure"
+ },
+ "dd5602410fc33": {
+  "status": "initial_failure"
+ },
+ "dd5651b58c8c3": {
+  "status": "initial_failure"
+ },
+ "dd5add62f8df7": {
+  "status": "initial_failure"
+ },
+ "dd5b7530a6d8c": {
+  "status": "initial_failure"
+ },
+ "dd5bdbef16919": {
+  "status": "initial_failure"
+ },
+ "dd5d891f0334c": {
+  "status": "initial_failure"
+ },
+ "dd5ea3d5007e4": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 24248,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 24248,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 3670,
+   "clearance": 0.000112734338,
+   "cost_us": 85387,
+   "gain": 0.827887265662,
+   "hz": 24324,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "dd670e44a46f8": {
+  "status": "initial_failure"
+ },
+ "dd69d8a6e5b4f": {
+  "status": "initial_failure"
+ },
+ "dd6b48c0fc80c": {
+  "status": "initial_failure"
+ },
+ "dd6e0968a9f36": {
+  "status": "initial_failure"
+ },
+ "dd6f66c385254": {
+  "status": "initial_failure"
+ },
+ "dd6fc16d1bdcd": {
+  "status": "initial_failure"
+ },
+ "dd715ef80568e": {
+  "status": "initial_failure"
+ },
+ "dd732cfe5b67b": {
+  "status": "initial_failure"
+ },
+ "dd741dd749235": {
+  "status": "initial_failure"
+ },
+ "dd77c585fbe2d": {
+  "status": "initial_failure"
+ },
+ "dd79165f6cd93": {
+  "status": "initial_failure"
+ },
+ "dd7a59ee08cc0": {
+  "status": "initial_failure"
+ },
+ "dd7abb1a2f053": {
+  "status": "initial_failure"
+ },
+ "dd7e1c83c7480": {
+  "status": "initial_failure"
+ },
+ "dd82051a3ede4": {
+  "status": "initial_failure"
+ },
+ "dd82ab7d487ea": {
+  "status": "conforming_on_grid"
+ },
+ "dd8335114a32f": {
+  "status": "initial_failure"
+ },
+ "dd854487385a7": {
+  "status": "initial_uncertain"
+ },
+ "dd85e08d8b956": {
+  "status": "initial_failure"
+ },
+ "dd86edc774ea8": {
+  "status": "conforming_on_grid"
+ },
+ "dd881687b5eec": {
+  "status": "initial_failure"
+ },
+ "dd88605e2786c": {
+  "status": "initial_failure"
+ },
+ "dd8c191273108": {
+  "status": "initial_failure"
+ },
+ "dd8dfa8ecc536": {
+  "status": "initial_failure"
+ },
+ "dd96697fe39eb": {
+  "status": "initial_failure"
+ },
+ "dd983eb5bf41e": {
+  "status": "initial_failure"
+ },
+ "dd9a6a9e98405": {
+  "status": "initial_failure"
+ },
+ "dd9bacfc3ab23": {
+  "status": "initial_failure"
+ },
+ "dd9bdcdcad7e4": {
+  "status": "initial_failure"
+ },
+ "dda29d2c93227": {
+  "status": "initial_failure"
+ },
+ "dda2fcd8ad943": {
+  "status": "initial_failure"
+ },
+ "dda30ae7936c7": {
+  "status": "initial_failure"
+ },
+ "dda4e6e7e5b11": {
+  "status": "initial_failure"
+ },
+ "dda5775508cb6": {
+  "status": "initial_failure"
+ },
+ "dda8066b94211": {
+  "status": "initial_failure"
+ },
+ "dda80c53055bd": {
+  "status": "initial_uncertain"
+ },
+ "dda9885b20518": {
+  "status": "initial_failure"
+ },
+ "dda9f20a54440": {
+  "status": "initial_failure"
+ },
+ "ddaa01e74984b": {
+  "status": "initial_failure"
+ },
+ "ddaee9a7d7c8a": {
+  "status": "initial_failure"
+ },
+ "ddb35ceafe686": {
+  "status": "initial_failure"
+ },
+ "ddb4241b2d59a": {
+  "status": "initial_failure"
+ },
+ "ddb557441a3c3": {
+  "status": "initial_failure"
+ },
+ "ddb9d81ea6da8": {
+  "status": "initial_failure"
+ },
+ "ddbca526e5619": {
+  "status": "initial_failure"
+ },
+ "ddc052959e0d2": {
+  "status": "initial_failure"
+ },
+ "ddc0d56ded6b2": {
+  "status": "initial_failure"
+ },
+ "ddc629f77b745": {
+  "status": "initial_failure"
+ },
+ "ddc7629cfcdb9": {
+  "status": "unresolved"
+ },
+ "ddc7706be037a": {
+  "status": "initial_failure"
+ },
+ "ddc7a35bec16b": {
+  "status": "initial_failure"
+ },
+ "ddc8d2b2cf79c": {
+  "status": "initial_failure"
+ },
+ "ddcbf1230f0c1": {
+  "status": "initial_failure"
+ },
+ "ddcbfe59914b0": {
+  "status": "initial_failure"
+ },
+ "ddcbfea194285": {
+  "status": "initial_failure"
+ },
+ "ddcd73f10e00b": {
+  "status": "initial_failure"
+ },
+ "ddcf4657479d5": {
+  "status": "initial_failure"
+ },
+ "ddd29b44d9f5a": {
+  "status": "initial_failure"
+ },
+ "ddd41ccaac79d": {
+  "status": "conforming_on_grid"
+ },
+ "ddd8219144bb5": {
+  "status": "initial_failure"
+ },
+ "dddb3af4f64a6": {
+  "status": "initial_failure"
+ },
+ "dddd45c56e0dc": {
+  "status": "initial_failure"
+ },
+ "ddddf4ea86d46": {
+  "status": "initial_failure"
+ },
+ "dddf63e6110cb": {
+  "status": "initial_failure"
+ },
+ "dddfc00fe106a": {
+  "status": "initial_failure"
+ },
+ "dde3bf23c1523": {
+  "status": "initial_failure"
+ },
+ "dde56ae214920": {
+  "status": "initial_failure"
+ },
+ "dde9a85446e52": {
+  "status": "initial_failure"
+ },
+ "dde9d6539473b": {
+  "status": "initial_failure"
+ },
+ "ddeada5975681": {
+  "status": "initial_failure"
+ },
+ "ddeaf99ff8c50": {
+  "status": "initial_failure"
+ },
+ "ddef4d6a39d66": {
+  "status": "unresolved"
+ },
+ "ddf07df887b39": {
+  "status": "initial_failure"
+ },
+ "ddf0a26ca6877": {
+  "status": "initial_failure"
+ },
+ "ddf3498eb632c": {
+  "status": "initial_failure"
+ },
+ "ddf4bb104fc74": {
+  "status": "unresolved"
+ },
+ "ddf58b2f7522c": {
+  "status": "initial_failure"
+ },
+ "ddf65fbcc2369": {
+  "status": "initial_failure"
+ },
+ "ddf72bb8dcd29": {
+  "status": "initial_failure"
+ },
+ "ddf805215d2ae": {
+  "status": "initial_failure"
+ },
+ "ddfad46c0212e": {
+  "status": "initial_failure"
+ },
+ "de0321bb7e195": {
+  "status": "initial_failure"
+ },
+ "de036643bd9e3": {
+  "status": "initial_failure"
+ },
+ "de0462fd5ae4f": {
+  "status": "initial_failure"
+ },
+ "de0466aea4174": {
+  "status": "initial_failure"
+ },
+ "de081ae357a7a": {
+  "status": "conforming_on_grid"
+ },
+ "de0e2082652b8": {
+  "status": "initial_uncertain"
+ },
+ "de0e5e92e38fd": {
+  "status": "initial_failure"
+ },
+ "de108866f910b": {
+  "status": "initial_failure"
+ },
+ "de13e46e577a7": {
+  "status": "initial_failure"
+ },
+ "de1478d2b1c13": {
+  "status": "initial_failure"
+ },
+ "de15611459c41": {
+  "status": "conforming_on_grid"
+ },
+ "de17e3f14123e": {
+  "status": "initial_failure"
+ },
+ "de183682ebbe8": {
+  "status": "initial_failure"
+ },
+ "de1e41d5ffece": {
+  "status": "initial_failure"
+ },
+ "de208b3978ee8": {
+  "status": "initial_failure"
+ },
+ "de25e2b312259": {
+  "status": "initial_failure"
+ },
+ "de2b1cec03152": {
+  "status": "initial_failure"
+ },
+ "de2cd4285a91e": {
+  "status": "initial_failure"
+ },
+ "de2f21275e34e": {
+  "status": "initial_failure"
+ },
+ "de30d0e3dfc60": {
+  "status": "initial_failure"
+ },
+ "de34a0bad67c5": {
+  "status": "initial_uncertain"
+ },
+ "de372ed286a29": {
+  "status": "initial_uncertain"
+ },
+ "de37b0664ff55": {
+  "status": "initial_failure"
+ },
+ "de397a0e21269": {
+  "status": "initial_failure"
+ },
+ "de3ae3d259a51": {
+  "status": "initial_failure"
+ },
+ "de3b30fc4ec46": {
+  "status": "conforming_on_grid"
+ },
+ "de3c50cd935e6": {
+  "status": "initial_failure"
+ },
+ "de3ec127306ce": {
+  "status": "initial_failure"
+ },
+ "de42212c9caf4": {
+  "status": "conforming_on_grid"
+ },
+ "de4420748009f": {
+  "status": "initial_failure"
+ },
+ "de4514e492c33": {
+  "status": "conforming_on_grid"
+ },
+ "de4ac42963f2c": {
+  "status": "initial_failure"
+ },
+ "de4bc2f5efce9": {
+  "status": "conforming_on_grid"
+ },
+ "de4fd83b6d261": {
+  "status": "initial_failure"
+ },
+ "de55673b03392": {
+  "status": "initial_failure"
+ },
+ "de5c1127ee516": {
+  "status": "initial_failure"
+ },
+ "de5db8ef9709a": {
+  "status": "initial_failure"
+ },
+ "de5ec86c1acd5": {
+  "status": "initial_failure"
+ },
+ "de5f789bef461": {
+  "status": "conforming_on_grid"
+ },
+ "de62f0372d0da": {
+  "status": "unresolved"
+ },
+ "de63a2bf60d0f": {
+  "status": "conforming_on_grid"
+ },
+ "de669f0ab6bb2": {
+  "status": "initial_failure"
+ },
+ "de67822b83413": {
+  "status": "initial_failure"
+ },
+ "de6a571348838": {
+  "status": "initial_failure"
+ },
+ "de6c1abdac406": {
+  "status": "conforming_on_grid"
+ },
+ "de6dd26117550": {
+  "status": "initial_failure"
+ },
+ "de6df9bfc8e45": {
+  "status": "initial_failure"
+ },
+ "de6f020c2d131": {
+  "status": "initial_uncertain"
+ },
+ "de70520dd85c3": {
+  "status": "initial_failure"
+ },
+ "de70e4b0d3c25": {
+  "status": "initial_failure"
+ },
+ "de71fbf93f4d8": {
+  "status": "initial_failure"
+ },
+ "de72b1e0cb7b2": {
+  "status": "initial_failure"
+ },
+ "de7b2f1ca962d": {
+  "status": "initial_failure"
+ },
+ "de81c829d2bcb": {
+  "status": "initial_failure"
+ },
+ "de82a482c62e3": {
+  "status": "initial_failure"
+ },
+ "de83ec53c2f18": {
+  "status": "initial_failure"
+ },
+ "de89195cec026": {
+  "status": "conforming_on_grid"
+ },
+ "de8c5288c97aa": {
+  "status": "initial_failure"
+ },
+ "de8df88a90e8d": {
+  "status": "initial_failure"
+ },
+ "de8f0bc42c826": {
+  "status": "initial_failure"
+ },
+ "de8f20f056edc": {
+  "status": "initial_failure"
+ },
+ "de904e844bf2a": {
+  "status": "initial_failure"
+ },
+ "de90e2fe8a223": {
+  "status": "initial_failure"
+ },
+ "de94ae3274fa1": {
+  "status": "initial_failure"
+ },
+ "de9564cf4444b": {
+  "status": "initial_failure"
+ },
+ "de996debc71c8": {
+  "status": "initial_failure"
+ },
+ "de9a069b35137": {
+  "status": "initial_failure"
+ },
+ "de9a6049ad93d": {
+  "status": "conforming_on_grid"
+ },
+ "de9b05b314cf6": {
+  "status": "conforming_on_grid"
+ },
+ "de9b212306a53": {
+  "status": "initial_failure"
+ },
+ "de9b46056313e": {
+  "status": "initial_failure"
+ },
+ "de9f58144e933": {
+  "status": "initial_failure"
+ },
+ "dea140ffed2df": {
+  "status": "initial_failure"
+ },
+ "dea55d58d6466": {
+  "status": "initial_failure"
+ },
+ "dea6d77a18f26": {
+  "status": "unresolved"
+ },
+ "dea76dba01341": {
+  "status": "initial_failure"
+ },
+ "deab0141e2253": {
+  "status": "initial_failure"
+ },
+ "deaed91c2102c": {
+  "status": "initial_failure"
+ },
+ "deb10ea9bbb91": {
+  "status": "initial_failure"
+ },
+ "deb2f38ab4d06": {
+  "status": "initial_failure"
+ },
+ "deb3745239a8e": {
+  "status": "initial_failure"
+ },
+ "debce91404ade": {
+  "status": "initial_failure"
+ },
+ "debdde33f195f": {
+  "status": "conforming_on_grid"
+ },
+ "debe80208549c": {
+  "status": "initial_uncertain"
+ },
+ "dec0067c38c49": {
+  "status": "conforming_on_grid"
+ },
+ "dec5886310442": {
+  "status": "unresolved"
+ },
+ "decac686da273": {
+  "status": "initial_failure"
+ },
+ "decc6fdd108b9": {
+  "status": "initial_failure"
+ },
+ "decd8462da735": {
+  "status": "initial_failure"
+ },
+ "ded1c8f2c16ff": {
+  "status": "initial_failure"
+ },
+ "ded2266c557f9": {
+  "status": "initial_failure"
+ },
+ "ded232a48610b": {
+  "status": "initial_failure"
+ },
+ "ded2907a5cdcf": {
+  "status": "initial_failure"
+ },
+ "ded2d2694de50": {
+  "status": "initial_failure"
+ },
+ "ded51a18799a2": {
+  "status": "initial_failure"
+ },
+ "ded70a5bb74b6": {
+  "status": "initial_failure"
+ },
+ "ded81db774349": {
+  "status": "initial_failure"
+ },
+ "ded9b7fea80be": {
+  "status": "initial_failure"
+ },
+ "deda6a3216f8f": {
+  "status": "initial_failure"
+ },
+ "dedda9add7861": {
+  "status": "initial_failure"
+ },
+ "dee128154f841": {
+  "status": "initial_failure"
+ },
+ "dee35deccec1e": {
+  "status": "initial_uncertain"
+ },
+ "dee71cbaa397a": {
+  "status": "initial_uncertain"
+ },
+ "deeeb528acbcf": {
+  "status": "initial_failure"
+ },
+ "deef9a7a76775": {
+  "status": "initial_failure"
+ },
+ "def8f7bc7bbbd": {
+  "status": "initial_failure"
+ },
+ "def99f301cd53": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 23874,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 23874,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 4091,
+   "clearance": 0.000328400786,
+   "cost_us": 85445,
+   "gain": 0.827671599214,
+   "hz": 23903,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "def9f9916ea28": {
+  "status": "initial_failure"
+ },
+ "defd6e0bb0dd0": {
+  "status": "initial_failure"
+ },
+ "defeaf1e5a723": {
+  "status": "initial_failure"
+ },
+ "deff49d38cee2": {
+  "status": "initial_failure"
+ },
+ "df0478e7da5dd": {
+  "status": "initial_failure"
+ },
+ "df04e025fb545": {
+  "status": "initial_failure"
+ },
+ "df05bcee67515": {
+  "status": "initial_failure"
+ },
+ "df060451dd612": {
+  "status": "initial_failure"
+ },
+ "df0a40a8ad56e": {
+  "status": "initial_failure"
+ },
+ "df0ae50089863": {
+  "status": "initial_failure"
+ },
+ "df1271c0ab0fb": {
+  "status": "initial_failure"
+ },
+ "df17354b09a98": {
+  "status": "initial_failure"
+ },
+ "df19a44e72118": {
+  "status": "initial_failure"
+ },
+ "df1da8d60cd64": {
+  "status": "initial_failure"
+ },
+ "df2009681d67d": {
+  "status": "unresolved"
+ },
+ "df2219b54fcae": {
+  "status": "initial_failure"
+ },
+ "df2359d69e804": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 13659,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 14307,
+   "clearance": 0.000916806706,
+   "cost_us": 90039,
+   "gain": 0.827083193294,
+   "hz": 13692,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "df2368ac57063": {
+  "status": "initial_failure"
+ },
+ "df24a832097c5": {
+  "status": "initial_failure"
+ },
+ "df2ad309bc9e4": {
+  "status": "initial_failure"
+ },
+ "df2dff1723857": {
+  "status": "initial_failure"
+ },
+ "df3374f3c8782": {
+  "status": "initial_failure"
+ },
+ "df3687288198e": {
+  "status": "initial_failure"
+ },
+ "df39ee76c7a38": {
+  "status": "initial_failure"
+ },
+ "df3c641893fa2": {
+  "status": "initial_failure"
+ },
+ "df42b2d0edefe": {
+  "beyond_q": true,
+  "forecast": false,
+  "joint": {
+   "hz": 16444,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "shunt",
+  "retain": {
+   "hz": 20692,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 7237,
+   "clearance": 2.2083036e-05,
+   "cost_us": 88050,
+   "gain": 1.032022083036,
+   "hz": 20758,
+   "recipe": "quick",
+   "ties": 2
+  }
+ },
+ "df43e48f46e0b": {
+  "status": "conforming_on_grid"
+ },
+ "df4432650c864": {
+  "status": "initial_failure"
+ },
+ "df44878b557da": {
+  "status": "initial_failure"
+ },
+ "df44a373e0fb5": {
+  "status": "initial_failure"
+ },
+ "df46d5b701bf4": {
+  "status": "initial_failure"
+ },
+ "df4a4abdaf5a1": {
+  "status": "initial_failure"
+ },
+ "df4bb20212f6d": {
+  "status": "initial_failure"
+ },
+ "df4dcc3310c62": {
+  "status": "initial_failure"
+ },
+ "df5218158cf0d": {
+  "status": "initial_failure"
+ },
+ "df531ba2be457": {
+  "status": "initial_failure"
+ },
+ "df5339a277571": {
+  "status": "initial_failure"
+ },
+ "df56906adef72": {
+  "status": "initial_failure"
+ },
+ "df57ce0c5b64b": {
+  "status": "initial_failure"
+ },
+ "df5a712545733": {
+  "status": "initial_failure"
+ },
+ "df5cd693c4d7e": {
+  "status": "initial_failure"
+ },
+ "df5d5d7a04e7d": {
+  "status": "initial_failure"
+ },
+ "df5dd33dac232": {
+  "status": "initial_failure"
+ },
+ "df6147644c54c": {
+  "status": "initial_failure"
+ },
+ "df62cfbe3dae5": {
+  "status": "initial_failure"
+ },
+ "df6328d20f700": {
+  "status": "initial_uncertain"
+ },
+ "df63b21e545c5": {
+  "status": "initial_failure"
+ },
+ "df672b9330bfb": {
+  "status": "initial_failure"
+ },
+ "df6a35340aae1": {
+  "status": "initial_failure"
+ },
+ "df6ea714a040a": {
+  "status": "initial_failure"
+ },
+ "df6ece6f4f7df": {
+  "status": "initial_uncertain"
+ },
+ "df73f738c2a4a": {
+  "status": "initial_failure"
+ },
+ "df753ba7e7c35": {
+  "status": "initial_failure"
+ },
+ "df791b3c3e456": {
+  "status": "initial_failure"
+ },
+ "df7a1998cb40b": {
+  "status": "initial_failure"
+ },
+ "df7a6f917858d": {
+  "status": "conforming_on_grid"
+ },
+ "df7a6fe94fe7d": {
+  "status": "unresolved"
+ },
+ "df807c81989c9": {
+  "status": "initial_failure"
+ },
+ "df82439525b61": {
+  "status": "initial_failure"
+ },
+ "df83dc3efbc2a": {
+  "status": "initial_failure"
+ },
+ "df84349f93e34": {
+  "status": "initial_failure"
+ },
+ "df84b3206de45": {
+  "status": "conforming_on_grid"
+ },
+ "df88e040f74a3": {
+  "status": "initial_failure"
+ },
+ "df890daaec286": {
+  "status": "conforming_on_grid"
+ },
+ "df8ea92895ac7": {
+  "status": "initial_failure"
+ },
+ "df921c85ba337": {
+  "status": "initial_failure"
+ },
+ "df94808345a13": {
+  "status": "initial_failure"
+ },
+ "df964b4a46756": {
+  "status": "initial_failure"
+ },
+ "df975e0acf013": {
+  "status": "initial_failure"
+ },
+ "df985f4451346": {
+  "status": "initial_failure"
+ },
+ "df9874be2adfc": {
+  "status": "initial_failure"
+ },
+ "df99b085e4d1d": {
+  "status": "conforming_on_grid"
+ },
+ "df9a3d259833f": {
+  "status": "unresolved"
+ },
+ "df9b79a768818": {
+  "status": "initial_failure"
+ },
+ "df9c85aad3e75": {
+  "status": "initial_failure"
+ },
+ "df9d4006be949": {
+  "status": "initial_failure"
+ },
+ "df9d4c4a246ec": {
+  "status": "conforming_on_grid"
+ },
+ "dfa1c1dab9f6f": {
+  "status": "initial_failure"
+ },
+ "dfa3a7e927ad1": {
+  "status": "initial_failure"
+ },
+ "dfa3b56315148": {
+  "status": "initial_failure"
+ },
+ "dfa565fba9fbf": {
+  "status": "initial_failure"
+ },
+ "dfa678175b34a": {
+  "status": "initial_uncertain"
+ },
+ "dfa6bd622d50c": {
+  "status": "initial_failure"
+ },
+ "dfa84e6929285": {
+  "status": "initial_failure"
+ },
+ "dfaaf155de048": {
+  "status": "initial_failure"
+ },
+ "dfabd58e65bde": {
+  "status": "conforming_on_grid"
+ },
+ "dfacce2eae5fc": {
+  "status": "initial_failure"
+ },
+ "dfadeb35aa2dc": {
+  "status": "initial_failure"
+ },
+ "dfadff9cabaeb": {
+  "status": "initial_failure"
+ },
+ "dfb165f3ceb05": {
+  "status": "initial_failure"
+ },
+ "dfb3a9a117f0d": {
+  "status": "initial_uncertain"
+ },
+ "dfbd0f5030ef8": {
+  "status": "initial_failure"
+ },
+ "dfbf965238268": {
+  "status": "initial_failure"
+ },
+ "dfc019b61b71b": {
+  "status": "initial_failure"
+ },
+ "dfc02ad562daf": {
+  "status": "initial_failure"
+ },
+ "dfc5f7edac777": {
+  "status": "initial_failure"
+ },
+ "dfcb21f55b447": {
+  "status": "initial_failure"
+ },
+ "dfcc57cf63092": {
+  "beyond_q": false,
+  "forecast": false,
+  "joint": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "outside_center": false,
+  "path": "bridge",
+  "retain": {
+   "hz": 11463,
+   "recipe": "quick"
+  },
+  "status": "counterexample",
+  "witness": {
+   "cheaper_excluded": 16536,
+   "clearance": 4.8549667e-05,
+   "cost_us": 91175,
+   "gain": 0.827951450333,
+   "hz": 11463,
+   "recipe": "quick",
+   "ties": 1
+  }
+ },
+ "dfcd576c01421": {
+  "status": "initial_failure"
+ },
+ "dfd1eeda73142": {
+  "status": "initial_failure"
+ },
+ "dfd30679848b0": {
+  "status": "initial_failure"
+ },
+ "dfd78069a2272": {
+  "status": "initial_failure"
+ },
+ "dfd8c1be009e7": {
+  "status": "initial_failure"
+ },
+ "dfdd2fae0d6f6": {
+  "status": "initial_failure"
+ },
+ "dfe039c000c21": {
+  "status": "initial_failure"
+ },
+ "dfe94526d326d": {
+  "status": "initial_failure"
+ },
+ "dfea0ca7e48da": {
+  "status": "initial_failure"
+ },
+ "dfec850dc7fdf": {
+  "status": "initial_failure"
+ },
+ "dfed6e36d33fe": {
+  "status": "initial_failure"
+ },
+ "dfeeb16ce3cc0": {
+  "status": "initial_failure"
+ },
+ "dff0f00523992": {
+  "status": "initial_failure"
+ },
+ "dff252306d20a": {
+  "status": "initial_failure"
+ },
+ "dff36cee7c591": {
+  "status": "initial_failure"
+ },
+ "dff3954d4ebec": {
+  "status": "initial_failure"
+ },
+ "dff4b9f086852": {
+  "status": "initial_failure"
+ },
+ "dff72921f6120": {
+  "status": "initial_failure"
+ }
+}

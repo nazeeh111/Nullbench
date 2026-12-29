@@ -1,0 +1,112 @@
+{
+  "binding": "29e5dc2213fcc8050b92ce407b062415675265d6cb1ed5e59160d1f7c86bb4fc",
+  "fixed": [
+    {
+      "band": "sense",
+      "buffer_s": 0.033554432,
+      "burst_cycles": 239,
+      "cost_us": 374218,
+      "decimation": 256,
+      "guard": 0.012,
+      "hz": 500,
+      "maximum": 1.07,
+      "minimum": 0.81,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.16
+    },
+    {
+      "band": "sense",
+      "buffer_s": 0.008388608,
+      "burst_cycles": 747,
+      "cost_us": 145556,
+      "decimation": 64,
+      "guard": 0.012,
+      "hz": 2500,
+      "maximum": 1.07,
+      "minimum": 0.81,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.032
+    },
+    {
+      "band": "sense",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 5712,
+      "cost_us": 87778,
+      "decimation": 8,
+      "guard": 0.012,
+      "hz": 22339,
+      "maximum": 1.07,
+      "minimum": 0.81,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0035811808943999285
+    },
+    {
+      "band": "sense",
+      "buffer_s": 0.000524288,
+      "burst_cycles": 6357,
+      "cost_us": 209495,
+      "decimation": 4,
+      "guard": 0.004,
+      "hz": 24999,
+      "maximum": 1.07,
+      "minimum": 0.81,
+      "peak_v": 0.075,
+      "recipe": "fine",
+      "records": 6,
+      "samples": 16384,
+      "settle_s": 0.0032001280051202046
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "ea47beace1e69d8b8ec7e177988fb9eab3ec1399c67618bed9a192721a34b0cc",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "regression",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 25000,
+        "label": "sense",
+        "lo": 500,
+        "maximum": 1.07,
+        "minimum": 0.81
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 500,
+        "recipe": "quick"
+      },
+      {
+        "hz": 2500,
+        "recipe": "quick"
+      }
+    ],
+    "name": "snubber",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Damped LC input",
+    "transfer_us": 30000
+  }
+}

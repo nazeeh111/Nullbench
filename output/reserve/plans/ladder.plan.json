@@ -1,0 +1,139 @@
+{
+  "binding": "4001d2bcf3321393ecddcc8f4215c0e1000dd728707768e1f97fc364bc7198dc",
+  "fixed": [
+    {
+      "band": "pass",
+      "buffer_s": 0.067108864,
+      "burst_cycles": 177,
+      "cost_us": 668436,
+      "decimation": 512,
+      "guard": 0.012,
+      "hz": 250,
+      "maximum": 0.76,
+      "minimum": 0.5,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.32
+    },
+    {
+      "band": "pass",
+      "buffer_s": 0.004194304,
+      "burst_cycles": 1372,
+      "cost_us": 112778,
+      "decimation": 32,
+      "guard": 0.012,
+      "hz": 5000,
+      "maximum": 0.76,
+      "minimum": 0.5,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.016
+    },
+    {
+      "band": "stop",
+      "buffer_s": 0.000131072,
+      "burst_cycles": 25107,
+      "cost_us": 81326,
+      "decimation": 1,
+      "guard": 0.012,
+      "hz": 100000,
+      "maximum": 0.25,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.0008
+    },
+    {
+      "band": "stop",
+      "buffer_s": 0.000262144,
+      "burst_cycles": 18203,
+      "cost_us": 82156,
+      "decimation": 2,
+      "guard": 0.012,
+      "hz": 72337,
+      "maximum": 0.25,
+      "minimum": 0,
+      "peak_v": 0.075,
+      "recipe": "quick",
+      "records": 2,
+      "samples": 16384,
+      "settle_s": 0.001105934722203022
+    },
+    {
+      "band": "pass",
+      "buffer_s": 0.001048576,
+      "burst_cycles": 3610,
+      "cost_us": 218303,
+      "decimation": 8,
+      "guard": 0.004,
+      "hz": 13999,
+      "maximum": 0.76,
+      "minimum": 0.5,
+      "peak_v": 0.075,
+      "recipe": "fine",
+      "records": 6,
+      "samples": 16384,
+      "settle_s": 0.005714693906707622
+    }
+  ],
+  "format": "nullbench-plan/1",
+  "id": "f97e3a30a74b3bbcb60dc00c9a73cc0cb417f5bff073b50ae47824a7ccc89360",
+  "instrument": "Red Pitaya STEMlab 125-14 (original), SCPI",
+  "mode": "regression",
+  "profile": "rp125-passive-v1",
+  "spec": {
+    "bands": [
+      {
+        "hi": 14000,
+        "label": "pass",
+        "lo": 250,
+        "maximum": 0.76,
+        "minimum": 0.5
+      },
+      {
+        "hi": 100000,
+        "label": "stop",
+        "lo": 70000,
+        "maximum": 0.25,
+        "minimum": 0
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 250,
+        "recipe": "quick"
+      },
+      {
+        "hz": 5000,
+        "recipe": "quick"
+      },
+      {
+        "hz": 100000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "ladder",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Terminated LC ladder",
+    "transfer_us": 30000
+  }
+}

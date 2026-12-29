@@ -1,0 +1,85 @@
+{
+  "all_builds": 807,
+  "cases": {
+    "coupling": {
+      "all_builds": 31,
+      "confirmed": 23,
+      "minimum_us": 1504041,
+      "ranges_digest": "93f380b3662c8989f40f8545c9206e2a3a93dd108c68734d90f40801396dc27b",
+      "settings_checked": 1552128
+    },
+    "duet": {
+      "all_builds": 124,
+      "confirmed": 88,
+      "minimum_us": 1314131,
+      "ranges_digest": "8f5ca9029f35afe42cf697e739c16a9f396503d8f493223f9fb871b964070f69",
+      "settings_checked": 10750250
+    },
+    "ladder": {
+      "all_builds": 69,
+      "confirmed": 31,
+      "minimum_us": 300423,
+      "ranges_digest": "8f0e217874ef6b94336f71466f959e7b70e4fed5fd1b20bfa261912c47770e64",
+      "settings_checked": 6125280
+    },
+    "match": {
+      "all_builds": 79,
+      "confirmed": 18,
+      "minimum_us": 265844,
+      "ranges_digest": "2bc3a7a650002e985f6ab49659e7f50b4619178f6bfb37ed37c4450442aef951",
+      "settings_checked": 6512480
+    },
+    "ridge": {
+      "all_builds": 74,
+      "confirmed": 33,
+      "minimum_us": 860063,
+      "ranges_digest": "fa4bb293ea8ce9ec4a7349675d3041f6ef362838613a48dfcb4cde3d21739ed5",
+      "settings_checked": 6150150
+    },
+    "sense": {
+      "all_builds": 39,
+      "confirmed": 21,
+      "minimum_us": 352823,
+      "ranges_digest": "57ab3d78f0186d8fecd03e63990d16cc4fa5ee5edc3dc6678eac8d06799a0182",
+      "settings_checked": 2312160
+    },
+    "shelf": {
+      "all_builds": 69,
+      "confirmed": 16,
+      "minimum_us": 204092,
+      "ranges_digest": "04bd77105c5ae9edeb48748ab89a36c0a8f5e208775bec5fd60b647be06366fd",
+      "settings_checked": 11690140
+    },
+    "snubber": {
+      "all_builds": 47,
+      "confirmed": 41,
+      "minimum_us": 170861,
+      "ranges_digest": "b0fdc8d1b07827772564ef1020b34e6e27679364a4ad95df35897daf9fb3667f",
+      "settings_checked": 2352096
+    },
+    "tank": {
+      "all_builds": 96,
+      "confirmed": 45,
+      "minimum_us": 265485,
+      "ranges_digest": "113432a935bcd6acf8c4bfc377ab9f2c9b0a684bde9faf713b9e5784c306bf12",
+      "settings_checked": 9215194
+    },
+    "twin": {
+      "all_builds": 100,
+      "confirmed": 0,
+      "minimum_us": 0,
+      "ranges_digest": "11e3be3f18f93d8c2d5f32d7227e1c26ab25d9c11936f73f6f6032794bb49b3c",
+      "settings_checked": 4343606
+    },
+    "window": {
+      "all_builds": 79,
+      "confirmed": 39,
+      "minimum_us": 1097306,
+      "ranges_digest": "58bbd8967bfb648e6f51139064e6c038e52d200f17958a36d6e47b1d8b810d3f",
+      "settings_checked": 7560480
+    }
+  },
+  "confirmed": 355,
+  "minimum_us": 6335069,
+  "settings_checked": 68563964
+}

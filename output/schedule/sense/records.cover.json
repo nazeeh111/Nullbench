@@ -1,0 +1,1 @@
+{"basis":["d4cfb88340d43","d5708b57e9fae","dc90862417eed"],"bounds":[["1",0,2],["6",1,6]],"commands":[{"mask":"1","records":2,"test":{"hz":69057,"recipe":"quick"}},{"mask":"6","records":6,"test":{"hz":3136,"recipe":"fine"}}],"minimum_records":8,"segments":13,"targets":9,"tests":[{"hz":69057,"recipe":"quick"},{"hz":3136,"recipe":"fine"}]}

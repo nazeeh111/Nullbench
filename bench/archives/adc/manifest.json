@@ -1,0 +1,45 @@
+{
+  "captures": {
+    "rp2040adc1": {
+      "raw_sha256": "4c34918621f2eeb82bce1864f4b998f84d18909bacc939089bd2de3b6f516866",
+      "reduction_sha256": "c67bc8a69b6695817d62f4a4ee6f9bb15423ae16948d4b4dd8891ae6c5656f0e"
+    },
+    "rp2040adc2": {
+      "raw_sha256": "638d5723ae9b2f0f6461110ef7c9013a90fe438f2c55aaf28335033f88c37b5f",
+      "reduction_sha256": "ca0d3a145fc671435c933e6a657c9623eb3fbd7555186459d3e65074c66c8694"
+    },
+    "rp2040adc3": {
+      "raw_sha256": "b499891d3dd77588bdd5b483c2723455e97cea9ad0d2a683be91ae6c9395c82d",
+      "reduction_sha256": "ff65e2d20baf394dd70fe7a39c960047497824f61f69c72dab636d1b0adf886a"
+    },
+    "rp2040adc4": {
+      "raw_sha256": "07ff17263324d82f8e6943aee4990f204bb8e28da45b09afc6051e5d7cd1bfe8",
+      "reduction_sha256": "45c4b4b5811d663c36afdd90709726b5a22da6c0ece6daccc65fd29ccefc7e22"
+    },
+    "rp2040adc5": {
+      "raw_sha256": "413925eaf2e36ac4b815f66b169b4b3d63ce959a602550f0126e8efdb192ec27",
+      "reduction_sha256": "e18b1900d4cc673201e10f5181f989f08d15aa6d8fb22cbbde2588be7e3e996f"
+    },
+    "rp2350adc1": {
+      "raw_sha256": "c790c25bb8e492ac7272fac7a32c4ce50026df83e2d52f6d82c751d2ba736eda",
+      "reduction_sha256": "e0504b39d05b908d0737788a25bf6b5749409642f42e0bc65a717516dce362c1"
+    },
+    "rp2350adc2": {
+      "raw_sha256": "31ce6eb748b9c7e5c5881e6129945e475bf8c5594053b4dd2850a28bbe165c90",
+      "reduction_sha256": "953391360e1dcea9f883b54917a8d4dc51768f4187d2249d07d6d899e4304558"
+    },
+    "rp2350adc3": {
+      "raw_sha256": "d578650402df817095db78e8bcf94eaef5b2c0c2eec7121bcaf63faccb0c9ea0",
+      "reduction_sha256": "f27a8ce6f7035673ac26f9345b1a4c3dbe8ff687ccc5f28b991ec9cb514cea6b"
+    },
+    "rp2350adc4": {
+      "raw_sha256": "09a32b3e8d380771a661a4448742677bb5a53120142abfa9206de53b89c38c20",
+      "reduction_sha256": "3f40cb4160077d23e1e777e2f7ef012cebdfc8c252a578f96030a593f15c7dd0"
+    },
+    "rp2350adc5": {
+      "raw_sha256": "47a866e31c9ac43d166b5c763182c03f732791dc66944737567bd8ea0e382e99",
+      "reduction_sha256": "68f33d08f612063f8f666a4f40a0df5d0f9b304e940ab32a9a742a809a081dcc"
+    }
+  },
+  "revision": "5bcc701254b4bac8d68173ec598c5dc6a48e2262"
+}

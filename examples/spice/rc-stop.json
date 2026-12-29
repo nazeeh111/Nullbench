@@ -1,0 +1,10 @@
+{
+  "name": "rcstop",
+  "title": "Low-pass rejection above 5 kHz",
+  "bands": [{"label": "rejection", "lo": 5000, "hi": 30000, "minimum": 0, "maximum": 0.35}],
+  "legacy": [{"hz": 5000, "recipe": "quick"}, {"hz": 30000, "recipe": "quick"}],
+  "recipes": [{"name": "quick", "guard": 0.012, "records": 2}, {"name": "fine", "guard": 0.004, "records": 6}],
+  "settle_cycles": 80,
+  "fixed_us": 20000,
+  "transfer_us": 30000
+}

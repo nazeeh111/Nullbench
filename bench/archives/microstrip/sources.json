@@ -1,0 +1,47 @@
+{
+  "LICENSE": {
+    "blob": "ce654fe2471e384aa7701b8919bd11a31520c5b4",
+    "sha256": "da981534f726870c84d647b8931c3bbff3554999845dfeaca1352978229f04fe",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/LICENSE"
+  },
+  "dut_stepline.s2p": {
+    "blob": "3e885099f206e20496ef6efc3d735a60126210a9",
+    "sha256": "97c0173575ecc0cf5d37ee2d5afee1916f79ce0602a301001cbbf3881a1da92f",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/dut_stepline.s2p"
+  },
+  "trl_line_-3_5mm.s2p": {
+    "blob": "142b1dfebcc143cd9b1f7c1dee7782d3d74fa7a9",
+    "sha256": "4dee2e4fc025993c5b995537fc3d6941eccbc307b8717f2abef538635cc50608",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_-3_5mm.s2p"
+  },
+  "trl_line_0_0mm.s2p": {
+    "blob": "b17ca8c6541f96f4ef4c68d47de6adfb966f3fee",
+    "sha256": "f9038e8bd7306b83d835025a9b296f0350c9303733e31283dd37e38dd0ddbd1e",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_0_0mm.s2p"
+  },
+  "trl_line_0_5mm.s2p": {
+    "blob": "271a84acfb46fadcc42acd9b3716fe5c94b68167",
+    "sha256": "cd4a33f9230fd82b1394ef18d3dabd3463eba37de5b8cfaa2f5b6e618980809c",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_0_5mm.s2p"
+  },
+  "trl_line_4_0mm.s2p": {
+    "blob": "e078fb3f9b5f4a5ab29bc6ca22107b4447ead6f0",
+    "sha256": "c4466099813994afeada0f5eba11c6e43e520019bb33618d7e2828f3aea280db",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_4_0mm.s2p"
+  },
+  "trl_line_5_5mm.s2p": {
+    "blob": "3d265571b099e3895aeef6c4080c44a8cd6ca7c8",
+    "sha256": "2e983ab3606812ec692a6c864d3d3d66a31ef39d5197230194ea0c3c1072deba",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_5_5mm.s2p"
+  },
+  "trl_line_6_5mm.s2p": {
+    "blob": "0a8eb169e01316959b295f4faa8656513d1d5b0d",
+    "sha256": "73b2f1503bb628150945e3f5e3e85b226a22595a47df4d478b1a5d71c5414b04",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_6_5mm.s2p"
+  },
+  "trl_line_8_5mm.s2p": {
+    "blob": "3cf8bbd8eabf7d9a47b6dfb8c261f3581ab59555",
+    "sha256": "808e5a59689dee0a5ef6936dc9ba2d7db27ad41be558cfa8262b4990290c92e1",
+    "source": "https://raw.githubusercontent.com/ZiadHatab/srm-calibration/0141813e80e4376f3129e9cd9efb169f536cc944/Microstrip_measurements/trl_line_8_5mm.s2p"
+  }
+}

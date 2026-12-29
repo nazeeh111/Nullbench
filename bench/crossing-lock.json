@@ -1,0 +1,26 @@
+{
+  "circuit-weaver": {
+    "digests": {
+      "LICENSE": "6b73bd67cd1d9565ee7ba375c048faef60f1bb848153a5ff2455513262b53207",
+      "docs/project-workflows.md": "c638f72b6a86392fbcab362a324cf5f50aa7321bc1f78eccd40da8a3b3e5ab61",
+      "src/circuit_weaver/simulation.py": "fca676269168a3ee395e6c806c1deeab9270c94f8e10452aaeb19eaf798632b3",
+      "src/circuit_weaver/spice_runner.py": "587c42f61b198d57756d9408d6caca3e63212adea10db983e3950026034863bb",
+      "tests/test_spice_runner.py": "bdb2099d6b75461e54aac540bd18769a6a687ff0c8ba7a3d8dbc2bcb14412dd7"
+    },
+    "revision": "6ae2043fff109959cd4aa591ae2b30bc550e4fd3",
+    "tree": "e4d9be56f5cfd1fb9283ee2e8004b0ff83b7e722",
+    "url": "https://github.com/mattpainter701/circuit-weaver/commit/6ae2043fff109959cd4aa591ae2b30bc550e4fd3"
+  },
+  "circuitci": {
+    "digests": {
+      "LICENSE": "943507a8bbc45635615d452fafb21b7fb60215dca4a2a99b8264507717154ae8",
+      "examples/good_generated_rc_lowpass_bode_observation/README.md": "25b08da7f138df6285c3f7f6f1b7389a5e02021c4199d67ab7d870e7be723a6c",
+      "examples/good_generated_rc_lowpass_bode_observation/project.yaml": "fe2b375b67ab8a28e1665f4842167d63a48b88aacc7b2ab978f755c12d891e40",
+      "src/validation/analog_ac_assertions.rs": "7c1ec70a7d1448bb925891b9da892fb29fef2d2dcca057f07141b1fa5ab05b7f"
+    },
+    "revision": "d98ad8a1a045ecb231932c96c35e1278e7cac210",
+    "tree": "53b02260d9c00cac4e1b9549d3b6acd2d5673d8c",
+    "url": "https://github.com/lzbgt/circuitci/commit/d98ad8a1a045ecb231932c96c35e1278e7cac210"
+  },
+  "protocol": "2cedcd7665632226d129e180b34318742d16e24cfb640b195f7cdfe9220595fa"
+}

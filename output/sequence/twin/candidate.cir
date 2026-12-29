@@ -1,0 +1,27 @@
+Nullbench passive AC replay
+Vin in 0 DC 0 AC 1
+R1 in a 1.60000000000000000e+03
+R2 a out 1.60000000000000000e+03
+C3 a 0 2.00000000000000004e-08
+C1 in b 1.00000000000000002e-08
+C2 b out 1.00000000000000002e-08
+R3 b 0 8.00000000000000000e+02
+R99 out 0 1.00000000000000000e+06
+C99 out 0 3.99999999999999976e-11
+R4 out aux0 1.00000000000000000e+03
+L1 aux0 aux1 1.00000000000000006e-01
+C4 aux1 0 1.49999999999999993e-07
+.control
+set noaskquit
+set numdgt=15
+ac lin 1 100 100
+print frequency vm(out)
+ac lin 1 1299 1299
+print frequency vm(out)
+ac lin 1 9947 9947
+print frequency vm(out)
+ac lin 1 93000 93000
+print frequency vm(out)
+quit
+.endc
+.end

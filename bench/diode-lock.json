@@ -1,0 +1,200 @@
+{
+  "files": {
+    "real-diodes-in-T00-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "0485728f9c70a6a8b58f05c8b52c984c022d3b85",
+      "size": 1004493
+    },
+    "real-diodes-in-T00-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "41eb1cc0ebb2dc6a26ba9c2f5062b9448fd99bca",
+      "size": 1011970
+    },
+    "real-diodes-in-T00-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "29d4dc0f9c93204790407d2340fa65a48dbe1a15",
+      "size": 1026731
+    },
+    "real-diodes-in-T00-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "7469f85e8009d5458bc6918abef3dc2971043063",
+      "size": 1029841
+    },
+    "real-diodes-in-T10-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "75efc345a88363d1e0f2ebd6344018ea661b052f",
+      "size": 1016179
+    },
+    "real-diodes-in-T10-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "27507e852d8162caca7b1fdf2349de231c978321",
+      "size": 1016655
+    },
+    "real-diodes-in-T10-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "16ee22a815d2423d9a2e398e1ace5620851d6a21",
+      "size": 1014791
+    },
+    "real-diodes-in-T10-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "a9deff4bb5b84e23fbf1c1db56476374c4bdbfcf",
+      "size": 1019431
+    },
+    "real-diodes-out/100Hz-1V/scope.csv": {
+      "blob": "8692b1c4939d7b1ff70c725935510c7cc3676035",
+      "size": 1007600
+    },
+    "real-diodes-out/100Hz-2V/scope.csv": {
+      "blob": "cade86ec36174a00b18ce4a828391aa6a5918e58",
+      "size": 1006601
+    },
+    "real-diodes-out/1kHz-1V/scope.csv": {
+      "blob": "df014fb6f48778911933e08600e9ee9afc693bfc",
+      "size": 1008103
+    },
+    "real-diodes-out/1kHz-2V/scope.csv": {
+      "blob": "e957ee2632cd1464b0bf6e7456d0acef2e76da44",
+      "size": 1006764
+    },
+    "synth-diodes-1f-1r-in-T00-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "7f1e32f29fd713512af8102f8b1a8fb962ff75a0",
+      "size": 1317104
+    },
+    "synth-diodes-1f-1r-in-T00-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "578712c4afac2089389a46be838045534135aa51",
+      "size": 1319571
+    },
+    "synth-diodes-1f-1r-in-T00-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "b400a06ef0e340041f1cc3b97048cc328662d4d3",
+      "size": 1040956
+    },
+    "synth-diodes-1f-1r-in-T00-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "d274416ac8161dd7587be65b1b4c82a56c09c217",
+      "size": 1043635
+    },
+    "synth-diodes-1f-1r-in-T10-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "41b5b72e7bbf0e49f12a8e711fd95aaeb62c8220",
+      "size": 1023307
+    },
+    "synth-diodes-1f-1r-in-T10-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "e3927baffd45d9451bcd0a082693fe1f60980d29",
+      "size": 1024393
+    },
+    "synth-diodes-1f-1r-in-T10-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "7dc45b182276534ecfaf62e80f93aac2313dce5b",
+      "size": 1023936
+    },
+    "synth-diodes-1f-1r-in-T10-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "957d4150f7a789a6559c5d6ee78839b588de4ebb",
+      "size": 1022867
+    },
+    "synth-diodes-1f-1r-out/100Hz-1V/scope.csv": {
+      "blob": "85d926021314fe8c5064e4858971ae221fa3832c",
+      "size": 1317519
+    },
+    "synth-diodes-1f-1r-out/100Hz-2V/scope.csv": {
+      "blob": "3e0a4d3aee41ce8caed57cf1f1ed0ea4db278da5",
+      "size": 1297705
+    },
+    "synth-diodes-1f-1r-out/1kHz-1V/scope.csv": {
+      "blob": "2657550dd59b3ee7ef4c4b33121409cf54bf7d9f",
+      "size": 1326152
+    },
+    "synth-diodes-1f-1r-out/1kHz-2V/scope.csv": {
+      "blob": "aaf53b939547680a0650d46c370d22070bb5f462",
+      "size": 1320172
+    },
+    "synth-diodes-2f-1r-in-T00-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "213bfa13055bc7276305965fb8d71d5a2383ac57",
+      "size": 1315393
+    },
+    "synth-diodes-2f-1r-in-T00-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "31bd18b7ced6d60a6f5bdd0af3b9bd86da5190c3",
+      "size": 1312660
+    },
+    "synth-diodes-2f-1r-in-T00-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "a1a4f5b875d37773d2268405137d5dd296ff16e5",
+      "size": 1349160
+    },
+    "synth-diodes-2f-1r-in-T00-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "efce4c9aad2d0910b31cae2a0f96d1b455411592",
+      "size": 1347081
+    },
+    "synth-diodes-2f-1r-in-T10-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "813debe4dc9055dc03b99b66f9ffddc4eb0ce02f",
+      "size": 1331125
+    },
+    "synth-diodes-2f-1r-in-T10-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "77189485f6d54cc1fddbb93857b832f0b9c5491c",
+      "size": 1328820
+    },
+    "synth-diodes-2f-1r-in-T10-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "2657550dd59b3ee7ef4c4b33121409cf54bf7d9f",
+      "size": 1326152
+    },
+    "synth-diodes-2f-1r-in-T10-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "aaf53b939547680a0650d46c370d22070bb5f462",
+      "size": 1320172
+    },
+    "synth-diodes-2f-1r-out/100Hz-1V/scope.csv": {
+      "blob": "84b2309c1c45bea2f9d63cc846dcfbc184722edd",
+      "size": 1317589
+    },
+    "synth-diodes-2f-1r-out/100Hz-2V/scope.csv": {
+      "blob": "fca5d3d2d6bb5e31c462cc92cc951a10afedc457",
+      "size": 1309400
+    },
+    "synth-diodes-2f-1r-out/1kHz-1V/scope.csv": {
+      "blob": "e5d3808f815018c47de0e734af9a84865d87edd5",
+      "size": 1358873
+    },
+    "synth-diodes-2f-1r-out/1kHz-2V/scope.csv": {
+      "blob": "95c9aed700e04d903413ac168b4a91b7681dc80f",
+      "size": 1344910
+    },
+    "synth-diodes-4f-1r-in-T00-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "213c53b85a56df9d8a9867497c4367693fb44220",
+      "size": 1319373
+    },
+    "synth-diodes-4f-1r-in-T00-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "d47480cd6e142081292b38b20ebc446b8db6e582",
+      "size": 1320206
+    },
+    "synth-diodes-4f-1r-in-T00-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "ea9ddf68e4d5c82a0705284fa31d928d906f284a",
+      "size": 1366621
+    },
+    "synth-diodes-4f-1r-in-T00-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "5969852a454640f378adad3ccce03f3be75427f9",
+      "size": 1368843
+    },
+    "synth-diodes-4f-1r-in-T10-L10-D00/100Hz-1V/scope.csv": {
+      "blob": "85b472d4821708aa683310b7e8265483e25005e6",
+      "size": 1330768
+    },
+    "synth-diodes-4f-1r-in-T10-L10-D00/100Hz-2V/scope.csv": {
+      "blob": "f65612cfc1f09f88780e4de56d22ea94643eb7c5",
+      "size": 1328907
+    },
+    "synth-diodes-4f-1r-in-T10-L10-D00/1kHz-1V/scope.csv": {
+      "blob": "38725bcca27ee77615a958cc034e5b8ea151c7d7",
+      "size": 1260484
+    },
+    "synth-diodes-4f-1r-in-T10-L10-D00/1kHz-2V/scope.csv": {
+      "blob": "ecdddb6cd2536ea10a1f1ae2173f7711accbcbf4",
+      "size": 1348649
+    },
+    "synth-diodes-4f-1r-out/100Hz-1V/scope.csv": {
+      "blob": "1ffc8755cd1049a594589ebe0a1285ec3317eea2",
+      "size": 1318395
+    },
+    "synth-diodes-4f-1r-out/100Hz-2V/scope.csv": {
+      "blob": "624345d812327b6ca50e09a982d5fbc6ec30f207",
+      "size": 1308006
+    },
+    "synth-diodes-4f-1r-out/1kHz-1V/scope.csv": {
+      "blob": "e0f628780e1e2f03091f9d4c562fddfef45d05b4",
+      "size": 1360116
+    },
+    "synth-diodes-4f-1r-out/1kHz-2V/scope.csv": {
+      "blob": "bea786cf4590d1ed3943a1af076e9fe2d6255fa9",
+      "size": 1345063
+    }
+  },
+  "protocol_sha256": "28345ef47a4dc6aabb2bf0b4845dcf8cab6415d02b6039491bd83a798dc01766",
+  "revision": "36c9cf56381c86d862fab640ee6b6005cb965863",
+  "source": "https://github.com/frantic0/dafx25",
+  "tree": "89f919d7a40cefdbb75344db0c38ea1d73575e59"
+}

@@ -1,0 +1,52 @@
+{
+  "rp2040adc1": {
+    "blob": "4cb637ab7271f459557344e64cdd886fdd8ff307",
+    "sha256": "4c34918621f2eeb82bce1864f4b998f84d18909bacc939089bd2de3b6f516866",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2040/rp2040adc1.csv"
+  },
+  "rp2040adc2": {
+    "blob": "79fae764774cc6e5ac055efb470e5b2b7bd5ee40",
+    "sha256": "638d5723ae9b2f0f6461110ef7c9013a90fe438f2c55aaf28335033f88c37b5f",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2040/rp2040adc2.csv"
+  },
+  "rp2040adc3": {
+    "blob": "8ea1250387673251f158d1fa65af3a0b3d173266",
+    "sha256": "b499891d3dd77588bdd5b483c2723455e97cea9ad0d2a683be91ae6c9395c82d",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2040/rp2040adc3.csv"
+  },
+  "rp2040adc4": {
+    "blob": "a83b49af310113c7c598c308d168efa6fbe7d357",
+    "sha256": "07ff17263324d82f8e6943aee4990f204bb8e28da45b09afc6051e5d7cd1bfe8",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2040/rp2040adc4.csv"
+  },
+  "rp2040adc5": {
+    "blob": "ecc10b7935434c1ed872db2c961ac219549afdb2",
+    "sha256": "413925eaf2e36ac4b815f66b169b4b3d63ce959a602550f0126e8efdb192ec27",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2040/rp2040adc5.csv"
+  },
+  "rp2350adc1": {
+    "blob": "3563a911c9c0f6542b87096e7ede3aafe70f1522",
+    "sha256": "c790c25bb8e492ac7272fac7a32c4ce50026df83e2d52f6d82c751d2ba736eda",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2350/rp2350adc1.csv"
+  },
+  "rp2350adc2": {
+    "blob": "1e08cd353a4643f7a660e886b914dbf73e7f6663",
+    "sha256": "31ce6eb748b9c7e5c5881e6129945e475bf8c5594053b4dd2850a28bbe165c90",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2350/rp2350adc2.csv"
+  },
+  "rp2350adc3": {
+    "blob": "01a5bd1ef1df90ad4a3ca9f2cc8319a17951a7aa",
+    "sha256": "d578650402df817095db78e8bcf94eaef5b2c0c2eec7121bcaf63faccb0c9ea0",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2350/rp2350adc3.csv"
+  },
+  "rp2350adc4": {
+    "blob": "8471479be14b286de823096900b07a58a464fbea",
+    "sha256": "09a32b3e8d380771a661a4448742677bb5a53120142abfa9206de53b89c38c20",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2350/rp2350adc4.csv"
+  },
+  "rp2350adc5": {
+    "blob": "4f5b43bcb5f00f80a9ddfdcf2afd2fd49b3481a5",
+    "sha256": "47a866e31c9ac43d166b5c763182c03f732791dc66944737567bd8ea0e382e99",
+    "source": "https://raw.githubusercontent.com/kitanokitsune/rp2040adc_correction/5bcc701254b4bac8d68173ec598c5dc6a48e2262/actual_adc_data/data_rp2350/rp2350adc5.csv"
+  }
+}

@@ -1,0 +1,1 @@
+{"basis":["d3f38d07cc20e"],"bounds":[["1",0,88570]],"commands":[{"cost_us":88570,"mask":"1","test":{"hz":18292,"recipe":"quick"}}],"minimum_us":88570,"segments":8,"targets":5,"tests":[{"hz":18292,"recipe":"quick"}]}

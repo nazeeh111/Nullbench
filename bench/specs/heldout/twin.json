@@ -1,0 +1,134 @@
+{
+  "changes": 2,
+  "format": "nullbench-space/1",
+  "reference": [
+    [
+      "R1",
+      "in",
+      "a",
+      1600
+    ],
+    [
+      "R2",
+      "a",
+      "out",
+      1600
+    ],
+    [
+      "C3",
+      "a",
+      "0",
+      2e-08
+    ],
+    [
+      "C1",
+      "in",
+      "b",
+      1e-08
+    ],
+    [
+      "C2",
+      "b",
+      "out",
+      1e-08
+    ],
+    [
+      "R3",
+      "b",
+      "0",
+      800
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1000000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4e-11
+    ]
+  ],
+  "replace": {
+    "C3": [
+      1.2e-08,
+      1.4e-08,
+      1.5e-08,
+      1.6e-08,
+      2.7e-08,
+      3e-08
+    ],
+    "R1": [
+      1200,
+      1800,
+      2000,
+      2200
+    ],
+    "R3": [
+      560,
+      620,
+      750,
+      820,
+      1000,
+      1200
+    ]
+  },
+  "spec": {
+    "bands": [
+      {
+        "hi": 1300,
+        "label": "base",
+        "lo": 100,
+        "maximum": 1.02,
+        "minimum": 0.8
+      },
+      {
+        "hi": 10100,
+        "label": "reject",
+        "lo": 9800,
+        "maximum": 0.06,
+        "minimum": 0
+      },
+      {
+        "hi": 94000,
+        "label": "upper",
+        "lo": 74000,
+        "maximum": 1.02,
+        "minimum": 0.8
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 100,
+        "recipe": "quick"
+      },
+      {
+        "hz": 9947,
+        "recipe": "quick"
+      },
+      {
+        "hz": 93000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "twin",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Twin-T rejection network",
+    "transfer_us": 30000
+  }
+}

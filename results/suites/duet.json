@@ -1,0 +1,60 @@
+{
+  "added": [
+    {
+      "hz": 16001,
+      "recipe": "quick"
+    },
+    {
+      "hz": 14688,
+      "recipe": "quick"
+    },
+    {
+      "hz": 12189,
+      "recipe": "quick"
+    },
+    {
+      "hz": 10144,
+      "recipe": "quick"
+    },
+    {
+      "hz": 9110,
+      "recipe": "quick"
+    },
+    {
+      "hz": 31156,
+      "recipe": "fine"
+    },
+    {
+      "hz": 25920,
+      "recipe": "fine"
+    },
+    {
+      "hz": 21898,
+      "recipe": "fine"
+    },
+    {
+      "hz": 19952,
+      "recipe": "fine"
+    }
+  ],
+  "binding": "53e8765675b75988e33161cfd1c95544e19c8dd5cd19737d4303c2b0489f5365",
+  "format": "nullbench-suite/1",
+  "legacy": [
+    {
+      "hz": 1000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 5000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 39000,
+      "recipe": "quick"
+    },
+    {
+      "hz": 44000,
+      "recipe": "quick"
+    }
+  ]
+}

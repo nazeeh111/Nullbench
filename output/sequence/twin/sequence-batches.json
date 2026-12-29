@@ -1,0 +1,1 @@
+{"all_parts_required":true,"cost_us":1803388,"format":"nullbench-batches/1","max_records":80,"parts":[{"added":[{"hz":1299,"recipe":"quick"}],"cost_us":1803388,"file":"sequence-part1.plan.json","id":"e24e847b8aef173e60484562ddc051cfa17b0ca1f22e9c4b382a3f93a48a891f","records":8}],"suite_id":"6026679cf7215cb50590766fca77bb3f9f3487126c20abd7828e9400436a5e1e"}

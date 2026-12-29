@@ -1,0 +1,182 @@
+{
+  "board": "Ridge 01",
+  "candidate": {
+    "C1": 8.2e-09,
+    "C99": 4e-11,
+    "L1": 0.01,
+    "R1": 33,
+    "R2": 22000,
+    "R3": 39,
+    "R99": 1000000.0
+  },
+  "copper_layers": 2,
+  "format": "nullbench-fixture/1",
+  "height_mm": 38.1,
+  "mask_open_mm": 2.11,
+  "pad_mm": 1.95,
+  "pads": [
+    {
+      "grid": [
+        2,
+        4
+      ],
+      "pin": "J1.1",
+      "signal": "in",
+      "square": true
+    },
+    {
+      "grid": [
+        2,
+        5
+      ],
+      "pin": "J1.2",
+      "signal": "0",
+      "square": false
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "pin": "J2.1",
+      "signal": "in",
+      "square": true
+    },
+    {
+      "grid": [
+        4,
+        5
+      ],
+      "pin": "J2.2",
+      "signal": "0",
+      "square": false
+    },
+    {
+      "grid": [
+        22,
+        4
+      ],
+      "pin": "J3.1",
+      "signal": "out",
+      "square": true
+    },
+    {
+      "grid": [
+        22,
+        5
+      ],
+      "pin": "J3.2",
+      "signal": "0",
+      "square": false
+    },
+    {
+      "grid": [
+        6,
+        4
+      ],
+      "pin": "R1.1",
+      "signal": "in",
+      "square": false
+    },
+    {
+      "grid": [
+        10,
+        4
+      ],
+      "pin": "R1.2",
+      "signal": "out",
+      "square": false
+    },
+    {
+      "grid": [
+        12,
+        4
+      ],
+      "pin": "L1.1",
+      "signal": "out",
+      "square": false
+    },
+    {
+      "grid": [
+        12,
+        6
+      ],
+      "pin": "L1.2",
+      "signal": "n1",
+      "square": false
+    },
+    {
+      "grid": [
+        12,
+        9
+      ],
+      "pin": "C1.1",
+      "signal": "n1",
+      "square": false
+    },
+    {
+      "grid": [
+        14,
+        9
+      ],
+      "pin": "C1.2",
+      "signal": "n2",
+      "square": false
+    },
+    {
+      "grid": [
+        16,
+        9
+      ],
+      "pin": "R3.1",
+      "signal": "n2",
+      "square": false
+    },
+    {
+      "grid": [
+        16,
+        13
+      ],
+      "pin": "R3.2",
+      "signal": "0",
+      "square": false
+    },
+    {
+      "grid": [
+        19,
+        4
+      ],
+      "pin": "R2.1",
+      "signal": "out",
+      "square": false
+    },
+    {
+      "grid": [
+        19,
+        8
+      ],
+      "pin": "R2.2",
+      "signal": "0",
+      "square": false
+    }
+  ],
+  "pitch_mm": 2.54,
+  "plated_hole_mm": 1,
+  "probe_only": [
+    "R99",
+    "C99"
+  ],
+  "reference": {
+    "C1": 6.8e-09,
+    "C99": 4e-11,
+    "L1": 0.01,
+    "R1": 33,
+    "R2": 22000,
+    "R3": 4700,
+    "R99": 1000000.0
+  },
+  "reference_frame": "component side, x right y down from upper left",
+  "status": "layout proposal, no fabrication or electrical qualification",
+  "track_mm": 0.5,
+  "width_mm": 60.96
+}

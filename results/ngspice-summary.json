@@ -1,0 +1,76 @@
+{
+  "cases": {
+    "coupling": {
+      "counterexamples": 23,
+      "decks": 32,
+      "max_abs_error": 3.219646771412954e-15,
+      "tones": 186
+    },
+    "duet": {
+      "counterexamples": 88,
+      "decks": 125,
+      "max_abs_error": 1.2212453270876722e-15,
+      "tones": 1773
+    },
+    "ladder": {
+      "counterexamples": 31,
+      "decks": 70,
+      "max_abs_error": 5.551115123125783e-16,
+      "tones": 362
+    },
+    "match": {
+      "counterexamples": 18,
+      "decks": 80,
+      "max_abs_error": 3.3306690738754696e-16,
+      "tones": 506
+    },
+    "ridge": {
+      "counterexamples": 33,
+      "decks": 75,
+      "max_abs_error": 8.881784197001252e-16,
+      "tones": 658
+    },
+    "sense": {
+      "counterexamples": 21,
+      "decks": 40,
+      "max_abs_error": 3.3306690738754696e-16,
+      "tones": 210
+    },
+    "shelf": {
+      "counterexamples": 16,
+      "decks": 70,
+      "max_abs_error": 2.220446049250313e-16,
+      "tones": 210
+    },
+    "snubber": {
+      "counterexamples": 41,
+      "decks": 48,
+      "max_abs_error": 1.9984014443252818e-15,
+      "tones": 192
+    },
+    "tank": {
+      "counterexamples": 45,
+      "decks": 97,
+      "max_abs_error": 8.881784197001252e-16,
+      "tones": 763
+    },
+    "twin": {
+      "counterexamples": 0,
+      "decks": 101,
+      "max_abs_error": 5.551115123125783e-16,
+      "tones": 303
+    },
+    "window": {
+      "counterexamples": 39,
+      "decks": 80,
+      "max_abs_error": 4.440892098500626e-16,
+      "tones": 586
+    }
+  },
+  "counterexamples": 355,
+  "decks": 818,
+  "executable_sha256": "363808e79d9c99fba7eaf95a4bc842bf355e58ec4615f5623459e7059eeec261",
+  "max_abs_error": 3.219646771412954e-15,
+  "program": "ngspice-46",
+  "tones": 5749
+}

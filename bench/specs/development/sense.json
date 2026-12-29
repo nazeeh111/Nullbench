@@ -1,0 +1,102 @@
+{
+  "changes": 2,
+  "format": "nullbench-space/1",
+  "reference": [
+    [
+      "R1",
+      "in",
+      "out",
+      1800
+    ],
+    [
+      "C1",
+      "out",
+      "0",
+      1e-08
+    ],
+    [
+      "R2",
+      "out",
+      "0",
+      100000
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1000000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4e-11
+    ]
+  ],
+  "replace": {
+    "C1": [
+      4.7e-09,
+      6.8e-09,
+      8.2e-09,
+      1.2e-08,
+      1.5e-08,
+      1.8e-08,
+      2.2e-08
+    ],
+    "R1": [
+      1200,
+      1600,
+      2200,
+      2700
+    ]
+  },
+  "spec": {
+    "bands": [
+      {
+        "hi": 4000,
+        "label": "signal",
+        "lo": 100,
+        "maximum": 1.025,
+        "minimum": 0.85
+      },
+      {
+        "hi": 80000,
+        "label": "noise",
+        "lo": 55000,
+        "maximum": 0.2,
+        "minimum": 0
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 250,
+        "recipe": "quick"
+      },
+      {
+        "hz": 1500,
+        "recipe": "quick"
+      },
+      {
+        "hz": 80000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "sense",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "RC sensor low-pass",
+    "transfer_us": 30000
+  }
+}

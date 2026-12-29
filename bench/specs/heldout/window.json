@@ -1,0 +1,120 @@
+{
+  "changes": 2,
+  "format": "nullbench-space/1",
+  "reference": [
+    [
+      "C1",
+      "in",
+      "a",
+      2.2e-07
+    ],
+    [
+      "R1",
+      "a",
+      "0",
+      1000
+    ],
+    [
+      "R2",
+      "a",
+      "out",
+      2200
+    ],
+    [
+      "C2",
+      "out",
+      "0",
+      4.7e-09
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1000000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4e-11
+    ]
+  ],
+  "replace": {
+    "C1": [
+      1e-07,
+      1.5e-07,
+      1.8e-07,
+      2.7e-07,
+      4.7e-07
+    ],
+    "C2": [
+      1.8e-09,
+      2.2e-09,
+      6.8e-09,
+      8.2e-09,
+      1e-08
+    ],
+    "R1": [
+      390,
+      560,
+      680,
+      1800
+    ]
+  },
+  "spec": {
+    "bands": [
+      {
+        "hi": 350,
+        "label": "rumble",
+        "lo": 100,
+        "maximum": 0.46,
+        "minimum": 0
+      },
+      {
+        "hi": 9000,
+        "label": "signal",
+        "lo": 2000,
+        "maximum": 1.06,
+        "minimum": 0.65
+      },
+      {
+        "hi": 80000,
+        "label": "image",
+        "lo": 40000,
+        "maximum": 0.45,
+        "minimum": 0
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 140,
+        "recipe": "quick"
+      },
+      {
+        "hz": 4400,
+        "recipe": "quick"
+      },
+      {
+        "hz": 78000,
+        "recipe": "quick"
+      }
+    ],
+    "name": "window",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Loaded RC band-pass",
+    "transfer_us": 30000
+  }
+}

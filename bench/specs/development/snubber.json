@@ -1,0 +1,98 @@
+{
+  "changes": 2,
+  "format": "nullbench-space/1",
+  "reference": [
+    [
+      "R1",
+      "in",
+      "a",
+      390
+    ],
+    [
+      "L1",
+      "a",
+      "out",
+      0.001
+    ],
+    [
+      "R2",
+      "out",
+      "0",
+      22000
+    ],
+    [
+      "C1",
+      "out",
+      "0",
+      1e-08
+    ],
+    [
+      "R99",
+      "out",
+      "0",
+      1000000.0
+    ],
+    [
+      "C99",
+      "out",
+      "0",
+      4e-11
+    ]
+  ],
+  "replace": {
+    "C1": [
+      4.7e-09,
+      1.5e-08,
+      2.2e-08,
+      3.3e-08,
+      4.7e-08
+    ],
+    "R1": [
+      33,
+      68,
+      120,
+      180,
+      220,
+      270,
+      470
+    ]
+  },
+  "spec": {
+    "bands": [
+      {
+        "hi": 25000,
+        "label": "sense",
+        "lo": 500,
+        "maximum": 1.07,
+        "minimum": 0.81
+      }
+    ],
+    "fixed_us": 20000,
+    "legacy": [
+      {
+        "hz": 500,
+        "recipe": "quick"
+      },
+      {
+        "hz": 2500,
+        "recipe": "quick"
+      }
+    ],
+    "name": "snubber",
+    "recipes": [
+      {
+        "guard": 0.012,
+        "name": "quick",
+        "records": 2
+      },
+      {
+        "guard": 0.004,
+        "name": "fine",
+        "records": 6
+      }
+    ],
+    "settle_cycles": 80,
+    "title": "Damped LC input",
+    "transfer_us": 30000
+  }
+}
