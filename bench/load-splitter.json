@@ -1,0 +1,74 @@
+{
+  "files": {
+    "MiniCircuits_ZX10Q-2-19-S+___Plus25degC.s4p": {
+      "blob": "89986faaffe6e2a015479b938b64df09cbadfbc2",
+      "size": 853525
+    },
+    "cal_match_raw.s2p": {
+      "blob": "f3917491afc6cf195ca33d30a8fbf09adfda15d4",
+      "size": 507448
+    },
+    "cal_open_raw.s2p": {
+      "blob": "4d407eb86148e970403f95c9d3f417e3a639697d",
+      "size": 500653
+    },
+    "cal_short_raw.s2p": {
+      "blob": "071a15b6912e39b74289af8f6e6c0422ac31e704",
+      "size": 500465
+    },
+    "cal_thru_raw.s2p": {
+      "blob": "56790bb065f882f7b42f704e5941f366c62c73c6",
+      "size": 480833
+    },
+    "dut_raw_12.s2p": {
+      "blob": "4a414ca93e821db7c956b8015880fe2e8c413317",
+      "size": 483307
+    },
+    "dut_raw_13.s2p": {
+      "blob": "03f8c4a4d65c932bbe48a16a5be31827548aa38a",
+      "size": 481815
+    },
+    "dut_raw_14.s2p": {
+      "blob": "7654682fe7b3a3418460e0e3458fe104a6a56dc3",
+      "size": 489179
+    },
+    "dut_raw_21.s2p": {
+      "blob": "bdf04e02edf12653ce4e5b909e3dd5a2c4118f22",
+      "size": 484085
+    },
+    "dut_raw_23.s2p": {
+      "blob": "254895c342cdc9609bcaa8666868573d907346e3",
+      "size": 489781
+    },
+    "dut_raw_24.s2p": {
+      "blob": "e6be2eb738a760b9fd2c49bbafb267f71f7805f8",
+      "size": 482251
+    },
+    "dut_raw_31.s2p": {
+      "blob": "a2248365db1bcd0d344b864f3c223276093061be",
+      "size": 482143
+    },
+    "dut_raw_32.s2p": {
+      "blob": "bdc888bb4101d294d1061137b59a23c62b5748ce",
+      "size": 489487
+    },
+    "dut_raw_34.s2p": {
+      "blob": "d4a7389549da6cf5acf63c238ca163451aa93c10",
+      "size": 483979
+    },
+    "dut_raw_41.s2p": {
+      "blob": "0e3a7d24af1987efba388beaaec7e179ba219c0c",
+      "size": 489413
+    },
+    "dut_raw_42.s2p": {
+      "blob": "2e5f59c6854812a0e0178c95cd4ce300377e7609",
+      "size": 481795
+    },
+    "dut_raw_43.s2p": {
+      "blob": "cd9fe06e01fe854a5d9f9a493485f1dcd4422696",
+      "size": 483345
+    }
+  },
+  "prefix": "doc/source/examples/metrology/data_MiniCircuits_splitter/",
+  "rev": "280c1eed543b533537c0e7e7d3aba9b43590dee3"
+}

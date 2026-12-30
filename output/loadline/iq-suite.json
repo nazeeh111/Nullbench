@@ -1,0 +1,66 @@
+{
+  "added_mhz": [
+    1512
+  ],
+  "analysis": "equal coherent branches",
+  "armed": false,
+  "assumed_ratio_error_ppm": 2000,
+  "connections": [
+    {
+      "sink": 2,
+      "source": 1,
+      "terminations": [
+        3,
+        4
+      ]
+    },
+    {
+      "sink": 1,
+      "source": 2,
+      "terminations": [
+        3,
+        4
+      ]
+    },
+    {
+      "sink": 3,
+      "source": 1,
+      "terminations": [
+        2,
+        4
+      ]
+    },
+    {
+      "sink": 1,
+      "source": 3,
+      "terminations": [
+        2,
+        4
+      ]
+    }
+  ],
+  "fields": [
+    "mhz",
+    "i_real",
+    "i_imag",
+    "q_real",
+    "q_imag"
+  ],
+  "format": "nullbench-iq-schedule/1",
+  "id": "5965b467df222ac76db09821d2251b3a001bcf9470f9c8ee9dc892c05f1bcecb",
+  "legacy_mhz": [
+    1200,
+    1800
+  ],
+  "max_image_ppm": 10000,
+  "mode": "offline",
+  "ratio": "S21/S31",
+  "reference_ohm": 50,
+  "require": [
+    "offline calibration",
+    "50 ohm unused ports",
+    "commissioned limits",
+    "source off before reconnect"
+  ],
+  "trim": "complex mean at original endpoints"
+}

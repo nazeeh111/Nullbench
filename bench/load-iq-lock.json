@@ -1,0 +1,10 @@
+{
+  "files": {
+    "bench/load-splitter.json": "bda5ed785f1e0848b0025a1d33cb50bd20fe8fcff297a5b24a9fbcd3a6163f33",
+    "docs/LOAD-IQ-PROTOCOL.md": "8c65f9a8dc22d8394be750764f9e4444955ee6c76ca18a0f13c87484e4e031b6",
+    "output/loadline/iq-choice.json": "3c9a046a2786782acde39914a8314c56da34a3782acb4848c662af1175721bdd",
+    "tools/load_geometry.py": "92ad1814a6345df8a67f8279fee283f75148313eb7ea7923b6af86d3117baf72",
+    "tools/load_iq.py": "a65d4c19e10a92d793c174b07b1deaefc8372f4ee079c58e4f48cfd4a1da75c6"
+  },
+  "format": "nullbench-iq-protocol/1"
+}

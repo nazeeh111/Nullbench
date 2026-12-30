@@ -1,0 +1,1112 @@
+{
+  "cover": {
+    "certificate": {
+      "cost_us": 869892,
+      "forecast": "556098ddaf6b51b942b47ec45be50cbb3998057a8b6c9ce5854296b1101822da",
+      "format": "nullbench-drift-cover/1",
+      "lower": [
+        [
+          0,
+          "24/25"
+        ],
+        [
+          424720,
+          "272539/281500"
+        ],
+        [
+          426624,
+          "273719/280260"
+        ],
+        [
+          429040,
+          "274879/279060"
+        ],
+        [
+          434408,
+          "276499/277400"
+        ],
+        [
+          436360,
+          "277219/276640"
+        ],
+        [
+          855136,
+          "280859/280260"
+        ],
+        [
+          857540,
+          "94013/93020"
+        ],
+        [
+          860252,
+          "94733/93420"
+        ],
+        [
+          860684,
+          "281299/277400"
+        ],
+        [
+          862096,
+          "285719/280260"
+        ],
+        [
+          862668,
+          "95133/93020"
+        ],
+        [
+          862920,
+          "283719/277400"
+        ],
+        [
+          864512,
+          "286919/279060"
+        ],
+        [
+          864872,
+          "284439/276640"
+        ],
+        [
+          868048,
+          "287099/277400"
+        ]
+      ],
+      "ppm": 40000,
+      "source_millihz": 50,
+      "status": "complete",
+      "tests": [
+        {
+          "cost_us": 436360,
+          "hz": 13861,
+          "ohm": 1800,
+          "recipe": "quick",
+          "through": "277219/276640"
+        },
+        {
+          "cost_us": 433532,
+          "hz": 14432,
+          "ohm": 2000,
+          "recipe": "quick",
+          "through": "288639/277400"
+        }
+      ]
+    },
+    "enumerated": 18798,
+    "independent_price": 869892,
+    "programs": [
+      {
+        "armed": false,
+        "basis": "conditional-drift",
+        "case": "e6bc5845269989dbde40acf83d1d4cd6ce10547676e889b4f22873fa13df0954",
+        "evidence": "cfe05a129224c04c19fdcf9c18ff3c8dc106a6c29725a4c26c2c879ad07c8125",
+        "format": "nullbench-load-program/1",
+        "id": "cf47a64c27b5eb40c8d4df39618bdefe5e168d46010db19bfab2e5f3eb13b925",
+        "minimum_ppm": 860000,
+        "off_before_each_change": true,
+        "offline_settings": [
+          "GEN:RST",
+          "ACQ:RST",
+          "ACQ:DATA:FORMAT ASCII",
+          "ACQ:DATA:UNITS VOLTS",
+          "ACQ:SOUR1:GAIN LV",
+          "ACQ:SOUR2:GAIN LV",
+          "ACQ:DEC:Factor 8",
+          "ACQ:TRIG:DLY 0",
+          "SOUR1:FUNC SINE",
+          "SOUR1:VOLT:OFFS 0",
+          "SOUR1:VOLT 0.075",
+          "SOUR1:FREQ:FIX 13861",
+          "SOUR1:TRIG:SOUR INT",
+          "SOUR1:BURS:STAT BURST",
+          "SOUR1:BURS:NOR 1",
+          "SOUR1:BURS:NCYC 3520",
+          "SOUR1:BURS:INITValue 0",
+          "SOUR1:BURS:LASTValue 0"
+        ],
+        "price": {
+          "block_us": 70060,
+          "cost_us": 436360,
+          "switch_us": 16000
+        },
+        "recipe": {
+          "guard_ppm": 12000,
+          "id": "quick",
+          "records": 2
+        },
+        "route": [
+          {
+            "ohm": null,
+            "phase": "before",
+            "role": "control"
+          },
+          {
+            "ohm": 1800,
+            "phase": "loaded",
+            "role": "control"
+          },
+          {
+            "ohm": null,
+            "phase": "after",
+            "role": "control"
+          },
+          {
+            "ohm": null,
+            "phase": "before",
+            "role": "dut"
+          },
+          {
+            "ohm": 1800,
+            "phase": "loaded",
+            "role": "dut"
+          },
+          {
+            "ohm": null,
+            "phase": "after",
+            "role": "dut"
+          }
+        ],
+        "setting": {
+          "buffer_s": 0.001048576,
+          "burst_cycles": 3520,
+          "decimation": 8,
+          "hz": 13861,
+          "peak_v": 0.075,
+          "records": 2,
+          "samples": 16384,
+          "settle_s": 0.001731476805425294
+        },
+        "spec": "f7fdc1395a6488c7a6e800ef0439dac831d1d3d3f92ea078718979f0dba90a32",
+        "target": "Red Pitaya STEMlab 125-14 (original), SCPI",
+        "tolerance_ppm": 5000,
+        "transport": "offline-only"
+      },
+      {
+        "armed": false,
+        "basis": "conditional-drift",
+        "case": "e6bc5845269989dbde40acf83d1d4cd6ce10547676e889b4f22873fa13df0954",
+        "evidence": "cfe05a129224c04c19fdcf9c18ff3c8dc106a6c29725a4c26c2c879ad07c8125",
+        "format": "nullbench-load-program/1",
+        "id": "734bde3fce20da50cc04c8365985f2ddf4b9c68d3d03e42833250695c62660c7",
+        "minimum_ppm": 860000,
+        "off_before_each_change": true,
+        "offline_settings": [
+          "GEN:RST",
+          "ACQ:RST",
+          "ACQ:DATA:FORMAT ASCII",
+          "ACQ:DATA:UNITS VOLTS",
+          "ACQ:SOUR1:GAIN LV",
+          "ACQ:SOUR2:GAIN LV",
+          "ACQ:DEC:Factor 8",
+          "ACQ:TRIG:DLY 0",
+          "SOUR1:FUNC SINE",
+          "SOUR1:VOLT:OFFS 0",
+          "SOUR1:VOLT 0.075",
+          "SOUR1:FREQ:FIX 14432",
+          "SOUR1:TRIG:SOUR INT",
+          "SOUR1:BURS:STAT BURST",
+          "SOUR1:BURS:NOR 1",
+          "SOUR1:BURS:NCYC 3663",
+          "SOUR1:BURS:INITValue 0",
+          "SOUR1:BURS:LASTValue 0"
+        ],
+        "price": {
+          "block_us": 69922,
+          "cost_us": 433532,
+          "switch_us": 14000
+        },
+        "recipe": {
+          "guard_ppm": 12000,
+          "id": "quick",
+          "records": 2
+        },
+        "route": [
+          {
+            "ohm": null,
+            "phase": "before",
+            "role": "control"
+          },
+          {
+            "ohm": 2000,
+            "phase": "loaded",
+            "role": "control"
+          },
+          {
+            "ohm": null,
+            "phase": "after",
+            "role": "control"
+          },
+          {
+            "ohm": null,
+            "phase": "before",
+            "role": "dut"
+          },
+          {
+            "ohm": 2000,
+            "phase": "loaded",
+            "role": "dut"
+          },
+          {
+            "ohm": null,
+            "phase": "after",
+            "role": "dut"
+          }
+        ],
+        "setting": {
+          "buffer_s": 0.001048576,
+          "burst_cycles": 3663,
+          "decimation": 8,
+          "hz": 14432,
+          "peak_v": 0.075,
+          "records": 2,
+          "samples": 16384,
+          "settle_s": 0.0016629711751662971
+        },
+        "spec": "f7fdc1395a6488c7a6e800ef0439dac831d1d3d3f92ea078718979f0dba90a32",
+        "target": "Red Pitaya STEMlab 125-14 (original), SCPI",
+        "tolerance_ppm": 5000,
+        "transport": "offline-only"
+      }
+    ]
+  },
+  "divider": {
+    "frames": 36,
+    "preserved": 3,
+    "program": {
+      "armed": false,
+      "basis": "four-readings",
+      "case": "672568a073eedeeea1a89505d34b5ba38a2735ca72f1873963c5949c9099297d",
+      "evidence": "d338083d8819f49432cd8b45b0890f30b5bf42c46bb11faf62f7becd82e1f20d",
+      "format": "nullbench-load-program/1",
+      "id": "46af529428b34a6532c157638c3d20a1e2499f93945ca7d0f6122504162bcebd",
+      "minimum_ppm": 860000,
+      "off_before_each_change": true,
+      "offline_settings": [
+        "GEN:RST",
+        "ACQ:RST",
+        "ACQ:DATA:FORMAT ASCII",
+        "ACQ:DATA:UNITS VOLTS",
+        "ACQ:SOUR1:GAIN LV",
+        "ACQ:SOUR2:GAIN LV",
+        "ACQ:DEC:Factor 64",
+        "ACQ:TRIG:DLY 0",
+        "SOUR1:FUNC SINE",
+        "SOUR1:VOLT:OFFS 0",
+        "SOUR1:VOLT 0.075",
+        "SOUR1:FREQ:FIX 2000",
+        "SOUR1:TRIG:SOUR INT",
+        "SOUR1:BURS:STAT BURST",
+        "SOUR1:BURS:NOR 1",
+        "SOUR1:BURS:NCYC 558",
+        "SOUR1:BURS:INITValue 0",
+        "SOUR1:BURS:LASTValue 0"
+      ],
+      "price": {
+        "block_us": 119956,
+        "cost_us": 728236,
+        "switch_us": 8500
+      },
+      "recipe": {
+        "guard_ppm": 12000,
+        "id": "quick",
+        "records": 2
+      },
+      "route": [
+        {
+          "ohm": null,
+          "phase": "before",
+          "role": "control"
+        },
+        {
+          "ohm": 2400,
+          "phase": "loaded",
+          "role": "control"
+        },
+        {
+          "ohm": null,
+          "phase": "after",
+          "role": "control"
+        },
+        {
+          "ohm": null,
+          "phase": "before",
+          "role": "dut"
+        },
+        {
+          "ohm": 2400,
+          "phase": "loaded",
+          "role": "dut"
+        },
+        {
+          "ohm": null,
+          "phase": "after",
+          "role": "dut"
+        }
+      ],
+      "setting": {
+        "buffer_s": 0.008388608,
+        "burst_cycles": 558,
+        "decimation": 64,
+        "hz": 2000,
+        "peak_v": 0.075,
+        "records": 2,
+        "samples": 16384,
+        "settle_s": 0.012
+      },
+      "spec": "4eff438fa6b0e911a246b985acd6b1a447ea6df8d0306f4b62e64a16819d1432",
+      "target": "Red Pitaya STEMlab 125-14 (original), SCPI",
+      "tolerance_ppm": 5000,
+      "transport": "offline-only"
+    },
+    "repeat": {
+      "external_confirmation": false,
+      "frames": 12,
+      "program": "46af529428b34a6532c157638c3d20a1e2499f93945ca7d0f6122504162bcebd",
+      "results": {
+        "control": {
+          "radius": 0.0009655887529008169,
+          "retention": 0.9302298180517055,
+          "status": "pass"
+        },
+        "dut": {
+          "radius": 0.0009086210747562619,
+          "retention": 0.8163286754085407,
+          "status": "fail"
+        }
+      },
+      "run": "82503d2a21b8e9c9fdaa7bd3118c1955f2eed719a02c0a61b914afb71749bd5c",
+      "source": "waveform-emulation",
+      "status": "paired-rejection"
+    },
+    "replay": {
+      "control": {
+        "checks": 4,
+        "outcome": "pass"
+      },
+      "dut": {
+        "checks": 4,
+        "outcome": "fail"
+      }
+    },
+    "simulation": {
+      "format": "nullbench-load-corroboration/1",
+      "grades": [
+        {
+          "external_confirmation": false,
+          "frames": 12,
+          "program": "46af529428b34a6532c157638c3d20a1e2499f93945ca7d0f6122504162bcebd",
+          "results": {
+            "control": {
+              "radius": 0.0009655949820494973,
+              "retention": 0.9302336639195594,
+              "status": "pass"
+            },
+            "dut": {
+              "radius": 0.0009086402726036506,
+              "retention": 0.8163508607316209,
+              "status": "fail"
+            }
+          },
+          "run": "5391528514f1b0e3b91030ba0423434360f2f81bd3e7e3df14fac4087c389607",
+          "source": "waveform-emulation",
+          "status": "paired-rejection"
+        },
+        {
+          "external_confirmation": false,
+          "frames": 12,
+          "program": "46af529428b34a6532c157638c3d20a1e2499f93945ca7d0f6122504162bcebd",
+          "results": {
+            "control": {
+              "radius": 0.0009656061269729216,
+              "retention": 0.9302340755126606,
+              "status": "pass"
+            },
+            "dut": {
+              "radius": 0.0009086135665530821,
+              "retention": 0.8163255786095884,
+              "status": "fail"
+            }
+          },
+          "run": "ce9815765e1ec6cd6e4ad0d335a58e727d12a5021a5827108e910ed5d971732a",
+          "source": "waveform-emulation",
+          "status": "paired-rejection"
+        }
+      ],
+      "original": "2057fea16731d34b5e1cf73bcb8acf31692545ad2e3425a5b5882d24d29a2b74",
+      "physical_confirmation": false,
+      "promoted": "e81d368eeb754ddd93105a153405c3a95bebc56436409abee08b2ce634db27c0"
+    },
+    "suite": {
+      "added": [
+        {
+          "frames": [
+            "f6108957fc0afe04c2cf940abaaebfa2826b3deaab8d1418d75805187a6d9248",
+            "41a7bff2ec73fed1f9952bfc9ce6fee7da8085ad044e3c154cbc5e3a6a851aae",
+            "87d6f0191893f727b430300fa8367603625525793ec11ecb6ebad2c2df81bd28",
+            "679226d626ca6d619451dd88b7bb5d7440a335bf654344ba25d548bc4886b863",
+            "fbda98faebf28bfa241e0587a3cc1c680b0ba523abd5d6374d062520209422ae",
+            "7391bb9a48a14a9cba45f3bc10bd90391b1026a0610eaecfeb01b95a3f196451",
+            "fcaf73d6adc5222f792c63b9f9c928a5ea9b6d1ef3a65d48577cb87b86e8eadc",
+            "0a5509c11c64b5d74d428ea814ae0d586d67e84e9127e2863a610b6fe6f53f65",
+            "bc4201913f2c6e0145f175159fe2c2f86e86ff0529ce29a9f8a26c2d72fd43fe",
+            "c28ef74f9fb8bb89ea7c2eb86741a602414013eee40e44193d8ce744fbf2ff8b",
+            "88254f0111421d1425925b908e636b92d1ad4708a3186333bacdf129083b2f6f",
+            "550f748f1574af6353b07194f336f4523590417d276dde9004b8cda5385d402b",
+            "198b62d4b16641e76a5b16906460fe48dcc3a762c48e74f7b568b4a46a0aa5fc",
+            "0f8d4c4f4599f478fea35d54e64d6b53f18ed360f45b0e0ca77287d1d7466851",
+            "a050dadaa14b12ec74464a1d6e1c31752b9b992d1c190d44a66dcd68c5740223",
+            "b2b7f2942599fd9a027a382cbff5181f3c5d29c1175cd11c0907af44670e582a",
+            "88a5dd9b7a775ba2595542122d606ddeff905b584ed1a082fc1419aa015f91c7",
+            "8a2f80ff3e4b77aba76e433ade35335aca17149aae994d6551beb1625e20597b",
+            "e237029b7857c583d64d2890116b4de28ee95618d4ec9cc4617b1a592e9b7088",
+            "a6ffd496a2476050c6ace7c826e81cc910fb95893a839c16685b5b0cdeeb3282",
+            "a8219db67b9db131d81b628d11a8ab60e0eb2ae340c1ca6f56d3929a556a917d",
+            "1eadb38fa5a00e4c8015bca4b0b5468fce22feebcabea75872ada3973f158e74",
+            "5c122e6576b0c912eee2eeaad1367d137cd9c70740cc77ac2a953a1ffc1907e8",
+            "00cb7217007b061bcc9b6b6a346f675f86926095931d64299d2307e9a030b3fc"
+          ],
+          "parent": "2057fea16731d34b5e1cf73bcb8acf31692545ad2e3425a5b5882d24d29a2b74",
+          "program": "46af529428b34a6532c157638c3d20a1e2499f93945ca7d0f6122504162bcebd",
+          "runs": [
+            "5391528514f1b0e3b91030ba0423434360f2f81bd3e7e3df14fac4087c389607",
+            "ce9815765e1ec6cd6e4ad0d335a58e727d12a5021a5827108e910ed5d971732a"
+          ],
+          "source": "waveform-emulation",
+          "test": {
+            "hz": 2000,
+            "minimum_ppm": 860000,
+            "ohm": 2400,
+            "ppm": 5000,
+            "recipe": {
+              "guard_ppm": 12000,
+              "id": "quick",
+              "records": 2
+            }
+          }
+        }
+      ],
+      "format": "nullbench-load-suite/1",
+      "legacy": [
+        {
+          "hz": 2000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 2000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 2000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        }
+      ],
+      "spec": "4eff438fa6b0e911a246b985acd6b1a447ea6df8d0306f4b62e64a16819d1432"
+    }
+  },
+  "double": {
+    "frames": 36,
+    "preserved": 12,
+    "program": {
+      "armed": false,
+      "basis": "measured-follow-up",
+      "case": "058e3aa256c32ab843298dbd6a138427a59ce5e4a93ba593c6a11f02a17e5e5e",
+      "evidence": "f4a8f6835097dc441295620fed1f1cd055acc2062c33e3ae7f1d2a295ad7a643",
+      "format": "nullbench-load-program/1",
+      "id": "c8435c3552d485d2a8b758cf80f26235ba5e426394f1963f1399a48878955d98",
+      "minimum_ppm": 860000,
+      "off_before_each_change": true,
+      "offline_settings": [
+        "GEN:RST",
+        "ACQ:RST",
+        "ACQ:DATA:FORMAT ASCII",
+        "ACQ:DATA:UNITS VOLTS",
+        "ACQ:SOUR1:GAIN LV",
+        "ACQ:SOUR2:GAIN LV",
+        "ACQ:DEC:Factor 8",
+        "ACQ:TRIG:DLY 0",
+        "SOUR1:FUNC SINE",
+        "SOUR1:VOLT:OFFS 0",
+        "SOUR1:VOLT 0.075",
+        "SOUR1:FREQ:FIX 14137",
+        "SOUR1:TRIG:SOUR INT",
+        "SOUR1:BURS:STAT BURST",
+        "SOUR1:BURS:NOR 1",
+        "SOUR1:BURS:NCYC 3589",
+        "SOUR1:BURS:INITValue 0",
+        "SOUR1:BURS:LASTValue 0"
+      ],
+      "price": {
+        "block_us": 69992,
+        "cost_us": 422952,
+        "switch_us": 3000
+      },
+      "recipe": {
+        "guard_ppm": 12000,
+        "id": "quick",
+        "records": 2
+      },
+      "route": [
+        {
+          "ohm": null,
+          "phase": "before",
+          "role": "control"
+        },
+        {
+          "ohm": 3300,
+          "phase": "loaded",
+          "role": "control"
+        },
+        {
+          "ohm": null,
+          "phase": "after",
+          "role": "control"
+        },
+        {
+          "ohm": null,
+          "phase": "before",
+          "role": "dut"
+        },
+        {
+          "ohm": 3300,
+          "phase": "loaded",
+          "role": "dut"
+        },
+        {
+          "ohm": null,
+          "phase": "after",
+          "role": "dut"
+        }
+      ],
+      "setting": {
+        "buffer_s": 0.001048576,
+        "burst_cycles": 3589,
+        "decimation": 8,
+        "hz": 14137,
+        "peak_v": 0.075,
+        "records": 2,
+        "samples": 16384,
+        "settle_s": 0.0016976727735728938
+      },
+      "spec": "8484ba35a9e74bac1406d2807905ddd29b6a04eb83a2b85f8cae9dd9ba56b55d",
+      "target": "Red Pitaya STEMlab 125-14 (original), SCPI",
+      "tolerance_ppm": 5000,
+      "transport": "offline-only"
+    },
+    "repeat": {
+      "external_confirmation": false,
+      "frames": 12,
+      "program": "c8435c3552d485d2a8b758cf80f26235ba5e426394f1963f1399a48878955d98",
+      "results": {
+        "control": {
+          "radius": 0.0009746339238141214,
+          "retention": 0.9482876370127574,
+          "status": "pass"
+        },
+        "dut": {
+          "radius": 0.0008839195901085786,
+          "retention": 0.7669756759413624,
+          "status": "fail"
+        }
+      },
+      "run": "46a695c040d1f6002c6a35a2e6aa3fdd214320a9f87d14eeeb4e27b14a6022d1",
+      "source": "waveform-emulation",
+      "status": "paired-rejection"
+    },
+    "replay": {
+      "control": {
+        "checks": 13,
+        "outcome": "pass"
+      },
+      "dut": {
+        "checks": 13,
+        "outcome": "fail"
+      }
+    },
+    "simulation": {
+      "format": "nullbench-load-corroboration/1",
+      "grades": [
+        {
+          "external_confirmation": false,
+          "frames": 12,
+          "program": "c8435c3552d485d2a8b758cf80f26235ba5e426394f1963f1399a48878955d98",
+          "results": {
+            "control": {
+              "radius": 0.0009746098016041972,
+              "retention": 0.9482574577019851,
+              "status": "pass"
+            },
+            "dut": {
+              "radius": 0.0008839342330621099,
+              "retention": 0.7669749847001893,
+              "status": "fail"
+            }
+          },
+          "run": "f28350421d13ce62e05dc770d0c44d969c4aaaae72a0000dbdf0ac642a3af54e",
+          "source": "waveform-emulation",
+          "status": "paired-rejection"
+        },
+        {
+          "external_confirmation": false,
+          "frames": 12,
+          "program": "c8435c3552d485d2a8b758cf80f26235ba5e426394f1963f1399a48878955d98",
+          "results": {
+            "control": {
+              "radius": 0.0009746106364086233,
+              "retention": 0.9482599473719129,
+              "status": "pass"
+            },
+            "dut": {
+              "radius": 0.0008839375003619448,
+              "retention": 0.7669972365879089,
+              "status": "fail"
+            }
+          },
+          "run": "e7ffbb914893ea04234af63692d0c7acbb035feac8c770b41634fc645ce118dc",
+          "source": "waveform-emulation",
+          "status": "paired-rejection"
+        }
+      ],
+      "original": "58faf35439eb06351779da57427e532e1eb5cd21ae8c857d7329ac3d14b93d26",
+      "physical_confirmation": false,
+      "promoted": "bdac19f4d1aad8061db27b1accb462c804013d0f7c735b475c24bb5deceafdfa"
+    },
+    "suite": {
+      "added": [
+        {
+          "frames": [
+            "ec7ea31235b6f43a63773ecb460291c5a39efbd39b791b49f94974227ed7ffc5",
+            "aacddfd5d6906aad4914da0d4e62bd2a1505e01637eccd664b1dc0bce2d6b80b",
+            "c33f3a18368690789b5f28ac7b499e8a83f0d80bcf584ad3598e8708e0fa5036",
+            "e672889c1ab751d3841915566a3157628c734199835870fb71521f87995c9a2e",
+            "457a1ae34643cc5dcb7e492795a6f560f758436d00bacbe1cd86f1efa72d3f9d",
+            "0523fb897942a5d90eef37cddedf8bdcce237e54291c79682bf7289d1a32c0f5",
+            "8cbbfc27ddedfeb082bac999dfb669b5db8ab8da2d5e26420c25ce367581f3a5",
+            "9190e7cc849f07b16111fb43ac7a54e4b70d68298823f444d1caab71c9057072",
+            "be7c755d8bb9f58d84fe25221adbc2ac24c07bb8a5c1eb0e3b42be1cf67ea3e2",
+            "7bf3aef6c8306f923ce7f80327c19389294de2ab3a3272135d412addb7a7d701",
+            "e288be4dce10fc139b8ac78be0e04d4072fe7c8e54a8e8c90aa6901606064f53",
+            "73bb3800f1b9d684d6cf60e14275887ce7b1fa817ae7c532b83a5896a429361f",
+            "1fee128813fbd9a678ad16c0b40b5bcb955d9fe16522fb4852a5ca5f874c489d",
+            "f48863014a9be26e2faa3ffa6ae8bb9cdb6ca7343cd2f1862ba2e3fea5cd954d",
+            "f27145d0b099444880c609facf52551c736764a6b03a03af77de2a60cbe7b57d",
+            "d30b50c70bd85a6237a523667a35770c4a5b18aa93d0ea8922d13af6fe14cfde",
+            "f1769a5641fdefad71ff09e440f2d7ae3f34051c46b69f41f5afc098c1ac069c",
+            "388e55b76fe6f3165e58f80abd3dedf1fb54162a2635ed95f8a34119328a3d11",
+            "3b29e97c2ff4f29406e668ecd88b97b3b6025a5ac0abaa63e69dc06e81d7aded",
+            "dd98cc251f40f443f9290a5b67bc11802ea3103541ec12f914e750cb3dcd600c",
+            "b6e434eb5bcc7bd6036be9615108b57ecf7953bfe94576bcaa7ed97a2d223cc3",
+            "26867eafe4dfec657c4177fdd55d120ae9633dafa36079812492f739e70baced",
+            "a84284f9b69d211e96012f805aa82eeb7fd2fa36342bce5d3189d88cd61c4a0b",
+            "9006a94de0564d2785a794b0e175c613e89ef6f5c4636cdbcecc11b98bceb77b"
+          ],
+          "parent": "58faf35439eb06351779da57427e532e1eb5cd21ae8c857d7329ac3d14b93d26",
+          "program": "c8435c3552d485d2a8b758cf80f26235ba5e426394f1963f1399a48878955d98",
+          "runs": [
+            "f28350421d13ce62e05dc770d0c44d969c4aaaae72a0000dbdf0ac642a3af54e",
+            "e7ffbb914893ea04234af63692d0c7acbb035feac8c770b41634fc645ce118dc"
+          ],
+          "source": "waveform-emulation",
+          "test": {
+            "hz": 14137,
+            "minimum_ppm": 860000,
+            "ohm": 3300,
+            "ppm": 5000,
+            "recipe": {
+              "guard_ppm": 12000,
+              "id": "quick",
+              "records": 2
+            }
+          }
+        }
+      ],
+      "format": "nullbench-load-suite/1",
+      "legacy": [
+        {
+          "hz": 8000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 8000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 8000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        },
+        {
+          "hz": 12000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 12000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 12000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        },
+        {
+          "hz": 17500,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 17500,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 17500,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        },
+        {
+          "hz": 26000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 26000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 26000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        }
+      ],
+      "spec": "8484ba35a9e74bac1406d2807905ddd29b6a04eb83a2b85f8cae9dd9ba56b55d"
+    }
+  },
+  "resonance": {
+    "frames": 36,
+    "preserved": 12,
+    "program": {
+      "armed": false,
+      "basis": "conditional-resonance",
+      "case": "e6bc5845269989dbde40acf83d1d4cd6ce10547676e889b4f22873fa13df0954",
+      "evidence": "556098ddaf6b51b942b47ec45be50cbb3998057a8b6c9ce5854296b1101822da",
+      "format": "nullbench-load-program/1",
+      "id": "d027e67c5d85577a85f9248c61e2c2dfcc6aa777b4af85e5211a02619137d618",
+      "minimum_ppm": 860000,
+      "off_before_each_change": true,
+      "offline_settings": [
+        "GEN:RST",
+        "ACQ:RST",
+        "ACQ:DATA:FORMAT ASCII",
+        "ACQ:DATA:UNITS VOLTS",
+        "ACQ:SOUR1:GAIN LV",
+        "ACQ:SOUR2:GAIN LV",
+        "ACQ:DEC:Factor 8",
+        "ACQ:TRIG:DLY 0",
+        "SOUR1:FUNC SINE",
+        "SOUR1:VOLT:OFFS 0",
+        "SOUR1:VOLT 0.075",
+        "SOUR1:FREQ:FIX 14195",
+        "SOUR1:TRIG:SOUR INT",
+        "SOUR1:BURS:STAT BURST",
+        "SOUR1:BURS:NOR 1",
+        "SOUR1:BURS:NCYC 3603",
+        "SOUR1:BURS:INITValue 0",
+        "SOUR1:BURS:LASTValue 0"
+      ],
+      "price": {
+        "block_us": 69978,
+        "cost_us": 423868,
+        "switch_us": 4000
+      },
+      "recipe": {
+        "guard_ppm": 12000,
+        "id": "quick",
+        "records": 2
+      },
+      "route": [
+        {
+          "ohm": null,
+          "phase": "before",
+          "role": "control"
+        },
+        {
+          "ohm": 3000,
+          "phase": "loaded",
+          "role": "control"
+        },
+        {
+          "ohm": null,
+          "phase": "after",
+          "role": "control"
+        },
+        {
+          "ohm": null,
+          "phase": "before",
+          "role": "dut"
+        },
+        {
+          "ohm": 3000,
+          "phase": "loaded",
+          "role": "dut"
+        },
+        {
+          "ohm": null,
+          "phase": "after",
+          "role": "dut"
+        }
+      ],
+      "setting": {
+        "buffer_s": 0.001048576,
+        "burst_cycles": 3603,
+        "decimation": 8,
+        "hz": 14195,
+        "peak_v": 0.075,
+        "records": 2,
+        "samples": 16384,
+        "settle_s": 0.0016907361747094047
+      },
+      "spec": "f7fdc1395a6488c7a6e800ef0439dac831d1d3d3f92ea078718979f0dba90a32",
+      "target": "Red Pitaya STEMlab 125-14 (original), SCPI",
+      "tolerance_ppm": 5000,
+      "transport": "offline-only"
+    },
+    "repeat": {
+      "external_confirmation": false,
+      "frames": 12,
+      "program": "d027e67c5d85577a85f9248c61e2c2dfcc6aa777b4af85e5211a02619137d618",
+      "results": {
+        "control": {
+          "radius": 0.0009721685440214979,
+          "retention": 0.9433983850852471,
+          "status": "pass"
+        },
+        "dut": {
+          "radius": 0.0008772502360035557,
+          "retention": 0.753635277468949,
+          "status": "fail"
+        }
+      },
+      "run": "b9f9aca1ca9ed40ce8068dfd31763c176ac617116d5bfdd9022c6d46377e48d6",
+      "source": "waveform-emulation",
+      "status": "paired-rejection"
+    },
+    "replay": {
+      "control": {
+        "checks": 13,
+        "outcome": "pass"
+      },
+      "dut": {
+        "checks": 13,
+        "outcome": "fail"
+      }
+    },
+    "simulation": {
+      "format": "nullbench-load-corroboration/1",
+      "grades": [
+        {
+          "external_confirmation": false,
+          "frames": 12,
+          "program": "d027e67c5d85577a85f9248c61e2c2dfcc6aa777b4af85e5211a02619137d618",
+          "results": {
+            "control": {
+              "radius": 0.0009721789787693172,
+              "retention": 0.9433855441147735,
+              "status": "pass"
+            },
+            "dut": {
+              "radius": 0.0008772526664502587,
+              "retention": 0.7536134468996177,
+              "status": "fail"
+            }
+          },
+          "run": "fa747b2100b8719ab484fd1e2ced1c16c542a9956a14aa1cab7815656e5659e9",
+          "source": "waveform-emulation",
+          "status": "paired-rejection"
+        },
+        {
+          "external_confirmation": false,
+          "frames": 12,
+          "program": "d027e67c5d85577a85f9248c61e2c2dfcc6aa777b4af85e5211a02619137d618",
+          "results": {
+            "control": {
+              "radius": 0.0009721817387565998,
+              "retention": 0.9433963260046428,
+              "status": "pass"
+            },
+            "dut": {
+              "radius": 0.0008772497715967181,
+              "retention": 0.7536212517119074,
+              "status": "fail"
+            }
+          },
+          "run": "f417c55c584ec156d5bdadd45545a6a3bf95c3f2f4809fbc519f8e014a2dfe48",
+          "source": "waveform-emulation",
+          "status": "paired-rejection"
+        }
+      ],
+      "original": "5871f57983111394900f120a8a2aa347d4adf293767bedc66bceafe222458a8a",
+      "physical_confirmation": false,
+      "promoted": "8637854fb7e9db4e46d992324fc6bea150019b890a46bece6b90f01b511c10f6"
+    },
+    "suite": {
+      "added": [
+        {
+          "frames": [
+            "b1215329c008760c2041b8b8fd0493f15ee742a5ceee9bf3346312ace24403e8",
+            "8caff12c816bb1097ae58adba76420f088267d7cfb0f2e4170c38eb5da540013",
+            "6a73aba24a6a56f728b6bac1a36e05c77aea8d03e43716ccb4f79726b8ae2b4e",
+            "1c244ec134f45429f9998dfa2c93b6ee1f8f24dd121d9f63148c528a44d83c56",
+            "fda29bd5e25857ca66273ccd6bce5419f257d82fd4c5c6f58eb51bbaa264165d",
+            "a51cc1a82ebc67e32a275f37eb75da0858a1753689e9c258d7397638eef97671",
+            "0c5f03f01288f84ceff3a15aec0321d66070b358c0fe2fb263d0a1bb8fcb31f8",
+            "0e03d2c0d921cf0cbb1bea2ae5d39a49e7185da0057c9ae4d7e9a0c577d58677",
+            "9537e1b6d911ded60d8e5926a8d1d541064bae30e3d120f3a79462cf743882e8",
+            "40790247addc77b82abea4cadb79f00f349af692556d61f7d39a8b3d9a64f2b9",
+            "7c26704c25cc31ebc40c32747f7c75f0c589c6728a9b3f799421ed9aae5b21b3",
+            "71cd424cfeaa87bd9c305997aacade9f7072f813f3854bed046baa2f71c37d95",
+            "f8e9fb471ffce532ea7358f88cdb556f8ffe0ca63fd2ae1204d9e5d7c6fd02f1",
+            "efbabb31496aac9295269ff685dc2fd5addc286e92abc511bba4f50a734c6995",
+            "10d6c77d0c6f0e43a8ee828338b125b0c38d6edc1c87509c7805604e8b597089",
+            "ce78df3ec46db6c3f12042508ae97256b77c51d3246bf613ef85749e0ea94850",
+            "451cdec0d525b9df4f171c37441136e5ab888e2a43d065ad9a338708d1ad1d9d",
+            "cea764aaead02eabf07616be07e424217a97a8d3075acbd6c22be0b8c9befd64",
+            "e1fcd2416f7b681b4dc0cbf5f4889410dbbb4c76a0186a0f07c0829b00b0391d",
+            "edca5b8baa3005886c1453e709705296c02a4d56b4a4551a1e471b239d86c22b",
+            "6fb427c23e98ede72058c81e19c1da6769b0ef054a0ceafe80e792badac1a19d",
+            "47a7869c4c9786010f0426ab540efb4430878336e06cafda342292416402ff3f",
+            "277926c624af9167e017bc7f7337faf9f1e58a507a95a358cd6f429c43970156",
+            "b761223d3bc2b94c2a4d9aef4c2b23525ecf58c1e1defc3bef21e0decd9db05d"
+          ],
+          "parent": "5871f57983111394900f120a8a2aa347d4adf293767bedc66bceafe222458a8a",
+          "program": "d027e67c5d85577a85f9248c61e2c2dfcc6aa777b4af85e5211a02619137d618",
+          "runs": [
+            "fa747b2100b8719ab484fd1e2ced1c16c542a9956a14aa1cab7815656e5659e9",
+            "f417c55c584ec156d5bdadd45545a6a3bf95c3f2f4809fbc519f8e014a2dfe48"
+          ],
+          "source": "waveform-emulation",
+          "test": {
+            "hz": 14195,
+            "minimum_ppm": 860000,
+            "ohm": 3000,
+            "ppm": 5000,
+            "recipe": {
+              "guard_ppm": 12000,
+              "id": "quick",
+              "records": 2
+            }
+          }
+        }
+      ],
+      "format": "nullbench-load-suite/1",
+      "legacy": [
+        {
+          "hz": 8000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 8000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 8000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        },
+        {
+          "hz": 12000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 12000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 12000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        },
+        {
+          "hz": 17500,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 17500,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 17500,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        },
+        {
+          "hz": 26000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "open"
+        },
+        {
+          "hz": 26000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "a"
+        },
+        {
+          "hz": 26000,
+          "maximum_ppm": 560000,
+          "minimum_ppm": 440000,
+          "state": "b"
+        }
+      ],
+      "spec": "f7fdc1395a6488c7a6e800ef0439dac831d1d3d3f92ea078718979f0dba90a32"
+    }
+  },
+  "sweep": {
+    "direct": {
+      "protected": 529,
+      "tested": 801,
+      "within_spec": 120,
+      "worst": 0.8848968994465223
+    },
+    "drift": {
+      "protected": 801,
+      "tested": 801,
+      "within_spec": 0,
+      "worst": 0.7318206449669757
+    }
+  }
+}

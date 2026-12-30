@@ -1,6 +1,38 @@
 # Nullbench
 
-**Find a circuit that passes its acceptance tests and fails its specification. Choose a decisive measurement, verify its cost and turn the failure into a regression.**
+**Find the test that a passing circuit still needs.** Nullbench searches for acceptance gaps, chooses a measurement, explains what it rules out and saves a regression for later builds.
+
+A receiver needs to suppress an unwanted signal to **1% of the desired amplitude**. It passes at 1,200 and 1,800 MHz. Nullbench Loadline chose **1,512 MHz** using a manufacturer's measured network. In a separate NanoVNA recording, the unwanted amplitude at that frequency was **at least 2.8797%** under the stated error allowance. The three readings rule out every fixed balance adjustment.
+
+![The unwanted signal exceeds the 1% application limit inside the band in both archives. Five switched settings fitted to the NanoVNA grid bring all 601 measured points within the limit.](docs/loadline.svg)
+
+[Four power readings also rule out a fixed gain](docs/LOAD-RESULTS.md#four-power-readings) even with a separate phase adjustment at every frequency.
+
+The measurements are real. The receiver and its 40 dB requirement are an application study. The result concerns a receiver using a fixed correction. It establishes no defect in the splitter and no new laboratory capture. [Read the measurement record and limits](docs/LOAD-RESULTS.md#the-test-that-transferred).
+
+## Try Loadline
+
+Run this from the checkout with Python 3.10 or later. The offline lab needs only the standard library.
+
+~~~sh
+python3 -m tools.loadline
+~~~
+
+Open **build/loadline/Loadline.html**. Compare the two instruments. Try the three-point repair that worked in the first archive and fell short in the second. Then try **Switched** to see how five digital settings cover the second measured grid.
+
+In **Drift test**, shift the simulated resonance by 4%. The cheapest single test can miss it. **Cover ±4%** buys two tests with a proof across the continuous shift range. In **Load window**, move the resistor one ohm past the boundary to see a competing circuit that fits all four readings.
+
+| Goal | Start here |
+| --- | --- |
+| Work from a circuit, measurement table or local I/Q sweep | [Input guide and one-command examples](docs/LOADLINE.md) |
+| Understand the guarantee, cost and counterexamples | [Proof and assumptions](docs/LOAD-METHOD.md) |
+| Review instrument settings or append a regression | [Disarmed bench workflow](docs/LOAD-BENCH.md) |
+| Reproduce the studies and inspect failures | [Results, negative findings and data sources](docs/LOAD-RESULTS.md) |
+| Test a hardware agent without revealing the circuit | [Load challenge and scoring](docs/LOAD-AGENT.md) |
+
+The new graph study contains 256 simulated episodes across 32 previously unused circuit graphs. With one extra frequency, the method exposed **29 of 29** single-resonance and **21 of 22** two-resonance failures that passed the old checks and met the load limit at all four sampled tones. With larger reading errors, recovery fell to **18 of 29**. These are related stress cases. Their counts cannot estimate population failure rates.
+
+## Nullbench Trace
 
 Eight gain measurements pass. Two different circuits fit every reading, yet their rejection ranges do not overlap. Nullbench Trace proves that **no single new setting can catch both**. It finds a minimum-cost fixed pair at **16,000 and 15,886 Hz** for every compatible circuit in the specified single-resonator model.
 

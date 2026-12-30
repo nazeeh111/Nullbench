@@ -1,0 +1,10 @@
+{
+  "files": {
+    "bench/load-rf.json": "74aff99e209fbb393c00106b90f7c98aeb32bb45e4bd75e82bd25df49758496c",
+    "docs/LOAD-RF-PROTOCOL.md": "306ebd1037fd3abbec9fc46664ece5e202d9b8320356eaeb4b225028a898f59c",
+    "tools/load_closure.py": "1c8639e1c0fb3130e6b2a32afe97114c17f06dcaed8d615d61c459eb324d894a",
+    "tools/load_geometry.py": "92ad1814a6345df8a67f8279fee283f75148313eb7ea7923b6af86d3117baf72",
+    "tools/load_rf.py": "303b80f79246301591f3bb87212449871b30beb729a6cd860ac4b9afd5d1e526"
+  },
+  "format": "loadline-rf/1"
+}

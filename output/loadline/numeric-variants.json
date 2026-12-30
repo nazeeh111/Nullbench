@@ -1,0 +1,49 @@
+{
+  "alternate": "936e4c7a57f7583ba143819dd90b71678eb1183522f8f89f3909c143384e44de",
+  "alternates": [
+    {
+      "case": "ba932fb6c6becaf176be20694b0e2dc799a83df430622de10b9b24aea0b2bb96",
+      "changed_phasors": 1,
+      "index": 0,
+      "proof": "caae431f14de7cf9cfd68839f0f4f4a00feb52d78b50a459a05b048b694a98c4",
+      "task": "twin"
+    },
+    {
+      "case": "829ffe5137e956dfb505777d28ff8df110a152bd05753aa3fc61a827544f0ae5",
+      "changed_phasors": 1,
+      "index": 2,
+      "proof": "d7372bcd7c12e618c246bb75000a96fec0fb13a49b032a1f5f247f393f117422",
+      "task": "twin"
+    },
+    {
+      "case": "4abbc519d314a61bf1b7daa3932727fe41d19cd82af468563061a8fd6d555fec",
+      "changed_phasors": 1,
+      "index": 20,
+      "proof": "3d174eaf8ca05f4ac036a775da49522cadc2e45dc8d0a6e41827ccece0b86a4b",
+      "task": "coarse"
+    },
+    {
+      "case": "dca23fa85f534a85bfe563d1fc5113e37fbc2dcad0421e9e156639a8b777180a",
+      "changed_phasors": 1,
+      "index": 28,
+      "proof": "ab7c73ffd4fd646012631c1f2f39d994f67cb35b9051093fd605a5a72109dd1f",
+      "task": "twin"
+    },
+    {
+      "case": "7b8a4780776e7840022cb8911bb3f1b8a1e5a63ba59617096b40783b2bedaebf",
+      "changed_phasors": 1,
+      "index": 29,
+      "proof": "68187b66167eaef12f987edc0cfa1b38107bf60b56fe4f0d178deda050074a6c",
+      "task": "single"
+    }
+  ],
+  "base": "e28617c1663c7b89423f78a693f1a4fc318c2102b4063d563534a72124ee309a",
+  "changes": 5,
+  "format": "nullbench-numeric-check/1",
+  "maximum_difference": "0.0000000000001",
+  "phasors": 8192,
+  "versions": [
+    "3.14.7",
+    "3.12.16"
+  ]
+}

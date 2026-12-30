@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Loadline · Nullbench</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header>
+  <div class="frame head">
+    <div class="brand">
+      <svg width="36" height="29" viewBox="0 0 36 29" aria-hidden="true">
+        <path d="M1 7H9C15 7 14 24 18 24S21 7 27 7H35M1 19H9C15 19 14 2 18 2S21 19 27 19H35" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      </svg>
+      <b>Nullbench</b><span>Loadline</span>
+    </div>
+    <nav aria-label="Lab views" id="nav">
+      <button type="button" id="tabIQ">Receiver test</button>
+      <button type="button" id="tabDrift">Drift test</button>
+      <button type="button" id="tabLoad">Load window</button>
+      <button type="button" id="tabRF">Calibration</button>
+      <button type="button" id="tabBench">Bench record</button>
+    </nav>
+    <span class="idle">Offline · Disarmed</span>
+  </div>
+</header>
+<main class="frame">
+<noscript>Enable local JavaScript to interact with this report. It contains no external requests.</noscript>
+<section id="iqView" hidden>
+  <div class="intro">
+    <div><h1>Two tests passed. A third exposed the fault.</h1>
+    <p>A receiver needs 40 dB of image rejection. Both band edges pass, but the unwanted signal breaks the limit in between.</p></div>
+    <button class="primary" id="compareSources">Compare manufacturer data</button>
+  </div>
+  <article class="panel">
+    <div class="grid">
+      <div class="plot">
+        <div class="line"><h2>Unwanted amplitude</h2><span class="meta" id="receiverName"></span></div>
+        <div class="legend"><span class="trace" id="balanceLabel">Upper bound</span><span class="threshold">1% limit</span><span class="reference" id="origLegend">Fixed correction</span></div>
+        <div class="graph" id="iqPlot"></div>
+        <div class="line"><label for="readMHz">Inspect a frequency</label><output for="readMHz" id="iqReadout"></output></div>
+        <input id="readMHz" type="range" min="1200" max="1800" step="1" value="1512">
+        <div class="line scale"><button class="text" id="minMHz">1,200 MHz</button><button class="text" id="chosenMHz">New test · 1,512 MHz</button><button class="text" id="maxMHz">1,800 MHz</button></div>
+      </div>
+      <div class="side">
+        <div class="line"><h2>Acceptance suite</h2><span id="iqState" class="judge"></span></div>
+        <p class="note" id="iqCaption">Required at the added frequency</p>
+        <p id="iqNumber" class="number"></p>
+        <p class="explain" aria-live="polite" id="iqExplain"></p>
+        <div class="scroll" id="iqTests"></div>
+        <button id="getIQ" class="inklink">Save three-frequency test ↓</button>
+      </div>
+    </div>
+    <div class="footplot iqFoot">
+      <div>
+        <h2>Try a different correction</h2>
+        <div id="repairMode" class="switch">
+          <button id="fixed">Fixed</button>
+          <button id="curve">Three-point</button>
+          <button id="digital">Switched</button>
+        </div>
+      </div>
+      <div>
+        <div class="line"><span id="repairScore"></span><span class="meta" id="trimProof"></span></div>
+        <p id="repairNote" class="note"></p>
+        <button class="inklink" id="getTrim" hidden>Save digital settings ↓</button>
+      </div>
+    </div>
+  </article>
+  <div class="pair">
+    <article class="panel compact"><h2>Why a fixed correction cannot work</h2>
+      <div class="switch" id="phaseMode"><button id="complex">Fixed phase</button><button id="anyPhase">Allow any phase</button></div>
+      <p id="projectionNote"></p>
+      <div id="projection" class="graph"></div><p class="note" id="floor"></p>
+      <div id="powerControls" hidden>
+        <div class="line"><label for="powerError">Ratio error allowance</label><output id="powerRadius" for="powerError"></output></div>
+        <input id="powerError" type="range" min="0" max="15000" step="1" value="2000">
+        <div class="line scale"><span>0%</span><button class="text" id="powerBoundary">Try the last decisive value</button><span>1.5%</span></div>
+        <p id="powerDecision" aria-live="polite"></p>
+        <button id="powerSave" class="inklink">Save four-reading test ↓</button>
+      </div>
+    </article>
+    <article class="panel compact"><h2>Where these numbers come from</h2>
+      <p>Nullbench selected one new frequency on a measured Mini-Circuits splitter and froze it before checking a separate NanoVNA recording. Each source supplies its own balance correction.</p>
+      <p>The 40 dB target applies to a hypothetical receiver. The ratio error allowance is ±0.2%. This replay tests the receiver design against archived data. It makes no claim of a splitter defect.</p>
+      <button class="inklink" id="iqExport">Save both measurement studies ↓</button>
+    </article>
+  </div>
+</section>
+<section id="driftView" hidden>
+  <div class="intro">
+    <div><h1>A fault between four passing tests</h1>
+    <p>Both circuits deliver half the input voltage with no load. A resistor reveals the hidden resonance.</p></div>
+    <button class="primary" id="moveDrift">Shift resonance +4%</button>
+  </div>
+  <article class="panel">
+    <div class="grid">
+      <div class="plot">
+        <div class="line"><h2>Voltage retained under load</h2><span class="meta">Circuit simulation</span></div>
+        <div class="legend"><span class="trace">Suspect</span><span class="reference">Control</span><span class="threshold">86% minimum</span></div>
+        <div class="graph" id="response"></div>
+        <div class="line"><label for="delta">Resonance shift</label><output for="delta" id="deltaRead"></output></div>
+        <input id="delta" type="range" min="-400" max="400" step="1" value="0">
+        <div class="line scale"><span>−4%</span><button class="text" id="zero">Reset to nominal</button><span>+4%</span></div>
+      </div>
+      <div class="side">
+        <div class="line"><h2>Paired experiment</h2><span id="time" class="meta"></span></div>
+        <div class="switch"><button id="single">One setting</button><button id="multiple">Cover ±4%</button></div>
+        <div class="line"><span class="meta">Suspect retention</span><span id="status"></span></div>
+        <p id="minimum" class="number"></p>
+        <p id="explain" class="explain" aria-live="polite"></p>
+        <div class="scroll"><table><thead><tr><th>Frequency</th><th>Load</th><th>Control</th><th>Suspect</th></tr></thead><tbody id="measures"></tbody></table></div>
+        <button class="inklink" id="showProof">Inspect the disarmed program →</button>
+      </div>
+    </div>
+    <div class="footplot">
+      <div class="line"><h2>Guaranteed range of each setting</h2><span class="meta">Common shift during the test</span></div>
+      <div class="graph" id="coverage"></div>
+      <p class="note" id="sweep"></p>
+    </div>
+  </article>
+  <div class="pair">
+    <article class="panel compact"><h2>Why the old suite missed it</h2><p id="pilots"></p><div class="scroll"><table><tbody id="oldTones"></tbody></table></div></article>
+    <article class="panel compact"><h2>How far the proof goes</h2><p id="qualify"></p><button class="inklink" id="jumpDouble">Inspect a two-resonance case →</button></article>
+  </div>
+</section>
+
+<section id="loadView" hidden>
+  <div class="intro"><div><h1>Which resistor makes the decision?</h1>
+    <p id="windowIntro"></p></div><button class="primary" id="best">Choose cheapest test</button></div>
+  <article class="panel">
+    <div class="grid">
+      <div class="plot">
+        <div class="line"><h2>Retention against resistance</h2><select id="recipe" aria-label="Frequency and measurement recipe"></select></div>
+        <div class="legend"><span class="trace">Suspect estimate</span><span class="reference">Control estimate</span><span class="zone">Proved window</span></div>
+        <div class="graph" id="loadPlot"></div>
+        <div class="line"><label for="resistance">Nominal resistor</label><output id="rval" for="resistance"></output></div>
+        <input id="resistance" type="range" step="1">
+        <div class="line scale"><span id="rlo"></span><span>Heavier ← Load → Lighter</span><span id="rhi"></span></div>
+      </div>
+      <div class="side">
+        <h2>Decision under uncertainty</h2>
+        <p class="number" id="rband"></p>
+        <div id="rjudgment"></div>
+        <div class="actions"><button id="edge">Lightest proved</button><button id="miss">Try 1 Ω more</button></div>
+        <p class="explain" id="witness" aria-live="polite"></p>
+        <p class="note" id="reconcile"></p>
+        <button id="downloadProof" class="inklink">Save proof JSON ↓</button>
+      </div>
+    </div>
+  </article>
+  <div class="pair">
+    <article class="panel compact"><h2>Price audit</h2><p id="priceText"></p><div class="scroll offers"><table><thead><tr><th>Load</th><th>Mode</th><th>Added time</th><th>Decision</th></tr></thead><tbody id="offers"></tbody></table></div></article>
+    <article class="panel compact"><h2>Check the measurement fixture</h2><p id="whyFour"></p><div id="closure"></div><button id="inject" class="inklink">Inject a change in leakage →</button></article>
+  </div>
+</section>
+
+<section id="rfView" hidden>
+  <div class="intro"><div><h1>Can you tell which reading changed?</h1>
+    <p>Measured one-port calibrations from scikit-rf. The changes below were injected for this experiment.</p></div>
+    <div class="control"><label for="rfLimit">Assumed error radius</label><select id="rfLimit"><option value="5000">0.005</option><option value="10000" selected>0.010</option><option value="25000">0.025</option></select></div>
+  </div>
+  <article class="panel">
+    <div class="grid">
+      <div class="plot">
+        <div class="line"><h2>Fault localization</h2><span class="meta" id="rfTrials"></span></div>
+        <div class="legend"><span class="trace">Correct</span><span class="reference">Unresolved</span><span class="mistake">Incorrect</span></div>
+        <div id="rfMatrix"></div>
+        <p class="note">Each square represents one trial. Squares are grouped by result. The 41 frequency rows come from the same measurement plane.</p>
+      </div>
+      <div class="side"><h2>Which reading can be removed?</h2><p class="number" id="rfSuccess"></p><p id="rfStory" class="explain" aria-live="polite"></p><p class="note" id="rfMore"></p>
+        <button class="inklink" id="rfDownload">Save calibration results ↓</button>
+      </div>
+    </div>
+  </article>
+  <div class="pair">
+    <article class="panel compact"><h2>Prediction before the injection</h2><p id="accuracy"></p><div id="targets"></div></article>
+    <article class="panel compact"><h2>All five readings, one calibration</h2><p id="consistency"></p><div class="graph" id="rfFit"></div></article>
+  </div>
+</section>
+
+<section id="benchView" hidden>
+  <div class="intro"><div><h1>Bench record</h1><p id="caseNote"></p></div>
+  <div class="control"><label for="cases">Case</label><select id="cases"></select></div></div>
+  <article class="panel">
+    <div class="grid">
+      <div class="plot">
+        <div class="line"><h2 id="recordTitle"></h2><span class="meta" id="recordState"></span></div>
+        <p id="recordText"></p>
+        <div id="recordTable" class="scroll"></div>
+        <p class="note" id="fresh"></p>
+        <div class="actions"><button id="replay" class="primary">Replay stored results</button><button id="exportRecord">Save full record ↓</button></div>
+        <div id="replayed" aria-live="polite"></div>
+      </div>
+      <div class="side"><h2>Acquisition settings</h2>
+        <dl id="instructions"></dl>
+        <p class="note" id="safety">Disarmed. Each load change requires outputs off and independent fixture review. This file cannot send commands.</p>
+        <div class="actions"><button id="savePlan">Program ↓</button><button id="saveIndex">Frame index ↓</button></div>
+      </div>
+    </div>
+  </article>
+  <article class="panel compact" id="driftKit" hidden>
+    <div class="line"><h2>Drift schedule</h2><button id="schedule" class="inklink">Save complete schedule ↓</button></div>
+    <p id="scheduleText"></p>
+  </article>
+  <details class="panel compact"><summary>Evidence and assumptions</summary><p id="evidenceNote"></p><pre id="hashes"></pre></details>
+</section>
+<footer><span>Nullbench · Loadline</span><span id="source">Simulations and archived measurements · No live connection</span></footer>
+</main>
+<script id="payload" type="application/json">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>

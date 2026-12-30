@@ -1,0 +1,500 @@
+{
+  "added_mhz": 1512,
+  "format": "nullbench-power-study/1",
+  "kind": "post-transfer",
+  "phase": "arbitrary-per-frequency",
+  "protocol": "9628d2b17ea4e247a6032dd1273e220e8695c1be56843feff19f5fb8abb7d2a2",
+  "sources": {
+    "reference": {
+      "input": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 9342,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 13670,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1200
+          },
+          {
+            "hi": 1084031,
+            "lo": 1037365,
+            "mhz": 1512
+          },
+          {
+            "hi": 1026888,
+            "lo": 982682,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 9342,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 13670,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1200
+            },
+            {
+              "hi": 1084031,
+              "lo": 1037365,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1200,
+          1512
+        ]
+      },
+      "isolated": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 9145,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 13572,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1083603,
+            "lo": 1036955,
+            "mhz": 1200
+          },
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1512
+          },
+          {
+            "hi": 1079265,
+            "lo": 1032805,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 9145,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 13572,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1083603,
+              "lo": 1036955,
+              "mhz": 1200
+            },
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1200,
+          1512
+        ]
+      },
+      "output": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 9424,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 13711,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1200
+          },
+          {
+            "hi": 1084208,
+            "lo": 1037535,
+            "mhz": 1512
+          },
+          {
+            "hi": 1027402,
+            "lo": 983174,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 9424,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 13711,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1200
+            },
+            {
+              "hi": 1084208,
+              "lo": 1037535,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1200,
+          1512
+        ]
+      },
+      "reverse": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 9107,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 13553,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1083521,
+            "lo": 1036878,
+            "mhz": 1200
+          },
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1512
+          },
+          {
+            "hi": 1079483,
+            "lo": 1033013,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 9107,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 13553,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1083521,
+              "lo": 1036878,
+              "mhz": 1200
+            },
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1200,
+          1512
+        ]
+      }
+    },
+    "repeat": {
+      "input": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 12716,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 15357,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1034620,
+            "lo": 990081,
+            "mhz": 1200
+          },
+          {
+            "hi": 1091371,
+            "lo": 1044390,
+            "mhz": 1512
+          },
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 6699,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 12349,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1200
+            },
+            {
+              "hi": 1078316,
+              "lo": 1031896,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1512,
+          1800
+        ]
+      },
+      "isolated": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 11702,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 14850,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1078185,
+            "lo": 1031771,
+            "mhz": 1200
+          },
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1512
+          },
+          {
+            "hi": 1089160,
+            "lo": 1042274,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 6639,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 12319,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1078185,
+              "lo": 1031771,
+              "mhz": 1200
+            },
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1512,
+          1800
+        ]
+      },
+      "output": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 10852,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 14425,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1034803,
+            "lo": 990256,
+            "mhz": 1200
+          },
+          {
+            "hi": 1087309,
+            "lo": 1040502,
+            "mhz": 1512
+          },
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 4746,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 11373,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1200
+            },
+            {
+              "hi": 1074112,
+              "lo": 1027873,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1512,
+          1800
+        ]
+      },
+      "reverse": {
+        "amplitude_error_ppm": 2000,
+        "armed": false,
+        "decision": "fixed-gain-excluded",
+        "format": "nullbench-power-result/1",
+        "largest_excluding_error_ppm": 11974,
+        "limit_ppm": 10000,
+        "lower_image_ppm": 14986,
+        "minimum_scalar_readings": 4,
+        "normalized_intervals": [
+          {
+            "hi": 1076771,
+            "lo": 1030418,
+            "mhz": 1200
+          },
+          {
+            "hi": 1022243,
+            "lo": 978237,
+            "mhz": 1512
+          },
+          {
+            "hi": 1089753,
+            "lo": 1042841,
+            "mhz": 1800
+          }
+        ],
+        "physical_confirmation": false,
+        "same_pair": {
+          "amplitude_error_ppm": 2000,
+          "armed": false,
+          "decision": "fixed-gain-excluded",
+          "format": "nullbench-power-result/1",
+          "largest_excluding_error_ppm": 5983,
+          "limit_ppm": 10000,
+          "lower_image_ppm": 11991,
+          "minimum_scalar_readings": 4,
+          "normalized_intervals": [
+            {
+              "hi": 1076771,
+              "lo": 1030418,
+              "mhz": 1200
+            },
+            {
+              "hi": 1022243,
+              "lo": 978237,
+              "mhz": 1512
+            }
+          ],
+          "physical_confirmation": false,
+          "sufficient_mhz": [
+            1200,
+            1512
+          ]
+        },
+        "sufficient_mhz": [
+          1512,
+          1800
+        ]
+      }
+    }
+  },
+  "test": {
+    "amplitude_error_ppm": 2000,
+    "armed": false,
+    "max_image_ppm": 10000,
+    "mhz": [
+      1200,
+      1512
+    ],
+    "mode": "offline",
+    "outputs": [
+      "i_power",
+      "q_power"
+    ],
+    "ratios": "linear output powers, same drive and stable detection path"
+  }
+}

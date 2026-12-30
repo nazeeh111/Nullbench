@@ -19,3 +19,8 @@ dist/
 *.s2p
 *.log
 *.pyz
+
+*.asdf
+*.s[1-9]p
+*.S[1-9]P
+*.vna
