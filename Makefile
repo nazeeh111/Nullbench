@@ -17,3 +17,14 @@ demo: lab
 
 plans:
 	$(PYTHON) -B -m tools.source_check --plans build/instruments
+
+.PHONY: trace trace-check portable
+trace:
+	$(PYTHON) -B -m tools.locate
+
+trace-check:
+	$(PYTHON) -B -m tools.trace_review
+	$(PYTHON) -B -m tools.trace_figure
+
+portable:
+	$(PYTHON) -B -m tools.trace_package

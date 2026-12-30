@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src {{CONNECT}}; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>Trace · Nullbench</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 20 20"><path d="M3 10h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="plus" viewBox="0 0 20 20"><path d="M3 10h14M10 3v14"/></symbol>
+  <symbol id="save" viewBox="0 0 20 20"><path d="M10 2v11m4-4-4 4-4-4M3 13v4h14v-4"/></symbol>
+  <symbol id="ok" viewBox="0 0 20 20"><path d="m3 10 5 5 9-10"/></symbol>
+  <symbol id="undo" viewBox="0 0 20 20"><path d="M3 8a7 7 0 1 1 1 6M3 3v5h5"/></symbol>
+  <symbol id="close" viewBox="0 0 20 20"><path d="M4 4l12 12M4 16 16 4"/></symbol>
+</svg>
+<a class="skip" href="#decision">Skip to test plan</a>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg viewBox="0 0 38 32" width="38" height="32" aria-hidden="true"><path d="M1 8h7c5 0 4 18 9 18s4-18 9-18h11" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M2 15h5m17 0h12" stroke-width="2" stroke="#008277"/></svg>
+      Nullbench <span>Trace</span>
+    </div>
+    <div class="bar-tools">
+      <span class="device" id="device">Disconnected</span>
+      <button id="reset" class="quiet" hidden><svg><use href="#undo"/></svg>Return to demo</button>
+      <button id="start"><svg><use href="#plus"/></svg>New trace</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro" aria-labelledby="headline">
+    <div>
+      <div class="eyebrow" id="case"></div>
+      <h1 id="headline">Choosing the next measurement</h1>
+      <p class="dek" id="subtitle"></p>
+    </div>
+    <div id="precision">
+      <div id="precision-name">Recorded error radius <span>V/V</span></div>
+      <div class="segment" role="group" aria-labelledby="precision-name">
+        <button data-pick="0">0.00025</button><button data-pick="1">0.0005</button><button data-pick="2">0.012</button>
+      </div>
+    </div>
+  </section>
+  <div class="bench">
+    <figure class="scope" aria-label="Complex transfer shown as gain magnitude">
+      <div class="scope-head">
+        <div><h2>Gain <span>V/V</span></h2><span id="window"></span></div>
+        <div class="segment" role="group" aria-label="Frequency span">
+          <button id="zoom">Detail</button><button id="wide">Full band</button>
+        </div>
+      </div>
+      <div id="chart" role="slider" aria-orientation="horizontal" aria-label="Inspect frequency. Use arrow keys to move between samples." tabindex="0"></div>
+      <div class="readout" id="readout"></div>
+      <figcaption id="caption"></figcaption>
+    </figure>
+    <section id="decision" tabindex="-1" aria-labelledby="plantitle">
+      <div class="sheet-top"><h2 id="plantitle">Test plan</h2><span class="badge" id="grade"></span></div>
+      <div id="plan"></div>
+      <p id="verdict" role="status" aria-live="polite"></p>
+      <div id="runbox">
+        <button id="run" class="primary"></button>
+        <button id="rewind" class="quiet" hidden><svg><use href="#undo"/></svg>Restart</button>
+        <span class="note" id="run-note"></span>
+      </div>
+    </section>
+  </div>
+  <nav id="sections" aria-label="Inspect this decision">
+    <button data-section="reason">Why this plan</button>
+    <button data-section="repeats">Repeatability</button>
+    <button data-section="calibration">Calibration</button>
+    <button data-section="measurements">Readings <span id="nreads"></span></button>
+    <button data-section="files">Bench files</button>
+    <button data-section="archive">Recorded runs</button>
+    <button data-section="results">Trials</button>
+  </nav>
+  <section id="detail" aria-live="polite"></section>
+  <footer><span>Nullbench Trace · <span id="fingerprint"></span></span><span id="state"></span></footer>
+  <noscript>This offline workbench needs JavaScript. The proof and instrument plans can also be read as JSON.</noscript>
+</main>
+<dialog id="input" aria-labelledby="input-title">
+  <div class="sheet-top"><h2 id="input-title">Start a new trace</h2><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+  <p id="input-help"></p>
+  <div id="entry">
+    <label for="deck">Healthy reference <span>Passive SPICE</span></label>
+    <textarea id="deck" rows="7" spellcheck="false" maxlength="64000"></textarea>
+    <label for="csv">Installed checks <span>Complex gain in V/V</span></label>
+    <textarea id="csv" rows="6" spellcheck="false" maxlength="64000"></textarea>
+    <p class="note">Use integer frequencies and a calibrated radius for the complex error. Every row is installed. Quick uses a 0.012 guard and fine uses 0.004.</p>
+  </div>
+  <div id="update" hidden>
+    <label for="more">Next reading <span>Keep the header</span></label>
+    <textarea id="more" spellcheck="false" rows="4" maxlength="64000"></textarea>
+  </div>
+  <div class="file-pick" id="picker"><label for="upload">Load .cir and .csv files or a complete trace.json</label>
+    <input type="file" multiple id="upload" accept=".json,.cir,.csv"></div>
+  <div id="localtip" hidden><p>For an interactive local solver, run this from the project folder and open the printed address.</p><code>python3 -m tools.locate --serve</code></div>
+  <div class="actions">
+    <button id="submit" class="primary">Solve trace</button>
+    <button id="sample">Use example</button>
+    <button id="save-deck">Save .cir</button>
+    <button id="save-csv">Save .csv</button>
+  </div>
+  <p role="alert" id="error"></p>
+</dialog>
+<script id="payload" type="application/json">{{DATA}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>

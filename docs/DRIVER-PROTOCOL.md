@@ -1,0 +1,24 @@
+# Electrical resonance transfer trial
+
+This is an application test on a [published DTU archive](https://github.com/dtu-act/loudspeaker-measurements-data/releases/tag/v1.0). It uses the measured voltage and current, with no sound playback. No drive or load is connected. A proposed impedance limit represents a hypothetical minimum current from a voltage drive. The limit and the four-point acceptance screen belong to this study. A miss does not establish a fault in the loudspeaker or an error by the original investigators.
+
+## Split and unit of analysis
+
+The Purifi unit is development data. Its response and the archive documentation have been inspected. The four remaining devices in the release form the transfer test. The metadata and ZIP directory have been seen. At the protocol lock, no voltage or current arrays from those four devices have been inspected here.
+
+Use every five-second pink-noise record with seed zero. Pair by the same driver, bandwidth code and level ratio with seed one, and separately with the five-second sweep if available. Exclude the longer records. Repeated levels are dependent. Repeated excitations are different measurements at one laboratory. Never add the discovery and confirmation results to get a device count. Preserve blockers, unsupported predictions, missing measurements and ambiguous grades.
+
+## Four observations
+
+1. Start with the two channels in volts and amperes. Remove each mean and use a symmetric Hann window. At each target integer hertz, round to the nearest DFT bin with ties to even. Pool that bin and three either side. Divide the cross product of conjugate current and voltage by the sum of squared current magnitudes. The result estimates impedance at the target. Flag squared coherence below 0.95 as unusable. Round each quadrature and the coherence to six decimal places.
+2. The frequency grid starts at the greater of 20 Hz and 110 percent of the excitation's lower limit, rounded up. It ends at the smaller of 640 Hz and 90 percent of the upper limit, rounded down. Between those endpoints use fractions 0, 0.4, 0.74 and 1 on a logarithmic scale, rounded to integer hertz. A repeated or invalid command blocks the record.
+3. Use the smallest observed real component as the resistance scale. Estimate series inductance by fitting the imaginary parts of the two highest readings to a term proportional to frequency and a term proportional to reciprocal frequency. Clamp negative inductance to zero. Keep these two reference parameters fixed for the second seed and the sweep. No nominal resonance or peak location enters the calculation.
+4. The limit is three times that resistance in ohms. Grade each impedance magnitude with an absolute allowance of 10 percent of that resistance. Require every original upper endpoint to be at most the limit. Only a new lower endpoint strictly above it earns a detection. Repeat both tests in the independent record. These allowances are study assumptions, separate from any calibration certificate.
+
+## Decision before opening the follow-up
+
+Model a parallel RLC element inserted in series with the calibrated resistance and inductance. Allow its resistance from 0.05 to 500 ohms, inductance from 1 microhenry to 2 henries and capacitance from 1 nanofarad to 1 farad. Enclose every response compatible with the four complex estimates to a disk radius of 20 percent of the resistance scale. Use the same model discrepancy on the proposed measurement, plus the 10 percent grading allowance. Frequencies label spectral estimates. There is no commanded source error in the archive. Report the fit as conditional, including failures of this model.
+
+Choose one unobserved integer frequency. Charge twenty periods, rounded up to whole microseconds. This hypothetical settling price is separate from the acquisition of the archived time record, which is already complete. A feasible point supplies a lower bound. Try the cheapest remaining measurement, then add any consistent circuit able to escape. Use up to 24 such iterations. If an unresolved boundary remains, also test the remaining frequency closest to the first compatible example’s resonance. If a proof cannot be obtained, label a point estimate exploratory. If there is no compatible example, abstain. The original protocol never scores a fit or a simulated value as an actual rejection.
+
+Record the choices for the whole device before computing full sweeps or grading additional frequencies. As a simple comparison use the rounded geometric midpoint of the largest relative gap between consecutive original observations, preferring the lower interval in a tie. Report a separate nameplate comparator at the rounded nominal resonance when legal and unobserved. The nameplate comparator uses information withheld from the estimator. Recompute each selected reading and the four original points by a direct Fourier sum. An alarm, an ambiguous proposal or failed confirmation must stay visible.

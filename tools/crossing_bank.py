@@ -4,19 +4,30 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import math
 import tempfile
 from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
 from nullbench.emulator import demonstration_profile
-from nullbench.model import Tone, canonical, digest, load_case, observe, read, require
+from nullbench.model import (
+    Band,
+    Tone,
+    canonical,
+    decision,
+    digest,
+    load_case,
+    observe,
+    read,
+    require,
+)
 from nullbench.plan import compile_plan
 from nullbench.rp import validate
 from nullbench.storage import put_once
 from tools.bandwidth import SUMMARY, regrade, spot_case
 from tools.census import generate, run_program
-from tools.crossing import ROOT, RULES, circuit, population
+from tools.crossing import ROOT, RULES, circuit, population, transfer
 from tools.crossing_spice import source, waves
 
 FILE = "spot-index.json"
@@ -94,11 +105,53 @@ def create(root=ROOT):
     ), files
 
 
+def replay_index(current, recorded, bank_id):
+    """Keep the archived bytes and allow one ULP only on a re-solved display gain.
+
+    A different program, deck, guard, grade, price or archived index is
+    always an error. Recheck the display value with the circuit's closed form.
+    """
+    require(digest(recorded) == bank_id, "different recorded supplemental bank")
+    if digest(current) == bank_id:
+        return recorded
+    nets = dict(population())
+    require(current["records"].keys() == recorded["records"].keys(), "different supplemental cases")
+    reconciled = {}
+    for key, new in current["records"].items():
+        old = recorded["records"][key]["supplemental_1khz"]
+        display = new["supplemental_1khz"]
+        a, b = display["gain"], old["gain"]
+        if a != b:
+            require(
+                type(a) is float
+                and type(b) is float
+                and math.isfinite(a)
+                and math.isfinite(b)
+                and math.nextafter(b, a) == a,
+                "changed supplemental gain",
+            )
+            analytic = abs(transfer(nets[key], 1000))
+            limit = Band("onekhz", 1000, 1000, old["minimum"], old["maximum"])
+            require(
+                max(abs(analytic - x) for x in (a, b)) <= 8 * math.ulp(analytic)
+                and all(
+                    decision(limit, x, old["guard"]) == old["verdict"] for x in (a, b, analytic)
+                ),
+                "different supplemental decision",
+            )
+        reconciled[key] = {**new, "supplemental_1khz": {**display, "gain": b}}
+    require(digest({**current, "records": reconciled}) == bank_id, "changed supplemental plans")
+    return recorded
+
+
 def store(root=ROOT, check=False):
     index, files = create(root)
     if not check:
         put_once(root / FILE, (canonical(index) + "\n").encode())
-    require(index == read(root / FILE), "changed supplemental plans")
+    recorded = read(root / FILE)
+    if check and digest(index) != digest(recorded):
+        index = replay_index(index, recorded, read(root / "spot-audit.json")["bank_id"])
+    require(digest(index) == digest(recorded), "changed supplemental plans")
     return index, files
 
 

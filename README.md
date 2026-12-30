@@ -1,6 +1,33 @@
 # Nullbench
 
-**Find a circuit that passes its acceptance tests and fails its specification. Choose the least expensive measurement that proves it, then make the failure a regression test.**
+**Find a circuit that passes its acceptance tests and fails its specification. Choose a decisive measurement, verify its cost and turn the failure into a regression.**
+
+Eight gain measurements pass. Two different circuits fit every reading, yet their rejection ranges do not overlap. Nullbench Trace proves that **no single new setting can catch both**. It finds a minimum-cost fixed pair at **16,000 and 15,886 Hz** for every compatible circuit in the specified single-resonator model.
+
+![Two possible notch responses. The simulated unit is uncertain at 16,000 Hz and fails the 0.930 lower limit at 15,886 Hz. Added time is 178.428 milliseconds.](docs/trace.svg)
+
+## Try Trace
+
+Run from the checkout with Python 3.10 or later. The main solver and offline viewer use the standard library.
+
+~~~sh
+python3 -m tools.locate
+~~~
+
+Open **build/trace-demo/Trace.html**. Simulate the first probe, then the second. Replay the strengthened suite. **Calibration** shows how validating just one earlier reading can remove a probe. **Repeatability** takes a marginal failure and finds a test that still rejects under adverse measurement error. **Recorded runs** replays a published loudspeaker experiment one purchase at a time.
+
+| Start here | What you get |
+| --- | --- |
+| [Use your own circuit](docs/TRACE.md#use-a-new-circuit) | A reference deck and a CSV become a checked plan, circuit examples and a price proof |
+| [Run the controller](docs/TRACE-BENCH.md) | Closed-loop waveform emulation, disarmed instrument settings and a separate confirmation path |
+| [Evaluate an agent](docs/TRACE-ARENA.md) | A one-command-at-a-time protocol with charged measurements and replayable verdicts |
+| [Check a real converter anomaly](docs/CONVERTER.md) | A code-width screen that transfers from measured ramps to an independent sine experiment |
+| [Inspect the experiments](docs/TRACE-RESULTS.md) | Trials on unseen topologies, unsuccessful decisions, simulator checks and archived voltage and current |
+| [Check the mathematics](docs/TRACE-METHOD.md) | Continuous component bounds, explicit competing circuits and the minimum-cost argument |
+
+**Evidence boundary.** The circuit results are simulated. The measured screens use archived data and retrospective application limits. The controller has been exercised against generated digitized waveforms. No new physical board or independent two-lab confirmation is claimed. Instrument operation requires separate commissioning and explicit local approval.
+
+## Earlier design lab
 
 A matching network passes ten checks, including four selected from the extremes of component tolerances. A measurement at **13,263 Hz** exposes a simulated gain of **0.68490 V/V** where at most **0.600** is allowed. The original control passes. Six extra probes cover every allowed value of the three new parts in the stated model.
 
