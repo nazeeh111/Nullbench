@@ -1,0 +1,283 @@
+{
+  "alerts": [
+    {
+      "cell": "N10_CB1",
+      "file": "955782b101bb15a132db643c847728e989271bb07d5d0d615186be43ce404566",
+      "length": 148,
+      "predictions": {
+        "fast": {
+          "at": 7,
+          "excess": 5261761394800,
+          "observations": 8,
+          "values": [
+            10584153936400,
+            16950923651600,
+            18370930916800
+          ]
+        },
+        "relative": {
+          "at": 110,
+          "eligible": true,
+          "excess_ppm": 398068,
+          "observations": 111,
+          "values": [
+            1938103,
+            1650464,
+            1680681
+          ]
+        },
+        "separation": {
+          "at": 8,
+          "excess": 11625990000000,
+          "observations": 9,
+          "values": [
+            38207137500000,
+            42493680000000,
+            40399665000000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N10_CB2",
+      "file": "fd914cfbd4ff2f29395894d62e3161ac5f91e2691fa6ffedf161ca4a2ec4c1b9",
+      "length": 146,
+      "predictions": {
+        "fast": {
+          "at": 18,
+          "excess": 6957258824000,
+          "observations": 19,
+          "values": [
+            12279651365600,
+            15097205591200,
+            16788263289600
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -1011094,
+          "observations": 146,
+          "values": []
+        },
+        "separation": {
+          "at": 19,
+          "excess": 5880532500000,
+          "observations": 20,
+          "values": [
+            32461680000000,
+            37663477500000,
+            40095322500000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N10_CB3",
+      "file": "eaafa49c207e468bfae4bebddf4ae5872b782c2e4648981676bdae3caa646411",
+      "length": 142,
+      "predictions": {
+        "fast": {
+          "at": 9,
+          "excess": 4684728386800,
+          "observations": 10,
+          "values": [
+            10007120928400,
+            13750244493200,
+            14629293242000
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -114870,
+          "observations": 142,
+          "values": []
+        },
+        "separation": {
+          "at": 10,
+          "excess": 8172202500000,
+          "observations": 11,
+          "values": [
+            34753350000000,
+            38856210000000,
+            38389695000000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N10_CB4",
+      "file": "2fea46db471aa43f4502421f0ce3d3e67ff5df28c716820499d56b14647e3222",
+      "length": 145,
+      "predictions": {
+        "fast": {
+          "at": 7,
+          "excess": 1600145392800,
+          "observations": 8,
+          "values": [
+            6922537934400,
+            15511977665200,
+            18113820976400
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -411608,
+          "observations": 145,
+          "values": []
+        },
+        "separation": {
+          "at": 8,
+          "excess": 8904622500000,
+          "observations": 9,
+          "values": [
+            35485770000000,
+            43387335000000,
+            42493560000000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N20_CB1",
+      "file": "cbb455f528b646258fe6b9911047f3b1a3fae716ee6a90c2d2be88806d5642ac",
+      "length": 137,
+      "predictions": {
+        "fast": {
+          "at": 8,
+          "excess": 7200191052400,
+          "observations": 9,
+          "values": [
+            12522583594000,
+            48342097663600,
+            54937465104800
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -491644,
+          "observations": 137,
+          "values": []
+        },
+        "separation": {
+          "at": 8,
+          "excess": 22500285000000,
+          "observations": 9,
+          "values": [
+            49081432500000,
+            222636975000000,
+            276005932500000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N20_CB2",
+      "file": "942932d204056007be4180ccfd85b1ddb43b9870ee5719484c9e4a8223eb4b4d",
+      "length": 117,
+      "predictions": {
+        "fast": {
+          "at": 14,
+          "excess": 3764686139600,
+          "observations": 15,
+          "values": [
+            9087078681200,
+            12930027374800,
+            16829167376400
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -1252396,
+          "observations": 117,
+          "values": []
+        },
+        "separation": {
+          "at": 7,
+          "excess": 1640070000000,
+          "observations": 8,
+          "values": [
+            28221217500000,
+            37866435000000,
+            64715962500000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N20_CB3",
+      "file": "157e2c7368e900ae00581a6e13e86754e7420867de653e91deba53c1696d0fa8",
+      "length": 129,
+      "predictions": {
+        "fast": {
+          "at": 9,
+          "excess": 17919446991600,
+          "observations": 10,
+          "values": [
+            23241839533200,
+            44316593000000,
+            49240986442400
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -896990,
+          "observations": 129,
+          "values": []
+        },
+        "separation": {
+          "at": 9,
+          "excess": 68478765000000,
+          "observations": 10,
+          "values": [
+            95059912500000,
+            208834237500000,
+            252415192500000
+          ]
+        }
+      }
+    },
+    {
+      "cell": "N20_CB4",
+      "file": "dcb33ead4efc6911ba091117e36eeae2769cfcfdd26a2853d5f7782954caaca3",
+      "length": 104,
+      "predictions": {
+        "fast": {
+          "at": 8,
+          "excess": 1043781558000,
+          "observations": 9,
+          "values": [
+            6366174099600,
+            41309051962800,
+            52104875343600
+          ]
+        },
+        "relative": {
+          "at": null,
+          "eligible": true,
+          "excess_ppm": -579796,
+          "observations": 104,
+          "values": []
+        },
+        "separation": {
+          "at": 9,
+          "excess": 159594742500000,
+          "observations": 10,
+          "values": [
+            186175890000000,
+            257369340000000,
+            292452127500000
+          ]
+        }
+      }
+    }
+  ],
+  "format": "nullbench-field-cold/1",
+  "lock": "38609cd202ee246902b2b3c18ebbf298d69245b28600ecf897316a32843ab781",
+  "pilot": "edb6582878cd11cd55a3fd5c1147470f4e7974f296c1e9d99df12ed6077ade4b"
+}

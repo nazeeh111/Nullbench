@@ -1,0 +1,13 @@
+{
+  "experiment": "adc",
+  "files": {
+    "bench/field-adc.json": "72eb68ea2f43277e695064ab033757750ceda547f6d16f5c3ee89453d45de1fe",
+    "docs/FIELD-ADC.md": "9c99bdc9e6140bf574814f71d6da32afd96ab5422305503c7384896fdef0dcb4",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "tools/field_adc.py": "d5c9aba4f3919d267a66d15274dfee141b70a87864f24b176cc8a63cc1cf47c4",
+    "tools/field_linear.py": "8af99f56dff472901e3c09623456aff0193c826c00cca4bdf91365012b719e55",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

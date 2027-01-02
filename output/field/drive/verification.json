@@ -1,0 +1,792 @@
+{
+  "discovery": "3016a2a6078e1ee901b74dfce36369ff057ba489fb72e1f3733301fb86af1c8c",
+  "format": "nullbench-field-drive-check/1",
+  "groups": {
+    "absent": {
+      "alert": {
+        "counts": {
+          "both": {
+            "no": 50,
+            "unknown": 1,
+            "yes": 1
+          },
+          "media": {
+            "no": 49,
+            "unknown": 1,
+            "yes": 2
+          },
+          "operator": {
+            "no": 50,
+            "unknown": 1,
+            "yes": 1
+          },
+          "prior": {
+            "no": 51,
+            "unknown": 1,
+            "yes": 0
+          }
+        },
+        "n": 52
+      },
+      "control": {
+        "counts": {
+          "both": {
+            "no": 27766,
+            "unknown": 600,
+            "yes": 0
+          },
+          "media": {
+            "no": 27756,
+            "unknown": 600,
+            "yes": 10
+          },
+          "operator": {
+            "no": 27757,
+            "unknown": 600,
+            "yes": 9
+          },
+          "prior": {
+            "no": 27766,
+            "unknown": 600,
+            "yes": 0
+          }
+        },
+        "n": 28366
+      },
+      "matched": {
+        "alert": {
+          "counts": {
+            "both": {
+              "no": 50,
+              "unknown": 1,
+              "yes": 1
+            },
+            "media": {
+              "no": 49,
+              "unknown": 1,
+              "yes": 2
+            },
+            "operator": {
+              "no": 50,
+              "unknown": 1,
+              "yes": 1
+            },
+            "prior": {
+              "no": 51,
+              "unknown": 1,
+              "yes": 0
+            }
+          },
+          "n": 52
+        },
+        "control": {
+          "counts": {
+            "both": {
+              "no": 51,
+              "unknown": 1,
+              "yes": 0
+            },
+            "media": {
+              "no": 51,
+              "unknown": 1,
+              "yes": 0
+            },
+            "operator": {
+              "no": 51,
+              "unknown": 1,
+              "yes": 0
+            },
+            "prior": {
+              "no": 51,
+              "unknown": 1,
+              "yes": 0
+            }
+          },
+          "n": 52
+        },
+        "endpoints": {
+          "both": {
+            "cells": {
+              "no": {
+                "no": 50,
+                "unknown": 0,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 0,
+                "unknown": 1,
+                "yes": 0
+              },
+              "yes": {
+                "no": 1,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 2,
+            "excess_min": 0
+          },
+          "media": {
+            "cells": {
+              "no": {
+                "no": 49,
+                "unknown": 0,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 0,
+                "unknown": 1,
+                "yes": 0
+              },
+              "yes": {
+                "no": 2,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 3,
+            "excess_min": 1
+          },
+          "operator": {
+            "cells": {
+              "no": {
+                "no": 50,
+                "unknown": 0,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 0,
+                "unknown": 1,
+                "yes": 0
+              },
+              "yes": {
+                "no": 1,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 2,
+            "excess_min": 0
+          },
+          "prior": {
+            "cells": {
+              "no": {
+                "no": 51,
+                "unknown": 0,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 0,
+                "unknown": 1,
+                "yes": 0
+              },
+              "yes": {
+                "no": 0,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 1,
+            "excess_min": -1
+          }
+        },
+        "n": 52
+      }
+    },
+    "all": {
+      "alert": {
+        "counts": {
+          "both": {
+            "no": 168,
+            "unknown": 25,
+            "yes": 2
+          },
+          "media": {
+            "no": 163,
+            "unknown": 24,
+            "yes": 8
+          },
+          "operator": {
+            "no": 156,
+            "unknown": 25,
+            "yes": 14
+          },
+          "prior": {
+            "no": 170,
+            "unknown": 25,
+            "yes": 0
+          }
+        },
+        "n": 195
+      },
+      "control": {
+        "counts": {
+          "both": {
+            "no": 57523,
+            "unknown": 7399,
+            "yes": 16
+          },
+          "media": {
+            "no": 57495,
+            "unknown": 7397,
+            "yes": 46
+          },
+          "operator": {
+            "no": 57466,
+            "unknown": 7398,
+            "yes": 74
+          },
+          "prior": {
+            "no": 57531,
+            "unknown": 7400,
+            "yes": 7
+          }
+        },
+        "n": 64938
+      },
+      "matched": {
+        "alert": {
+          "counts": {
+            "both": {
+              "no": 168,
+              "unknown": 25,
+              "yes": 2
+            },
+            "media": {
+              "no": 163,
+              "unknown": 24,
+              "yes": 8
+            },
+            "operator": {
+              "no": 156,
+              "unknown": 25,
+              "yes": 14
+            },
+            "prior": {
+              "no": 170,
+              "unknown": 25,
+              "yes": 0
+            }
+          },
+          "n": 195
+        },
+        "control": {
+          "counts": {
+            "both": {
+              "no": 173,
+              "unknown": 22,
+              "yes": 0
+            },
+            "media": {
+              "no": 173,
+              "unknown": 22,
+              "yes": 0
+            },
+            "operator": {
+              "no": 173,
+              "unknown": 22,
+              "yes": 0
+            },
+            "prior": {
+              "no": 173,
+              "unknown": 22,
+              "yes": 0
+            }
+          },
+          "n": 195
+        },
+        "endpoints": {
+          "both": {
+            "cells": {
+              "no": {
+                "no": 167,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 4,
+                "unknown": 21,
+                "yes": 0
+              },
+              "yes": {
+                "no": 2,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 27,
+            "excess_min": -20
+          },
+          "media": {
+            "cells": {
+              "no": {
+                "no": 162,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 3,
+                "unknown": 21,
+                "yes": 0
+              },
+              "yes": {
+                "no": 8,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 32,
+            "excess_min": -14
+          },
+          "operator": {
+            "cells": {
+              "no": {
+                "no": 155,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 4,
+                "unknown": 21,
+                "yes": 0
+              },
+              "yes": {
+                "no": 14,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 39,
+            "excess_min": -8
+          },
+          "prior": {
+            "cells": {
+              "no": {
+                "no": 169,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 4,
+                "unknown": 21,
+                "yes": 0
+              },
+              "yes": {
+                "no": 0,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 25,
+            "excess_min": -22
+          }
+        },
+        "n": 195
+      }
+    },
+    "reported": {
+      "alert": {
+        "counts": {
+          "both": {
+            "no": 118,
+            "unknown": 24,
+            "yes": 1
+          },
+          "media": {
+            "no": 114,
+            "unknown": 23,
+            "yes": 6
+          },
+          "operator": {
+            "no": 106,
+            "unknown": 24,
+            "yes": 13
+          },
+          "prior": {
+            "no": 119,
+            "unknown": 24,
+            "yes": 0
+          }
+        },
+        "n": 143
+      },
+      "control": {
+        "counts": {
+          "both": {
+            "no": 29757,
+            "unknown": 6799,
+            "yes": 16
+          },
+          "media": {
+            "no": 29739,
+            "unknown": 6797,
+            "yes": 36
+          },
+          "operator": {
+            "no": 29709,
+            "unknown": 6798,
+            "yes": 65
+          },
+          "prior": {
+            "no": 29765,
+            "unknown": 6800,
+            "yes": 7
+          }
+        },
+        "n": 36572
+      },
+      "matched": {
+        "alert": {
+          "counts": {
+            "both": {
+              "no": 118,
+              "unknown": 24,
+              "yes": 1
+            },
+            "media": {
+              "no": 114,
+              "unknown": 23,
+              "yes": 6
+            },
+            "operator": {
+              "no": 106,
+              "unknown": 24,
+              "yes": 13
+            },
+            "prior": {
+              "no": 119,
+              "unknown": 24,
+              "yes": 0
+            }
+          },
+          "n": 143
+        },
+        "control": {
+          "counts": {
+            "both": {
+              "no": 122,
+              "unknown": 21,
+              "yes": 0
+            },
+            "media": {
+              "no": 122,
+              "unknown": 21,
+              "yes": 0
+            },
+            "operator": {
+              "no": 122,
+              "unknown": 21,
+              "yes": 0
+            },
+            "prior": {
+              "no": 122,
+              "unknown": 21,
+              "yes": 0
+            }
+          },
+          "n": 143
+        },
+        "endpoints": {
+          "both": {
+            "cells": {
+              "no": {
+                "no": 117,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 4,
+                "unknown": 20,
+                "yes": 0
+              },
+              "yes": {
+                "no": 1,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 25,
+            "excess_min": -20
+          },
+          "media": {
+            "cells": {
+              "no": {
+                "no": 113,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 3,
+                "unknown": 20,
+                "yes": 0
+              },
+              "yes": {
+                "no": 6,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 29,
+            "excess_min": -15
+          },
+          "operator": {
+            "cells": {
+              "no": {
+                "no": 105,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 4,
+                "unknown": 20,
+                "yes": 0
+              },
+              "yes": {
+                "no": 13,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 37,
+            "excess_min": -8
+          },
+          "prior": {
+            "cells": {
+              "no": {
+                "no": 118,
+                "unknown": 1,
+                "yes": 0
+              },
+              "unknown": {
+                "no": 4,
+                "unknown": 20,
+                "yes": 0
+              },
+              "yes": {
+                "no": 0,
+                "unknown": 0,
+                "yes": 0
+              }
+            },
+            "excess_max": 24,
+            "excess_min": -21
+          }
+        },
+        "n": 143
+      }
+    }
+  },
+  "lock": "80b9c81e7afb8e9ab94da0d75f387e3cc782b1e8d7d3bcd22f8a676eb0590b08",
+  "sources": [
+    {
+      "day": "2016-06-01",
+      "duplicates_or_blank": 0,
+      "file": "13c97f806e67755726ad28699839c49b5d7abace2b1a5e118a373e7664d676aa",
+      "flags": 10,
+      "rows": 67046
+    },
+    {
+      "day": "2016-06-02",
+      "duplicates_or_blank": 0,
+      "file": "b940c49ec34d4a2913ef217bcf5c9219959a5144d7a54f0377aa4d7fac1e12ee",
+      "flags": 12,
+      "rows": 67046
+    },
+    {
+      "day": "2016-06-03",
+      "duplicates_or_blank": 0,
+      "file": "a526541e9bcd02428e267002fa696fb0b048ffbf6f2c66fe172d218a85d4633f",
+      "flags": 9,
+      "rows": 66586
+    },
+    {
+      "day": "2016-06-04",
+      "duplicates_or_blank": 0,
+      "file": "4843323b49394d653a07fe9cd5e6928c40ac9fef9d5961ce9c16c53022efb804",
+      "flags": 6,
+      "rows": 66677
+    },
+    {
+      "day": "2016-06-05",
+      "duplicates_or_blank": 0,
+      "file": "bff50d075f3a1b5c1770ce37d56483f5c7ef056a2d8cc91b3528cc0afb582f25",
+      "flags": 3,
+      "rows": 66586
+    },
+    {
+      "day": "2016-06-06",
+      "duplicates_or_blank": 0,
+      "file": "b8da1f4284218c335264b01d64495c0eac028ccee09f14f7d874accde585e196",
+      "flags": 3,
+      "rows": 66586
+    },
+    {
+      "day": "2016-06-07",
+      "duplicates_or_blank": 0,
+      "file": "7f48f670d5de41831a456e321a28ce0436a5bb84075a73b4d4a164d0692f0114",
+      "flags": 5,
+      "rows": 66586
+    },
+    {
+      "day": "2016-06-08",
+      "duplicates_or_blank": 0,
+      "file": "36cffd3f31df55beee9b9f6bf1c533c2a3a62dba89e293bffd52eded1fcd8802",
+      "flags": 1,
+      "rows": 66585
+    },
+    {
+      "day": "2016-06-09",
+      "duplicates_or_blank": 0,
+      "file": "9f9e6985eb2984fc6a8e619115814434f0ce10505071ccc43a087de51d63aec3",
+      "flags": 2,
+      "rows": 66954
+    },
+    {
+      "day": "2016-06-10",
+      "duplicates_or_blank": 0,
+      "file": "336ab4193fe1527fbc18a14d71deb58dd563848d5c1b7b6377d38a1b14fcc538",
+      "flags": 1,
+      "rows": 67873
+    },
+    {
+      "day": "2016-06-11",
+      "duplicates_or_blank": 0,
+      "file": "04bd86daaeca513c976ff8db52d29ba3675a13ecbf0fb86c9e5ef65d292d662a",
+      "flags": 1,
+      "rows": 67828
+    },
+    {
+      "day": "2016-06-12",
+      "duplicates_or_blank": 0,
+      "file": "e1acdd05dee2ba27dc81bd04e31c274083046188b2981d6a92bdab396b49e2d7",
+      "flags": 1,
+      "rows": 67736
+    },
+    {
+      "day": "2016-06-13",
+      "duplicates_or_blank": 0,
+      "file": "bab4106e41b0ba8b5037306bf42209a36c6c41aaa23b6734814b1baa47bf2205",
+      "flags": 1,
+      "rows": 67781
+    },
+    {
+      "day": "2016-06-14",
+      "duplicates_or_blank": 0,
+      "file": "09893f1ed61b8d39ec83c575090bc944da284723163da31243ffed27cd87875d",
+      "flags": 6,
+      "rows": 67782
+    },
+    {
+      "day": "2016-06-15",
+      "duplicates_or_blank": 0,
+      "file": "4d7894d76bd33d725af84aa7ffd6f97087a5274081aae1ba6e5a2c4c4f127bfe",
+      "flags": 4,
+      "rows": 67736
+    },
+    {
+      "day": "2016-06-16",
+      "duplicates_or_blank": 0,
+      "file": "a7eec6852b5ded083dbeb181607d5fb7e58d32facaab5c608ccb45d244df3686",
+      "flags": 3,
+      "rows": 67782
+    },
+    {
+      "day": "2016-06-17",
+      "duplicates_or_blank": 0,
+      "file": "e903754bd18a518ddd830db4691513cd3bf857187ab55f6ae923b7f6d767375d",
+      "flags": 4,
+      "rows": 68242
+    },
+    {
+      "day": "2016-06-18",
+      "duplicates_or_blank": 0,
+      "file": "b858268be5cb1a34f016c31ea10ec596a2ccfda63678aea21c0a3ebd5eb918b8",
+      "flags": 3,
+      "rows": 68425
+    },
+    {
+      "day": "2016-06-19",
+      "duplicates_or_blank": 0,
+      "file": "149ea7003e3c84828c7f9ac606ef541895f16276d0650ba73d28577c1e323aa0",
+      "flags": 5,
+      "rows": 68426
+    },
+    {
+      "day": "2016-06-20",
+      "duplicates_or_blank": 0,
+      "file": "c215c4c20af16b09796e5d93b83bae61d7c6f7948136443bdf9a3ea54a2d55b6",
+      "flags": 0,
+      "rows": 68426
+    },
+    {
+      "day": "2016-06-21",
+      "duplicates_or_blank": 0,
+      "file": "c71117482d6d5c7c06501f72e68f7920d3907885b9c0dc32ccf0911986b72c2b",
+      "flags": 4,
+      "rows": 68426
+    },
+    {
+      "day": "2016-06-22",
+      "duplicates_or_blank": 0,
+      "file": "a38f29c2a9ecc7ce168d896261781711ac9e424eba7b15dabc4981198c0a3990",
+      "flags": 2,
+      "rows": 68518
+    },
+    {
+      "day": "2016-06-23",
+      "duplicates_or_blank": 0,
+      "file": "8d3dd93fae68aa99df6598bdb19a6645eb3bfcd922c13a3b72954139bac89c8d",
+      "flags": 4,
+      "rows": 68610
+    },
+    {
+      "day": "2016-06-24",
+      "duplicates_or_blank": 0,
+      "file": "8fb3788147f58c10d536a4ead33c0f472f9b8a537551108b7859e75b3c4a04af",
+      "flags": 6,
+      "rows": 63044
+    },
+    {
+      "day": "2016-06-25",
+      "duplicates_or_blank": 0,
+      "file": "5b8345cd57a6df8d7d2d07fc67ef0e68649cbad314f3576276e52ccc5a8e3d3c",
+      "flags": 3,
+      "rows": 63090
+    },
+    {
+      "day": "2016-06-26",
+      "duplicates_or_blank": 0,
+      "file": "851322324444bba4e81350fcafb4788606dc3cc3c90a1b2b77c7498c3f23a0ed",
+      "flags": 2,
+      "rows": 63044
+    },
+    {
+      "day": "2016-06-27",
+      "duplicates_or_blank": 0,
+      "file": "fdf64c3cee34c6d92ebaf4513c29383154ada87b7f3d393d4547edbc8bf48a16",
+      "flags": 2,
+      "rows": 62998
+    },
+    {
+      "day": "2016-06-28",
+      "duplicates_or_blank": 0,
+      "file": "5e0c23d983a22e4e80929b608272d8ffc56d6cbe9362025a1f4532eb222bf0a8",
+      "flags": 5,
+      "rows": 63090
+    },
+    {
+      "day": "2016-06-29",
+      "duplicates_or_blank": 0,
+      "file": "6746a7843e71c98c505d6c6e8736fbc7f467ffbf84e1754debd0df21753c4a45",
+      "flags": 6,
+      "rows": 70404
+    },
+    {
+      "day": "2016-06-30",
+      "duplicates_or_blank": 0,
+      "file": "f82df0e31efc7ec5a4aecb3f99a814df250eaad51a31f0c6411068256e865114",
+      "flags": 1,
+      "rows": 70403
+    }
+  ]
+}

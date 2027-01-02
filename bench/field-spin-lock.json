@@ -1,0 +1,16 @@
+{
+  "experiment": "spin",
+  "files": {
+    "bench/field-ims.json": "c9a758c3e3f464214ed54752e5e14eb2bbdf2be4d015efb34884403cbd6f46bd",
+    "bench/field-pader.json": "a39d326b22bf4903fe482f213200921d11fe7d4a3c00d55afe5763ce4ef5db9b",
+    "docs/FIELD-SPIN-PROTOCOL.md": "ff7f4815977f1316c4c66744fa201580bbcfed228b972cc0b135fceb549ab0d4",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "tools/field_bearing.py": "cac082f66c6f8ed6f87b5fb21c0abdff4bd55f0aec5241a851ded9e9e9b9c5f5",
+    "tools/field_lines.py": "9cb5931560e8b1ca80746248d4ddaaebc114e0ae14ce0673bbc1e31901c52af7",
+    "tools/field_mat.py": "87c709445ad67f869a953c714ad648ed3b533df39da96b588e16c600f38a1260",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2",
+    "tools/field_spin.py": "2065b2b583963297ed1652b29834cb40dbcbeacd6b0230f2dd06e4b55e52d088"
+  },
+  "format": "nullbench-field-protocol/1"
+}

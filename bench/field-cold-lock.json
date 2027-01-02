@@ -1,0 +1,16 @@
+{
+  "experiment": "cold",
+  "files": {
+    "bench/field-cold.json": "43eaa2d33682ed83c9782d21a0a9a5b10e56fd6a04b395e0c177e654d4dad82f",
+    "bench/field-pair-lock.json": "0d5e655fc471a79d10813b94b4e8c417b516390ed23c85f0dbacb0a3b8bded88",
+    "docs/FIELD-COLD.md": "94dc2dba49006e91e3ef79f1d1d39747a25944340b8f7693ce865579e29bfe52",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/cold/pilot.json": "075a66da3f13186dbdc5e877e8f6e22c1e4863d475f562f8953235f8346322e4",
+    "output/field/pair/verification.json": "0672f3e20ca6156fdee299eaf51baf67cf9f0cd008bf9fe7f787c1b2664df517",
+    "tools/field_cold.py": "2da5eeb187bbbc78c4aa5b09a6f122166fdda7c4483de8b6d06d88417b7b6503",
+    "tools/field_ratio.py": "255df9e768cabf36ecd432ab9b30a661f20e0b69b5823635396e6005a2ac359c",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

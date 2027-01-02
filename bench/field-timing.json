@@ -1,0 +1,38 @@
+{
+  "files": {
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-20261110/gate-phase.csv": {
+      "blob": "57988ea19c1a22271f0718167aebd2da1418a961",
+      "bytes": 44397
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-20261110/raw-and-procedures.tar.gz": {
+      "blob": "6384636c71290ba71d351ea5c2a5a28cc1027398",
+      "bytes": 4989508
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-20261110/sha256.json": {
+      "blob": "e3dc069df9d0655836904f26f419e2b166ea4b42",
+      "bytes": 1945
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-20261110/tdc-phase.csv": {
+      "blob": "1dae53a655f6f44f26074efabec062f5cd7b8bc4",
+      "bytes": 8556
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-repaired-20261110/gate-phase.csv": {
+      "blob": "c32bdc7895f190c514d7dba81b5f538ff695f899",
+      "bytes": 49928
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-repaired-20261110/raw-and-procedures.tar.gz": {
+      "blob": "579d7adab50ee2d809013a57efc30c3e15b98997",
+      "bytes": 3970811
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-repaired-20261110/sha256.json": {
+      "blob": "04afafd8d437007dfa3412436491ee0467ea109d",
+      "bytes": 1462
+    },
+    "diagnostics/pm12/tdc_live120/evidence-four-cfd-repaired-20261110/tdc-phase.csv": {
+      "blob": "e49a777e268c92f6ce9227e83ae0e60b4b2bf5fe",
+      "bytes": 8573
+    }
+  },
+  "revision": "fd268a8623f83ec3c3378f9b9d9f16be99f3de36",
+  "source": "alice-fit-fee-upgrade/FIT_testing_sw"
+}

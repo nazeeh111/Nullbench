@@ -39,3 +39,25 @@ load-check: loadline
 
 load-portable:
 	$(PYTHON) -B -m tools.load_package
+
+.PHONY: fieldcheck field-review field-portable field-native
+fieldcheck:
+	$(PYTHON) -B -m tools.fieldcheck
+
+field-review: fieldcheck
+	$(PYTHON) -B -m tools.field_review
+	$(PYTHON) -B -m tools.field_cover --check
+	$(PYTHON) -B -m tools.field_figure --check
+	$(NODE) tests/fieldcheck.mjs build/fieldcheck/Fieldcheck.html
+	$(NODE) tests/field-calendar.mjs
+
+field-portable:
+	$(PYTHON) -B -m tools.field_pack
+
+field-native:
+	mkdir -p build
+	$(CXX) -std=c++17 -Wall -Wextra -Werror -O2 instruments/field_decoder.cpp tests/field-decoder.cpp -o build/check-decoder
+	$(CXX) -std=c++17 -Wall -Wextra -Werror -O2 instruments/field_meter.cpp -o build/field-meter
+	$(CXX) -std=c++17 -Wall -Wextra -Werror -O2 instruments/field_gate.cpp tests/field-gate.cpp -o build/check-gate
+	build/check-gate
+	build/check-decoder < /dev/null

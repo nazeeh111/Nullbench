@@ -1,0 +1,14 @@
+{
+  "experiment": "watch",
+  "files": {
+    "bench/field-spin-lock.json": "805f965da3fbcfd1db2029d9878d8b8e51dc5a3b21628cc8b1324201e50da163",
+    "docs/FIELD-WATCH.md": "b121b4a64df1872d965668a6702c9876ea483010da8a731281e032733688e659",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/ims/discovery.json": "224cc0fee957e3ea384aee99bf2dedc89af7bf5b863912f24facecea838063a5",
+    "output/field/ims/verification.json": "9169aae5c54de59c007d9697f2d74bc8748d036b06660270ff5235d3babe287d",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2",
+    "tools/field_watch.py": "177fe0e898e9603f8988e4cd2abaf0270a7eb5a1fc7031b75816fafc6e7401cf"
+  },
+  "format": "nullbench-field-protocol/1"
+}

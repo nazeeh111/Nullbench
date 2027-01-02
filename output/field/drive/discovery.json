@@ -1,0 +1,60 @@
+{
+  "alerts": 195,
+  "assignment": "a198a145f8b143a29251861be218d7e198121408e5ed32fd63fdb94ac7e6fdb6",
+  "eligible": 65133,
+  "format": "nullbench-field-drive/1",
+  "lock": "80b9c81e7afb8e9ab94da0d75f387e3cc782b1e8d7d3bcd22f8a676eb0590b08",
+  "new_since_first": 18,
+  "pairs": 195,
+  "sources": [
+    {
+      "day": "2016-05-25",
+      "duplicates_or_blank": 0,
+      "file": "5e781d7f3bec060d9ec4e9915ac4dd86d08f6161887c8a687cea6b3e6ca70df3",
+      "flags": 4,
+      "rows": 66217
+    },
+    {
+      "day": "2016-05-26",
+      "duplicates_or_blank": 0,
+      "file": "65cae3b4a10f1d19ade76dd7965a01af85a5c25171c5eb092d9498d36601a351",
+      "flags": 11,
+      "rows": 66264
+    },
+    {
+      "day": "2016-05-27",
+      "duplicates_or_blank": 0,
+      "file": "51d2743562eccbe1632e46192ef8aaca84119b114685a3b7576e94f1f0a48201",
+      "flags": 6,
+      "rows": 66217
+    },
+    {
+      "day": "2016-05-28",
+      "duplicates_or_blank": 0,
+      "file": "e1d544e76067503262416fa65f74fd0745055be6753da4e14b7887e143fac850",
+      "flags": 3,
+      "rows": 66170
+    },
+    {
+      "day": "2016-05-29",
+      "duplicates_or_blank": 0,
+      "file": "1bd5ab0cc33a3a664cac65ab1a1f5ace289793429f9f6a4c0952068bd2e20163",
+      "flags": 1,
+      "rows": 66172
+    },
+    {
+      "day": "2016-05-30",
+      "duplicates_or_blank": 0,
+      "file": "7f4bdf9248495b2e899d73a98c0db3f2b1048cf8d2a3bde9baeccebb9648f923",
+      "flags": 6,
+      "rows": 66171
+    },
+    {
+      "day": "2016-05-31",
+      "duplicates_or_blank": 0,
+      "file": "d947c10bf5700cd821793ae6bd412e143c5f9849b149d087210512f77a4b8602",
+      "flags": 9,
+      "rows": 66171
+    }
+  ]
+}

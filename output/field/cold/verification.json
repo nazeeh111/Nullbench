@@ -1,0 +1,339 @@
+{
+  "discovery": "383e716bebdeb328292c847a2b337dd6979eea2c36fef1b7edd5a922e69ae3ec",
+  "format": "nullbench-field-cold-check/1",
+  "lock": "38609cd202ee246902b2b3c18ebbf298d69245b28600ecf897316a32843ab781",
+  "results": [
+    {
+      "cell": "N10_CB1",
+      "grades": {
+        "fast": {
+          "at": 7,
+          "cycle": 7,
+          "first_low_end": 76,
+          "next_uah": [
+            3451510,
+            3443426,
+            3434044
+          ],
+          "reference_uah": 3503304,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": 110,
+          "cycle": 110,
+          "first_low_end": 76,
+          "next_uah": [
+            2475840,
+            2467454,
+            2463046
+          ],
+          "reference_uah": 3503304,
+          "status": "confirmed"
+        },
+        "separation": {
+          "at": 8,
+          "cycle": 8,
+          "first_low_end": 76,
+          "next_uah": [
+            3443426,
+            3434044,
+            3425088
+          ],
+          "reference_uah": 3503304,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "379e9befa242daf94fefba9fab3a0026da71e7ba115591329502ad235f6545ee",
+        "2a243415b58ef80e74ab4d74c5b45f927430e00a93e969cec27caf34ee7fc357"
+      ]
+    },
+    {
+      "cell": "N10_CB2",
+      "grades": {
+        "fast": {
+          "at": 18,
+          "cycle": 18,
+          "first_low_end": 87,
+          "next_uah": [
+            3372162,
+            3355574,
+            3338976
+          ],
+          "reference_uah": 3509733,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 87,
+          "next_uah": [],
+          "reference_uah": 3509733,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 19,
+          "cycle": 19,
+          "first_low_end": 87,
+          "next_uah": [
+            3355574,
+            3338976,
+            3322835
+          ],
+          "reference_uah": 3509733,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "3a8e7e9af4113fe2ef08a08b226fe08f504bb071cb8ed75e290a31fbeefe542c",
+        "30a33f50fa78dd8d1a4c3ae20cd9296f4e8821aa1782e216e787a3cd01390091"
+      ]
+    },
+    {
+      "cell": "N10_CB3",
+      "grades": {
+        "fast": {
+          "at": 9,
+          "cycle": 9,
+          "first_low_end": 123,
+          "next_uah": [
+            3425155,
+            3417681,
+            3408636
+          ],
+          "reference_uah": 3480630,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 123,
+          "next_uah": [],
+          "reference_uah": 3480630,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 10,
+          "cycle": 10,
+          "first_low_end": 123,
+          "next_uah": [
+            3417681,
+            3408636,
+            3398964
+          ],
+          "reference_uah": 3480630,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "fdcbb539ea7763cc326c47b99dbbb6068463a9331eb3503d1b14ecc1ce32f972",
+        "58286ae5759c0b2a1ae09943e48e8bdbf29834f4a12d45ce22d2105f76abfec1"
+      ]
+    },
+    {
+      "cell": "N10_CB4",
+      "grades": {
+        "fast": {
+          "at": 7,
+          "cycle": 7,
+          "first_low_end": 88,
+          "next_uah": [
+            3455008,
+            3447335,
+            3439147
+          ],
+          "reference_uah": 3505225,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 88,
+          "next_uah": [],
+          "reference_uah": 3505225,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 8,
+          "cycle": 8,
+          "first_low_end": 88,
+          "next_uah": [
+            3447335,
+            3439147,
+            3431111
+          ],
+          "reference_uah": 3505225,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "25cddea2b959b2816a39b36cd6271a958a78fd992af72b255f6b2e0275710d68",
+        "3a91d22b0568ed984719e50af4652d83e3419267fa8e3801fe5af8861f96add8"
+      ]
+    },
+    {
+      "cell": "N20_CB1",
+      "grades": {
+        "fast": {
+          "at": 8,
+          "cycle": 8,
+          "first_low_end": 17,
+          "next_uah": [
+            2885986,
+            2816081,
+            2741265
+          ],
+          "reference_uah": 3113565,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 17,
+          "next_uah": [],
+          "reference_uah": 3113565,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 8,
+          "cycle": 8,
+          "first_low_end": 17,
+          "next_uah": [
+            2885986,
+            2816081,
+            2741265
+          ],
+          "reference_uah": 3113565,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "29d459948467b732e3aa0b48f864bfb9d3d22ee3cad9f3a941494e1a5efdefe6",
+        "158794b012687e7d9b639e5d1ad49508039d37f83a653a37249d50163054a033"
+      ]
+    },
+    {
+      "cell": "N20_CB2",
+      "grades": {
+        "fast": {
+          "at": 14,
+          "cycle": 14,
+          "first_low_end": 17,
+          "next_uah": [
+            2317351,
+            2269494,
+            2221358
+          ],
+          "reference_uah": 2961835,
+          "status": "confirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 17,
+          "next_uah": [],
+          "reference_uah": 2961835,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 7,
+          "cycle": 7,
+          "first_low_end": 17,
+          "next_uah": [
+            2698428,
+            2645338,
+            2585366
+          ],
+          "reference_uah": 2961835,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "8db81ca059c0555de7f69e717c186a56ee06c832478e61ac9c683694661b8ddc",
+        "c6c72a435f1a09e1b0115cf18eb9f28785f6b805ceea5cf4443016b9fe9031a0"
+      ]
+    },
+    {
+      "cell": "N20_CB3",
+      "grades": {
+        "fast": {
+          "at": 9,
+          "cycle": 9,
+          "first_low_end": 21,
+          "next_uah": [
+            2936492,
+            2877779,
+            2824062
+          ],
+          "reference_uah": 3151942,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 21,
+          "next_uah": [],
+          "reference_uah": 3151942,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 9,
+          "cycle": 9,
+          "first_low_end": 21,
+          "next_uah": [
+            2936492,
+            2877779,
+            2824062
+          ],
+          "reference_uah": 3151942,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "fce104629a9226e7d83667f38d3f620ebffad5e7f9bd51262ee7a4125d753f49",
+        "5cfa3275ca9b868386b41ae253e451cf063e54aa71b6c95a567b15eac60c7deb"
+      ]
+    },
+    {
+      "cell": "N20_CB4",
+      "grades": {
+        "fast": {
+          "at": 8,
+          "cycle": 8,
+          "first_low_end": 18,
+          "next_uah": [
+            2907033,
+            2843475,
+            2775873
+          ],
+          "reference_uah": 3108385,
+          "status": "unconfirmed"
+        },
+        "relative": {
+          "at": null,
+          "cycle": null,
+          "first_low_end": 18,
+          "next_uah": [],
+          "reference_uah": 3108385,
+          "status": "miss"
+        },
+        "separation": {
+          "at": 9,
+          "cycle": 9,
+          "first_low_end": 18,
+          "next_uah": [
+            2843475,
+            2775873,
+            2706245
+          ],
+          "reference_uah": 3108385,
+          "status": "unconfirmed"
+        }
+      },
+      "measurements": [
+        "694f56642a5c7ff72c56d6a66aa180e1e37d875ba441bb2983561e5d8668ac61",
+        "a0b1da0d00522e70bbde7dc0f6715a35da32d23452d9f88320d5aa4aad8d4c55"
+      ]
+    }
+  ]
+}

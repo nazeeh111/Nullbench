@@ -1,0 +1,114 @@
+{
+  "format": "nullbench-field-meter/1",
+  "results": [
+    {
+      "capture": "7016bf68cf5f487799258f696385211a07e095d6c221de72a23dfbcdc82dd302",
+      "index": 1646,
+      "position": 4,
+      "request": "31b8106d99d04409d692aa48673ef2db989499be39017e6ed2b6fac45fe3d951",
+      "samples": 20480,
+      "scores": [
+        487968,
+        -305659
+      ],
+      "study": "twin"
+    },
+    {
+      "capture": "f36a045b1f409208eabc5ed39eb7770df8dbd0c17f66d66fa8052a0c77548e12",
+      "index": 1647,
+      "position": 4,
+      "request": "b199c6a74b2a51aaaadf12c811d0e5adaff263d83c205a5d66e7fac1a8a8d2f6",
+      "samples": 20480,
+      "scores": [
+        504490,
+        -457617
+      ],
+      "study": "twin"
+    },
+    {
+      "capture": "9f1d51827ab6f2059d19d629efbb8d330ad58ff27dffee5b4927ec1f3764be0a",
+      "index": 1648,
+      "position": 4,
+      "request": "9f43a6f651bbad327ac865825501db6bd5fa7fb379a83b8fb4658702a37632e8",
+      "samples": 20480,
+      "scores": [
+        302368,
+        -172875
+      ],
+      "study": "twin"
+    },
+    {
+      "capture": "035ff61f61f25e8b0a1645b289ce31126140bf755844ea8ed9b006cf6cfc3af5",
+      "index": 2150,
+      "position": 3,
+      "request": "f525ad4b675e9fdb5c6a95b94caa28d971040e9b5a397d8f6cc69db40dfee9d7",
+      "samples": 5120,
+      "scores": [
+        1520783,
+        1540589
+      ],
+      "study": "twin"
+    },
+    {
+      "capture": "514dcd21791afb4335f910655dd7c9b710b375ea735d62744765995f89f5f017",
+      "index": 2151,
+      "position": 3,
+      "request": "04338a0fef9d775a646c56b1ab4d425216590f057f7297a781cc0ead49d9221c",
+      "samples": 5120,
+      "scores": [
+        1432242,
+        2138381
+      ],
+      "study": "twin"
+    },
+    {
+      "capture": "a1b924cd311422003a0b694c931d71dac677c20c8ecb6ce13feacda308a684f0",
+      "index": 2152,
+      "position": 3,
+      "request": "b6aa6c14c1fbb2aae1ca181e30abc61ecfe46fddbe13234d9118670f555e83e4",
+      "samples": 5120,
+      "scores": [
+        10702500,
+        7383649
+      ],
+      "study": "twin"
+    },
+    {
+      "capture": "1fff0fdece81083eaa2af698e62f9278a8ca6628447878bc63f53093b4926a7f",
+      "index": 1706,
+      "position": 4,
+      "request": "a5095ab1a8980154ebd6c2d89dffdb10aeb3df9c993b92b32dcf178d8b817ab6",
+      "samples": 20480,
+      "scores": [
+        1725793,
+        401723
+      ],
+      "study": "reserve"
+    },
+    {
+      "capture": "7e7c21b9823bce7e0f791917ad512abd9084cb766d574d94c6a14663f5729f89",
+      "index": 1707,
+      "position": 4,
+      "request": "4d9062a0bbc0edbf5d2790ebb149c4ecd43c62e0ff85cc5b6c4e8fe989c22e53",
+      "samples": 20480,
+      "scores": [
+        1486107,
+        244613
+      ],
+      "study": "reserve"
+    },
+    {
+      "capture": "218d3fa7844854493f591696f43af5c65adaa74fe2d240396c0bd2ebd3536ea4",
+      "index": 1708,
+      "position": 4,
+      "request": "e642033ab1579582707261b6c5ffcf3c52c3b8811d710f2f99c5c435a9c4bae4",
+      "samples": 20480,
+      "scores": [
+        1623218,
+        371783
+      ],
+      "study": "reserve"
+    }
+  ],
+  "source": "f7b989e3d725b71962dc08a4dfec9bbc4062512a5c56f6b0595ea7b74778758f"
+}

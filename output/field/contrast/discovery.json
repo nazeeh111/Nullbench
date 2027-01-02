@@ -1,0 +1,2337 @@
+{
+  "cases": {
+    "original": {
+      "10": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 20,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 5,
+            "required": 4,
+            "result": [
+              {
+                "lane": 10,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 11,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            10,
+            11
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 5,
+              "required": 4,
+              "result": [
+                {
+                  "lane": 10,
+                  "status": "high"
+                },
+                {
+                  "closest": [
+                    -18,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 11,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 5,
+            "required": 4,
+            "result": [
+              {
+                "lane": 10,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 11,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "faec452e815e6d049944c010f07f79326b5c338c464eab65eceed83efc04e24f",
+          "bc9843c46d6b4427bea1d7f89230e520841313592d7e15946a28744f016f148b"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      },
+      "12": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 19,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -17,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 8,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -17,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 9,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            8,
+            9
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "closest": [
+                    -17,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 8,
+                  "maximum": 24,
+                  "minimum": 14,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    -17,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 9,
+                  "maximum": 24,
+                  "minimum": 14,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -17,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 8,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -17,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 9,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "27d341c92adabcf13c617cc4641851a14f9ff218a08eade78de33862137ea787",
+          "0a80b0efb307aa521502d9fa2a4d74960cc5c0df28979d291213661d2c694b9a"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      },
+      "6": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 19,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 14,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -17,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 15,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            14,
+            15
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "closest": [
+                    -18,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 14,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    -17,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 15,
+                  "maximum": 24,
+                  "minimum": 14,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 14,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -17,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 15,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "77b62d15e43975eb08a9d27f79d4242c27450aca4276f0b52ac28a2ee1ae6564",
+          "9562c61ebc2f6304c13cd055952f4aaaa0df36239c23a9dd9d00bc1e5347c6bd"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      },
+      "8": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 20,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 5,
+            "required": 4,
+            "result": [
+              {
+                "lane": 12,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 13,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            12,
+            13
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 5,
+              "required": 4,
+              "result": [
+                {
+                  "lane": 12,
+                  "status": "high"
+                },
+                {
+                  "closest": [
+                    -18,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 13,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 5,
+            "required": 4,
+            "result": [
+              {
+                "lane": 12,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 13,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "3dc041550d8ed272b3fbe8336dd3fba3795b5d680e82d81f99e6a9479a5b4657",
+          "ca3361a6b7de79ff2728450bb02812d47c21f2181f75c8181f98fdc1faffe8ac"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      }
+    },
+    "repaired": {
+      "10": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 18,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  9,
+                  21
+                ],
+                "furthest": [
+                  5,
+                  -21
+                ],
+                "lane": 10,
+                "maximum": 22,
+                "minimum": 12,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  9,
+                  21
+                ],
+                "furthest": [
+                  5,
+                  -21
+                ],
+                "lane": 11,
+                "maximum": 22,
+                "minimum": 12,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "pair": [
+            10,
+            11
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 6,
+              "required": 5,
+              "result": [
+                {
+                  "closest": [
+                    13,
+                    21
+                  ],
+                  "furthest": [
+                    3,
+                    -21
+                  ],
+                  "lane": 10,
+                  "maximum": 24,
+                  "minimum": 8,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    13,
+                    21
+                  ],
+                  "furthest": [
+                    3,
+                    -21
+                  ],
+                  "lane": 11,
+                  "maximum": 24,
+                  "minimum": 8,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -24,
+                -23,
+                -22,
+                -21,
+                21,
+                22,
+                23
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  9,
+                  21
+                ],
+                "furthest": [
+                  5,
+                  -21
+                ],
+                "lane": 10,
+                "maximum": 22,
+                "minimum": 12,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  9,
+                  21
+                ],
+                "furthest": [
+                  5,
+                  -21
+                ],
+                "lane": 11,
+                "maximum": 22,
+                "minimum": 12,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "00dc8a149eafae3af36891d648e9939ab5b7d4102c0d6762b65f7cbc4b1a70ba",
+          "1759abcb83be85de9a38ee54807626a41ad10e53de60c15b30a6f1f4f7e3934a"
+        ],
+        "static": []
+      },
+      "12": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 22,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  7,
+                  21
+                ],
+                "furthest": [
+                  3,
+                  -21
+                ],
+                "lane": 8,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  7,
+                  21
+                ],
+                "furthest": [
+                  3,
+                  -21
+                ],
+                "lane": 9,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            8,
+            9
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 6,
+              "required": 5,
+              "result": [
+                {
+                  "closest": [
+                    -10,
+                    -21
+                  ],
+                  "furthest": [
+                    3,
+                    -21
+                  ],
+                  "lane": 8,
+                  "maximum": 24,
+                  "minimum": 11,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    11,
+                    21
+                  ],
+                  "furthest": [
+                    3,
+                    -21
+                  ],
+                  "lane": 9,
+                  "maximum": 24,
+                  "minimum": 10,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -24,
+                -23,
+                -22,
+                -21,
+                21,
+                22,
+                23
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  7,
+                  21
+                ],
+                "furthest": [
+                  3,
+                  -21
+                ],
+                "lane": 8,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  7,
+                  21
+                ],
+                "furthest": [
+                  3,
+                  -21
+                ],
+                "lane": 9,
+                "maximum": 24,
+                "minimum": 14,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "ab72c85976ac6d8cda58dfcb13c1849a73b25ecd756d096be20ef870ad000e2c",
+          "28180cbf817329c5e31237457dfab62ecdefc2e8026be0cebb04019c66977e5c"
+        ],
+        "static": []
+      },
+      "6": {
+        "competing": [
+          [
+            {
+              "origin": -3,
+              "references": [
+                {
+                  "first": [
+                    17,
+                    25,
+                    1
+                  ],
+                  "lane": 8,
+                  "movement": 1,
+                  "second": [
+                    15,
+                    27,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    41,
+                    25,
+                    1
+                  ],
+                  "lane": 9,
+                  "movement": 0,
+                  "second": [
+                    38,
+                    28,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    17,
+                    25,
+                    1
+                  ],
+                  "lane": 10,
+                  "movement": 1,
+                  "second": [
+                    15,
+                    27,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    41,
+                    25,
+                    1
+                  ],
+                  "lane": 11,
+                  "movement": 1,
+                  "second": [
+                    39,
+                    27,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    40,
+                    26,
+                    1
+                  ],
+                  "lane": 12,
+                  "movement": 1,
+                  "second": [
+                    38,
+                    28,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    16,
+                    25,
+                    1
+                  ],
+                  "lane": 13,
+                  "movement": 1,
+                  "second": [
+                    14,
+                    27,
+                    1
+                  ]
+                }
+              ],
+              "target": {
+                "first": [
+                  5,
+                  28,
+                  1
+                ],
+                "lane": 15,
+                "movement": 5,
+                "second": [
+                  45,
+                  25,
+                  1
+                ]
+              }
+            },
+            {
+              "origin": 3,
+              "references": [
+                {
+                  "first": [
+                    15,
+                    27,
+                    1
+                  ],
+                  "lane": 8,
+                  "movement": 1,
+                  "second": [
+                    17,
+                    25,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    39,
+                    27,
+                    1
+                  ],
+                  "lane": 9,
+                  "movement": 2,
+                  "second": [
+                    40,
+                    26,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    15,
+                    27,
+                    1
+                  ],
+                  "lane": 10,
+                  "movement": 1,
+                  "second": [
+                    17,
+                    25,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    39,
+                    27,
+                    1
+                  ],
+                  "lane": 11,
+                  "movement": 1,
+                  "second": [
+                    41,
+                    25,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    38,
+                    28,
+                    1
+                  ],
+                  "lane": 12,
+                  "movement": 1,
+                  "second": [
+                    40,
+                    26,
+                    1
+                  ]
+                },
+                {
+                  "first": [
+                    14,
+                    27,
+                    1
+                  ],
+                  "lane": 13,
+                  "movement": 1,
+                  "second": [
+                    16,
+                    25,
+                    1
+                  ]
+                }
+              ],
+              "target": {
+                "first": [
+                  7,
+                  26,
+                  1
+                ],
+                "lane": 15,
+                "movement": 15,
+                "second": [
+                  43,
+                  27,
+                  1
+                ]
+              }
+            }
+          ]
+        ],
+        "report": {
+          "action": "hold",
+          "armed": false,
+          "bytes": 96,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 0,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  -9,
+                  -3
+                ],
+                "furthest": [
+                  -13,
+                  3
+                ],
+                "lane": 14,
+                "maximum": 16,
+                "minimum": 6,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -8,
+                  -3
+                ],
+                "furthest": [
+                  -12,
+                  3
+                ],
+                "lane": 15,
+                "maximum": 15,
+                "minimum": 5,
+                "status": "unresolved"
+              }
+            ],
+            "settled": false,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": null,
+          "pair": [
+            14,
+            15
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 6,
+              "required": 5,
+              "result": [
+                {
+                  "closest": [
+                    -11,
+                    -11
+                  ],
+                  "furthest": [
+                    -13,
+                    11
+                  ],
+                  "lane": 14,
+                  "maximum": 24,
+                  "minimum": 0,
+                  "status": "unresolved"
+                },
+                {
+                  "closest": [
+                    -11,
+                    -11
+                  ],
+                  "furthest": [
+                    -13,
+                    11
+                  ],
+                  "lane": 15,
+                  "maximum": 24,
+                  "minimum": 0,
+                  "status": "unresolved"
+                }
+              ],
+              "settled": false,
+              "shifts": [
+                -11,
+                -10,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                -4,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            },
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4,
+                2
+              ],
+              "references": 6,
+              "required": 5,
+              "result": [
+                {
+                  "closest": [
+                    -9,
+                    -3
+                  ],
+                  "furthest": [
+                    -13,
+                    3
+                  ],
+                  "lane": 14,
+                  "maximum": 16,
+                  "minimum": 6,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    -4,
+                    -3
+                  ],
+                  "furthest": [
+                    -15,
+                    3
+                  ],
+                  "lane": 15,
+                  "maximum": 18,
+                  "minimum": 1,
+                  "status": "unresolved"
+                }
+              ],
+              "settled": false,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            },
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4,
+                2,
+                5
+              ],
+              "references": 6,
+              "required": 5,
+              "result": [
+                {
+                  "closest": [
+                    -9,
+                    -3
+                  ],
+                  "furthest": [
+                    -13,
+                    3
+                  ],
+                  "lane": 14,
+                  "maximum": 16,
+                  "minimum": 6,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    -8,
+                    -3
+                  ],
+                  "furthest": [
+                    -12,
+                    3
+                  ],
+                  "lane": 15,
+                  "maximum": 15,
+                  "minimum": 5,
+                  "status": "unresolved"
+                }
+              ],
+              "settled": false,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ]
+        },
+        "source": [
+          "7614b483de64e7c82e3d110fd3213849d6c9b7d9e6cfc2089bee6c1da4ae8363",
+          "cd04b062ce633ef701476bfed0bf46357431b616dbae5e83fb77adeb79b5033d"
+        ],
+        "static": []
+      },
+      "8": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 17,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  15,
+                  3
+                ],
+                "furthest": [
+                  19,
+                  -3
+                ],
+                "lane": 12,
+                "maximum": 22,
+                "minimum": 12,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  14,
+                  3
+                ],
+                "furthest": [
+                  18,
+                  -3
+                ],
+                "lane": 13,
+                "maximum": 21,
+                "minimum": 11,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            12,
+            13
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 6,
+              "required": 5,
+              "result": [
+                {
+                  "closest": [
+                    11,
+                    3
+                  ],
+                  "furthest": [
+                    23,
+                    -1
+                  ],
+                  "lane": 12,
+                  "maximum": 24,
+                  "minimum": 8,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    11,
+                    3
+                  ],
+                  "furthest": [
+                    23,
+                    -1
+                  ],
+                  "lane": 13,
+                  "maximum": 24,
+                  "minimum": 8,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  15,
+                  3
+                ],
+                "furthest": [
+                  19,
+                  -3
+                ],
+                "lane": 12,
+                "maximum": 22,
+                "minimum": 12,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  14,
+                  3
+                ],
+                "furthest": [
+                  18,
+                  -3
+                ],
+                "lane": 13,
+                "maximum": 21,
+                "minimum": 11,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "af70c52732db5d8f48831cb2c2a6d3b577989aed1aa4b982c67d600e23d764aa",
+          "eeaada854668c31675511454ffefe0bbc6714bdf98548d1cc34f37dc53a7ae58"
+        ],
+        "static": []
+      }
+    },
+    "suppressed": {
+      "10": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 21,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "lane": 10,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  6,
+                  21
+                ],
+                "furthest": [
+                  3,
+                  -21
+                ],
+                "lane": 11,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            10,
+            11
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "lane": 10,
+                  "status": "high"
+                },
+                {
+                  "closest": [
+                    6,
+                    21
+                  ],
+                  "furthest": [
+                    3,
+                    -21
+                  ],
+                  "lane": 11,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -24,
+                -23,
+                -22,
+                -21,
+                21,
+                22,
+                23
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "lane": 10,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  6,
+                  21
+                ],
+                "furthest": [
+                  3,
+                  -21
+                ],
+                "lane": 11,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "a0c32f160679b8db4cd0e6f28b1344abaf3b6e2e86a4cfea48243084ddcce3e4",
+          "afafef18ca63272e8a0dfdf659f994db9e5a6b5344f673e5326ad3b6a43ad757"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      },
+      "12": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 96,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 3,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -24,
+                  -24
+                ],
+                "furthest": [
+                  22,
+                  -21
+                ],
+                "lane": 8,
+                "maximum": 5,
+                "minimum": 0,
+                "status": "within-band"
+              },
+              {
+                "lane": 9,
+                "status": "low"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -24,
+              -23,
+              -22,
+              -21,
+              21,
+              22,
+              23
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "pair": [
+            8,
+            9
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "closest": [
+                    -24,
+                    -24
+                  ],
+                  "furthest": [
+                    14,
+                    -21
+                  ],
+                  "lane": 8,
+                  "maximum": 13,
+                  "minimum": 0,
+                  "status": "unresolved"
+                },
+                {
+                  "lane": 9,
+                  "status": "low"
+                }
+              ],
+              "settled": false,
+              "shifts": [
+                -24,
+                -23,
+                -22,
+                -21,
+                21,
+                22,
+                23
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            },
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4,
+                2
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "closest": [
+                    -24,
+                    -24
+                  ],
+                  "furthest": [
+                    18,
+                    -21
+                  ],
+                  "lane": 8,
+                  "maximum": 9,
+                  "minimum": 0,
+                  "status": "unresolved"
+                },
+                {
+                  "lane": 9,
+                  "status": "low"
+                }
+              ],
+              "settled": false,
+              "shifts": [
+                -24,
+                -23,
+                -22,
+                -21,
+                21,
+                22,
+                23
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            },
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4,
+                2,
+                5
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "closest": [
+                    -24,
+                    -24
+                  ],
+                  "furthest": [
+                    22,
+                    -21
+                  ],
+                  "lane": 8,
+                  "maximum": 5,
+                  "minimum": 0,
+                  "status": "within-band"
+                },
+                {
+                  "lane": 9,
+                  "status": "low"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -24,
+                -23,
+                -22,
+                -21,
+                21,
+                22,
+                23
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ]
+        },
+        "source": [
+          "dad7e9da297fae1f15f84816a2dba23d9030345daf84f71f5be2c1ad4bd349f1",
+          "f80fe3416b708d3faf4f2decbf517defbbd56416148c1f5041c326778fcc16a2"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      },
+      "6": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 22,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 3,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 14,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 15,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            14,
+            15
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 3,
+              "required": 3,
+              "result": [
+                {
+                  "closest": [
+                    -18,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 14,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                },
+                {
+                  "closest": [
+                    -18,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 15,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 3,
+            "required": 3,
+            "result": [
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 14,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 15,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "3ed6e17eec02c254bb3a491f0f47b3ac13caf2de60ce87032a384f3e2718adfe",
+          "4b070098b0dadd2fa876c8ab9f7fade1dae1bb79e40a2a6e062fe09042134988"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      },
+      "8": {
+        "competing": [],
+        "report": {
+          "action": "review",
+          "armed": false,
+          "bytes": 64,
+          "contract": "0010defd47c590b68dc84882b73ea7bf15951937f600bf4fb81481762d0cb089",
+          "eligible": 19,
+          "format": "nullbench-motion-result/1",
+          "full": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "lane": 12,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 13,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "hindsight": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pair": [
+            12,
+            13
+          ],
+          "request": null,
+          "steps": [
+            {
+              "positions": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "references": 4,
+              "required": 3,
+              "result": [
+                {
+                  "lane": 12,
+                  "status": "high"
+                },
+                {
+                  "closest": [
+                    -18,
+                    -3
+                  ],
+                  "furthest": [
+                    -21,
+                    3
+                  ],
+                  "lane": 13,
+                  "maximum": 24,
+                  "minimum": 15,
+                  "status": "moves"
+                }
+              ],
+              "settled": true,
+              "shifts": [
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3
+              ],
+              "unresolved_controls": [],
+              "unsupported": []
+            }
+          ],
+          "supplemental": {
+            "references": 4,
+            "required": 3,
+            "result": [
+              {
+                "lane": 12,
+                "status": "high"
+              },
+              {
+                "closest": [
+                  -18,
+                  -3
+                ],
+                "furthest": [
+                  -21,
+                  3
+                ],
+                "lane": 13,
+                "maximum": 24,
+                "minimum": 15,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          }
+        },
+        "source": [
+          "cec460519fcad67d18aefd47ea09c27be239d912ed0cb548ad230c8cfc8f6cd1",
+          "8fd12cddb3dbd9b6efe8a05c85d907179815658ee0249e135041a672228b2862"
+        ],
+        "static": [
+          10,
+          12
+        ]
+      }
+    }
+  },
+  "format": "nullbench-contrast/1",
+  "lock": "b7c656d90a04832db88178fed7177936f00c3e78c06746b26b7caba3ba589366",
+  "plan": {
+    "armed": false,
+    "bit_order": "least significant first",
+    "erased_bytes": 1,
+    "flipped_bits": 1,
+    "format": "nullbench-motion/1",
+    "high_duration": [
+      19,
+      29
+    ],
+    "lanes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "levels": [
+      "high",
+      "low",
+      "active"
+    ],
+    "maximum_control_drift": 1,
+    "maximum_control_outliers": 1,
+    "minimum_controls": 3,
+    "order": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      5
+    ],
+    "period_bits": 48,
+    "requires": "qualified pulse model, separate settings, same routing and simultaneous controls",
+    "rise_change_limit": 5,
+    "settings": 2,
+    "unit": "byte per lane per setting"
+  }
+}

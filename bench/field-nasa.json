@@ -1,0 +1,178 @@
+{
+  "files": {
+    "data/B0005.mat": {
+      "blob": "8ecf6c78caf437a36fec60cf02470510b46e9162",
+      "bytes": 15956874
+    },
+    "data/B0006.mat": {
+      "blob": "8867cf00c30a521848d83b2d31be3e162710e7ad",
+      "bytes": 16028159
+    },
+    "data/B0007.mat": {
+      "blob": "d6289aa0c6b3126d98cfe7fdecfaec4a78d5eaad",
+      "bytes": 16049460
+    },
+    "data/B0018.mat": {
+      "blob": "13ef3ffda5be655edc2ed08a52073aedf73b548b",
+      "bytes": 8502218
+    },
+    "data/B0025.mat": {
+      "blob": "1bb6b76c487c4d2ccaca36d69e0f7ea55e5923c5",
+      "bytes": 2753821
+    },
+    "data/B0026.mat": {
+      "blob": "743d7735b4a47759d9367aaf758e051dfc426a60",
+      "bytes": 2764789
+    },
+    "data/B0027.mat": {
+      "blob": "ed6a65378042cdbb9809bd049a0c14c6fcb616c7",
+      "bytes": 2783781
+    },
+    "data/B0028.mat": {
+      "blob": "443f2e6df24b081c9d06d9d932739a36f519fe31",
+      "bytes": 2820196
+    },
+    "data/B0029.mat": {
+      "blob": "21df246c0f4eaf884f8094ebeb1e8e3422dc2546",
+      "bytes": 2879840
+    },
+    "data/B0030.mat": {
+      "blob": "cf52d9275db11724f0db64568192ddcc902d61f4",
+      "bytes": 2880995
+    },
+    "data/B0031.mat": {
+      "blob": "90ca9d8d2d0dcbfa18871f5c62000ecd97be9aef",
+      "bytes": 2882510
+    },
+    "data/B0032.mat": {
+      "blob": "2560bbb05ac569d9abe0403fa2e9cc3820273ac7",
+      "bytes": 2918592
+    },
+    "data/B0033.mat": {
+      "blob": "8797f22885a89197d87baef5fe37f9f85c382edb",
+      "bytes": 11057919
+    },
+    "data/B0034.mat": {
+      "blob": "ab42a9a1303794f848877f391535fb7a127883c7",
+      "bytes": 11091182
+    },
+    "data/B0036.mat": {
+      "blob": "cc116642ba703bbabe9857034884dbcbb0107430",
+      "bytes": 11404549
+    },
+    "data/B0038.mat": {
+      "blob": "13d630ab2fbc0a9c48ab58a5d6c8b8baac0b186d",
+      "bytes": 3697900
+    },
+    "data/B0039.mat": {
+      "blob": "146695c453957ce73755297cea8ab364aa5e6686",
+      "bytes": 3727683
+    },
+    "data/B0040.mat": {
+      "blob": "7ac8b92c539267eae80f71222478b49b46220890",
+      "bytes": 3749942
+    },
+    "data/B0041.mat": {
+      "blob": "6705526092f7f5ed3ab0561d1c53bcfd0388c042",
+      "bytes": 3733558
+    },
+    "data/B0042.mat": {
+      "blob": "53cfd5cc4cc086d67bd5ae0b11c5b36cb9b18205",
+      "bytes": 7499364
+    },
+    "data/B0043.mat": {
+      "blob": "a438ea7d635981bc2f84f6665732183677106fa7",
+      "bytes": 7483891
+    },
+    "data/B0044.mat": {
+      "blob": "cfa6e70f620091259ce8dc4a6e34a73b755a3bb1",
+      "bytes": 7511915
+    },
+    "data/B0045.mat": {
+      "blob": "db03b8843f82758f0525627859746a24b92d1517",
+      "bytes": 3599285
+    },
+    "data/B0046.mat": {
+      "blob": "f5cf6260f5fd332292ac63c2a9529ab25aa6ce93",
+      "bytes": 3642687
+    },
+    "data/B0047.mat": {
+      "blob": "e986b1838d15e313e37196e042e135d5f70b87a5",
+      "bytes": 3715274
+    },
+    "data/B0048.mat": {
+      "blob": "7dde158e18ac712ab9ae8454e7fb524f69b7da9e",
+      "bytes": 3752042
+    },
+    "data/B0049.mat": {
+      "blob": "4d756fc4ae2ab505d83d4594e2be0a719334fef5",
+      "bytes": 2183593
+    },
+    "data/B0050.mat": {
+      "blob": "8a136028581e63e5c84012505da8b594f058d996",
+      "bytes": 2164473
+    },
+    "data/B0051.mat": {
+      "blob": "ef38659efb74a394329f099a66acfd5e112aab2f",
+      "bytes": 2213520
+    },
+    "data/B0052.mat": {
+      "blob": "38ac8345958a0c28d2f265ab1cebb7c4d5c53a46",
+      "bytes": 2157035
+    },
+    "data/B0053.mat": {
+      "blob": "868e73ef24051c04c51d7c112b408e866dac209a",
+      "bytes": 3347771
+    },
+    "data/B0054.mat": {
+      "blob": "87289e81049e0266a1f3d33fe6dafdbbf6bc5141",
+      "bytes": 7089384
+    },
+    "data/B0055.mat": {
+      "blob": "d96be9d0f2fa2bf9c51f2d34fa10b0bb7530b732",
+      "bytes": 7199776
+    },
+    "data/B0056.mat": {
+      "blob": "8b3a124931d6b84599276e6914f0ba3df3212086",
+      "bytes": 7279819
+    },
+    "data/README_05_06_07_18.txt": {
+      "blob": "3f2898943c6d0a8497d3ea9a46625a91c88b3dc7",
+      "bytes": 2834
+    },
+    "data/README_25_26_27_28.txt": {
+      "blob": "21afeed2f8f93cc4f8c8a3ccb52dc9345ab7dcfb",
+      "bytes": 2421
+    },
+    "data/README_29_30_31_32.txt": {
+      "blob": "da8233a6bce6bbe393b863c4967ace88bb41fe2c",
+      "bytes": 2361
+    },
+    "data/README_33_34_36.txt": {
+      "blob": "88b14bce2721475b3c4c2be7a58dd00d9456d30d",
+      "bytes": 2447
+    },
+    "data/README_38_39_40.txt": {
+      "blob": "0120e9d91171b7251aab5548f05947835e0bd15e",
+      "bytes": 2436
+    },
+    "data/README_41_42_43_44.txt": {
+      "blob": "06a3fb0bc52fc089902c7dded0975a83f2595a68",
+      "bytes": 2581
+    },
+    "data/README_45_46_47_48.txt": {
+      "blob": "17bfd9b2779a4210b79be0755fc601cef84fddab",
+      "bytes": 2564
+    },
+    "data/README_49_50_51_52.txt": {
+      "blob": "3097841bf1e37791ccb18a5dc727ef01a0353a59",
+      "bytes": 2586
+    },
+    "data/README_53_54_55_56.txt": {
+      "blob": "8d02d657256f2f5e95d95c4035b148d5ca05ce21",
+      "bytes": 2564
+    }
+  },
+  "revision": "c881323a09dfa4c8f7405945ac7c81480b5f4307",
+  "source": "devhaaana/nasa-battery-aging-dataset"
+}

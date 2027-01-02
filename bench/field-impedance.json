@@ -1,0 +1,102 @@
+{
+  "files": {
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA1.txt": {
+      "blob": "79098a21f35f81c8db788051140128d72e454c1b",
+      "bytes": 781032
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA2.txt": {
+      "blob": "52d8ae2ad203b4d5805507cca882d64f6c57151d",
+      "bytes": 797641
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA3.txt": {
+      "blob": "c0e2eed97306ad4d4b7ef4c60c3046889c6bbe35",
+      "bytes": 764066
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA4.txt": {
+      "blob": "84fe50d092e897f20cafc11a1c04dfddd3f66a75",
+      "bytes": 823546
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA5.txt": {
+      "blob": "73e63f3efa8e8cbdebe45d6658d8b95f4aca890e",
+      "bytes": 871688
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA6.txt": {
+      "blob": "e0375ad6db0b57f4aefa3e02bebcd83fc585e8cf",
+      "bytes": 687188
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA7.txt": {
+      "blob": "d7c425073e79b11f97c92cf1c77d7257838bf315",
+      "bytes": 876519
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/EIS_CA8.txt": {
+      "blob": "08150ebe105ea4ca232a310932b55000fa4a77b0",
+      "bytes": 726447
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA1.txt": {
+      "blob": "6ca81a17c4784bd660db7f8c9bdb94ed759d02ee",
+      "bytes": 11775
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA2.txt": {
+      "blob": "9151b8bddc712fdfd6588b1427ffbe81c21777ba",
+      "bytes": 12025
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA3.txt": {
+      "blob": "83b22e2fb6901db0b4c93cb66800590b3399b4f4",
+      "bytes": 11525
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA4.txt": {
+      "blob": "6dde3e34818276a214e102f03be2d3e297f77159",
+      "bytes": 12425
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA5.txt": {
+      "blob": "81bb249a07e4d2b747794ad51868f9600ff105d9",
+      "bytes": 13150
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA6.txt": {
+      "blob": "f52be88f2f648c261aaf5402305a9e0366f6c66b",
+      "bytes": 10350
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA7.txt": {
+      "blob": "db14f5998d590b2d7b03b44f5c57dbcf166f0467",
+      "bytes": 13225
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cap_CA8.txt": {
+      "blob": "72fa45ed9e217ef0659fdce50c4e4e0377866a65",
+      "bytes": 10950
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA1.txt": {
+      "blob": "4d090e5fae237d74a9007d148bc4b4339175d7fa",
+      "bytes": 11775
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA2.txt": {
+      "blob": "6bba9f221fcaeebfabfcde1617aea452a2992a86",
+      "bytes": 12025
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA3.txt": {
+      "blob": "085c11d829e0b10acc5d3822032aaf7c92032223",
+      "bytes": 11525
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA4.txt": {
+      "blob": "a9820e3feeef26fe6e130e9b5b42940872540854",
+      "bytes": 12425
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA5.txt": {
+      "blob": "47904a2a4f592a80d5b88e14c9c57d5cf5056893",
+      "bytes": 13150
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA6.txt": {
+      "blob": "16016df20b9f46d90f38bea13f5eab588ce6e079",
+      "bytes": 10350
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA7.txt": {
+      "blob": "b53632a17c92409cd15871ef3e596f5fbae6c0fe",
+      "bytes": 13225
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/ca_dataset/cyc_CA8.txt": {
+      "blob": "6e2d3e94bf8995d251ff3c47a7f38e170a1b411f",
+      "bytes": 10950
+    }
+  },
+  "revision": "6cfa69a89673fa9f23cb384a396a167fea0c1a37",
+  "source": "rolston-lab-asu/LIB-EIS-ML"
+}

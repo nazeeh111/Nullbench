@@ -1,0 +1,14 @@
+{
+  "experiment": "pair",
+  "files": {
+    "bench/field-impedance.json": "f24813b18719adf325f933df97f286b77873302aebc154c6e660b706c972c3a6",
+    "docs/FIELD-PAIR.md": "ba28b1ae0f97a375ee364ba8d7ae98a03851ed56021343f2a9ea00452a0fb205",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/pair/pilot.json": "6247f4cbcdad20a2041263b00fb3bbd1e32adcc0514bf39faaa9096ddfa4f637",
+    "tools/field_impedance.py": "494bf3c5da7d0458b869e8919ac6bb32c69926baf6b199cb27c0f9f2a51b7159",
+    "tools/field_pair.py": "adc45f281273e38fdb0a01f7ab79209e1390afea9284f2335b38b3be526c6aa0",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

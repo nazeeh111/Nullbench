@@ -1,0 +1,19 @@
+# When two explanations survive, read one byte at a time
+
+The [two-command analysis](FIELD-CONTRAST.md) left one addressed gate unresolved on the repaired board. It gave concrete alignments with both five and fifteen samples of motion, on opposite sides of the application threshold. Reducing the allowed error after seeing this result would change the question. We instead allow a passive read of a later word from the same two buffers.
+
+This is a post-hoc extension. The buffers have already been used in full for the activity and edge analyses. No fresh validation record or statistical independence is claimed. The numerical policy starts with the prior six-byte observations and can access additional bytes only on request. Treat the frames as constant-period signals for this experiment. The same pulse, including width, must recur every 48 samples for the duration of any extra requests. This is a stronger assumption than activity. An incompatible observed packet must stop the analysis. A match does not prove stability of unmeasured periods.
+
+## What the price buys
+
+For each ambiguous moving lane, independently consider each setting. Each possible pulse has a rising offset, a width and a remaining bit error allowance of zero or one. It costs one byte to read that lane and setting at one location in a later period. A single missing byte at a known address and one flipped bit are allowed in total per lane and setting across all of its observations. Search fixed multisets costing zero through six additional bytes. The goal for one multiset is to identify the **rising position at that setting** for every compatible stream and admissible error. Width may stay ambiguous.
+
+For two possible pulses with different rising positions count differing bits in the proposed multiset. If the missing byte is still available to an adversary, subtract the largest single-byte contribution. The remainder must strictly exceed the sum of the two remaining bit allowances. Otherwise erase a largest contributor if allowed, then divide the remaining differing bits between the two hypotheses within their budgets. Both can yield the same observation. Conversely, any common observation would assign each differing retained bit to at least one error budget. Satisfying the strict inequality for every pair is therefore sufficient and necessary. Repeated periods reduce infinitely many later locations to just six types of byte.
+
+Choose the cheaper solvable nonzero plan, breaking ties by setting and then by ascending multiset. Request one byte, update every surviving hypothesis, and stop if the original decision is unanimous. Otherwise continue through the plan or until the rising position is unique. Try the other setting if still needed. If ambiguity remains, hold. This adaptive ordering has no claim of global optimality across lanes or settings. In particular, reads of a control lane could resolve a common clock ambiguity. The compiled single-setting price and the observed number of additional reads answer different questions.
+
+## Alignment challenge
+
+Rerun the analysis at each of the first 48 bit offsets of the same repaired endpoint buffers for all four channel pairs. Both commands and all eight lanes receive the same offset. Report the number resolved at baseline, resolved with additional reads, held and incompatible, alongside the total cost. This is a sensitivity check on existing records. Rolling the read origin creates no new physical acquisition. No source words are distributed. [Compiler](../tools/field_next.py) · [Alignment experiment](../tools/field_rotation.py).
+
+The first alignment run stopped before saving a result because the pulse parser received a tuple in place of its required list. The replay fingerprint covers the corrected input conversion. All of these comparisons reuse known captures.

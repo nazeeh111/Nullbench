@@ -1,0 +1,17 @@
+{
+  "experiment": "external",
+  "files": {
+    "bench/field-cell-lock.json": "05c3bc41cd96536880fcfe9367d06703bf0aa306453c58c6d573d203937346ae",
+    "docs/FIELD-EXTERNAL.md": "077724a031ba48bec245fff579d528f7916fee302ad331397251933e2c3baeff",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/cell/portfolio.json": "0f588e7fb95489c74a2d32743199a1241fbd98ee47d1f8ca51989691f9622659",
+    "output/field/cell/prune.json": "17cb3922de7a0afc75be27b0bc95d9bb51b1490d8ff9fe4daf77d735e66bf58f",
+    "tools/field_endpoint.py": "e9db5f734a96c2b6391c93450eb00d00c35d0880ffe0f190e2b27c0470d4134d",
+    "tools/field_external.py": "7a0388c8f8576f2b00b49101126ed3cb7763b39c769cfe92148fc69411018e7d",
+    "tools/field_portfolio.py": "f6c047d643e2653ba81f4ac527297f93c1b070c2c27c2ca920df5eec80469028",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2",
+    "tools/field_sparse.py": "b51cf162a59b79a2ff2a73f53de4ed595807d079a2a1d5a5f223b6b4138dc0f4"
+  },
+  "format": "nullbench-field-protocol/1"
+}

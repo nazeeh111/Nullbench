@@ -1,0 +1,821 @@
+{
+  "cases": [
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "be83c1750c626011848497995063e1d451c8272e99af2b1025319b82f2a9d744",
+          "status": "ineligible"
+        },
+        {
+          "at": 172,
+          "charged": 96,
+          "erased": 18,
+          "ms": 1639156,
+          "sequence": 4,
+          "signature": "3137ee543b906b2dbf4ce8d1907114078e9def91243652d3299a9f2f5d34b5aa",
+          "status": "open",
+          "upper_uah": 1872060
+        },
+        {
+          "at": 169,
+          "charged": 96,
+          "erased": 55,
+          "ms": 1637922,
+          "sequence": 7,
+          "signature": "7ffe7e979dfd67a9d528b641db4b296064de10d46581fe414e22e7c6e67612af",
+          "status": "open",
+          "upper_uah": 1869912
+        },
+        {
+          "at": 163,
+          "charged": 96,
+          "erased": 19,
+          "ms": 1603656,
+          "sequence": 10,
+          "signature": "1d4d20404ed9da2fddb776240a1e5f5fb204551252120959af57ef358b9c5afb",
+          "status": "open",
+          "upper_uah": 1829322
+        },
+        {
+          "at": 159,
+          "charged": 96,
+          "erased": 96,
+          "ms": 1586063,
+          "sequence": 13,
+          "signature": "6a8120f11dd4db3138c228e975eafab85e2199d03fd631bd121cee63d64ac6d7",
+          "status": "open",
+          "upper_uah": 1808333
+        },
+        {
+          "at": 159,
+          "charged": 96,
+          "erased": 13,
+          "ms": 1607141,
+          "sequence": 16,
+          "signature": "5a62a2732deaf2198cf0a2c0d2a1f43ee1352f2db9cd8b18970db1b3e1ba9af2",
+          "status": "open",
+          "upper_uah": 1832734
+        },
+        {
+          "at": 153,
+          "charged": 96,
+          "erased": 36,
+          "ms": 1569734,
+          "sequence": 19,
+          "signature": "fcad0b734c002c81032eba7ed4d0c36a92b0c32cab970adf3d045b7a2a28d249",
+          "status": "open",
+          "upper_uah": 1788459
+        },
+        {
+          "at": 150,
+          "charged": 96,
+          "erased": 74,
+          "ms": 1555750,
+          "sequence": 22,
+          "signature": "8984c02a847814e34a00d9360bee2905783d50ed432aedb12aa19fa5466c5ed8",
+          "status": "open",
+          "upper_uah": 1771709
+        },
+        {
+          "at": 146,
+          "charged": 96,
+          "erased": 17,
+          "ms": 1530266,
+          "sequence": 25,
+          "signature": "a116cccb6cbc18787cae32b7512e476a734e97205ebcdd5c8f3c2f74f182d78d",
+          "status": "open",
+          "upper_uah": 1741387
+        },
+        {
+          "at": 144,
+          "charged": 96,
+          "erased": 55,
+          "ms": 1526906,
+          "sequence": 28,
+          "signature": "9d75982eddbdcaaa957b868944e4e1e488acb6e92cbb90142505c73e34fee646",
+          "status": "open",
+          "upper_uah": 1736981
+        },
+        {
+          "at": 141,
+          "charged": 96,
+          "erased": 44,
+          "ms": 1512594,
+          "sequence": 31,
+          "signature": "3f35c2ea2ab089287d6ac4476b3653f4b6bce6397b27fdd7717f385c8bd4371e",
+          "status": "open",
+          "upper_uah": 1719690
+        },
+        {
+          "at": 137,
+          "charged": 96,
+          "erased": 53,
+          "ms": 1483281,
+          "sequence": 34,
+          "signature": "514aad873ae099ff17323c1e59c4a95fdc900b574d1b9c3cb469c91ff3b8fa36",
+          "status": "open",
+          "upper_uah": 1685079
+        },
+        {
+          "at": 136,
+          "charged": 96,
+          "erased": 19,
+          "ms": 1487937,
+          "sequence": 37,
+          "signature": "5f8438c096cb8c91a6011b9a2916d06bed1dfb8c6dd6202e45c42f96bb1dfe55",
+          "status": "open",
+          "upper_uah": 1690051
+        }
+      ],
+      "cell": "B0029",
+      "center_c": 43,
+      "limit_mah": 1600,
+      "nominal_a": 4,
+      "rows": 40,
+      "source": "da9c63ac7b8a10d2354ff53fec9be23f4194352e667de5c503b069f7d267ebb2"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "cb5de93d21c7695e6d74f73349d961226631bc08618668a8fed6a7e780f2ba0c",
+          "status": "ineligible"
+        },
+        {
+          "at": 166,
+          "charged": 96,
+          "erased": 11,
+          "ms": 1581531,
+          "sequence": 4,
+          "signature": "48e75111cca91cd0b6fb0dcf2cf9f3ea95efa3ff3dedc7b4748381ff867a5e5f",
+          "status": "open",
+          "upper_uah": 1805066
+        },
+        {
+          "at": 163,
+          "charged": 96,
+          "erased": 28,
+          "ms": 1579250,
+          "sequence": 7,
+          "signature": "ded3a856f69ad2e2cca7c4a984505abef12571362e59cb6ddf72348c7dfd5ef3",
+          "status": "open",
+          "upper_uah": 1801661
+        },
+        {
+          "at": 156,
+          "charged": 96,
+          "erased": 23,
+          "ms": 1534375,
+          "sequence": 10,
+          "signature": "2e8eeb15ab972fe5381570a1af4379aad16f2568e0c38f6f04a42673d0be37f8",
+          "status": "open",
+          "upper_uah": 1748756
+        },
+        {
+          "at": 153,
+          "charged": 96,
+          "erased": 52,
+          "ms": 1525782,
+          "sequence": 13,
+          "signature": "fd041fa404a0e2aedf5f0271305711a040eb2188dbf270795bf6c48c443d0027",
+          "status": "open",
+          "upper_uah": 1738178
+        },
+        {
+          "at": 154,
+          "charged": 96,
+          "erased": 51,
+          "ms": 1556250,
+          "sequence": 16,
+          "signature": "9ca07d4ac694c425ae73b8abc953bf37ce4c65d0e15aedd58a3001b58336a0b3",
+          "status": "open",
+          "upper_uah": 1773598
+        },
+        {
+          "at": 147,
+          "charged": 96,
+          "erased": 51,
+          "ms": 1507672,
+          "sequence": 19,
+          "signature": "8e21ef7c868ab0218b449553af70ff1502ae79acabe882d5557e0c97ac85dab4",
+          "status": "open",
+          "upper_uah": 1716203
+        },
+        {
+          "at": 144,
+          "charged": 96,
+          "erased": 99,
+          "ms": 1493188,
+          "sequence": 22,
+          "signature": "f6df4f43ca44eb3b7743a37f97c59a2185ecb1e94d1611852b76d1e713caad01",
+          "status": "open",
+          "upper_uah": 1698858
+        },
+        {
+          "at": 140,
+          "charged": 96,
+          "erased": 47,
+          "ms": 1466828,
+          "sequence": 25,
+          "signature": "3c7d89491127702474645a6c48e7ab4dc667673fa6099e6ea0da81dd4b9fa26a",
+          "status": "open",
+          "upper_uah": 1667669
+        },
+        {
+          "at": 138,
+          "charged": 96,
+          "erased": 19,
+          "ms": 1462953,
+          "sequence": 28,
+          "signature": "1f0a78db45e88d747ac56b67c0dad284a41e89366e280bd56c3afb8d441d7b2b",
+          "status": "open",
+          "upper_uah": 1662616
+        },
+        {
+          "at": 136,
+          "charged": 96,
+          "erased": 17,
+          "ms": 1458547,
+          "sequence": 31,
+          "signature": "078aef10c06e21052f46bbc43e80d9671374d96a70aab6630b14f00af5f361be",
+          "status": "open",
+          "upper_uah": 1656918
+        },
+        {
+          "at": 132,
+          "charged": 96,
+          "erased": 84,
+          "ms": 1428797,
+          "sequence": 34,
+          "signature": "a3b3d68f4cbd5e72f1188a7e1735e818e9955d74392ea15ec970fef4e69a9d94",
+          "status": "open",
+          "upper_uah": 1621817
+        },
+        {
+          "at": 131,
+          "charged": 96,
+          "erased": 71,
+          "ms": 1432906,
+          "sequence": 37,
+          "signature": "ae56d4c96b579dccbb09e928decef870ee04eddb644d5284df59007e2e654f8e",
+          "status": "open",
+          "upper_uah": 1626095
+        }
+      ],
+      "cell": "B0030",
+      "center_c": 43,
+      "limit_mah": 1600,
+      "nominal_a": 4,
+      "rows": 40,
+      "source": "c29a910256812449aa6090031471a57440e2e7bc827bd2c822b0d3135485cc99"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "e68b59df9cdbc01a271396a84376b4dc13698a68013002625f02a422e89bab65",
+          "status": "ineligible"
+        },
+        {
+          "at": 174,
+          "charged": 96,
+          "erased": 73,
+          "ms": 1658438,
+          "sequence": 4,
+          "signature": "a7d0629bba30196b426b14807da5ad22ed917eac67265c95f46eea6e00d355dc",
+          "status": "open",
+          "upper_uah": 1881800
+        },
+        {
+          "at": 171,
+          "charged": 96,
+          "erased": 75,
+          "ms": 1657594,
+          "sequence": 7,
+          "signature": "430f845a9e09faf72bc8011749137da32657fa6a93547f6065d8b880691b60eb",
+          "status": "open",
+          "upper_uah": 1879800
+        },
+        {
+          "at": 165,
+          "charged": 96,
+          "erased": 26,
+          "ms": 1623656,
+          "sequence": 10,
+          "signature": "e183c850ea44aa6f68aeffc50e65ecab783d367368be5e1a6f3c536ea5101d7d",
+          "status": "open",
+          "upper_uah": 1839421
+        },
+        {
+          "at": 163,
+          "charged": 96,
+          "erased": 69,
+          "ms": 1626547,
+          "sequence": 13,
+          "signature": "54e3afcbf18b0218319181dc5af0120f4e98722b3e081c9fc73588b036ac7708",
+          "status": "open",
+          "upper_uah": 1841955
+        },
+        {
+          "at": 157,
+          "charged": 96,
+          "erased": 15,
+          "ms": 1586563,
+          "sequence": 16,
+          "signature": "99860eb1fc5b83ae2c26a63892db930c7b842e687cba29db8bf9423f23c3c160",
+          "status": "open",
+          "upper_uah": 1795018
+        },
+        {
+          "at": 157,
+          "charged": 96,
+          "erased": 63,
+          "ms": 1611375,
+          "sequence": 19,
+          "signature": "889231e5404bc5725d480c2d998eb8f0886c3bb599c2f2ceeb5b2700840b939f",
+          "status": "open",
+          "upper_uah": 1823154
+        },
+        {
+          "at": 154,
+          "charged": 96,
+          "erased": 100,
+          "ms": 1598000,
+          "sequence": 22,
+          "signature": "89a988957006770565421f21e44f48fe87e562ceeed2e2f1494be9af64f304eb",
+          "status": "open",
+          "upper_uah": 1806969
+        },
+        {
+          "at": 150,
+          "charged": 96,
+          "erased": 32,
+          "ms": 1573125,
+          "sequence": 25,
+          "signature": "f09fe3e74e74ecfefa983db3768a6c7cb0a3154c4f3f2d032fe8b0963c514698",
+          "status": "open",
+          "upper_uah": 1777286
+        },
+        {
+          "at": 149,
+          "charged": 96,
+          "erased": 30,
+          "ms": 1581172,
+          "sequence": 28,
+          "signature": "38841a9d10f8bffa631e7f2aac6714adbccef379407644db809513be3f386b29",
+          "status": "open",
+          "upper_uah": 1786014
+        },
+        {
+          "at": 146,
+          "charged": 96,
+          "erased": 81,
+          "ms": 1567313,
+          "sequence": 31,
+          "signature": "8b43b4aeb79b6c7fa3040f50830b37e3727f8231fe5da7af59aec3829cc72ec5",
+          "status": "open",
+          "upper_uah": 1769076
+        },
+        {
+          "at": 143,
+          "charged": 96,
+          "erased": 15,
+          "ms": 1550125,
+          "sequence": 34,
+          "signature": "d78f5d7fc551703cee1bc78cc808320ea8c61fcd114863df795c4b2e54713355",
+          "status": "open",
+          "upper_uah": 1748487
+        },
+        {
+          "at": 142,
+          "charged": 96,
+          "erased": 106,
+          "ms": 1555234,
+          "sequence": 37,
+          "signature": "158275c1a1125f40d4e7af3ac9129058fbfcb3fc050e137c2dbeca293cf3bcb6",
+          "status": "open",
+          "upper_uah": 1753787
+        }
+      ],
+      "cell": "B0031",
+      "center_c": 43,
+      "limit_mah": 1600,
+      "nominal_a": 4,
+      "rows": 40,
+      "source": "c47cb3a5ef47ef4de26fcc80c2173fec24a139f6c305852fccee603cd6c4bcec"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "0acf4486308f6b540314ba0da7ca68a98ee0de52296b4adc1216747a314bd7c6",
+          "status": "ineligible"
+        },
+        {
+          "at": 178,
+          "charged": 96,
+          "erased": 11,
+          "ms": 1697688,
+          "sequence": 4,
+          "signature": "4830a51d22f5b63a05c5b0b2af09f4c7bc50cecc8aeab3da7c2afcf33223d1dc",
+          "status": "open",
+          "upper_uah": 1931558
+        },
+        {
+          "at": 173,
+          "charged": 96,
+          "erased": 25,
+          "ms": 1677469,
+          "sequence": 7,
+          "signature": "b72eac89eb6c9b58825f1122ac5ce26c746247ded45aa6b32a1991a18e139804",
+          "status": "open",
+          "upper_uah": 1907085
+        },
+        {
+          "at": 167,
+          "charged": 96,
+          "erased": 34,
+          "ms": 1643812,
+          "sequence": 10,
+          "signature": "85eb2b92143e82f3a705538b660e8b61e54b4a75a53ae759131dff976d121234",
+          "status": "open",
+          "upper_uah": 1867117
+        },
+        {
+          "at": 163,
+          "charged": 96,
+          "erased": 30,
+          "ms": 1626547,
+          "sequence": 13,
+          "signature": "65ad623c8107f9f0b8c885578dba99f277700ead98955e4c0e81337527cef09b",
+          "status": "open",
+          "upper_uah": 1846247
+        },
+        {
+          "at": 162,
+          "charged": 96,
+          "erased": 44,
+          "ms": 1638422,
+          "sequence": 16,
+          "signature": "a6164d6fc8ce6fb74979d28f4c2a0048e632ffe29fd1a6e612236743bf8c69be",
+          "status": "open",
+          "upper_uah": 1859929
+        },
+        {
+          "at": 157,
+          "charged": 96,
+          "erased": 38,
+          "ms": 1611375,
+          "sequence": 19,
+          "signature": "07c6d5a5fc395cee89f01811f5de079a5a48da12ac73ad4df4655669960248ee",
+          "status": "open",
+          "upper_uah": 1827588
+        },
+        {
+          "at": 154,
+          "charged": 96,
+          "erased": 103,
+          "ms": 1598000,
+          "sequence": 22,
+          "signature": "875803ac9e697aac39cd4b60236a85d6f4958f81a1910c0f6e0491370f1c57a4",
+          "status": "open",
+          "upper_uah": 1811460
+        },
+        {
+          "at": 149,
+          "charged": 96,
+          "erased": 31,
+          "ms": 1562250,
+          "sequence": 25,
+          "signature": "ba0129ec72b984912ad63ae24494fd834a1103b48e03f866e5398f19501c009a",
+          "status": "open",
+          "upper_uah": 1769133
+        },
+        {
+          "at": 147,
+          "charged": 96,
+          "erased": 27,
+          "ms": 1559125,
+          "sequence": 28,
+          "signature": "40ad9277c01de0676bbc0e79b875d0ef274a91950921d9f767eeb05f81eb91e5",
+          "status": "open",
+          "upper_uah": 1764904
+        },
+        {
+          "at": 145,
+          "charged": 96,
+          "erased": 10,
+          "ms": 1556047,
+          "sequence": 31,
+          "signature": "a833f49c7ae2d608ee54c5757dfbdc13363f067f6c2410212ca7b297f42b65cc",
+          "status": "open",
+          "upper_uah": 1760602
+        },
+        {
+          "at": 140,
+          "charged": 96,
+          "erased": 112,
+          "ms": 1516313,
+          "sequence": 34,
+          "signature": "c655611631e647730ab4edc6840a26d84c9d90d94b6bbf5546d74878f8e118c7",
+          "status": "open",
+          "upper_uah": 1713792
+        },
+        {
+          "at": 139,
+          "charged": 96,
+          "erased": 34,
+          "ms": 1521250,
+          "sequence": 37,
+          "signature": "99927475962d460dbd9eac9acc7dd3e090713276e8edba7e5221da7e05533972",
+          "status": "open",
+          "upper_uah": 1718940
+        }
+      ],
+      "cell": "B0032",
+      "center_c": 43,
+      "limit_mah": 1600,
+      "nominal_a": 4,
+      "rows": 40,
+      "source": "bd146cad3a18f9e8d42d05014c90e7bcde7abc7ccc89bdd46e5655604c61bc0f"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "e64686b6b4d2b2b2ba5f006370aaaae66d3f2b8b8ad073bb0bf37bad38c093dd",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 4,
+          "signature": "3e7510c8cf12eadcfe329d4f533c6d6733b7068f3a16f0548acf64414d707a20",
+          "status": "ineligible"
+        },
+        {
+          "at": 185,
+          "charged": 172,
+          "erased": 51,
+          "ms": 1815344,
+          "sequence": 7,
+          "signature": "ac18c61e4ab08d14cab2b67d836114325d3856d99be98aeabd098ca6e33d15ef",
+          "status": "flag",
+          "upper_uah": 1027522
+        },
+        {
+          "at": 164,
+          "charged": 152,
+          "erased": 144,
+          "ms": 1633781,
+          "sequence": 10,
+          "signature": "6729798b45458e8ca06933264336829fb98d3b749b236aa94ef4a59ad1e21261",
+          "status": "flag",
+          "upper_uah": 924720
+        },
+        {
+          "at": 151,
+          "charged": 140,
+          "erased": 28,
+          "ms": 1527172,
+          "sequence": 13,
+          "signature": "a8a7807aec779d549f73123a1ec0873943c72e6a0ebadbdc9d91da557b946b2f",
+          "status": "flag",
+          "upper_uah": 864433
+        },
+        {
+          "at": 139,
+          "charged": 128,
+          "erased": 81,
+          "ms": 1437172,
+          "sequence": 16,
+          "signature": "36576865a42aa0788e3effd92a26ebe276d0af04490af0a94447c7987102d3a2",
+          "status": "flag",
+          "upper_uah": 813657
+        },
+        {
+          "at": 135,
+          "charged": 124,
+          "erased": 101,
+          "ms": 1404390,
+          "sequence": 19,
+          "signature": "9492b2a9dc0dafac57c73fa94491d737933b2a415708ba228b2c438393481034",
+          "status": "flag",
+          "upper_uah": 795251
+        },
+        {
+          "at": 126,
+          "charged": 115,
+          "erased": 13,
+          "ms": 1342844,
+          "sequence": 22,
+          "signature": "451e17c4fff13b1f22c358aee013f1527be40641b4586c79a791953e7b438dec",
+          "status": "flag",
+          "upper_uah": 760508
+        }
+      ],
+      "cell": "B0049",
+      "center_c": 4,
+      "limit_mah": 1400,
+      "nominal_a": 2,
+      "rows": 25,
+      "source": "bf56a4362287c8489dbeda27b823432f1e587473a7bf7096deec057c5a44d895"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "83c21e41a01c89b94c784d95c4c65760af86bbc57453de36dc59f32e5f32f7d6",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 4,
+          "signature": "e43d0f826018af47144a6afdd336d0e69c6974ac5924fcbac115cfbf07267efb",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 7,
+          "signature": "41ec4fb2c5281ece4bcca19c046d6e2db675a9a75b3cbc66598936222c38537c",
+          "status": "ineligible"
+        },
+        {
+          "at": 244,
+          "charged": 225,
+          "erased": 228,
+          "ms": 2448531,
+          "sequence": 10,
+          "signature": "db3e10e4abff0a0bb48c3b99fa1d56a10a4f4618a02bd48c67cb973b8cf436e2",
+          "status": "flag",
+          "upper_uah": 1386249
+        },
+        {
+          "at": 253,
+          "charged": 232,
+          "erased": 232,
+          "ms": 2581422,
+          "sequence": 13,
+          "signature": "08d429adc39fcec7687e1b9d2e7d9b5d53f1af2dd67d40bb837a3186201f269b",
+          "status": "open",
+          "upper_uah": 1461505
+        },
+        {
+          "sequence": 16,
+          "signature": "bf9a09a994b0f0284c37b40a1aaca04f679c232304a393d35b88bb694f4b94b4",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 19,
+          "signature": "9607443f20237b99ad12ada1783de1a84af690efaf5bb004d79a2bfcbcb6d49b",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 22,
+          "signature": "f505a9c4e4af74199e00a4df1f849ee97ebbd61c360681678b08b60bd7761a88",
+          "status": "ineligible"
+        }
+      ],
+      "cell": "B0050",
+      "center_c": 4,
+      "limit_mah": 1400,
+      "nominal_a": 2,
+      "rows": 25,
+      "source": "4dcb2475a8e689d54ac231832b40be0bf081805f28f69524e1c46f4c1d153d4e"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "652ce993b12cd8ae9f32283c41355905db2e256cba9137eb31b2eb793fe0b305",
+          "status": "ineligible"
+        },
+        {
+          "at": 230,
+          "charged": 213,
+          "erased": 226,
+          "ms": 2194859,
+          "sequence": 4,
+          "signature": "bbaa16ce0d446a6bb2573609bd7d2f0f53b5359a389951b7e9984c7e760470b8",
+          "status": "flag",
+          "upper_uah": 1228204
+        },
+        {
+          "at": 179,
+          "charged": 166,
+          "erased": 130,
+          "ms": 1756562,
+          "sequence": 7,
+          "signature": "e9ea06a65e3fe69ea7006812249f82d43a34152c741902d176d8a3c87cee0545",
+          "status": "flag",
+          "upper_uah": 982748
+        },
+        {
+          "at": 162,
+          "charged": 150,
+          "erased": 144,
+          "ms": 1613844,
+          "sequence": 10,
+          "signature": "05c753a4b2828a2332e7085fbe26ae04cdd22f5bcfeed8a35c00da05afc91a1e",
+          "status": "flag",
+          "upper_uah": 902862
+        },
+        {
+          "at": 151,
+          "charged": 140,
+          "erased": 138,
+          "ms": 1527172,
+          "sequence": 13,
+          "signature": "e9086500fba07a71c02c49794a9b2e99cf08f866a0fb9d0eb50b9e3021b515a1",
+          "status": "flag",
+          "upper_uah": 854524
+        },
+        {
+          "at": 140,
+          "charged": 129,
+          "erased": 124,
+          "ms": 1447579,
+          "sequence": 16,
+          "signature": "fa0d1979c9ef7c029211d10ac4523c772a5c5820ae14b893ee089ef7db12fc17",
+          "status": "flag",
+          "upper_uah": 810038
+        },
+        {
+          "at": 136,
+          "charged": 125,
+          "erased": 59,
+          "ms": 1414859,
+          "sequence": 19,
+          "signature": "53f7e0bd099f93da3325014c4dde768f9f22ee7f25c26c031635dab112a19e9a",
+          "status": "flag",
+          "upper_uah": 791997
+        },
+        {
+          "at": 127,
+          "charged": 116,
+          "erased": 95,
+          "ms": 1353469,
+          "sequence": 22,
+          "signature": "4381431e66efe7dde24a3a96fbd8aeaff566680a0abac3f0a4c9b49f1062dfec",
+          "status": "flag",
+          "upper_uah": 757645
+        }
+      ],
+      "cell": "B0051",
+      "center_c": 4,
+      "limit_mah": 1400,
+      "nominal_a": 2,
+      "rows": 25,
+      "source": "37c247607dc7e5384fae4ef595d8b2f9072a2107ce1112fe0a460b4f48c8894b"
+    },
+    {
+      "calls": [
+        {
+          "sequence": 1,
+          "signature": "0f29f77613c032310f6740ec8b6a556ac3c2481a71ced8d2d5244f157e3c0d04",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 4,
+          "signature": "7f90ad76dd8a31eef6e8bd82eeeb5f234f5905b9c26a3294221ad0d6fa8bd2ce",
+          "status": "open"
+        },
+        {
+          "sequence": 7,
+          "signature": "eebb44824685fd5255af592c8626fac82541d87b27259fe2a94563bc37b568a2",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 10,
+          "signature": "bbdfa160478000ca5441a6ecda8c60f2b7d251a5db8bb45b307ceb46959cee33",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 13,
+          "signature": "8d04752fe9f5c3a300f9deddb563125dac06c454ec1170a366354cfab86c1f99",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 16,
+          "signature": "8adbcf9996acadfb3d059e3aa12618a6f9cb7292b6cfe9060141e17da3e60416",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 19,
+          "signature": "9f919186fc484bfa66ae7d6900eea847e429d1df3af17a4ead373682ffa863d1",
+          "status": "ineligible"
+        },
+        {
+          "sequence": 22,
+          "signature": "e1fb8c051941688e50c084b97ce5d1102e663c04d96c1d4de06229f07957cda7",
+          "status": "ineligible"
+        }
+      ],
+      "cell": "B0052",
+      "center_c": 4,
+      "limit_mah": 1400,
+      "nominal_a": 2,
+      "rows": 25,
+      "source": "640d86ac187b223c2edf83715b0f95ba5faeaaf5402a51dc81fc5f6275d4edd8"
+    }
+  ],
+  "format": "nullbench-field-external/1",
+  "lock": "4af36806221025d8b6f0c58c2e82bf229d0d22a8589e653991bb7fbcc70429bc"
+}

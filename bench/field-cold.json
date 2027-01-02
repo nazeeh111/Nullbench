@@ -1,0 +1,102 @@
+{
+  "files": {
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N10_CB1.txt": {
+      "blob": "72b82742aa4cb67275ddc165e1506d0ea1ace003",
+      "bytes": 245227
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N10_CB2.txt": {
+      "blob": "dc093bca2181582bf0c777e21d51258831b8d5b0",
+      "bytes": 241943
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N10_CB3.txt": {
+      "blob": "f619d81bbbb5f44acbf5b9dde83f805d338de13c",
+      "bytes": 235402
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N10_CB4.txt": {
+      "blob": "e499eac95d5ee4083e2db09024559a4e53ce662a",
+      "bytes": 240362
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N20_CB1.txt": {
+      "blob": "77a2000c4714e1e32ccb912067a96097883efd45",
+      "bytes": 226376
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N20_CB2.txt": {
+      "blob": "f8e8c63d10f61ee096b041c6e3ad07026d47bc67",
+      "bytes": 193535
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N20_CB3.txt": {
+      "blob": "4e1b10937a4d7f5289b67e75e40303c2b23dd04b",
+      "bytes": 213233
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/EIS_N20_CB4.txt": {
+      "blob": "f30f742130f297ff7c72a7fd1e58b8595608d173",
+      "bytes": 171999
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N10_CB1.txt": {
+      "blob": "4338d5f178b0a9fa31bcc5c1cecd2f76b0ff413e",
+      "bytes": 3700
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N10_CB2.txt": {
+      "blob": "544fe1e3e9f70865357fe21e5ac944dd80482118",
+      "bytes": 3650
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N10_CB3.txt": {
+      "blob": "9b5c53d12264e9fee72ae4d66e2790b5d38cf50b",
+      "bytes": 3550
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N10_CB4.txt": {
+      "blob": "123f4138827bef375c6db8276567394bb2813d4a",
+      "bytes": 3625
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N20_CB1.txt": {
+      "blob": "40791f02f49033714d916e83164d33626e3ba2a8",
+      "bytes": 3425
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N20_CB2.txt": {
+      "blob": "b683cb15966b1483a24f81423597c0c0842d4a0e",
+      "bytes": 2925
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N20_CB3.txt": {
+      "blob": "78fd6f11c61d0730f49ed5c5247bcc210fd302cc",
+      "bytes": 3225
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cap_N20_CB4.txt": {
+      "blob": "141da8f14c3fe2f12965e0dccc5a370aacd6aef4",
+      "bytes": 2600
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N10_CB1.txt": {
+      "blob": "5e3a1d319953c327b00ba53408bc4bfaaa8853b7",
+      "bytes": 3700
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N10_CB2.txt": {
+      "blob": "fa92cc10bddb48d6f674e9637f4b25a7e45f5700",
+      "bytes": 3650
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N10_CB3.txt": {
+      "blob": "e89fd0ac737f782e6728cb171158fb814e3f35a7",
+      "bytes": 3550
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N10_CB4.txt": {
+      "blob": "cf7c88d992ea770b49ca58b4af6d2dc4017e7d61",
+      "bytes": 3625
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N20_CB1.txt": {
+      "blob": "d2531a3b9ad1080a90f8704dc5ca8362c3d259d6",
+      "bytes": 3425
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N20_CB2.txt": {
+      "blob": "27dbf2b4a0e16151f018c8b46ecb8485dad30f3f",
+      "bytes": 2925
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N20_CB3.txt": {
+      "blob": "dbd4385071b1f43715ebb8c86bc53a2c7501fc3e",
+      "bytes": 3225
+    },
+    "battery_gpytorch_rtx4060/battery_gpytorch/data/multitemp_dataset/cyc_N20_CB4.txt": {
+      "blob": "d0172ae8788c9126c4be552cae70ab1e05d85a95",
+      "bytes": 2600
+    }
+  },
+  "revision": "6cfa69a89673fa9f23cb384a396a167fea0c1a37",
+  "source": "rolston-lab-asu/LIB-EIS-ML"
+}

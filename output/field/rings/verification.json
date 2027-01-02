@@ -1,0 +1,181 @@
+{
+  "cases": {
+    "K006": {
+      "compressed": [],
+      "confirmed": [],
+      "file": "89aac9c4346726d8989f758f6c985f13b03fff4a553e3ebb54ddc7acfc56fe59",
+      "samples": 256521,
+      "speed_millihz": 24994,
+      "trials": []
+    },
+    "KA06": {
+      "compressed": [
+        "outer"
+      ],
+      "confirmed": [],
+      "file": "81a53f502c3e93a0e0188a6784a105b1853a232a2a89110e35e166809a528083",
+      "samples": 256001,
+      "speed_millihz": 24990,
+      "trials": [
+        {
+          "accepted": false,
+          "direct": {
+            "above_6db": 1,
+            "lines_mdb": [
+              23111,
+              487,
+              1971,
+              -10414,
+              -1452,
+              1802,
+              -280
+            ]
+          },
+          "frequency_millihz": 76557,
+          "line": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              24448,
+              19961,
+              16727,
+              8148,
+              17320,
+              13770,
+              12084
+            ],
+            "hz_milli": 76370,
+            "order_ppm": 3056069,
+            "score_mdb": 19614
+          },
+          "ms": 4000,
+          "race": "outer"
+        },
+        {
+          "accepted": true,
+          "direct": {
+            "above_6db": 4,
+            "lines_mdb": [
+              13269,
+              13546,
+              -895,
+              -5373,
+              6749,
+              11113,
+              5247
+            ]
+          },
+          "frequency_millihz": 76557,
+          "line": {
+            "carrier": 1,
+            "harmonics_mdb": [
+              0,
+              16602,
+              6816,
+              9246,
+              5005,
+              2628,
+              14014
+            ],
+            "hz_milli": 76584,
+            "order_ppm": 3064623,
+            "score_mdb": 11669
+          },
+          "ms": 500,
+          "race": "outer"
+        }
+      ]
+    },
+    "KA22": {
+      "compressed": [],
+      "confirmed": [],
+      "file": "c243aaed296cdb5857cbb93f209bddf27ffdf12c633b4a5859d91426f83fcabe",
+      "samples": 256001,
+      "speed_millihz": 24994,
+      "trials": []
+    },
+    "KI08": {
+      "compressed": [
+        "inner"
+      ],
+      "confirmed": [
+        "inner"
+      ],
+      "file": "0ce31d335442d477954aed2a38fe31b549f3559ea0e0210095604057df5aafd4",
+      "samples": 256001,
+      "speed_millihz": 24994,
+      "trials": [
+        {
+          "accepted": true,
+          "direct": {
+            "above_6db": 4,
+            "lines_mdb": [
+              17259,
+              8198,
+              10326,
+              8096,
+              1112,
+              1072,
+              1255
+            ]
+          },
+          "frequency_millihz": 124200,
+          "line": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              19967,
+              16254,
+              17457,
+              18181,
+              7198,
+              6087,
+              8493
+            ],
+            "hz_milli": 124329,
+            "order_ppm": 4974423,
+            "score_mdb": 17965
+          },
+          "ms": 4000,
+          "race": "inner"
+        },
+        {
+          "accepted": true,
+          "direct": {
+            "above_6db": 5,
+            "lines_mdb": [
+              12302,
+              11194,
+              13674,
+              9372,
+              -1292,
+              -5321,
+              11612
+            ]
+          },
+          "frequency_millihz": 124200,
+          "line": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              0,
+              11861,
+              16793,
+              17978,
+              10355,
+              10197,
+              7391
+            ],
+            "hz_milli": 124329,
+            "order_ppm": 4974423,
+            "score_mdb": 14247
+          },
+          "ms": 2000,
+          "race": "inner"
+        }
+      ]
+    }
+  },
+  "condition": "N15_M01_F10",
+  "discovery": "ace3376e109e7ddf33ea5e8fa0391af67f9b53ae4e24bba6ba5918cc00dfc547",
+  "format": "nullbench-rings/1",
+  "lock": "e0f165fae4cccca891644546f104de5bbcd090004debbe9cae1c85970477307a",
+  "stage": "verify"
+}

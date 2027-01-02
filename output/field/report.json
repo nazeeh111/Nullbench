@@ -1,0 +1,2944 @@
+{
+  "acquisition": "archives",
+  "agent": {
+    "fast": {
+      "cases": [
+        {
+          "cell": "CA2",
+          "delay": 7,
+          "first_low": 179,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 179,
+          "tests": [
+            {
+              "at": 183,
+              "bins": [
+                -3,
+                -3,
+                -4
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA3",
+          "delay": null,
+          "first_low": 220,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 201,
+          "tests": [
+            {
+              "at": 205,
+              "bins": [
+                5,
+                6,
+                5
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA4",
+          "delay": 17,
+          "first_low": 158,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 168,
+          "tests": [
+            {
+              "at": 172,
+              "bins": [
+                -6,
+                -6,
+                -7
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA5",
+          "delay": 9,
+          "first_low": 121,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 123,
+          "tests": [
+            {
+              "at": 127,
+              "bins": [
+                -6,
+                -7,
+                -7
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA6",
+          "delay": null,
+          "first_low": null,
+          "outcome": "quiet",
+          "rule": "fast",
+          "scans": 409,
+          "tests": []
+        },
+        {
+          "cell": "CA7",
+          "delay": null,
+          "first_low": 105,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 99,
+          "tests": [
+            {
+              "at": 103,
+              "bins": [
+                1,
+                -1,
+                -1
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA8",
+          "delay": 46,
+          "first_low": 234,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 273,
+          "tests": [
+            {
+              "at": 277,
+              "bins": [
+                -20,
+                -21,
+                -21
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB1",
+          "delay": null,
+          "first_low": 74,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 3,
+          "tests": [
+            {
+              "at": 7,
+              "bins": [
+                40,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB2",
+          "delay": null,
+          "first_low": 85,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 14,
+          "tests": [
+            {
+              "at": 18,
+              "bins": [
+                35,
+                34,
+                33
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB3",
+          "delay": null,
+          "first_low": 121,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 5,
+          "tests": [
+            {
+              "at": 9,
+              "bins": [
+                40,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB4",
+          "delay": null,
+          "first_low": 86,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 3,
+          "tests": [
+            {
+              "at": 7,
+              "bins": [
+                40,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB1",
+          "delay": null,
+          "first_low": 15,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 4,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                28,
+                24,
+                19
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB2",
+          "delay": 2,
+          "first_low": 15,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 10,
+          "tests": [
+            {
+              "at": 14,
+              "bins": [
+                -2,
+                -5,
+                -8
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB3",
+          "delay": null,
+          "first_low": 19,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 5,
+          "tests": [
+            {
+              "at": 9,
+              "bins": [
+                29,
+                26,
+                22
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB4",
+          "delay": null,
+          "first_low": 16,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 4,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                30,
+                26,
+                22
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        }
+      ],
+      "median_delay_twice": 18,
+      "receipt": "edb600d928949f82c8418c4d6b4fd09d4ef98703695b909a75d45730d79ea0bf",
+      "summary": {
+        "exposure_us": [
+          11849827500,
+          79
+        ],
+        "totals": {
+          "confirmed": 5,
+          "miss": 9,
+          "orders": 14,
+          "quiet": 1,
+          "unconfirmed": 9,
+          "visits": 1500
+        }
+      }
+    },
+    "feedback": {
+      "cases": [
+        {
+          "cell": "CA2",
+          "delay": 7,
+          "first_low": 179,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 179,
+          "tests": [
+            {
+              "at": 183,
+              "bins": [
+                -3,
+                -3,
+                -4
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA3",
+          "delay": 18,
+          "first_low": 220,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 204,
+          "tests": [
+            {
+              "at": 205,
+              "bins": [
+                5,
+                6,
+                5
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 235,
+              "bins": [
+                -8,
+                -9,
+                -10
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA4",
+          "delay": 17,
+          "first_low": 158,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 168,
+          "tests": [
+            {
+              "at": 172,
+              "bins": [
+                -6,
+                -6,
+                -7
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA5",
+          "delay": 9,
+          "first_low": 121,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 123,
+          "tests": [
+            {
+              "at": 127,
+              "bins": [
+                -6,
+                -7,
+                -7
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA6",
+          "delay": null,
+          "first_low": null,
+          "outcome": "quiet",
+          "rule": "fast",
+          "scans": 409,
+          "tests": []
+        },
+        {
+          "cell": "CA7",
+          "delay": 11,
+          "first_low": 105,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 102,
+          "tests": [
+            {
+              "at": 103,
+              "bins": [
+                1,
+                -1,
+                -1
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 113,
+              "bins": [
+                -5,
+                -6,
+                -6
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA8",
+          "delay": 46,
+          "first_low": 234,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 273,
+          "tests": [
+            {
+              "at": 277,
+              "bins": [
+                -20,
+                -21,
+                -21
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB1",
+          "delay": 22,
+          "first_low": 74,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 38,
+          "tests": [
+            {
+              "at": 7,
+              "bins": [
+                40,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 93,
+              "bins": [
+                -10,
+                -10,
+                -11
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB2",
+          "delay": 20,
+          "first_low": 85,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 20,
+          "tests": [
+            {
+              "at": 18,
+              "bins": [
+                35,
+                34,
+                33
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 72,
+              "bins": [
+                6,
+                5,
+                5
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 102,
+              "bins": [
+                -9,
+                -8,
+                -9
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB3",
+          "delay": null,
+          "first_low": 121,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 86,
+          "tests": [
+            {
+              "at": 9,
+              "bins": [
+                40,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB4",
+          "delay": null,
+          "first_low": 86,
+          "outcome": "miss",
+          "rule": "fast",
+          "scans": 89,
+          "tests": [
+            {
+              "at": 7,
+              "bins": [
+                40,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB1",
+          "delay": 50,
+          "first_low": 15,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 7,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                28,
+                24,
+                19
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 62,
+              "bins": [
+                -100,
+                -100,
+                -100
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB2",
+          "delay": 2,
+          "first_low": 15,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 10,
+          "tests": [
+            {
+              "at": 14,
+              "bins": [
+                -2,
+                -5,
+                -8
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB3",
+          "delay": 47,
+          "first_low": 19,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 8,
+          "tests": [
+            {
+              "at": 9,
+              "bins": [
+                29,
+                26,
+                22
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 63,
+              "bins": [
+                -100,
+                -100,
+                -100
+              ],
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB4",
+          "delay": 49,
+          "first_low": 16,
+          "outcome": "confirmed",
+          "rule": "fast",
+          "scans": 7,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                30,
+                26,
+                22
+              ],
+              "status": "unconfirmed"
+            },
+            {
+              "at": 62,
+              "bins": [
+                -100,
+                -100,
+                -100
+              ],
+              "status": "confirmed"
+            }
+          ]
+        }
+      ],
+      "median_delay_twice": 38,
+      "receipt": "ea692f50bee0f6085767c82a85130bfd4cfd383625d27b1dd41f456d276c9d72",
+      "summary": {
+        "exposure_us": [
+          13527612600,
+          79
+        ],
+        "totals": {
+          "confirmed": 12,
+          "miss": 2,
+          "orders": 22,
+          "quiet": 1,
+          "unconfirmed": 10,
+          "visits": 1723
+        }
+      }
+    },
+    "separation": {
+      "cases": [
+        {
+          "cell": "CA2",
+          "delay": null,
+          "first_low": 179,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 150,
+          "tests": [
+            {
+              "at": 154,
+              "bins": [
+                8,
+                8,
+                7
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA3",
+          "delay": null,
+          "first_low": 220,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 124,
+          "tests": [
+            {
+              "at": 128,
+              "bins": [
+                20,
+                20,
+                21
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA4",
+          "delay": null,
+          "first_low": 158,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 139,
+          "tests": [
+            {
+              "at": 143,
+              "bins": [
+                4,
+                3,
+                3
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA5",
+          "delay": null,
+          "first_low": 121,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 111,
+          "tests": [
+            {
+              "at": 115,
+              "bins": [
+                4,
+                4,
+                3
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA6",
+          "delay": null,
+          "first_low": null,
+          "outcome": "unnecessary",
+          "rule": "separation",
+          "scans": 313,
+          "tests": [
+            {
+              "at": 317,
+              "bins": [
+                16,
+                16,
+                16
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA7",
+          "delay": null,
+          "first_low": 105,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 90,
+          "tests": [
+            {
+              "at": 94,
+              "bins": [
+                4,
+                4,
+                4
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "CA8",
+          "delay": null,
+          "first_low": 234,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 170,
+          "tests": [
+            {
+              "at": 174,
+              "bins": [
+                12,
+                12,
+                12
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB1",
+          "delay": null,
+          "first_low": 74,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 4,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                39,
+                39,
+                38
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB2",
+          "delay": null,
+          "first_low": 85,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 15,
+          "tests": [
+            {
+              "at": 19,
+              "bins": [
+                34,
+                33,
+                32
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB3",
+          "delay": null,
+          "first_low": 121,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 6,
+          "tests": [
+            {
+              "at": 10,
+              "bins": [
+                39,
+                39,
+                38
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N10_CB4",
+          "delay": null,
+          "first_low": 86,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 4,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                39,
+                39,
+                39
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB1",
+          "delay": null,
+          "first_low": 15,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 4,
+          "tests": [
+            {
+              "at": 8,
+              "bins": [
+                28,
+                24,
+                19
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB2",
+          "delay": null,
+          "first_low": 15,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 3,
+          "tests": [
+            {
+              "at": 7,
+              "bins": [
+                25,
+                22,
+                18
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB3",
+          "delay": null,
+          "first_low": 19,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 5,
+          "tests": [
+            {
+              "at": 9,
+              "bins": [
+                29,
+                26,
+                22
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        },
+        {
+          "cell": "N20_CB4",
+          "delay": null,
+          "first_low": 16,
+          "outcome": "miss",
+          "rule": "separation",
+          "scans": 5,
+          "tests": [
+            {
+              "at": 9,
+              "bins": [
+                26,
+                22,
+                17
+              ],
+              "status": "unconfirmed"
+            }
+          ]
+        }
+      ],
+      "median_delay_twice": null,
+      "receipt": "86b2bc110b7fa5daa7a66edfccf0185d2572650a2cfb1d736cc2ce6e52116498",
+      "summary": {
+        "exposure_us": [
+          406054079200,
+          111
+        ],
+        "totals": {
+          "miss": 14,
+          "orders": 15,
+          "unconfirmed": 15,
+          "unnecessary": 1,
+          "visits": 1143
+        }
+      }
+    }
+  },
+  "armed": false,
+  "calendar": {
+    "deadlines": [
+      {
+        "feedback": 1,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 20,
+          "timely": 4,
+          "visits": [
+            120,
+            219,
+            233
+          ]
+        },
+        "window": 5
+      },
+      {
+        "feedback": 3,
+        "fixed": {
+          "confirmed": 10,
+          "orders": 22,
+          "timely": 5,
+          "visits": [
+            18,
+            233
+          ]
+        },
+        "window": 10
+      },
+      {
+        "feedback": 4,
+        "fixed": {
+          "confirmed": 10,
+          "orders": 22,
+          "timely": 5,
+          "visits": [
+            18,
+            233
+          ]
+        },
+        "window": 15
+      },
+      {
+        "feedback": 7,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 6,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 20
+      },
+      {
+        "feedback": 8,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 7,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 25
+      },
+      {
+        "feedback": 8,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 7,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 30
+      },
+      {
+        "feedback": 8,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 7,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 35
+      },
+      {
+        "feedback": 8,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 9,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 40
+      },
+      {
+        "feedback": 8,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 9,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 45
+      },
+      {
+        "feedback": 12,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 10,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 50
+      },
+      {
+        "feedback": 12,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 10,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 55
+      },
+      {
+        "feedback": 12,
+        "fixed": {
+          "confirmed": 12,
+          "orders": 21,
+          "timely": 10,
+          "visits": [
+            120,
+            178,
+            233
+          ]
+        },
+        "window": 60
+      },
+      {
+        "feedback": 12,
+        "fixed": {
+          "confirmed": 13,
+          "orders": 22,
+          "timely": 11,
+          "visits": [
+            85,
+            233
+          ]
+        },
+        "window": 90
+      }
+    ],
+    "free_incomplete": {
+      "allowance": 22,
+      "best": {
+        "confirmed": 13,
+        "orders": 22,
+        "timely": 5,
+        "visits": [
+          85,
+          233
+        ]
+      },
+      "frontier": [
+        {
+          "confirmed": 0,
+          "orders": 0,
+          "timely": 0,
+          "visits": []
+        },
+        {
+          "confirmed": 1,
+          "orders": 1,
+          "timely": 0,
+          "visits": [
+            523
+          ]
+        },
+        {
+          "confirmed": 2,
+          "orders": 2,
+          "timely": 0,
+          "visits": [
+            494
+          ]
+        },
+        {
+          "confirmed": 3,
+          "orders": 3,
+          "timely": 0,
+          "visits": [
+            478
+          ]
+        },
+        {
+          "confirmed": 4,
+          "orders": 4,
+          "timely": 0,
+          "visits": [
+            458
+          ]
+        },
+        {
+          "confirmed": 5,
+          "orders": 5,
+          "timely": 0,
+          "visits": [
+            435
+          ]
+        },
+        {
+          "confirmed": 6,
+          "orders": 6,
+          "timely": 0,
+          "visits": [
+            411
+          ]
+        },
+        {
+          "confirmed": 7,
+          "orders": 12,
+          "timely": 3,
+          "visits": [
+            126
+          ]
+        },
+        {
+          "confirmed": 8,
+          "orders": 13,
+          "timely": 3,
+          "visits": [
+            120
+          ]
+        },
+        {
+          "confirmed": 9,
+          "orders": 14,
+          "timely": 3,
+          "visits": [
+            120,
+            478
+          ]
+        },
+        {
+          "confirmed": 10,
+          "orders": 15,
+          "timely": 3,
+          "visits": [
+            120,
+            458
+          ]
+        },
+        {
+          "confirmed": 11,
+          "orders": 16,
+          "timely": 3,
+          "visits": [
+            120,
+            435
+          ]
+        },
+        {
+          "confirmed": 12,
+          "orders": 17,
+          "timely": 3,
+          "visits": [
+            120,
+            411
+          ]
+        },
+        {
+          "confirmed": 13,
+          "orders": 21,
+          "timely": 3,
+          "visits": [
+            85,
+            411
+          ]
+        },
+        {
+          "confirmed": 14,
+          "orders": 27,
+          "timely": 6,
+          "visits": [
+            85,
+            120,
+            411
+          ]
+        }
+      ],
+      "intervals": 47,
+      "representatives": 8318,
+      "timely": {
+        "confirmed": 12,
+        "orders": 21,
+        "timely": 7,
+        "visits": [
+          120,
+          178,
+          233
+        ]
+      }
+    },
+    "reference": {
+      "confirmed": 12,
+      "orders": 22,
+      "timely": 8
+    },
+    "shared": {
+      "allowance": 22,
+      "best": {
+        "confirmed": 13,
+        "orders": 22,
+        "timely": 5,
+        "visits": [
+          85,
+          233
+        ]
+      },
+      "frontier": [
+        {
+          "confirmed": 0,
+          "orders": 0,
+          "timely": 0,
+          "visits": []
+        },
+        {
+          "confirmed": 2,
+          "orders": 2,
+          "timely": 0,
+          "visits": [
+            497
+          ]
+        },
+        {
+          "confirmed": 3,
+          "orders": 3,
+          "timely": 0,
+          "visits": [
+            481
+          ]
+        },
+        {
+          "confirmed": 4,
+          "orders": 4,
+          "timely": 0,
+          "visits": [
+            461
+          ]
+        },
+        {
+          "confirmed": 5,
+          "orders": 5,
+          "timely": 0,
+          "visits": [
+            438
+          ]
+        },
+        {
+          "confirmed": 6,
+          "orders": 6,
+          "timely": 0,
+          "visits": [
+            414
+          ]
+        },
+        {
+          "confirmed": 7,
+          "orders": 12,
+          "timely": 3,
+          "visits": [
+            129
+          ]
+        },
+        {
+          "confirmed": 8,
+          "orders": 13,
+          "timely": 3,
+          "visits": [
+            120
+          ]
+        },
+        {
+          "confirmed": 9,
+          "orders": 14,
+          "timely": 3,
+          "visits": [
+            120,
+            481
+          ]
+        },
+        {
+          "confirmed": 10,
+          "orders": 15,
+          "timely": 3,
+          "visits": [
+            120,
+            461
+          ]
+        },
+        {
+          "confirmed": 11,
+          "orders": 16,
+          "timely": 3,
+          "visits": [
+            120,
+            438
+          ]
+        },
+        {
+          "confirmed": 12,
+          "orders": 17,
+          "timely": 3,
+          "visits": [
+            120,
+            414
+          ]
+        },
+        {
+          "confirmed": 13,
+          "orders": 21,
+          "timely": 3,
+          "visits": [
+            85,
+            414
+          ]
+        },
+        {
+          "confirmed": 14,
+          "orders": 27,
+          "timely": 6,
+          "visits": [
+            85,
+            120,
+            414
+          ]
+        }
+      ],
+      "intervals": 47,
+      "representatives": 8318,
+      "timely": {
+        "confirmed": 12,
+        "orders": 21,
+        "timely": 7,
+        "visits": [
+          120,
+          178,
+          233
+        ]
+      }
+    },
+    "window": 30
+  },
+  "cells": {
+    "alternate": {
+      "matches": 759,
+      "outcomes": {
+        "fail_fail": 54,
+        "pass_pass": 18
+      },
+      "rows": 759
+    },
+    "cases": [
+      {
+        "alerts": 17,
+        "blocks": 56,
+        "cell": "B0006",
+        "confirmed": 16,
+        "first": 115,
+        "later_different": false,
+        "later_same": false,
+        "passing": 31,
+        "stress_blocks": 15,
+        "threshold_mah": 1400,
+        "transition": 115
+      },
+      {
+        "alerts": 0,
+        "blocks": 56,
+        "cell": "B0007",
+        "confirmed": 0,
+        "first": null,
+        "later_different": false,
+        "later_same": false,
+        "passing": 50,
+        "stress_blocks": 0,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 5,
+        "blocks": 44,
+        "cell": "B0018",
+        "confirmed": 4,
+        "first": 103,
+        "later_different": false,
+        "later_same": true,
+        "passing": 29,
+        "stress_blocks": 2,
+        "threshold_mah": 1400,
+        "transition": 103
+      },
+      {
+        "alerts": 47,
+        "blocks": 65,
+        "cell": "B0033",
+        "confirmed": 43,
+        "first": 4,
+        "later_different": false,
+        "later_same": true,
+        "passing": 2,
+        "stress_blocks": 42,
+        "threshold_mah": 1600,
+        "transition": 61
+      },
+      {
+        "alerts": 61,
+        "blocks": 65,
+        "cell": "B0034",
+        "confirmed": 60,
+        "first": 7,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 60,
+        "threshold_mah": 1600,
+        "transition": null
+      },
+      {
+        "alerts": 1,
+        "blocks": 65,
+        "cell": "B0036",
+        "confirmed": 1,
+        "first": 190,
+        "later_different": false,
+        "later_same": false,
+        "passing": 51,
+        "stress_blocks": 0,
+        "threshold_mah": 1600,
+        "transition": 190
+      },
+      {
+        "alerts": 3,
+        "blocks": 15,
+        "cell": "B0038",
+        "confirmed": 3,
+        "first": 4,
+        "later_different": true,
+        "later_same": false,
+        "passing": 11,
+        "stress_blocks": 3,
+        "threshold_mah": 1600,
+        "transition": null
+      },
+      {
+        "alerts": 3,
+        "blocks": 15,
+        "cell": "B0039",
+        "confirmed": 3,
+        "first": 4,
+        "later_different": true,
+        "later_same": false,
+        "passing": 10,
+        "stress_blocks": 3,
+        "threshold_mah": 1600,
+        "transition": null
+      },
+      {
+        "alerts": 2,
+        "blocks": 15,
+        "cell": "B0040",
+        "confirmed": 1,
+        "first": 10,
+        "later_different": true,
+        "later_same": false,
+        "passing": 11,
+        "stress_blocks": 0,
+        "threshold_mah": 1600,
+        "transition": null
+      },
+      {
+        "alerts": 4,
+        "blocks": 22,
+        "cell": "B0041",
+        "confirmed": 4,
+        "first": 55,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 4,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 13,
+        "blocks": 36,
+        "cell": "B0042",
+        "confirmed": 10,
+        "first": 48,
+        "later_different": false,
+        "later_same": false,
+        "passing": 12,
+        "stress_blocks": 10,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 2,
+        "blocks": 36,
+        "cell": "B0043",
+        "confirmed": 0,
+        "first": null,
+        "later_different": false,
+        "later_same": false,
+        "passing": 14,
+        "stress_blocks": 0,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 2,
+        "blocks": 36,
+        "cell": "B0044",
+        "confirmed": 1,
+        "first": 103,
+        "later_different": false,
+        "later_same": false,
+        "passing": 12,
+        "stress_blocks": 0,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 23,
+        "blocks": 24,
+        "cell": "B0045",
+        "confirmed": 21,
+        "first": 4,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 21,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 1,
+        "blocks": 24,
+        "cell": "B0046",
+        "confirmed": 0,
+        "first": null,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 0,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 6,
+        "blocks": 24,
+        "cell": "B0047",
+        "confirmed": 1,
+        "first": 25,
+        "later_different": false,
+        "later_same": false,
+        "passing": 1,
+        "stress_blocks": 1,
+        "threshold_mah": 1400,
+        "transition": 25
+      },
+      {
+        "alerts": 9,
+        "blocks": 24,
+        "cell": "B0048",
+        "confirmed": 2,
+        "first": 58,
+        "later_different": false,
+        "later_same": false,
+        "passing": 1,
+        "stress_blocks": 0,
+        "threshold_mah": 1400,
+        "transition": 58
+      },
+      {
+        "alerts": 17,
+        "blocks": 18,
+        "cell": "B0053",
+        "confirmed": 17,
+        "first": 4,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 17,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 28,
+        "blocks": 34,
+        "cell": "B0054",
+        "confirmed": 26,
+        "first": 10,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 26,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 33,
+        "blocks": 34,
+        "cell": "B0055",
+        "confirmed": 32,
+        "first": 4,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 32,
+        "threshold_mah": 1400,
+        "transition": null
+      },
+      {
+        "alerts": 21,
+        "blocks": 34,
+        "cell": "B0056",
+        "confirmed": 8,
+        "first": 7,
+        "later_different": false,
+        "later_same": false,
+        "passing": 0,
+        "stress_blocks": 0,
+        "threshold_mah": 1400,
+        "transition": null
+      }
+    ],
+    "reduced": {
+      "blocks": 253,
+      "cells": 18,
+      "discharges": 759,
+      "optimized": 757,
+      "optimized_blocks": 251,
+      "optimized_cells": 17,
+      "paid_readings": 3385,
+      "possible_readings": 96670,
+      "replay": 749,
+      "replay_blocks": 244,
+      "replay_cells": 17,
+      "timer": 715,
+      "timer_blocks": 234,
+      "timer_cells": 15,
+      "zero": 719,
+      "zero_blocks": 235,
+      "zero_cells": 15
+    },
+    "totals": {
+      "blocks": 742,
+      "cells": 21,
+      "confirmed_cells": 18,
+      "discharges": 2254,
+      "fail": 298,
+      "flagged_cells": 20,
+      "hold": 128,
+      "open": 60,
+      "pass": 256,
+      "repeated_fail": 253,
+      "repeated_pass": 235,
+      "stress_cells": 13,
+      "transition_cells": 6,
+      "unpaired_tail": 28
+    }
+  },
+  "drive": {
+    "alert": {
+      "counts": {
+        "both": {
+          "no": 168,
+          "unknown": 25,
+          "yes": 2
+        },
+        "media": {
+          "no": 163,
+          "unknown": 24,
+          "yes": 8
+        },
+        "operator": {
+          "no": 156,
+          "unknown": 25,
+          "yes": 14
+        },
+        "prior": {
+          "no": 170,
+          "unknown": 25,
+          "yes": 0
+        }
+      },
+      "n": 195
+    },
+    "alerts": 195,
+    "control": {
+      "counts": {
+        "both": {
+          "no": 173,
+          "unknown": 22,
+          "yes": 0
+        },
+        "media": {
+          "no": 173,
+          "unknown": 22,
+          "yes": 0
+        },
+        "operator": {
+          "no": 173,
+          "unknown": 22,
+          "yes": 0
+        },
+        "prior": {
+          "no": 173,
+          "unknown": 22,
+          "yes": 0
+        }
+      },
+      "n": 195
+    },
+    "days": 30,
+    "differences": {
+      "both": [
+        -20,
+        27
+      ],
+      "media": [
+        -14,
+        32
+      ],
+      "operator": [
+        -8,
+        39
+      ],
+      "prior": [
+        -22,
+        25
+      ]
+    },
+    "eligible": 65133,
+    "flags": 115,
+    "full": {
+      "counts": {
+        "both": {
+          "no": 57523,
+          "unknown": 7399,
+          "yes": 16
+        },
+        "media": {
+          "no": 57495,
+          "unknown": 7397,
+          "yes": 46
+        },
+        "operator": {
+          "no": 57466,
+          "unknown": 7398,
+          "yes": 74
+        },
+        "prior": {
+          "no": 57531,
+          "unknown": 7400,
+          "yes": 7
+        }
+      },
+      "n": 64938
+    },
+    "new": 18,
+    "pairs": 195,
+    "records": 2010316
+  },
+  "format": "nullbench-field-report/1",
+  "impedance": {
+    "candidates": 2112,
+    "cases": [
+      {
+        "cell": "CA2",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": 183,
+            "cycle": 183,
+            "first_low_end": 181,
+            "next_uah": [
+              3117769,
+              3118038,
+              3108083
+            ],
+            "reference_uah": 4006018,
+            "status": "confirmed"
+          },
+          "separation": {
+            "at": 154,
+            "cycle": 154,
+            "first_low_end": 181,
+            "next_uah": [
+              3310653,
+              3308634,
+              3305411
+            ],
+            "reference_uah": 4006018,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "CA3",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": 205,
+            "cycle": 205,
+            "first_low_end": 222,
+            "next_uah": [
+              3089904,
+              3114732,
+              3084181
+            ],
+            "reference_uah": 3800019,
+            "status": "unconfirmed"
+          },
+          "separation": {
+            "at": 128,
+            "cycle": 128,
+            "first_low_end": 222,
+            "next_uah": [
+              3369806,
+              3370664,
+              3386202
+            ],
+            "reference_uah": 3800019,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "CA4",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": 172,
+            "cycle": 172,
+            "first_low_end": 160,
+            "next_uah": [
+              3039897,
+              3030640,
+              3024699
+            ],
+            "reference_uah": 3979657,
+            "status": "confirmed"
+          },
+          "separation": {
+            "at": 143,
+            "cycle": 143,
+            "first_low_end": 160,
+            "next_uah": [
+              3212909,
+              3206862,
+              3203793
+            ],
+            "reference_uah": 3979657,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "CA5",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": 127,
+            "cycle": 127,
+            "first_low_end": 123,
+            "next_uah": [
+              2921966,
+              2900472,
+              2893993
+            ],
+            "reference_uah": 3819456,
+            "status": "confirmed"
+          },
+          "separation": {
+            "at": 115,
+            "cycle": 115,
+            "first_low_end": 123,
+            "next_uah": [
+              3082779,
+              3077991,
+              3060373
+            ],
+            "reference_uah": 3819456,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "CA6",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": null,
+            "next_uah": [],
+            "reference_uah": 4023456,
+            "status": "no-alert"
+          },
+          "separation": {
+            "at": 317,
+            "cycle": 317,
+            "first_low_end": null,
+            "next_uah": [
+              3497387,
+              3488314,
+              3495099
+            ],
+            "reference_uah": 4023456,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "CA7",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": 103,
+            "cycle": 103,
+            "first_low_end": 107,
+            "next_uah": [
+              3159616,
+              3141207,
+              3145417
+            ],
+            "reference_uah": 3994435,
+            "status": "unconfirmed"
+          },
+          "separation": {
+            "at": 94,
+            "cycle": 94,
+            "first_low_end": 107,
+            "next_uah": [
+              3234951,
+              3225996,
+              3222261
+            ],
+            "reference_uah": 3994435,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "CA8",
+        "group": "CA",
+        "rules": {
+          "fast": {
+            "at": 277,
+            "cycle": 277,
+            "first_low_end": 236,
+            "next_uah": [
+              2782037,
+              2761707,
+              2770961
+            ],
+            "reference_uah": 4007999,
+            "status": "confirmed"
+          },
+          "separation": {
+            "at": 174,
+            "cycle": 174,
+            "first_low_end": 236,
+            "next_uah": [
+              3404371,
+              3402149,
+              3399798
+            ],
+            "reference_uah": 4007999,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N10_CB1",
+        "group": "N10",
+        "rules": {
+          "fast": {
+            "at": 7,
+            "cycle": 7,
+            "first_low_end": 76,
+            "next_uah": [
+              3451510,
+              3443426,
+              3434044
+            ],
+            "reference_uah": 3503304,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": 110,
+            "cycle": 110,
+            "first_low_end": 76,
+            "next_uah": [
+              2475840,
+              2467454,
+              2463046
+            ],
+            "reference_uah": 3503304,
+            "status": "confirmed"
+          },
+          "separation": {
+            "at": 8,
+            "cycle": 8,
+            "first_low_end": 76,
+            "next_uah": [
+              3443426,
+              3434044,
+              3425088
+            ],
+            "reference_uah": 3503304,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N10_CB2",
+        "group": "N10",
+        "rules": {
+          "fast": {
+            "at": 18,
+            "cycle": 18,
+            "first_low_end": 87,
+            "next_uah": [
+              3372162,
+              3355574,
+              3338976
+            ],
+            "reference_uah": 3509733,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 87,
+            "next_uah": [],
+            "reference_uah": 3509733,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 19,
+            "cycle": 19,
+            "first_low_end": 87,
+            "next_uah": [
+              3355574,
+              3338976,
+              3322835
+            ],
+            "reference_uah": 3509733,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N10_CB3",
+        "group": "N10",
+        "rules": {
+          "fast": {
+            "at": 9,
+            "cycle": 9,
+            "first_low_end": 123,
+            "next_uah": [
+              3425155,
+              3417681,
+              3408636
+            ],
+            "reference_uah": 3480630,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 123,
+            "next_uah": [],
+            "reference_uah": 3480630,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 10,
+            "cycle": 10,
+            "first_low_end": 123,
+            "next_uah": [
+              3417681,
+              3408636,
+              3398964
+            ],
+            "reference_uah": 3480630,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N10_CB4",
+        "group": "N10",
+        "rules": {
+          "fast": {
+            "at": 7,
+            "cycle": 7,
+            "first_low_end": 88,
+            "next_uah": [
+              3455008,
+              3447335,
+              3439147
+            ],
+            "reference_uah": 3505225,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 88,
+            "next_uah": [],
+            "reference_uah": 3505225,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 8,
+            "cycle": 8,
+            "first_low_end": 88,
+            "next_uah": [
+              3447335,
+              3439147,
+              3431111
+            ],
+            "reference_uah": 3505225,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N20_CB1",
+        "group": "N20",
+        "rules": {
+          "fast": {
+            "at": 8,
+            "cycle": 8,
+            "first_low_end": 17,
+            "next_uah": [
+              2885986,
+              2816081,
+              2741265
+            ],
+            "reference_uah": 3113565,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 17,
+            "next_uah": [],
+            "reference_uah": 3113565,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 8,
+            "cycle": 8,
+            "first_low_end": 17,
+            "next_uah": [
+              2885986,
+              2816081,
+              2741265
+            ],
+            "reference_uah": 3113565,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N20_CB2",
+        "group": "N20",
+        "rules": {
+          "fast": {
+            "at": 14,
+            "cycle": 14,
+            "first_low_end": 17,
+            "next_uah": [
+              2317351,
+              2269494,
+              2221358
+            ],
+            "reference_uah": 2961835,
+            "status": "confirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 17,
+            "next_uah": [],
+            "reference_uah": 2961835,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 7,
+            "cycle": 7,
+            "first_low_end": 17,
+            "next_uah": [
+              2698428,
+              2645338,
+              2585366
+            ],
+            "reference_uah": 2961835,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N20_CB3",
+        "group": "N20",
+        "rules": {
+          "fast": {
+            "at": 9,
+            "cycle": 9,
+            "first_low_end": 21,
+            "next_uah": [
+              2936492,
+              2877779,
+              2824062
+            ],
+            "reference_uah": 3151942,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 21,
+            "next_uah": [],
+            "reference_uah": 3151942,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 9,
+            "cycle": 9,
+            "first_low_end": 21,
+            "next_uah": [
+              2936492,
+              2877779,
+              2824062
+            ],
+            "reference_uah": 3151942,
+            "status": "unconfirmed"
+          }
+        }
+      },
+      {
+        "cell": "N20_CB4",
+        "group": "N20",
+        "rules": {
+          "fast": {
+            "at": 8,
+            "cycle": 8,
+            "first_low_end": 18,
+            "next_uah": [
+              2907033,
+              2843475,
+              2775873
+            ],
+            "reference_uah": 3108385,
+            "status": "unconfirmed"
+          },
+          "relative": {
+            "at": null,
+            "cycle": null,
+            "first_low_end": 18,
+            "next_uah": [],
+            "reference_uah": 3108385,
+            "status": "miss"
+          },
+          "separation": {
+            "at": 9,
+            "cycle": 9,
+            "first_low_end": 18,
+            "next_uah": [
+              2843475,
+              2775873,
+              2706245
+            ],
+            "reference_uah": 3108385,
+            "status": "unconfirmed"
+          }
+        }
+      }
+    ],
+    "cheaper_pairs": 187,
+    "counts": {
+      "cold": {
+        "fast": {
+          "confirmed": 1,
+          "unconfirmed": 7
+        },
+        "relative": {
+          "confirmed": 1,
+          "miss": 7
+        },
+        "separation": {
+          "unconfirmed": 8
+        }
+      },
+      "pair": {
+        "fast": {
+          "confirmed": 4,
+          "no-alert": 1,
+          "unconfirmed": 2
+        },
+        "separation": {
+          "unconfirmed": 7
+        }
+      }
+    },
+    "feasible": 522,
+    "full_us": [
+      59018472969120581857900,
+      4917306422083377
+    ],
+    "relative_training": {
+      "0": 2088,
+      "ambiguous": 24
+    },
+    "rules": {
+      "fast": {
+        "axis": "quadrature",
+        "exposure_us": [
+          7523700,
+          79
+        ],
+        "high_millihz": 10000000,
+        "low_millihz": 31600,
+        "sign": 1
+      },
+      "relative": {
+        "axis": "real",
+        "exposure_us": [
+          700,
+          1
+        ],
+        "high_millihz": 10000000,
+        "low_millihz": 7500000,
+        "sign": -1
+      },
+      "separation": {
+        "axis": "real",
+        "exposure_us": [
+          1000133200,
+          333
+        ],
+        "high_millihz": 7500000,
+        "low_millihz": 999,
+        "sign": 1
+      }
+    }
+  },
+  "ims": {
+    "locations": [
+      {
+        "at": 1645,
+        "attempted": [
+          1646,
+          1647,
+          1648
+        ],
+        "axes": [
+          3,
+          0
+        ],
+        "controls": [
+          1,
+          2
+        ],
+        "documented": true,
+        "matches": 0,
+        "position": 4,
+        "samples": 20480,
+        "stage": "twin",
+        "verified": false,
+        "windows": [
+          {
+            "best": -4886623,
+            "samples": 320
+          },
+          {
+            "best": -3922947,
+            "samples": 640
+          },
+          {
+            "best": -2504528,
+            "samples": 1280
+          },
+          {
+            "best": -1264932,
+            "samples": 2560
+          },
+          {
+            "best": -435501,
+            "samples": 5120
+          },
+          {
+            "best": -100269,
+            "samples": 10240
+          },
+          {
+            "best": 98624,
+            "samples": 20480
+          }
+        ]
+      },
+      {
+        "at": 2149,
+        "attempted": [
+          2150,
+          2151,
+          2152
+        ],
+        "axes": [
+          3,
+          3
+        ],
+        "controls": [
+          1,
+          2
+        ],
+        "documented": true,
+        "matches": 3,
+        "position": 3,
+        "samples": 5120,
+        "stage": "twin",
+        "verified": true,
+        "windows": [
+          {
+            "best": -3579808,
+            "samples": 320
+          },
+          {
+            "best": -1723452,
+            "samples": 640
+          },
+          {
+            "best": -806951,
+            "samples": 1280
+          },
+          {
+            "best": -215624,
+            "samples": 2560
+          },
+          {
+            "best": 201166,
+            "samples": 5120
+          }
+        ]
+      },
+      {
+        "at": 1705,
+        "attempted": [
+          1706,
+          1707,
+          1708
+        ],
+        "axes": [
+          3,
+          3
+        ],
+        "controls": [
+          1,
+          2
+        ],
+        "documented": true,
+        "matches": 3,
+        "position": 4,
+        "samples": 20480,
+        "stage": "reserve",
+        "verified": true,
+        "windows": [
+          {
+            "best": -29820666,
+            "samples": 320
+          },
+          {
+            "best": -21006460,
+            "samples": 640
+          },
+          {
+            "best": -11863612,
+            "samples": 1280
+          },
+          {
+            "best": -7038725,
+            "samples": 2560
+          },
+          {
+            "best": -3279965,
+            "samples": 5120
+          },
+          {
+            "best": -991880,
+            "samples": 10240
+          },
+          {
+            "best": 616976,
+            "samples": 20480
+          }
+        ]
+      }
+    ],
+    "search": {
+      "documented": true,
+      "first": 551,
+      "frequency_millihz": 235862,
+      "fresh": 6,
+      "position": 1,
+      "remaining_min": 4320,
+      "repeated": true,
+      "replicated": 6,
+      "surface": "outer"
+    },
+    "transfer": [
+      {
+        "attempts": 1,
+        "axis": 1,
+        "comparison": 1602,
+        "confirmation": null,
+        "credit": false,
+        "documented_count": 2156,
+        "expected": [
+          [
+            3,
+            "inner"
+          ],
+          [
+            4,
+            "element"
+          ]
+        ],
+        "fresh": false,
+        "indexed_count": 2156,
+        "inside": false,
+        "source_match": false,
+        "task": "first",
+        "waveforms": 360
+      },
+      {
+        "attempts": 1,
+        "axis": 2,
+        "comparison": 1608,
+        "confirmation": null,
+        "credit": false,
+        "documented_count": 2156,
+        "expected": [
+          [
+            3,
+            "inner"
+          ],
+          [
+            4,
+            "element"
+          ]
+        ],
+        "fresh": false,
+        "indexed_count": 2156,
+        "inside": false,
+        "source_match": false,
+        "task": "first",
+        "waveforms": 360
+      },
+      {
+        "attempts": 3,
+        "axis": 1,
+        "comparison": 6168,
+        "confirmation": {
+          "exposure_ms": 125,
+          "frequency_millihz": 237069,
+          "index": 6234,
+          "position": 4,
+          "stamp": "2004.04.17.11.52.55",
+          "surface": "outer",
+          "until_comparison_min": -660,
+          "until_last_min": 890
+        },
+        "credit": false,
+        "documented_count": 4448,
+        "expected": [
+          [
+            3,
+            "outer"
+          ]
+        ],
+        "fresh": false,
+        "indexed_count": 6324,
+        "inside": false,
+        "source_match": false,
+        "task": "third",
+        "waveforms": 1054
+      }
+    ],
+    "watch": {
+      "attempts": 1,
+      "comparison": 703,
+      "confirmation": {
+        "exposure_ms": 250,
+        "frequency_millihz": 236063,
+        "index": 540,
+        "position": 1,
+        "stamp": "2004.02.16.04.32.39",
+        "surface": "outer",
+        "until_comparison_min": 1630,
+        "until_last_min": 4430
+      },
+      "waveforms": 879
+    }
+  },
+  "inspections": "6dac06129836b5d02d566cbf383baede56d38a3048ca8313b41674bd717e75f7",
+  "surfaces": {
+    "cases": [
+      {
+        "correct": [],
+        "excluded": [],
+        "expected": [],
+        "missed": [],
+        "mode": "healthy",
+        "proposed": [],
+        "unit": "K001",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [],
+          "N15_M01_F10": [],
+          "N15_M07_F04": []
+        }
+      },
+      {
+        "correct": [
+          "outer"
+        ],
+        "excluded": [],
+        "expected": [
+          "outer"
+        ],
+        "missed": [],
+        "mode": "machined",
+        "proposed": [
+          "inner",
+          "outer"
+        ],
+        "unit": "KA01",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [
+            "outer"
+          ],
+          "N15_M01_F10": [
+            "inner",
+            "outer"
+          ],
+          "N15_M07_F04": [
+            "outer"
+          ]
+        }
+      },
+      {
+        "correct": [
+          "outer"
+        ],
+        "excluded": [],
+        "expected": [
+          "outer"
+        ],
+        "missed": [],
+        "mode": "pitting",
+        "proposed": [
+          "outer"
+        ],
+        "unit": "KA04",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [
+            "outer"
+          ],
+          "N15_M01_F10": [
+            "outer"
+          ],
+          "N15_M07_F04": [
+            "outer"
+          ]
+        }
+      },
+      {
+        "correct": [],
+        "excluded": [],
+        "expected": [
+          "inner",
+          "outer"
+        ],
+        "missed": [
+          "inner",
+          "outer"
+        ],
+        "mode": "pitting",
+        "proposed": [
+          "inner",
+          "outer"
+        ],
+        "unit": "KB23",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [],
+          "N15_M01_F10": [
+            "inner",
+            "outer"
+          ],
+          "N15_M07_F04": []
+        }
+      },
+      {
+        "correct": [
+          "inner"
+        ],
+        "excluded": [
+          {
+            "condition": "N15_M01_F10",
+            "max_gap_ns": 2834940,
+            "run": 1
+          }
+        ],
+        "expected": [
+          "inner"
+        ],
+        "missed": [],
+        "mode": "machined",
+        "proposed": [
+          "inner"
+        ],
+        "unit": "KI01",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [
+            "inner"
+          ],
+          "N15_M01_F10": [
+            "inner"
+          ],
+          "N15_M07_F04": [
+            "inner"
+          ]
+        }
+      },
+      {
+        "correct": [
+          "inner"
+        ],
+        "excluded": [
+          {
+            "condition": "N15_M07_F04",
+            "max_gap_ns": 2766955,
+            "run": 9
+          }
+        ],
+        "expected": [
+          "inner"
+        ],
+        "missed": [],
+        "mode": "pitting",
+        "proposed": [
+          "inner"
+        ],
+        "unit": "KI04",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [
+            "inner"
+          ],
+          "N15_M01_F10": [
+            "inner"
+          ],
+          "N15_M07_F04": []
+        }
+      },
+      {
+        "correct": [
+          "inner"
+        ],
+        "excluded": [],
+        "expected": [
+          "inner"
+        ],
+        "missed": [],
+        "mode": "pitting",
+        "proposed": [
+          "inner",
+          "outer"
+        ],
+        "unit": "KI21",
+        "unsupported": [],
+        "verified": {
+          "N09_M07_F10": [
+            "inner"
+          ],
+          "N15_M01_F10": [
+            "inner",
+            "outer"
+          ],
+          "N15_M07_F04": [
+            "inner"
+          ]
+        }
+      }
+    ],
+    "counts": {
+      "healthy": {
+        "correct": 0,
+        "expected": 0,
+        "matched_units": 0,
+        "missed": 0,
+        "units": 1,
+        "unsupported": 0
+      },
+      "machined": {
+        "correct": 2,
+        "expected": 2,
+        "matched_units": 2,
+        "missed": 0,
+        "units": 2,
+        "unsupported": 0
+      },
+      "pitting": {
+        "correct": 3,
+        "expected": 5,
+        "matched_units": 3,
+        "missed": 2,
+        "units": 4,
+        "unsupported": 0
+      }
+    },
+    "primary": "N09_M07_F10"
+  }
+}

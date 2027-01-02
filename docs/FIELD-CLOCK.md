@@ -1,0 +1,7 @@
+# Paderborn timebase amendment
+
+The [initial protocol](FIELD-SPIN-PROTOCOL.md) and its source are preserved. The first execution stopped during loading, before producing predictions. The reference pilot had 256,001 acceleration samples in four seconds. The loader required the count within 64 of 256,000. On the planned discovery subset, timestamps cover four seconds, but the measured counts range from 256,000 to 273,851. The largest gap in that subset is less than 58 microseconds. Taking a fixed number of raw samples can therefore change the apparent impact order.
+
+The corrected Paderborn path uses the recorded timestamp of each acceleration sample to linearly interpolate onto a common four-second grid of 256,000 samples. Endpoints, monotonicity and maximum gap are checked. The shaft speed still uses the median of the mechanical speed samples. The amendment preserves unit selection, the signal classifier, carrier and harmonic choices, thresholds, confirmation algorithm and required transfer. It is locked after the discovery-file count and timebase inspection and before retrieving any repeat load or speed measurements. The analysis makes no inference about the device clock outside the recorded timestamps.
+
+The Cincinnati run uses the original code. Use tools.field_clock for Paderborn, with the same two stages and the same explicit local or network source options. The original Paderborn loader remains available only to reproduce the initial failure. This amendment supersedes the original fixed-sample assumption for Paderborn.

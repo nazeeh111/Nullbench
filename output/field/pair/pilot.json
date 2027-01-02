@@ -1,0 +1,51 @@
+{
+  "cheaper_pairs": 187,
+  "feasible": 522,
+  "format": "nullbench-field-pair-pilot/1",
+  "full_us": [
+    59018472969120581857900,
+    4917306422083377
+  ],
+  "inputs": [
+    "0a9b0b117ac56b14a1c28370f2e8fb60a6d530241043657056ac282c3dbd52f8",
+    "b5736f8f24fb802cea5f6cc90fc3d2b4cf8115084f65a8e2c35cdab29fb93351",
+    "5fdf275ed5a683b185f426edd1fa8994f1b04856fd01620b41521b2a4526c43d"
+  ],
+  "last": 214,
+  "plans": {
+    "fast": {
+      "at": 212,
+      "gap": 270622768000,
+      "guard": 501580000000,
+      "per_scan_us": [
+        7523700,
+        79
+      ],
+      "projection": {
+        "axis": "quadrature",
+        "high": 0,
+        "low": 20,
+        "sign": 1
+      },
+      "threshold": 4820812541600
+    },
+    "separation": {
+      "at": 203,
+      "gap": 20134770000000,
+      "guard": 750000000000,
+      "per_scan_us": [
+        1000133200,
+        333
+      ],
+      "projection": {
+        "axis": "real",
+        "high": 1,
+        "low": 32,
+        "sign": 1
+      },
+      "threshold": 25831147500000
+    }
+  },
+  "projections": 2112,
+  "start": 184
+}

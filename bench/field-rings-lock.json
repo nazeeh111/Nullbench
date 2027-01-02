@@ -1,0 +1,17 @@
+{
+  "new": {
+    "experiment": "rings",
+    "files": {
+      "bench/field-clock-lock.json": "976943b39acd8c76496ea66382245bb300414d67dfc05fff8d6e7b2355ebfb2b",
+      "bench/field-rings.json": "44fe6b1daff3b629b21acb939111f61412bf162622341822ff6351e95013f6a3",
+      "bench/field-spin-lock.json": "805f965da3fbcfd1db2029d9878d8b8e51dc5a3b21628cc8b1324201e50da163",
+      "docs/FIELD-RINGS.md": "ee032cd6ffcf4b81c4a8a792969b7c385f6d01afc9c8eefaa2c3130b5be21ecd",
+      "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+      "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+      "tools/field_rings.py": "1d210f38826e50d4e2c85cf2377a7867fcd984cad4ca88130824e8e09ed6de47",
+      "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+    },
+    "format": "nullbench-field-protocol/1"
+  },
+  "previous": "7d1e61f03e9f7975a61efda88e2e35e12b0167c1182d568a298964dd47a87664"
+}

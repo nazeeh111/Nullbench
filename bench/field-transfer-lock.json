@@ -1,0 +1,14 @@
+{
+  "experiment": "transfer",
+  "files": {
+    "bench/field-transfer.json": "9e06d5d190acc1a8f95e6b9393b640d32715ff588c80893192069e7e93205a82",
+    "bench/field-watch-lock.json": "5289fdfaf5f03118f4411cd2de935fe7eec1030a52e90130571c7bf9ad0fb3be",
+    "docs/FIELD-TRANSFER.md": "0b3ae1df6ed3775282d672ad7ef735a25267c2c467f84d3e03b2cda924a65d28",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/ims/watch.json": "6b9e6e7d7177b7c38323ffb2b29c55cfa168b0933c933e1ce126ec5f5d3b278c",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2",
+    "tools/field_transfer.py": "fd525dc4771872d05528ee696e04bdbede178e920da8dccd8faf4ddd7bcfa5a7"
+  },
+  "format": "nullbench-field-protocol/1"
+}

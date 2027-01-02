@@ -1,0 +1,265 @@
+{
+  "format": "nullbench-field-adc/1",
+  "lock": "ed46707bf63c9890bc7a6e2a3390c41ab3c94ed379f53953dce67bf91c4d9b2f",
+  "plans": {
+    "c3": {
+      "alias": {
+        "code": 4095,
+        "identical_means": false,
+        "minimum_error_uv": 101500,
+        "settings": [
+          263,
+          278
+        ],
+        "status": "conflict",
+        "target_uv": [
+          2974000,
+          3181000
+        ]
+      },
+      "coverage": true,
+      "file": "22cddfaa3f6cbb3ab5768fce5c79b3b77816bcdb987249234136031c19256256",
+      "independent": {
+        "decisive": true,
+        "fittable_pairs": 6,
+        "index": [
+          8,
+          96,
+          222,
+          237
+        ],
+        "minimum_milli": 7734,
+        "recoverable_triples": 0,
+        "status": "verified",
+        "subsets_milli": [
+          7901,
+          12490,
+          9397,
+          7734
+        ]
+      },
+      "length": 291,
+      "menu": 230,
+      "witness": {
+        "added": 2,
+        "decisive": true,
+        "erasure_budget": 1,
+        "minimum_milli": 7734,
+        "proven": 1106,
+        "searches": 25878,
+        "selection": [
+          8,
+          96,
+          222,
+          237
+        ],
+        "subsets_milli": [
+          7901,
+          12490,
+          9397,
+          7734
+        ],
+        "targets": [
+          100700,
+          1041000,
+          2530000,
+          2691000
+        ]
+      }
+    },
+    "loop": {
+      "calibration": {
+        "max_error_milli": [
+          406502550,
+          217897
+        ],
+        "misses": [],
+        "passed": true,
+        "settings": 256,
+        "worst_index": 0
+      },
+      "decoder": {
+        "guard": 4000,
+        "pieces": 2,
+        "program": [
+          {
+            "end": 24,
+            "offset": [
+              30062168769750,
+              19239651409
+            ],
+            "slope": [
+              1313240290,
+              19239651409
+            ],
+            "start": 0
+          },
+          {
+            "end": 32,
+            "offset": [
+              41477663689916,
+              536914439
+            ],
+            "slope": [
+              701615489,
+              16107433170
+            ],
+            "start": 24
+          }
+        ],
+        "radius_milli": 1866,
+        "status": "designed"
+      },
+      "file": "8b17276f7aca819b7a317f6bd3681329a64bc35dc274bd3e50a3d7762a5e72cf",
+      "independent": {
+        "decisive": true,
+        "fittable_pairs": 6,
+        "index": [
+          0,
+          120,
+          238,
+          255
+        ],
+        "minimum_milli": 3517,
+        "recoverable_triples": 0,
+        "status": "verified",
+        "subsets_milli": [
+          3550,
+          5852,
+          4603,
+          3517
+        ]
+      },
+      "length": 256,
+      "menu": 256,
+      "reserves": [
+        {
+          "guard": 9000,
+          "pieces": 3,
+          "program": [
+            {
+              "end": 14,
+              "offset": [
+                2517619358196,
+                2094400525
+              ],
+              "slope": [
+                723244772,
+                10472002625
+              ],
+              "start": 0
+            },
+            {
+              "end": 25,
+              "offset": [
+                19984538179766,
+                3392292197
+              ],
+              "slope": [
+                1124051002,
+                16961460985
+              ],
+              "start": 14
+            },
+            {
+              "end": 32,
+              "offset": [
+                163760634949668,
+                1918218491
+              ],
+              "slope": [
+                1191677906,
+                28773277365
+              ],
+              "start": 25
+            }
+          ],
+          "radius_milli": 1856,
+          "status": "designed"
+        },
+        {
+          "guard": 12000,
+          "pieces": 4,
+          "program": [
+            {
+              "end": 5,
+              "offset": [
+                98714254717,
+                116849323
+              ],
+              "slope": [
+                41229813,
+                584246615
+              ],
+              "start": 0
+            },
+            {
+              "end": 24,
+              "offset": [
+                278725647502343,
+                91758140200
+              ],
+              "slope": [
+                30932901887,
+                458790701000
+              ],
+              "start": 5
+            },
+            {
+              "end": 29,
+              "offset": [
+                111424674281119,
+                1685233520
+              ],
+              "slope": [
+                395805219,
+                8426167600
+              ],
+              "start": 24
+            },
+            {
+              "end": 32,
+              "offset": [
+                64343791423059,
+                660018656
+              ],
+              "slope": [
+                506226313,
+                13200373120
+              ],
+              "start": 29
+            }
+          ],
+          "radius_milli": 1723,
+          "status": "designed"
+        }
+      ],
+      "witness": {
+        "added": 2,
+        "decisive": true,
+        "erasure_budget": 1,
+        "minimum_milli": 3517,
+        "proven": 2321,
+        "searches": 32131,
+        "selection": [
+          0,
+          120,
+          238,
+          255
+        ],
+        "subsets_milli": [
+          3550,
+          5852,
+          4603,
+          3517
+        ],
+        "targets": [
+          0,
+          120000,
+          238000,
+          255000
+        ]
+      }
+    }
+  }
+}

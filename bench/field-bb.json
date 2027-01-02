@@ -1,0 +1,370 @@
+{
+  "files": {
+    "2016-Q2-backblaze/2016-04-01.csv": {
+      "blob": "9905b5be3a09304dd9b753f6660a0c4a79645177",
+      "bytes": 16408034
+    },
+    "2016-Q2-backblaze/2016-04-02.csv": {
+      "blob": "b034d3f76ec01eb8d9efc7441e64e8827eb6289a",
+      "bytes": 16408149
+    },
+    "2016-Q2-backblaze/2016-04-03.csv": {
+      "blob": "352d06a98fa32ac8f013ba5787739bea6cd23fb8",
+      "bytes": 16409189
+    },
+    "2016-Q2-backblaze/2016-04-04.csv": {
+      "blob": "dfd90000fa876b5111c3410247a1b2d8a4e8cea6",
+      "bytes": 16409570
+    },
+    "2016-Q2-backblaze/2016-04-05.csv": {
+      "blob": "e14f553627d396b55f09a970c98b9c963680fb9d",
+      "bytes": 16400322
+    },
+    "2016-Q2-backblaze/2016-04-06.csv": {
+      "blob": "80988cae2dbf9df32458075ddca61523341e04cd",
+      "bytes": 16401177
+    },
+    "2016-Q2-backblaze/2016-04-07.csv": {
+      "blob": "d6bd085aea5b4ffdfa929945bd0f9ed679cfcec9",
+      "bytes": 16401337
+    },
+    "2016-Q2-backblaze/2016-04-08.csv": {
+      "blob": "9ed712582575753c059c1c4d926ba2326fd0eb5b",
+      "bytes": 16401813
+    },
+    "2016-Q2-backblaze/2016-04-09.csv": {
+      "blob": "4430740f99ef36525236a4f86bf6e0da7e0cecd1",
+      "bytes": 16623224
+    },
+    "2016-Q2-backblaze/2016-04-10.csv": {
+      "blob": "19f563d59aa3c4b06e1c72ac59caf0d22bdec2c1",
+      "bytes": 16623825
+    },
+    "2016-Q2-backblaze/2016-04-11.csv": {
+      "blob": "f569551be5606d19c6d2824010b6b21bcdfa0237",
+      "bytes": 16603126
+    },
+    "2016-Q2-backblaze/2016-04-12.csv": {
+      "blob": "a6826c4c6ff9d7ee67c93a669f05d5bdc2563286",
+      "bytes": 16603668
+    },
+    "2016-Q2-backblaze/2016-04-13.csv": {
+      "blob": "311224fbde0e02d563c93d2a10d5e82b33bc9d9b",
+      "bytes": 16602839
+    },
+    "2016-Q2-backblaze/2016-04-14.csv": {
+      "blob": "28ef1bbd06f82f151ba91adf93cf931546bbf7d8",
+      "bytes": 16608301
+    },
+    "2016-Q2-backblaze/2016-04-15.csv": {
+      "blob": "ea1c7c78f9492ef3ef4b499a5be48996f38c1928",
+      "bytes": 16607866
+    },
+    "2016-Q2-backblaze/2016-04-16.csv": {
+      "blob": "2dbcdaa528a15beed42d8f965daccde6b5212917",
+      "bytes": 16618395
+    },
+    "2016-Q2-backblaze/2016-04-17.csv": {
+      "blob": "168b74643d555add89f730f90dedd797a4829390",
+      "bytes": 16619853
+    },
+    "2016-Q2-backblaze/2016-04-18.csv": {
+      "blob": "2b7bf5595e0e02c5b610915fb3966348cf4597d8",
+      "bytes": 16621392
+    },
+    "2016-Q2-backblaze/2016-04-19.csv": {
+      "blob": "496ff907c2987ea4d721a5041ebfc03c95d52b6c",
+      "bytes": 16632635
+    },
+    "2016-Q2-backblaze/2016-04-20.csv": {
+      "blob": "4c04b864069d5df94af8135cae20328e1a158a3a",
+      "bytes": 16619822
+    },
+    "2016-Q2-backblaze/2016-04-21.csv": {
+      "blob": "2e77c154e4b3f3c8a27b566e2b86bf74b3f92671",
+      "bytes": 16618747
+    },
+    "2016-Q2-backblaze/2016-04-22.csv": {
+      "blob": "71252c3b30ad54c14e2a8da50065dcdf63183d9e",
+      "bytes": 16827590
+    },
+    "2016-Q2-backblaze/2016-04-23.csv": {
+      "blob": "5681ba165772392b40365533d753c4492f64e88d",
+      "bytes": 16829730
+    },
+    "2016-Q2-backblaze/2016-04-24.csv": {
+      "blob": "7ed399d3516d52bf79099f99cc2b4dfa42420b69",
+      "bytes": 16830697
+    },
+    "2016-Q2-backblaze/2016-04-25.csv": {
+      "blob": "0ecec73d28fa6fe712306c5459c627fa76652397",
+      "bytes": 16830571
+    },
+    "2016-Q2-backblaze/2016-04-26.csv": {
+      "blob": "17d769d49145b9f499b490fec2927bea5fc25b4e",
+      "bytes": 16832699
+    },
+    "2016-Q2-backblaze/2016-04-27.csv": {
+      "blob": "6f7bdba06e2975685e51f65ebca5101a8a0a1bd9",
+      "bytes": 16822489
+    },
+    "2016-Q2-backblaze/2016-04-28.csv": {
+      "blob": "af195df65812833f3725cb1aedb8c767fe1c2e58",
+      "bytes": 16787302
+    },
+    "2016-Q2-backblaze/2016-04-29.csv": {
+      "blob": "976339ebfdccae66eb8e5a57a82c838c38c89d65",
+      "bytes": 16787451
+    },
+    "2016-Q2-backblaze/2016-04-30.csv": {
+      "blob": "d3930cbc962c54919fc0e0830863cd14d43df934",
+      "bytes": 16797122
+    },
+    "2016-Q2-backblaze/2016-05-01.csv": {
+      "blob": "88fd77a9605969ef7a960b9cd4a7bbe49a887a32",
+      "bytes": 16786596
+    },
+    "2016-Q2-backblaze/2016-05-02.csv": {
+      "blob": "23675ef79b637314ed7d366657ca2f29491b630d",
+      "bytes": 16788988
+    },
+    "2016-Q2-backblaze/2016-05-03.csv": {
+      "blob": "a1d1942081ebb73164a465ed2aa1e59c3f91c51b",
+      "bytes": 17000296
+    },
+    "2016-Q2-backblaze/2016-05-04.csv": {
+      "blob": "edaee2c33de88909dc755ee68e7dbafd94132575",
+      "bytes": 17000722
+    },
+    "2016-Q2-backblaze/2016-05-05.csv": {
+      "blob": "db671ee0676ae066b8b0558cbe8665bb69ff5128",
+      "bytes": 17001257
+    },
+    "2016-Q2-backblaze/2016-05-06.csv": {
+      "blob": "77e9dc9932816082f42137c63a2ca51392b92119",
+      "bytes": 16969693
+    },
+    "2016-Q2-backblaze/2016-05-07.csv": {
+      "blob": "0d1c0d55427b5521c5b89e6d83bb0241bcb84a37",
+      "bytes": 16970145
+    },
+    "2016-Q2-backblaze/2016-05-08.csv": {
+      "blob": "6c28b75c71c9a9a48ea3d2ba32be264c19f0cef7",
+      "bytes": 17002944
+    },
+    "2016-Q2-backblaze/2016-05-09.csv": {
+      "blob": "c13c9e796f67b86fc3c654c144da64b1a503e5bb",
+      "bytes": 17003216
+    },
+    "2016-Q2-backblaze/2016-05-10.csv": {
+      "blob": "a339e9b1de0fecd565c49152116dd5393b516d05",
+      "bytes": 17003423
+    },
+    "2016-Q2-backblaze/2016-05-11.csv": {
+      "blob": "b11d8133ca05c7f601901a114d01f8cadb3b813a",
+      "bytes": 17217059
+    },
+    "2016-Q2-backblaze/2016-05-12.csv": {
+      "blob": "8ced74869627fb378f8e969da288eb90bafeb7c7",
+      "bytes": 17217606
+    },
+    "2016-Q2-backblaze/2016-05-13.csv": {
+      "blob": "1f81c6508c9f3ba830a4c0adfeeff4f539975ede",
+      "bytes": 17217645
+    },
+    "2016-Q2-backblaze/2016-05-14.csv": {
+      "blob": "f1b4277983250a912027ebf50b02dc85ce5aad02",
+      "bytes": 17240099
+    },
+    "2016-Q2-backblaze/2016-05-15.csv": {
+      "blob": "cc369046b6a5af3b128a2190a6692a2a66e08932",
+      "bytes": 17226991
+    },
+    "2016-Q2-backblaze/2016-05-16.csv": {
+      "blob": "4ca10da79123da06f6006ed55858b56c14913ee4",
+      "bytes": 17227960
+    },
+    "2016-Q2-backblaze/2016-05-17.csv": {
+      "blob": "c8f0ecdcd8c0b0034f50495173c8d6d457b216ed",
+      "bytes": 17217594
+    },
+    "2016-Q2-backblaze/2016-05-18.csv": {
+      "blob": "412061118eb9d093d18d0457ab5e276999424722",
+      "bytes": 17217730
+    },
+    "2016-Q2-backblaze/2016-05-19.csv": {
+      "blob": "78576ef3baccf251551f5eabb44c3fe17d69c985",
+      "bytes": 17218330
+    },
+    "2016-Q2-backblaze/2016-05-20.csv": {
+      "blob": "ab49ea1f58fdcea2f903db77e36c1d7e495ec8a6",
+      "bytes": 17196509
+    },
+    "2016-Q2-backblaze/2016-05-21.csv": {
+      "blob": "4367a62d488e4695b77b0c2e48d31c8e49d5e65c",
+      "bytes": 17210587
+    },
+    "2016-Q2-backblaze/2016-05-22.csv": {
+      "blob": "66b5d85a42282e35b16b2c81835fcea59bb325e1",
+      "bytes": 17211244
+    },
+    "2016-Q2-backblaze/2016-05-23.csv": {
+      "blob": "60dce27764f86164c9b6aa08b02b2f6f7ac6dad8",
+      "bytes": 17222161
+    },
+    "2016-Q2-backblaze/2016-05-24.csv": {
+      "blob": "eb869b4ce226d0d201ddfc83bcd92e44ad54e6cf",
+      "bytes": 17176690
+    },
+    "2016-Q2-backblaze/2016-05-25.csv": {
+      "blob": "c4e868f8b75026da97949b55b8b648ae9fbd996c",
+      "bytes": 17176771
+    },
+    "2016-Q2-backblaze/2016-05-26.csv": {
+      "blob": "4a749b86dfb28b02b349b5e990964edbb6eaaca1",
+      "bytes": 17189201
+    },
+    "2016-Q2-backblaze/2016-05-27.csv": {
+      "blob": "a29e180cf7062b9c3d0a3e56c12b9916095ad02f",
+      "bytes": 17176600
+    },
+    "2016-Q2-backblaze/2016-05-28.csv": {
+      "blob": "19da0adfce61e79597df54f7083455821f4b6e80",
+      "bytes": 17165703
+    },
+    "2016-Q2-backblaze/2016-05-29.csv": {
+      "blob": "c3cbdd938b40d3fdf3352015d9174ed69f27672d",
+      "bytes": 17166009
+    },
+    "2016-Q2-backblaze/2016-05-30.csv": {
+      "blob": "4bd341810e5015dbc5e8cb1d95e7ad03ca1e890f",
+      "bytes": 17166290
+    },
+    "2016-Q2-backblaze/2016-05-31.csv": {
+      "blob": "c1a9cddcbf25e361035d54faa4d3b8683f5bf57e",
+      "bytes": 17167714
+    },
+    "2016-Q2-backblaze/2016-06-01.csv": {
+      "blob": "47f8c576dcc0e5ca03db8d09e642cb9d402b0f5e",
+      "bytes": 17416144
+    },
+    "2016-Q2-backblaze/2016-06-02.csv": {
+      "blob": "25d9d9fbcd30be4476dc3fee5ec38d5e5902d1b4",
+      "bytes": 17415400
+    },
+    "2016-Q2-backblaze/2016-06-03.csv": {
+      "blob": "ba3f1db91682ffcafc63bfd8cb68d9aefc8d3370",
+      "bytes": 17287625
+    },
+    "2016-Q2-backblaze/2016-06-04.csv": {
+      "blob": "8cc16f965c1b20c0d989c89946b04b4e9f21a9e2",
+      "bytes": 17309496
+    },
+    "2016-Q2-backblaze/2016-06-05.csv": {
+      "blob": "58a6d88cf79106e9a2e8bddb5f1370c1807e38cc",
+      "bytes": 17288650
+    },
+    "2016-Q2-backblaze/2016-06-06.csv": {
+      "blob": "77c3fd949ef534b8b224dde0fcbf129095071333",
+      "bytes": 17289512
+    },
+    "2016-Q2-backblaze/2016-06-07.csv": {
+      "blob": "b7cae4aa516318335587dde27cb76751e82c7a0e",
+      "bytes": 17289895
+    },
+    "2016-Q2-backblaze/2016-06-08.csv": {
+      "blob": "abcac3184514f8fa847409194b1518f175995cb7",
+      "bytes": 17293558
+    },
+    "2016-Q2-backblaze/2016-06-09.csv": {
+      "blob": "d24ce7136932a23d3cfcdbacd3128cadeee4d0b2",
+      "bytes": 17396781
+    },
+    "2016-Q2-backblaze/2016-06-10.csv": {
+      "blob": "aa2970e9751d84c38c31c462adc3c96ade2330fa",
+      "bytes": 17605054
+    },
+    "2016-Q2-backblaze/2016-06-11.csv": {
+      "blob": "5baa69829cd30824220322991bc76ee794bdf75e",
+      "bytes": 17595590
+    },
+    "2016-Q2-backblaze/2016-06-12.csv": {
+      "blob": "cf191608a663163b73055c38879b70b51b08c872",
+      "bytes": 17573943
+    },
+    "2016-Q2-backblaze/2016-06-13.csv": {
+      "blob": "1cefbde491d011e46dc0365baafa47bfaba61d83",
+      "bytes": 17584906
+    },
+    "2016-Q2-backblaze/2016-06-14.csv": {
+      "blob": "2ef40707bc53604aa014c8d5fbdb32d6c67d5973",
+      "bytes": 17586878
+    },
+    "2016-Q2-backblaze/2016-06-15.csv": {
+      "blob": "b7a2c18d75ba504f1889083ff63d0a1b44d98d4e",
+      "bytes": 17576482
+    },
+    "2016-Q2-backblaze/2016-06-16.csv": {
+      "blob": "1a61a17e6bf6bfba4912ced29cac407dd9e9fc20",
+      "bytes": 17588721
+    },
+    "2016-Q2-backblaze/2016-06-17.csv": {
+      "blob": "5765ff6f6b2bfc619246fb26e9d1043f16a2ebf8",
+      "bytes": 17672899
+    },
+    "2016-Q2-backblaze/2016-06-18.csv": {
+      "blob": "3cb07da69beae883784d270f2cf0c10217f4fe91",
+      "bytes": 17726411
+    },
+    "2016-Q2-backblaze/2016-06-19.csv": {
+      "blob": "b3503b3c102f064091b9fec40c2b1f14553f08f1",
+      "bytes": 17726944
+    },
+    "2016-Q2-backblaze/2016-06-20.csv": {
+      "blob": "003d17716d61f4f9419e9a3217d5143b13de8da0",
+      "bytes": 17727028
+    },
+    "2016-Q2-backblaze/2016-06-21.csv": {
+      "blob": "a03de9ef823eefca05e85c53dc6813ff1633ad72",
+      "bytes": 17727838
+    },
+    "2016-Q2-backblaze/2016-06-22.csv": {
+      "blob": "940afb1c981176d448cd60d6ccc255b6141a4d03",
+      "bytes": 17751869
+    },
+    "2016-Q2-backblaze/2016-06-23.csv": {
+      "blob": "cf2d5aacf46ee24bb9e1aa24002e966d59c19206",
+      "bytes": 17779406
+    },
+    "2016-Q2-backblaze/2016-06-24.csv": {
+      "blob": "2663ce5e73fcb2c4a1c3e35392e9bf29b1a9f215",
+      "bytes": 16257876
+    },
+    "2016-Q2-backblaze/2016-06-25.csv": {
+      "blob": "3b031866ac677097767472cdb19fe61f7561dd3d",
+      "bytes": 16273125
+    },
+    "2016-Q2-backblaze/2016-06-26.csv": {
+      "blob": "b63418703d18b356d4099d5c8bc45efaac6735f8",
+      "bytes": 16261979
+    },
+    "2016-Q2-backblaze/2016-06-27.csv": {
+      "blob": "71818e19af9580c4eaa4b33debe3e70f82bf9cd2",
+      "bytes": 16248861
+    },
+    "2016-Q2-backblaze/2016-06-28.csv": {
+      "blob": "eced419308434d3bf4827756714a38f8353b54e9",
+      "bytes": 16276133
+    },
+    "2016-Q2-backblaze/2016-06-29.csv": {
+      "blob": "1887a72802cd3ff3436262dc57af52996feecad3",
+      "bytes": 18294475
+    },
+    "2016-Q2-backblaze/2016-06-30.csv": {
+      "blob": "6f894b048d7ea515b383453ef92dcebd2e0a1c2f",
+      "bytes": 18295951
+    }
+  },
+  "revision": "f27161c7b5affcb9b9b1678e296a5e6178e3fb64",
+  "source": "amrutha20/backblaze-HDD-dataset-analysis"
+}

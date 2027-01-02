@@ -1,0 +1,101 @@
+{
+  "armed": false,
+  "calibration": "8b17276f7aca819b7a317f6bd3681329a64bc35dc274bd3e50a3d7762a5e72cf",
+  "evaluation": "102f9e0005be60ea409fb5341fef49a32363d91f1781af65287ff158c6ceee94",
+  "format": "nullbench-field-integer/1",
+  "full": {
+    "first_q8": 347,
+    "last_q8": 65280,
+    "max_step_q8": 1,
+    "positions": 262081,
+    "reversals": 0,
+    "worst_product": 9172800
+  },
+  "model": {
+    "anchor": 54107,
+    "compatible_shapes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "format": "nullbench-monotone-loop/1",
+    "guard_milli": 4000,
+    "knee_slot": 24,
+    "shift": 7,
+    "slopes": [
+      35,
+      22
+    ],
+    "training_radius_q8": 508
+  },
+  "native": "6c059a75af9d8e004f4a056cff7f86dde32d0d297fae27d21a4a82e8b926ebf7",
+  "reference": {
+    "misses": [],
+    "settings": 256,
+    "worst_index": 64,
+    "worst_q8": 508
+  },
+  "replay": [
+    {
+      "guard_milli": 0,
+      "misses": [],
+      "settings": 256,
+      "worst_index": 233,
+      "worst_q8": 434
+    },
+    {
+      "guard_milli": 4000,
+      "misses": [],
+      "settings": 256,
+      "worst_index": 233,
+      "worst_q8": 478
+    },
+    {
+      "guard_milli": 9000,
+      "misses": [
+        65,
+        72,
+        208,
+        209,
+        210,
+        230,
+        233
+      ],
+      "settings": 256,
+      "worst_index": 209,
+      "worst_q8": 534
+    },
+    {
+      "guard_milli": 12000,
+      "misses": [
+        0,
+        64,
+        65,
+        66,
+        68,
+        69,
+        70,
+        71,
+        72,
+        85,
+        180,
+        187,
+        189,
+        191,
+        208,
+        209,
+        210,
+        230,
+        233
+      ],
+      "settings": 256,
+      "worst_index": 209,
+      "worst_q8": 586
+    }
+  ]
+}

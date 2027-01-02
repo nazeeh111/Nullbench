@@ -1,0 +1,14 @@
+{
+  "experiment": "reserve",
+  "files": {
+    "bench/field-twin-lock.json": "8ee12590e3e72c652b77562a0476ba2c90511abd53f166cd656db1c6ab0616f2",
+    "docs/FIELD-RESERVE.md": "94ee867e43e606c33edd297c67cd4fa61c44752b2fb76baaebcb9a464a68f3db",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/twin/discovery.json": "e6f05da902ebc4979d801d5693d107b25c0215dd28648f7822c4190ba11bef17",
+    "output/field/twin/verification.json": "38e3824a84a4bd5fd487454b1aaf8a8399e82e0c571abd386878b29887911549",
+    "tools/field_reserve.py": "0dc510962bce956af399b73a4a468298d330cd3e333ca6266411c048d3f9108d",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

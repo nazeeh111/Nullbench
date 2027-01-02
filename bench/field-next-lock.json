@@ -1,0 +1,14 @@
+{
+  "experiment": "next",
+  "files": {
+    "bench/field-contrast-lock.json": "cc309505d68d0480e56645caa0e8c3a1fcdd2e9c738f0d2c128b7282b8e57e82",
+    "docs/FIELD-NEXT.md": "2c70ba08775a8de941cf9c54e037b857df5e04eaebc9cb5c0bf35160995ddced",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/contrast/discovery.json": "bf0c8ed0e31d600402aef037785240dc655669cede8e3f6e18d8f2e4976fb61a",
+    "tools/field_next.py": "e2cf6635428feb1d33a3b96d0cd0af8aa7b791ff4eb4f68fdb610e39abb6083a",
+    "tools/field_rotation.py": "fee9dd8e15c9db74ce6c9bdca1014e7e751ee68a516a65995c5ea2b7cbabc1d7",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

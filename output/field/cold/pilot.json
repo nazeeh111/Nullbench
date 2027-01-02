@@ -1,0 +1,33 @@
+{
+  "format": "nullbench-field-ratio-pilot/1",
+  "plan": {
+    "confirmed": 0,
+    "per_scan_us": [
+      700,
+      1
+    ],
+    "projection": {
+      "axis": "real",
+      "high": 0,
+      "low": 1,
+      "sign": -1
+    },
+    "threshold_ppm": 1252396,
+    "timely": 0,
+    "total_lag": 0,
+    "training_calls": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "ranking": {
+    "0": 2088,
+    "ambiguous": 24
+  }
+}

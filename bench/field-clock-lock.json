@@ -1,0 +1,12 @@
+{
+  "experiment": "clock",
+  "files": {
+    "bench/field-spin-lock.json": "805f965da3fbcfd1db2029d9878d8b8e51dc5a3b21628cc8b1324201e50da163",
+    "docs/FIELD-CLOCK.md": "66f72a56d1788bd2d182f29cba0d547dd7671cb65f31636ed6b78e472691a4a0",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "tools/field_clock.py": "859babafb637ca7ae901673b03f43dc7cdd9a505ce13d1ba39684684b8a1197b",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

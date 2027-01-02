@@ -1,0 +1,87 @@
+{
+  "format": "nullbench-field-mask/1",
+  "observations": [
+    {
+      "capture": "ba6dd277ad4cda5f9b05bf042940c4e07546d3c19da9e747d375c98043e0c24f",
+      "extra": 27,
+      "masked": "61f9efdfb0200b408708653c63265b7284559fe90cfd37a2c6f7df41b765e6b9",
+      "ms": 2408875,
+      "optimistic_uah": 1399973,
+      "sequence": 127
+    },
+    {
+      "capture": "4d1b7d559da9950a47cba2c42936726fb14a98019f9647d0d7da28253c173abe",
+      "extra": 27,
+      "masked": "3bdad4c43d27ad6c20fcc81bc32301fcd570e38a92de3ef8480326713add54de",
+      "ms": 2398578,
+      "optimistic_uah": 1394138,
+      "sequence": 128
+    },
+    {
+      "capture": "6b6fe12f92f88c79abc8a101e1c551b2779ac67831875b2e64c381e23ec08a93",
+      "extra": 27,
+      "masked": "6e6607a0c42038214937544b291eef15e6e8e58a580e633ffeceaca182772f41",
+      "ms": 2389046,
+      "optimistic_uah": 1388602,
+      "sequence": 129
+    }
+  ],
+  "plan": {
+    "armed": false,
+    "available": 251,
+    "basis": "conditional on independently validated fixture, charge state and current ceiling",
+    "before_uah": 1405057,
+    "event_ms": 2408875,
+    "format": "nullbench-discharge-plan/1",
+    "indices": [
+      8,
+      17,
+      48,
+      51,
+      59,
+      62,
+      65,
+      74,
+      82,
+      99,
+      112,
+      122,
+      127,
+      141,
+      149,
+      158,
+      179,
+      183,
+      188,
+      195,
+      197,
+      205,
+      212,
+      218,
+      227,
+      241,
+      253
+    ],
+    "minimum": 27,
+    "minimum_proved": true,
+    "nominal_a": 2,
+    "one_fewer_uah": 1400160,
+    "paid": 27,
+    "prior": null,
+    "pulse_end": 6,
+    "required_mah": 1400,
+    "scope": "one sampled trace",
+    "settings": {
+      "clock_ppm": 500,
+      "current_ua": 20000,
+      "endpoint_uv": 2700000,
+      "limit_mah": 1400,
+      "nominal_a": 2,
+      "voltage_uv": 5000
+    },
+    "source_sha256": "ba6dd277ad4cda5f9b05bf042940c4e07546d3c19da9e747d375c98043e0c24f",
+    "status": "conditional-shortfall",
+    "terminal_uv": 2689238,
+    "upper_uah": 1399973
+  }
+}

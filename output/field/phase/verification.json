@@ -1,0 +1,2135 @@
+{
+  "discovery": "8f2145f8746f5667f16f0f1f3ae071cb0fe44f4cf2b5dcf6a38b9706daca3615",
+  "format": "nullbench-relative-phase/1",
+  "lock": "fa27ba9f91483e4d25908dc56c89b9b8b64bd311fe6b482caac88e3bfe8a8943",
+  "table": {
+    "census": {
+      "ambiguous": 1,
+      "excluded": 398,
+      "forced": 1
+    },
+    "conditional_steps": 0,
+    "exceptions": [
+      {
+        "adjusted": [
+          0,
+          0,
+          61,
+          0
+        ],
+        "admissible": 3927,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -23853
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23926
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23939,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 49807,
+        "status": "full",
+        "steady": 6,
+        "stop": 50462,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          22,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            23987
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23939
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23978,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 53083,
+        "status": "full",
+        "steady": 6,
+        "stop": 53739,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          34,
+          0
+        ],
+        "admissible": 3998,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            23997
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            23987
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23966,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 53739,
+        "status": "full",
+        "steady": 6,
+        "stop": 54394,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          22,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -23938
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            23971
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23978,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 57015,
+        "status": "full",
+        "steady": 6,
+        "stop": 57671,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          34,
+          0
+        ],
+        "admissible": 3924,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -23923
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23918
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23966,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 57671,
+        "status": "full",
+        "steady": 6,
+        "stop": 58326,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          16,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -23949
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            23994
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23984,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 60948,
+        "status": "full",
+        "steady": 6,
+        "stop": 61603,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          39,
+          0
+        ],
+        "admissible": 3979,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -23978
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23815
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23961,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 61603,
+        "status": "full",
+        "steady": 6,
+        "stop": 62258,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          44,
+          0
+        ],
+        "admissible": 3949,
+        "channel": 12,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -23874
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23948
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -23956,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 62914,
+        "status": "full",
+        "steady": 6,
+        "stop": 63569,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          56,
+          0,
+          0
+        ],
+        "admissible": 3819,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23726,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23818
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -23944,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 52428,
+        "status": "full",
+        "steady": 6,
+        "stop": 53083,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          54,
+          0,
+          0
+        ],
+        "admissible": 3919,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23798,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            23918
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -23946,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 53083,
+        "status": "full",
+        "steady": 6,
+        "stop": 53739,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          25,
+          0,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23965,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23933
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -23975,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 55705,
+        "status": "full",
+        "steady": 6,
+        "stop": 56360,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          155,
+          0,
+          0
+        ],
+        "admissible": 3909,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23657,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23908
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -23845,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 57015,
+        "status": "full",
+        "steady": 6,
+        "stop": 57671,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          59,
+          0,
+          0
+        ],
+        "admissible": 3913,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23912,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23887
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -23941,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 58982,
+        "status": "full",
+        "steady": 6,
+        "stop": 59637,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          43,
+          0,
+          0
+        ],
+        "admissible": 3887,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23768,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23886
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -23957,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 60292,
+        "status": "full",
+        "steady": 6,
+        "stop": 60948,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3928,
+        "channel": 10,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23927,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -23849
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 61603,
+        "status": "full",
+        "steady": 6,
+        "stop": 62258,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          -12001,
+          -13000,
+          -13000,
+          -12157
+        ],
+        "admissible": 4001,
+        "channel": 8,
+        "conditional_step": true,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23996,
+            -24000
+          ],
+          [
+            -24000,
+            -23965
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          11999,
+          11000,
+          11000,
+          11843
+        ],
+        "origin": -24000,
+        "start": 655,
+        "status": "full",
+        "steady": 6,
+        "stop": 1311,
+        "support": 4001,
+        "uncorrected": "shared",
+        "verdict": "forced"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3989,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23622,
+            -24000
+          ],
+          [
+            -24000,
+            23988
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 50462,
+        "status": "full",
+        "steady": 6,
+        "stop": 51117,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3989,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23948,
+            -24000
+          ],
+          [
+            -24000,
+            -23988
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 53083,
+        "status": "full",
+        "steady": 6,
+        "stop": 53739,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3921,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23647,
+            -24000
+          ],
+          [
+            -24000,
+            23920
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 55049,
+        "status": "full",
+        "steady": 6,
+        "stop": 55705,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3973,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23956,
+            -24000
+          ],
+          [
+            -24000,
+            -23972
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 55705,
+        "status": "full",
+        "steady": 6,
+        "stop": 56360,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3992,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23875,
+            -24000
+          ],
+          [
+            -24000,
+            -23991
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 57015,
+        "status": "full",
+        "steady": 6,
+        "stop": 57671,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23884,
+            -24000
+          ],
+          [
+            -24000,
+            -23994
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 57671,
+        "status": "full",
+        "steady": 6,
+        "stop": 58326,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3988,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23828,
+            -24000
+          ],
+          [
+            -24000,
+            -23987
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 58326,
+        "status": "full",
+        "steady": 6,
+        "stop": 58982,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3942,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23853,
+            -24000
+          ],
+          [
+            -24000,
+            23941
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 58982,
+        "status": "full",
+        "steady": 6,
+        "stop": 59637,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3994,
+        "channel": 8,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23960,
+            -24000
+          ],
+          [
+            -24000,
+            -23993
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 63569,
+        "status": "full",
+        "steady": 6,
+        "stop": 64224,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          8183,
+          9000,
+          9000,
+          8000
+        ],
+        "admissible": 3993,
+        "channel": 6,
+        "conditional_step": true,
+        "controls": [
+          [
+            0,
+            0
+          ],
+          [
+            107,
+            0
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "motion": [
+          8183,
+          9000,
+          9000,
+          8000
+        ],
+        "origin": 0,
+        "start": 655,
+        "status": "full",
+        "steady": 6,
+        "stop": 1311,
+        "support": 1993,
+        "uncorrected": "local",
+        "verdict": "ambiguous"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3995,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23994,
+            -24000
+          ],
+          [
+            -24000,
+            -23921
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 54394,
+        "status": "full",
+        "steady": 6,
+        "stop": 55049,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3986,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23852,
+            -24000
+          ],
+          [
+            -24000,
+            23985
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 55705,
+        "status": "full",
+        "steady": 6,
+        "stop": 56360,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3980,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23979,
+            -24000
+          ],
+          [
+            -24000,
+            23923
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 58982,
+        "status": "full",
+        "steady": 6,
+        "stop": 59637,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3999,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23998,
+            -24000
+          ],
+          [
+            -24000,
+            23994
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 60948,
+        "status": "full",
+        "steady": 6,
+        "stop": 61603,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 3983,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23928,
+            -24000
+          ],
+          [
+            -24000,
+            23982
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 62258,
+        "status": "full",
+        "steady": 6,
+        "stop": 62914,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            23949,
+            -24000
+          ],
+          [
+            -24000,
+            -23911
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 63569,
+        "status": "full",
+        "steady": 6,
+        "stop": 64224,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "admissible": 4001,
+        "channel": 6,
+        "conditional_step": false,
+        "controls": [
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -23930,
+            -24000
+          ],
+          [
+            -24000,
+            23886
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ],
+          [
+            -24000,
+            -24000
+          ]
+        ],
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "start": 64880,
+        "status": "full",
+        "steady": 6,
+        "stop": 65535,
+        "support": 0,
+        "uncorrected": "shared",
+        "verdict": "excluded"
+      }
+    ],
+    "focus": {
+      "adjusted": [
+        -12001,
+        -13000,
+        -13000,
+        -12157
+      ],
+      "admissible": 4001,
+      "channel": 8,
+      "conditional_step": true,
+      "controls": [
+        [
+          -24000,
+          -24000
+        ],
+        [
+          23996,
+          -24000
+        ],
+        [
+          -24000,
+          -23965
+        ],
+        [
+          -24000,
+          -24000
+        ],
+        [
+          -24000,
+          -24000
+        ],
+        [
+          -24000,
+          -24000
+        ]
+      ],
+      "motion": [
+        11999,
+        11000,
+        11000,
+        11843
+      ],
+      "origin": -24000,
+      "start": 655,
+      "status": "full",
+      "steady": 6,
+      "stop": 1311,
+      "support": 4001,
+      "uncorrected": "shared",
+      "verdict": "forced"
+    },
+    "full": 400,
+    "missing_controls": 6,
+    "observation_digest": "16902111b3df715061eb8a79462318b7077fdd7ae3a3e1fa0febbf40099ece9e",
+    "origin_outside": 0,
+    "primary_unresolved": 6,
+    "repeats": [
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origin": 0,
+        "run": 0,
+        "start": 0,
+        "status": "missing-controls",
+        "stop": 655
+      },
+      {
+        "adjusted": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          -24000,
+          23000,
+          23000,
+          -24000
+        ],
+        "origin": -24000,
+        "run": 0,
+        "start": 655,
+        "status": "missing-controls",
+        "stop": 1311
+      },
+      {
+        "adjusted": [
+          -1000,
+          0,
+          0,
+          -436
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          23000,
+          -24000,
+          -24000,
+          23564
+        ],
+        "origin": -24000,
+        "run": 0,
+        "start": 1311,
+        "status": "missing-controls",
+        "stop": 1966
+      },
+      {
+        "adjusted": [
+          -1000,
+          0,
+          0,
+          -436
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          -1000,
+          0,
+          0,
+          -436
+        ],
+        "origin": 0,
+        "run": 0,
+        "start": 1311,
+        "status": "missing-controls",
+        "stop": 1966
+      },
+      {
+        "adjusted": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "origin": 0,
+        "run": 0,
+        "start": 655,
+        "status": "missing-controls",
+        "stop": 1311
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "run": 0,
+        "start": 0,
+        "status": "missing-controls",
+        "stop": 655
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origin": 0,
+        "run": 1,
+        "start": 0,
+        "status": "missing-controls",
+        "stop": 655
+      },
+      {
+        "adjusted": [
+          -1,
+          -1000,
+          -1000,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          23999,
+          23000,
+          23000,
+          -24000
+        ],
+        "origin": -24000,
+        "run": 1,
+        "start": 655,
+        "status": "missing-controls",
+        "stop": 1311
+      },
+      {
+        "adjusted": [
+          -999,
+          0,
+          0,
+          -257
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          -999,
+          0,
+          0,
+          -257
+        ],
+        "origin": 0,
+        "run": 1,
+        "start": 1311,
+        "status": "missing-controls",
+        "stop": 1966
+      },
+      {
+        "adjusted": [
+          -1000,
+          0,
+          0,
+          -257
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          -1000,
+          0,
+          0,
+          -257
+        ],
+        "origin": 0,
+        "run": 1,
+        "start": 1311,
+        "status": "missing-controls",
+        "stop": 1966
+      },
+      {
+        "adjusted": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "origin": 0,
+        "run": 1,
+        "start": 655,
+        "status": "missing-controls",
+        "stop": 1311
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origin": 0,
+        "run": 1,
+        "start": 0,
+        "status": "missing-controls",
+        "stop": 655
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origin": 0,
+        "run": 2,
+        "start": 0,
+        "status": "missing-controls",
+        "stop": 655
+      },
+      {
+        "adjusted": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          -24000,
+          23000,
+          23000,
+          -24000
+        ],
+        "origin": -24000,
+        "run": 2,
+        "start": 655,
+        "status": "missing-controls",
+        "stop": 1311
+      },
+      {
+        "adjusted": [
+          -1000,
+          0,
+          0,
+          -453
+        ],
+        "conditional_step": false,
+        "direction": "up",
+        "motion": [
+          -1000,
+          0,
+          0,
+          -453
+        ],
+        "origin": 0,
+        "run": 2,
+        "start": 1311,
+        "status": "missing-controls",
+        "stop": 1966
+      },
+      {
+        "adjusted": [
+          -1000,
+          0,
+          0,
+          -453
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          -1000,
+          0,
+          0,
+          -453
+        ],
+        "origin": 0,
+        "run": 2,
+        "start": 1311,
+        "status": "missing-controls",
+        "stop": 1966
+      },
+      {
+        "adjusted": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          0,
+          -1000,
+          -1000,
+          0
+        ],
+        "origin": 0,
+        "run": 2,
+        "start": 655,
+        "status": "missing-controls",
+        "stop": 1311
+      },
+      {
+        "adjusted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "conditional_step": false,
+        "direction": "down",
+        "motion": [
+          -24000,
+          -24000,
+          -24000,
+          -24000
+        ],
+        "origin": -24000,
+        "run": 2,
+        "start": 0,
+        "status": "missing-controls",
+        "stop": 655
+      }
+    ],
+    "verified_lane_records": 3274
+  }
+}

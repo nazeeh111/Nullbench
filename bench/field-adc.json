@@ -1,0 +1,30 @@
+{
+  "c3": {
+    "files": {
+      "data/20261030_sweep291_points.csv": {
+        "blob": "0ef3b7f40b3a8899a912163c7f1a8620f0d4e688",
+        "bytes": 18364
+      },
+      "data/20261030_sweep33_100nF_points.csv": {
+        "blob": "e9d3548c039fb2dfe49278f785eeea2ad9eba9eb",
+        "bytes": 2219
+      }
+    },
+    "revision": "6fe0cb057c7522e654fb93713b778c72bfc95a06",
+    "source": "Cube-Line/ESP32C3_ADC_Linearity"
+  },
+  "loop": {
+    "files": {
+      "data/sweep_cal.csv": {
+        "blob": "4ff2e01f37342ca8e278fc4f11bd2c68014e2e76",
+        "bytes": 8190
+      },
+      "data/sweep_eval.csv": {
+        "blob": "7a7253d622bef50462e3d52de9169ac0fda9c1ac",
+        "bytes": 10414
+      }
+    },
+    "revision": "030f00a3c2ba06c1c36849769acab2da632f12c4",
+    "source": "GuyBenda3/esp32-adc-characterization"
+  }
+}

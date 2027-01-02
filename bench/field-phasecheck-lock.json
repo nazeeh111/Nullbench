@@ -1,0 +1,13 @@
+{
+  "experiment": "phasecheck",
+  "files": {
+    "bench/field-phase-lock.json": "5d5edc93a85c7215c64bc14609e45cf0f9a35b98d5d375a0a92338ffc930127f",
+    "docs/FIELD-PHASECHECK.md": "e33e3d9b002857a23f3a470d6d0a27358ac0b8677542eb64e0376a2390c12673",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/phase/discovery.json": "fcaef6bd7a7c082b22a95799ebf46675007511bdd429bf1a0b3d79d4f6a25d7c",
+    "tools/field_phasecheck.py": "e71289a25e770c30d7f498d0ded34f46f5abba0531f07d852781cb99a3cbd2f0",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

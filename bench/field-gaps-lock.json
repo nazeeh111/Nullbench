@@ -1,0 +1,13 @@
+{
+  "experiment": "gaps",
+  "files": {
+    "bench/field-clock-lock.json": "976943b39acd8c76496ea66382245bb300414d67dfc05fff8d6e7b2355ebfb2b",
+    "docs/FIELD-GAPS.md": "14fedc7bb66c4410da8726520818406f258bccc040373afeb693f42c41b4136a",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "output/field/pader/discovery.json": "4d3fa7c6ec9b98bd59f07b6514cbe6e1034ab7721a918b256590f136fbeace46",
+    "tools/field_gaps.py": "bbcf94feeaf6586334f0a956abfcfe0dd0ec7627ca9c0b649f952eb24ef03777",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

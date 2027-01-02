@@ -1,0 +1,370 @@
+{
+  "distinct_signals": 857,
+  "engine": "370 live strings, 47616 single flips, 216 ordered triples",
+  "format": "nullbench-return-native/1",
+  "initial": {
+    "booked": {
+      "10": "high",
+      "11": "switching",
+      "12": "high",
+      "13": "switching",
+      "14": "switching",
+      "15": "switching",
+      "8": "switching",
+      "9": "switching"
+    },
+    "census": {
+      "10": {
+        "high": 404,
+        "low": 0,
+        "switching": 0
+      },
+      "11": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "12": {
+        "high": 404,
+        "low": 0,
+        "switching": 0
+      },
+      "13": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "14": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "15": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "8": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "9": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      }
+    },
+    "insufficient_distance": 0,
+    "min_distance": 5,
+    "starts": 13222112,
+    "unresolved": 0
+  },
+  "intervention": {
+    "armed": false,
+    "changes_to_constant": [],
+    "changes_to_switching": [
+      "10",
+      "12"
+    ],
+    "consistent_with_recovery": true,
+    "first": {
+      "armed": false,
+      "assumptions": [
+        "qualified routing and stimulus",
+        "live runs of 19 through 29 samples",
+        "at most one erased byte and one flipped bit per lane"
+      ],
+      "disposition": "inspect",
+      "format": "nullbench-returns/1",
+      "incompatible": [],
+      "limits": "activity check only, review timing separately",
+      "loss": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": "05bf71a5e9fca69d0469ebe45478ae63f74d8c94491ea908389b9f85c98011ea",
+      "returns": {
+        "10": "high",
+        "11": "switching",
+        "12": "high",
+        "13": "switching",
+        "14": "switching",
+        "15": "switching",
+        "8": "switching",
+        "9": "switching"
+      },
+      "source": "0cb4ed51ed2a19e006b77ebbbcae9ace415d3ab621292f8209701c0e42c128b0"
+    },
+    "format": "nullbench-return-comparison/1",
+    "receipts": [
+      "36a40e76cf6b5c79decb4add8e157d4394ca2b9275f41c41c85bf36c453dfca2",
+      "c82ac5da0bb343c65d5831649f14687bc04e419f2e198ee9292fdb50fd92faa3"
+    ],
+    "repeat": {
+      "armed": false,
+      "assumptions": [
+        "qualified routing and stimulus",
+        "live runs of 19 through 29 samples",
+        "at most one erased byte and one flipped bit per lane"
+      ],
+      "disposition": "activity-only",
+      "format": "nullbench-returns/1",
+      "incompatible": [],
+      "limits": "activity check only, review timing separately",
+      "loss": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": "05bf71a5e9fca69d0469ebe45478ae63f74d8c94491ea908389b9f85c98011ea",
+      "returns": {
+        "10": "switching",
+        "11": "switching",
+        "12": "switching",
+        "13": "switching",
+        "14": "switching",
+        "15": "switching",
+        "8": "switching",
+        "9": "switching"
+      },
+      "source": "57190acb51c1c53b2e41ba0578d5b030191fadb308b6622e861ea5856daea779"
+    },
+    "scope": "one pair, check acquisition identity and trial conditions independently",
+    "switching_controls": [
+      "8",
+      "9",
+      "11",
+      "13",
+      "14",
+      "15"
+    ]
+  },
+  "original_repeat": {
+    "armed": false,
+    "changes_to_constant": [
+      "9"
+    ],
+    "changes_to_switching": [],
+    "consistent_with_recovery": false,
+    "first": {
+      "armed": false,
+      "assumptions": [
+        "qualified routing and stimulus",
+        "live runs of 19 through 29 samples",
+        "at most one erased byte and one flipped bit per lane"
+      ],
+      "disposition": "inspect",
+      "format": "nullbench-returns/1",
+      "incompatible": [],
+      "limits": "activity check only, review timing separately",
+      "loss": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": "05bf71a5e9fca69d0469ebe45478ae63f74d8c94491ea908389b9f85c98011ea",
+      "returns": {
+        "10": "high",
+        "11": "switching",
+        "12": "high",
+        "13": "switching",
+        "14": "switching",
+        "15": "switching",
+        "8": "switching",
+        "9": "switching"
+      },
+      "source": "0cb4ed51ed2a19e006b77ebbbcae9ace415d3ab621292f8209701c0e42c128b0"
+    },
+    "format": "nullbench-return-comparison/1",
+    "receipts": [
+      "36a40e76cf6b5c79decb4add8e157d4394ca2b9275f41c41c85bf36c453dfca2",
+      "b30f50ddf07d1850b58f58f3bfddfc6ce55f49d267d827324fe517669b6385a1"
+    ],
+    "repeat": {
+      "armed": false,
+      "assumptions": [
+        "qualified routing and stimulus",
+        "live runs of 19 through 29 samples",
+        "at most one erased byte and one flipped bit per lane"
+      ],
+      "disposition": "inspect",
+      "format": "nullbench-returns/1",
+      "incompatible": [],
+      "limits": "activity check only, review timing separately",
+      "loss": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": "05bf71a5e9fca69d0469ebe45478ae63f74d8c94491ea908389b9f85c98011ea",
+      "returns": {
+        "10": "high",
+        "11": "switching",
+        "12": "high",
+        "13": "switching",
+        "14": "switching",
+        "15": "switching",
+        "8": "switching",
+        "9": "low"
+      },
+      "source": "89194180e40e854779fbaf89b1bc5ffc1df3c4727cc0b5363c727f216410f96a"
+    },
+    "scope": "one pair, check acquisition identity and trial conditions independently",
+    "switching_controls": [
+      "8",
+      "11",
+      "13",
+      "14",
+      "15"
+    ]
+  },
+  "packets": 888,
+  "repaired": {
+    "booked": {
+      "10": "switching",
+      "11": "switching",
+      "12": "switching",
+      "13": "switching",
+      "14": "switching",
+      "15": "switching",
+      "8": "switching",
+      "9": "switching"
+    },
+    "census": {
+      "10": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "11": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "12": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "13": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "14": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "15": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "8": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      },
+      "9": {
+        "high": 0,
+        "low": 0,
+        "switching": 404
+      }
+    },
+    "insufficient_distance": 0,
+    "min_distance": 5,
+    "starts": 13222112,
+    "unresolved": 0
+  },
+  "signals_per_scan": [
+    404,
+    49,
+    404
+  ],
+  "sources": {
+    "instruments/field_gate.cpp": "fe0e1893926c452cd876a09f9442a409b9b85932fda6d1f4dd80e3d41cc92d56",
+    "tests/field-gate.cpp": "0bd35f512d5eabc5c0f8a3f1001a8c932fc076c4a6833237b1cf86e0531e506f",
+    "tools/field_gate.py": "2dc12224f0058df9cc86811709259909a744b7ee35380aedce4425b6b0dde071"
+  },
+  "supplementary": {
+    "booked": {
+      "10": "high",
+      "11": "switching",
+      "12": "high",
+      "13": "switching",
+      "14": "switching",
+      "15": "switching",
+      "8": "switching",
+      "9": "low"
+    },
+    "census": {
+      "10": {
+        "high": 80,
+        "low": 0,
+        "switching": 0
+      },
+      "11": {
+        "high": 0,
+        "low": 0,
+        "switching": 80
+      },
+      "12": {
+        "high": 80,
+        "low": 0,
+        "switching": 0
+      },
+      "13": {
+        "high": 0,
+        "low": 0,
+        "switching": 80
+      },
+      "14": {
+        "high": 0,
+        "low": 0,
+        "switching": 80
+      },
+      "15": {
+        "high": 0,
+        "low": 0,
+        "switching": 80
+      },
+      "8": {
+        "high": 0,
+        "low": 0,
+        "switching": 80
+      },
+      "9": {
+        "high": 0,
+        "low": 80,
+        "switching": 0
+      }
+    },
+    "insufficient_distance": 0,
+    "min_distance": 5,
+    "starts": 2618240,
+    "unresolved": 0
+  }
+}

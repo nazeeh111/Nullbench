@@ -24,3 +24,12 @@ dist/
 *.s[1-9]p
 *.S[1-9]P
 *.vna
+
+*.mat
+*.mpt
+**/cleaned_dataset/
+**/raw-data/
+*.capture.csv
+*drive-archive*/
+raw-and-procedures.tar.gz
+**/evidence-four-cfd-*/

@@ -1,0 +1,217 @@
+{
+  "channels": {
+    "10": {
+      "additional": 0,
+      "bytes": 3232,
+      "first": {
+        "action": "review",
+        "bytes": 64,
+        "extra": 0,
+        "follow": null,
+        "inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "outcomes": {
+        "review": 48
+      },
+      "rotations": "81c80e9b1aebb1be701e54cb251a9d8d5be87714f4605acc0ff2a24869e5dc0a"
+    },
+    "12": {
+      "additional": 0,
+      "bytes": 3072,
+      "first": {
+        "action": "review",
+        "bytes": 64,
+        "extra": 0,
+        "follow": null,
+        "inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "outcomes": {
+        "review": 48
+      },
+      "rotations": "3b5a89313de53150970365c27198c1734189f7c23159afe2b1b60a02498e4cf3"
+    },
+    "6": {
+      "additional": 48,
+      "bytes": 4608,
+      "first": {
+        "action": "hold",
+        "bytes": 96,
+        "extra": 1,
+        "follow": {
+          "decision": {
+            "references": 6,
+            "required": 5,
+            "result": [
+              {
+                "closest": [
+                  -9,
+                  -3
+                ],
+                "furthest": [
+                  -13,
+                  3
+                ],
+                "lane": 14,
+                "maximum": 16,
+                "minimum": 6,
+                "status": "moves"
+              },
+              {
+                "closest": [
+                  -9,
+                  -3
+                ],
+                "furthest": [
+                  -11,
+                  3
+                ],
+                "lane": 15,
+                "maximum": 14,
+                "minimum": 6,
+                "status": "moves"
+              }
+            ],
+            "settled": true,
+            "shifts": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "unresolved_controls": [],
+            "unsupported": []
+          },
+          "plans": [
+            {
+              "lane": 15,
+              "proof": {
+                "cheaper": [
+                  {
+                    "cost": 0,
+                    "digest": "2902d85522ec0870671903437797874063096ae85bed401a5f4645ebac6d149d",
+                    "example": {
+                      "offsets": [],
+                      "remaining": [
+                        0,
+                        0
+                      ],
+                      "required": 1,
+                      "rises": [
+                        5,
+                        6
+                      ],
+                      "separation": 0,
+                      "widths": [
+                        28,
+                        26
+                      ]
+                    },
+                    "excluded": 1
+                  },
+                  {
+                    "cost": 1,
+                    "digest": "bdc9f563e64e9fe6ab05bf58f02a8a24e7fd50f87a2b7c500d25c808c186b624",
+                    "example": {
+                      "offsets": [
+                        6
+                      ],
+                      "remaining": [
+                        0,
+                        0
+                      ],
+                      "required": 1,
+                      "rises": [
+                        5,
+                        6
+                      ],
+                      "separation": 0,
+                      "widths": [
+                        28,
+                        26
+                      ]
+                    },
+                    "excluded": 6
+                  },
+                  {
+                    "cost": 2,
+                    "digest": "a0df6f3e3c1425e334e0fd9a68b23cdc221b1dc30a1d117f71da7c7518d06e2d",
+                    "example": {
+                      "offsets": [
+                        6,
+                        12
+                      ],
+                      "remaining": [
+                        0,
+                        1
+                      ],
+                      "required": 2,
+                      "rises": [
+                        5,
+                        6
+                      ],
+                      "separation": 1,
+                      "widths": [
+                        28,
+                        27
+                      ]
+                    },
+                    "excluded": 21
+                  }
+                ],
+                "cost": 3,
+                "hypotheses": 5,
+                "loss_left": 1,
+                "offsets": [
+                  6,
+                  12,
+                  18
+                ],
+                "rises": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "setting": 0
+            }
+          ],
+          "queries": [
+            {
+              "erased": false,
+              "lane": 15,
+              "offset": 6,
+              "setting": 0
+            }
+          ],
+          "status": "resolved"
+        },
+        "inputs": "f641ca569674c0d268ab79830cbac388cf7a19a1e5e2f7aa05f0587ea5e8a37c"
+      },
+      "outcomes": {
+        "resolved": 48
+      },
+      "rotations": "45b8a4a86202daead09c535ff136bf8433c3fa23fb7f893b013a24d85e1bee21"
+    },
+    "8": {
+      "additional": 0,
+      "bytes": 3312,
+      "first": {
+        "action": "review",
+        "bytes": 64,
+        "extra": 0,
+        "follow": null,
+        "inputs": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "outcomes": {
+        "review": 48
+      },
+      "rotations": "c7185874a92691f0aba996ba4ff5f09b7ceaebb87e608ae141ed9dd4185e7d13"
+    }
+  },
+  "format": "nullbench-return-extension/1",
+  "lock": "6da0bbd0e0f7a2e48a0b5c9520b07451f95b712e4945d32875fe2a0135452fe9",
+  "original": "4e84671f88373db5d18961675c9e165ce4d71fe0438bdcfb0b3e71bb552b6e46"
+}

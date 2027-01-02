@@ -1,6 +1,46 @@
 # Nullbench
 
-**Find the test that a passing circuit still needs.** Nullbench searches for acceptance gaps, chooses a measurement, explains what it rules out and saves a regression for later builds.
+**Find the test a passing design still needs.** Nullbench searches for acceptance gaps in analog hardware, prices an experiment, checks it against a separate measurement and saves the new test for later builds.
+
+## Fieldcheck · measured hardware
+
+**12,800 timing events arrived correctly. Two returns never switched.** A separate 32-byte check identified both paths in a [recorded electronics bench](docs/FIELD-SOURCES.md#timing-bench). After the fixture owner reported repairing two shorts, the same check found activity on all eight paths. A third silent return in a different scan challenged the prediction. It was intentionally disabled.
+
+A second question took **one more byte**. On a different, already active return, the first 96 bytes allowed both five and fifteen samples of motion. The next byte ruled out the smaller change under exact pulse repetition. One sample of jitter reopens the question. [Read the two competing explanations and the repair evidence](docs/FIELD-RESEARCH.md).
+
+### An analog link that passes at both ends
+
+A board sends commands through an analog output and reads them back. A correction fitted to the two endpoints passes both on a different sweep. It misses **246 of 256 commands** across the range.
+
+Nullbench chose two more commands, **120 and 238**, before reading the second sweep. Together with the endpoints, they rule out every gain-and-offset correction within the study limit, even if any one measurement is discarded. A two-segment correction designed on the first sweep then passed all 256 settings in the second. A later integer implementation also passed and has no reversals across 262,081 possible input sums.
+
+![The second sweep shows a large interior error under the endpoint trim. The integer decoder stays inside the two-command band.](docs/field-link.svg)
+
+These are [recorded ESP32 measurements](https://github.com/GuyBenda3/esp32-adc-characterization/tree/030f00a3c2ba06c1c36849769acab2da632f12c4). The endpoint screen and two-command application limit are benchmark choices. The result covers the output and input together. It identifies no vendor defect. [See the assumptions, failures and independent checks](docs/FIELD-RESULTS.md).
+
+### Try the experiment
+
+From a checkout, with Python 3.10 or later and no packages, run
+
+~~~sh
+python3 -m tools.fieldcheck
+~~~
+
+Open **build/fieldcheck/Fieldcheck.html**. Choose **Gate returns** to buy the 97th byte. In **Analog link**, discard a measurement, try the integer repair and raise the uncertainty. At ±9 counts the repair starts missing commands. The page runs offline.
+
+| Goal | Start here |
+| --- | --- |
+| Compile the shortest fixed byte test for a different clock | [Price proofs and counterexamples](docs/FIELD-SCHEDULE.md) |
+| Recheck the repair and the timing anomaly | [Bench replay](docs/FIELD-REPLAY.md#reproduce-the-intervention) |
+| Replay the real converter sweeps from the four pinned CSVs | [Reproduction guide](docs/FIELD-REPLAY.md#smallest-physical-replay) |
+| Fit a new board, import a cell or use the native reader | [Passive measurement workflow](docs/FIELD-BENCH.md) |
+| Check the mathematical guarantees and cost units | [Minimal tests and repairs](docs/FIELD-METHOD.md) |
+| Ask an agent to choose two settings or monitor 15 cell histories | [Agent interface, budgets and baselines](docs/FIELD-AGENT.md) |
+| Inspect all results, including the misses | [Results](docs/FIELD-RESULTS.md) · [Sources and licenses](docs/FIELD-SOURCES.md) |
+
+The same lab follows repeated capacity shortfalls on **18 of 21** previously unopened NASA cells and confirms the documented surface on **three of four** naturally damaged Paderborn bearings after a speed change. A second collection included [one further naturally damaged bearing that the method missed](docs/FIELD-RESULTS.md#four-additional-units). The [charge audit](docs/FIELD-RESULTS.md#charge-completion) narrows the cell result when both current channels must independently show the charge endpoint. The [transfer study](docs/FIELD-RESULTS.md#three-cincinnati-runs) includes two missed bearing diagnoses. All studies use existing physical recordings. No equipment was operated for this release.
+
+## Nullbench Loadline
 
 A receiver needs to suppress an unwanted signal to **1% of the desired amplitude**. It passes at 1,200 and 1,800 MHz. Nullbench Loadline chose **1,512 MHz** using a manufacturer's measured network. In a separate NanoVNA recording, the unwanted amplitude at that frequency was **at least 2.8797%** under the stated error allowance. The three readings rule out every fixed balance adjustment.
 

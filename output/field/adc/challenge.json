@@ -1,0 +1,227 @@
+{
+  "armed": false,
+  "format": "nullbench-field-challenge/1",
+  "grid": true,
+  "reports": {
+    "c3": {
+      "answer": {
+        "action": {
+          "add": [
+            88,
+            214
+          ]
+        },
+        "held": {
+          "floor": 6034,
+          "status": "decisive"
+        },
+        "outcome": "decisive",
+        "pilot": {
+          "floor": 7734,
+          "status": "decisive"
+        },
+        "proposal": [
+          8,
+          96,
+          222,
+          237
+        ],
+        "repeat": [
+          30,
+          24,
+          9,
+          7
+        ]
+      },
+      "controls": {
+        "largest": {
+          "action": {
+            "add": [
+              181,
+              190
+            ]
+          },
+          "held": {
+            "floor": 0,
+            "status": "fits-after-loss"
+          },
+          "outcome": "unsupported",
+          "pilot": {
+            "floor": 0,
+            "status": "fits-after-loss"
+          },
+          "proposal": [
+            8,
+            189,
+            198,
+            237
+          ],
+          "repeat": [
+            30,
+            12,
+            11,
+            7
+          ]
+        },
+        "spacing": {
+          "action": {
+            "add": [
+              76,
+              153
+            ]
+          },
+          "held": {
+            "floor": 3143,
+            "status": "fits-after-loss"
+          },
+          "outcome": "unsupported",
+          "pilot": {
+            "floor": 2640,
+            "status": "fits-after-loss"
+          },
+          "proposal": [
+            8,
+            84,
+            160,
+            237
+          ],
+          "repeat": [
+            30,
+            25,
+            15,
+            7
+          ]
+        }
+      },
+      "population": {
+        "counts": {
+          "admissible": 1106,
+          "pairs": 25878,
+          "repeat_decisive": 592,
+          "repeat_fits-after-loss": 514,
+          "repeat_only": 510
+        },
+        "hindsight_add": [
+          65,
+          207
+        ],
+        "hindsight_maximum_floor": 6353
+      },
+      "question": "a925639bdbd34879a81889f0a91d1bf904656cb509c0a5352bb9709ec5c71113",
+      "source": [
+        "22cddfaa3f6cbb3ab5768fce5c79b3b77816bcdb987249234136031c19256256",
+        "e8b32ce5915377500810a8ff07da2eb55627c43ae00b9db76c962a781c98be3c"
+      ]
+    },
+    "loop": {
+      "answer": {
+        "action": {
+          "add": [
+            120,
+            238
+          ]
+        },
+        "held": {
+          "floor": 3335,
+          "status": "decisive"
+        },
+        "outcome": "decisive",
+        "pilot": {
+          "floor": 3517,
+          "status": "decisive"
+        },
+        "proposal": [
+          0,
+          120,
+          238,
+          255
+        ],
+        "repeat": [
+          0,
+          120,
+          238,
+          255
+        ]
+      },
+      "controls": {
+        "largest": {
+          "action": {
+            "add": [
+              205,
+              208
+            ]
+          },
+          "held": {
+            "floor": 0,
+            "status": "fits-after-loss"
+          },
+          "outcome": "unsupported",
+          "pilot": {
+            "floor": 0,
+            "status": "fits-after-loss"
+          },
+          "proposal": [
+            0,
+            205,
+            208,
+            255
+          ],
+          "repeat": [
+            0,
+            205,
+            208,
+            255
+          ]
+        },
+        "spacing": {
+          "action": {
+            "add": [
+              85,
+              170
+            ]
+          },
+          "held": {
+            "floor": 884,
+            "status": "fits-after-loss"
+          },
+          "outcome": "unsupported",
+          "pilot": {
+            "floor": 719,
+            "status": "fits-after-loss"
+          },
+          "proposal": [
+            0,
+            85,
+            170,
+            255
+          ],
+          "repeat": [
+            0,
+            85,
+            170,
+            255
+          ]
+        }
+      },
+      "population": {
+        "counts": {
+          "admissible": 2326,
+          "pairs": 32131,
+          "repeat_decisive": 2194,
+          "repeat_fits-after-loss": 132,
+          "repeat_only": 166
+        },
+        "hindsight_add": [
+          125,
+          237
+        ],
+        "hindsight_maximum_floor": 3568
+      },
+      "question": "2e4476440a17c9c2ebef800ccc5fc4721e5547d5fbda0b290e4a87199acabe2b",
+      "source": [
+        "8b17276f7aca819b7a317f6bd3681329a64bc35dc274bd3e50a3d7762a5e72cf",
+        "102f9e0005be60ea409fb5341fef49a32363d91f1781af65287ff158c6ceee94"
+      ]
+    }
+  }
+}

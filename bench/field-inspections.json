@@ -1,0 +1,104 @@
+{
+  "format": "nullbench-field-diagnoses/1",
+  "ims": {
+    "authority": "Center for Intelligent Maintenance Systems, University of Cincinnati",
+    "archive": "https://data.nasa.gov/dataset/ims-bearings",
+    "document": "https://github.com/VishnuVR01/IMS-Bearing-Analysis/blob/b13b18765e14d93b161117366188b8b509d0fca0/docs/Readme%20Document%20for%20IMS%20Bearing%20Data.pdf",
+    "sha256": "cf46d37c21f7f292c11bbbdd4695d876c417ed1d6425e3d87c962ae2182ae6ed",
+    "cases": {
+      "first": {
+        "set": 1,
+        "files": 2156,
+        "end": "2003.11.25.23.39.56",
+        "defects": [
+          [
+            3,
+            "inner"
+          ],
+          [
+            4,
+            "element"
+          ]
+        ]
+      },
+      "second": {
+        "set": 2,
+        "files": 984,
+        "end": "2004.02.19.06.22.39",
+        "defects": [
+          [
+            1,
+            "outer"
+          ]
+        ]
+      },
+      "third": {
+        "set": 3,
+        "files": 4448,
+        "end": "2004.04.04.19.01.57",
+        "defects": [
+          [
+            3,
+            "outer"
+          ]
+        ]
+      }
+    }
+  },
+  "pader": {
+    "authority": "Christian Lessmeier, James K. Kimotho, Detmar Zimmer and Walter Sextro, KAt, Paderborn University",
+    "document": "https://mb.uni-paderborn.de/fileadmin-mb/kat/PDF/Veroeffentlichungen/20160703_PHME16_CM_bearing.pdf",
+    "archive": "https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "cases": {
+      "K001": {
+        "table": 7,
+        "mode": "healthy",
+        "defects": []
+      },
+      "KA01": {
+        "table": 4,
+        "mode": "machined",
+        "defects": [
+          "outer"
+        ]
+      },
+      "KA04": {
+        "table": 5,
+        "mode": "pitting",
+        "defects": [
+          "outer"
+        ]
+      },
+      "KB23": {
+        "table": 5,
+        "mode": "pitting",
+        "defects": [
+          "inner",
+          "outer"
+        ]
+      },
+      "KI01": {
+        "table": 4,
+        "mode": "machined",
+        "defects": [
+          "inner"
+        ]
+      },
+      "KI04": {
+        "table": 5,
+        "mode": "pitting",
+        "defects": [
+          "inner"
+        ]
+      },
+      "KI21": {
+        "table": 5,
+        "mode": "pitting",
+        "defects": [
+          "inner"
+        ]
+      }
+    }
+  }
+}

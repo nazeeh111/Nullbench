@@ -1,0 +1,62 @@
+{
+  "blocks": {
+    "first": [
+      {
+        "status": "no-decision"
+      },
+      {
+        "status": "no-decision"
+      }
+    ],
+    "third": [
+      {
+        "axes": [
+          false
+        ],
+        "checks": [
+          {
+            "counts": [
+              [
+                1,
+                1,
+                0,
+                3
+              ]
+            ],
+            "file": "69835b1a4913a24c4a9fe0dc285109a5f3aa5bfaae8412c278f3dc4d9ee43672",
+            "index": 6235
+          },
+          {
+            "counts": [
+              [
+                2,
+                4,
+                1,
+                4
+              ]
+            ],
+            "file": "fbad6914501f51e8a86e2b49476836fe0a0f32da5facf87cf78ba618b29ab16b",
+            "index": 6236
+          },
+          {
+            "counts": [
+              [
+                0,
+                1,
+                5,
+                5
+              ]
+            ],
+            "file": "2829bfe1dc2c83f6f5b9e83ef13b60b6fd9ad091e2d9ec0702413a1ead5442c7",
+            "index": 6237
+          }
+        ],
+        "matches": false,
+        "status": "complete"
+      }
+    ]
+  },
+  "discovery": "86b7915a5a6ae60a431b94a7a8c1993fc7d9ac9ed9de4ce2b11002755f99c773",
+  "format": "nullbench-field-cross-check/1",
+  "lock": "477dcda851ad3f743d106ea4091a611b95969e769271dc5e434ab486e46e070b"
+}

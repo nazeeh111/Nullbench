@@ -1,0 +1,15 @@
+{
+  "experiment": "phase",
+  "files": {
+    "bench/field-timing-lock.json": "311d3f648bfb5e15cb9d8e349904c49f4879324fc1671182ddced88c811cddc7",
+    "bench/field-timing.json": "684e5aa56454128aa06fd5af30281f466ac797fae7ddc090e532bcaad9c1bb3f",
+    "docs/FIELD-PHASE.md": "163f041e736a4897b6e1f40ff780290fd49df31db6ebf4126da2fe39b8fa1571",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "tools/field_phase.py": "69fd1a1a2ed63dae644600ccf0337f3969955fb3b9f5bcceaa93eaa4230108da",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2",
+    "tools/field_timing.py": "37a59a2aa65be2d746848200fc6cbe647fedaf528b80fe6767a4c26ab955da0b",
+    "tools/field_words.py": "14cd42ab1ad0fd43d1515420f9ffc993a6f144e52dea39bf86d5774e201f9f5a"
+  },
+  "format": "nullbench-field-protocol/1"
+}

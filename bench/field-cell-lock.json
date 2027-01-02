@@ -1,0 +1,13 @@
+{
+  "experiment": "cell",
+  "files": {
+    "bench/field-nasa.json": "c096586b7e6746a29e03c8ac996c1a4b7cbcd9c4ed0e507e2e4153dc388e408c",
+    "docs/FIELD-CELL-PROTOCOL.md": "75c09c837339d494b9cd8be100635fb03fea3c6e030e8425a87f8e0c8db2d2b1",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "tools/field_cell.py": "154434e828b577c4fd9d2b07c14bc49def5beecbe78941b7c7626092b9440675",
+    "tools/field_mat.py": "87c709445ad67f869a953c714ad648ed3b533df39da96b588e16c600f38a1260",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2"
+  },
+  "format": "nullbench-field-protocol/1"
+}

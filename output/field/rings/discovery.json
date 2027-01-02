@@ -1,0 +1,442 @@
+{
+  "cases": {
+    "K006": {
+      "file": "40437feb0100c5bcc075e45a675dfdae9d16563496c57fd99ab7409bf6bc42c0",
+      "prediction": {
+        "cost": {},
+        "menu": [],
+        "scores": {
+          "inner": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              0,
+              0,
+              0,
+              1090,
+              1683,
+              3598,
+              6304
+            ],
+            "hz_milli": 121857,
+            "order_ppm": 4875770,
+            "score_mdb": 0
+          },
+          "outer": {
+            "carrier": 3,
+            "harmonics_mdb": [
+              0,
+              20856,
+              0,
+              9937,
+              5511,
+              11032,
+              1382
+            ],
+            "hz_milli": 76218,
+            "order_ppm": 3049654,
+            "score_mdb": 11834
+          }
+        }
+      },
+      "samples": 256001,
+      "speed_millihz": 24992
+    },
+    "KA06": {
+      "file": "e0732b9abe0495ed8b831bef9138e7692d19808891a567eb6697c6ca937e4983",
+      "prediction": {
+        "cost": {
+          "outer": 500
+        },
+        "menu": [
+          {
+            "accepted": true,
+            "direct": {
+              "above_6db": 6,
+              "lines_mdb": [
+                15579,
+                13096,
+                7935,
+                5253,
+                10174,
+                14387,
+                8785
+              ]
+            },
+            "frequency_millihz": 76567,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                0,
+                13859,
+                15229,
+                6775,
+                16312,
+                13181,
+                13753
+              ],
+              "hz_milli": 76594,
+              "order_ppm": 3064623,
+              "score_mdb": 14788
+            },
+            "ms": 500,
+            "race": "outer"
+          },
+          {
+            "accepted": true,
+            "direct": {
+              "above_6db": 6,
+              "lines_mdb": [
+                23859,
+                18888,
+                11680,
+                4092,
+                13443,
+                13656,
+                15990
+              ]
+            },
+            "frequency_millihz": 76567,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                22007,
+                15231,
+                13846,
+                8337,
+                15799,
+                16016,
+                17118
+              ],
+              "hz_milli": 76541,
+              "order_ppm": 3062485,
+              "score_mdb": 17735
+            },
+            "ms": 1000,
+            "race": "outer"
+          },
+          {
+            "accepted": true,
+            "direct": {
+              "above_6db": 6,
+              "lines_mdb": [
+                21735,
+                18889,
+                14436,
+                -739,
+                13653,
+                11962,
+                16347
+              ]
+            },
+            "frequency_millihz": 76567,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                23025,
+                20010,
+                14902,
+                4020,
+                15324,
+                18185,
+                19024
+              ],
+              "hz_milli": 76514,
+              "order_ppm": 3061416,
+              "score_mdb": 20061
+            },
+            "ms": 2000,
+            "race": "outer"
+          },
+          {
+            "accepted": true,
+            "direct": {
+              "above_6db": 7,
+              "lines_mdb": [
+                27765,
+                23318,
+                17622,
+                7096,
+                14394,
+                18584,
+                11663
+              ]
+            },
+            "frequency_millihz": 76567,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                25997,
+                25502,
+                17794,
+                10770,
+                18470,
+                19135,
+                17992
+              ],
+              "hz_milli": 76567,
+              "order_ppm": 3063554,
+              "score_mdb": 22276
+            },
+            "ms": 4000,
+            "race": "outer"
+          }
+        ],
+        "scores": {
+          "inner": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              2519,
+              1743,
+              0,
+              2449,
+              1622,
+              36,
+              0
+            ],
+            "hz_milli": 121860,
+            "order_ppm": 4875770,
+            "score_mdb": 0
+          },
+          "outer": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              25997,
+              25502,
+              17794,
+              10770,
+              18470,
+              19135,
+              17992
+            ],
+            "hz_milli": 76567,
+            "order_ppm": 3063554,
+            "score_mdb": 22276
+          }
+        }
+      },
+      "samples": 256083,
+      "speed_millihz": 24993
+    },
+    "KA22": {
+      "file": "9e39532276f79b1a75707e6c38e10075aa41ba985d0360629be8dbb389d51559",
+      "prediction": {
+        "cost": {},
+        "menu": [],
+        "scores": {
+          "inner": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              4796,
+              1805,
+              0,
+              0,
+              3954,
+              0,
+              0
+            ],
+            "hz_milli": 121861,
+            "order_ppm": 4875770,
+            "score_mdb": 0
+          },
+          "outer": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              2501,
+              10051,
+              0,
+              9026,
+              5408,
+              12930,
+              5775
+            ],
+            "hz_milli": 76568,
+            "order_ppm": 3063554,
+            "score_mdb": 9445
+          }
+        }
+      },
+      "samples": 256000,
+      "speed_millihz": 24993
+    },
+    "KI08": {
+      "file": "17028537f2d4b29c4862ba973f10fff777b8233044336f9b90e7fe8a9b47aa01",
+      "prediction": {
+        "cost": {
+          "inner": 2000
+        },
+        "menu": [
+          {
+            "accepted": false,
+            "direct": {
+              "above_6db": 0,
+              "lines_mdb": [
+                3106,
+                -6006,
+                -781,
+                -2026,
+                3949,
+                -1638,
+                3110
+              ]
+            },
+            "frequency_millihz": 124234,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                0,
+                1524,
+                0,
+                0,
+                10662,
+                0,
+                2151
+              ],
+              "hz_milli": 121898,
+              "order_ppm": 4875770,
+              "score_mdb": 0
+            },
+            "ms": 500,
+            "race": "inner"
+          },
+          {
+            "accepted": false,
+            "direct": {
+              "above_6db": 4,
+              "lines_mdb": [
+                11109,
+                -4645,
+                7007,
+                7318,
+                2450,
+                -4783,
+                7749
+              ]
+            },
+            "frequency_millihz": 124234,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                0,
+                574,
+                0,
+                0,
+                2053,
+                0,
+                0
+              ],
+              "hz_milli": 121898,
+              "order_ppm": 4875770,
+              "score_mdb": 0
+            },
+            "ms": 1000,
+            "race": "inner"
+          },
+          {
+            "accepted": true,
+            "direct": {
+              "above_6db": 4,
+              "lines_mdb": [
+                10812,
+                9583,
+                9711,
+                8211,
+                793,
+                1542,
+                3929
+              ]
+            },
+            "frequency_millihz": 124234,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                15282,
+                8032,
+                15450,
+                16169,
+                10877,
+                7104,
+                12240
+              ],
+              "hz_milli": 124061,
+              "order_ppm": 4962308,
+              "score_mdb": 14785
+            },
+            "ms": 2000,
+            "race": "inner"
+          },
+          {
+            "accepted": true,
+            "direct": {
+              "above_6db": 4,
+              "lines_mdb": [
+                14381,
+                11376,
+                12584,
+                8766,
+                -18616,
+                1367,
+                2282
+              ]
+            },
+            "frequency_millihz": 124234,
+            "line": {
+              "carrier": 0,
+              "harmonics_mdb": [
+                17271,
+                12556,
+                16619,
+                14349,
+                911,
+                6398,
+                6371
+              ],
+              "hz_milli": 124234,
+              "order_ppm": 4969230,
+              "score_mdb": 15199
+            },
+            "ms": 4000,
+            "race": "inner"
+          }
+        ],
+        "scores": {
+          "inner": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              17271,
+              12556,
+              16619,
+              14349,
+              911,
+              6398,
+              6371
+            ],
+            "hz_milli": 124234,
+            "order_ppm": 4969230,
+            "score_mdb": 15199
+          },
+          "outer": {
+            "carrier": 0,
+            "harmonics_mdb": [
+              0,
+              315,
+              0,
+              5698,
+              0,
+              0,
+              1191
+            ],
+            "hz_milli": 75308,
+            "order_ppm": 3012230,
+            "score_mdb": 0
+          }
+        }
+      },
+      "samples": 256001,
+      "speed_millihz": 25001
+    }
+  },
+  "condition": "N15_M07_F10",
+  "format": "nullbench-rings/1",
+  "lock": "e0f165fae4cccca891644546f104de5bbcd090004debbe9cae1c85970477307a",
+  "stage": "discover"
+}

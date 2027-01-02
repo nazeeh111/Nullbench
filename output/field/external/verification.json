@@ -1,0 +1,4477 @@
+{
+  "discovery": "3e0361977d1203ae67404d0093db48c939f2bd6b3f0e3753115fd0d3da87d8c2",
+  "format": "nullbench-field-external-check/1",
+  "lock": "4af36806221025d8b6f0c58c2e82bf229d0d22a8589e653991bb7fbcc70429bc",
+  "results": [
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "be83c1750c626011848497995063e1d451c8272e99af2b1025319b82f2a9d744"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 177,
+                "charged": 96,
+                "erased": 25,
+                "ms": 1664953,
+                "status": "open",
+                "upper_uah": 1902684
+              },
+              "sequence": 2,
+              "signature": "cb859f5bf53e6bc14a6dc60d272628c053d1151d76b2e8ab3a3e41218c3f595e"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 174,
+                "charged": 96,
+                "erased": 87,
+                "ms": 1647719,
+                "status": "open",
+                "upper_uah": 1882340
+              },
+              "sequence": 3,
+              "signature": "761d6ca90e49afd31e1740cedd475ae44942924d9aea1f83fed8758bf061ba6e"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 172,
+                "charged": 96,
+                "erased": 18,
+                "ms": 1639156,
+                "status": "open",
+                "upper_uah": 1872060
+              },
+              "sequence": 4,
+              "signature": "3137ee543b906b2dbf4ce8d1907114078e9def91243652d3299a9f2f5d34b5aa"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 171,
+                "charged": 96,
+                "erased": 42,
+                "ms": 1636969,
+                "status": "open",
+                "upper_uah": 1869334
+              },
+              "sequence": 5,
+              "signature": "989b838f5943b54af3fc17d117332dee0cad8d0c323ffd3524a21c4b420346a4"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 170,
+                "charged": 96,
+                "erased": 75,
+                "ms": 1638750,
+                "status": "open",
+                "upper_uah": 1871045
+              },
+              "sequence": 6,
+              "signature": "3e8bdf7435d8b52d8198bf4ef15a0fe559219d8c4abe0644c831aff7bf1a4876"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 169,
+                "charged": 96,
+                "erased": 55,
+                "ms": 1637922,
+                "status": "open",
+                "upper_uah": 1869912
+              },
+              "sequence": 7,
+              "signature": "7ffe7e979dfd67a9d528b641db4b296064de10d46581fe414e22e7c6e67612af"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 167,
+                "charged": 96,
+                "erased": 11,
+                "ms": 1626437,
+                "status": "open",
+                "upper_uah": 1856286
+              },
+              "sequence": 8,
+              "signature": "25bf1d53ee5ca1e3d7c102877419076144a62cd4822790094588980140387823"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 165,
+                "charged": 96,
+                "erased": 95,
+                "ms": 1614562,
+                "status": "open",
+                "upper_uah": 1842254
+              },
+              "sequence": 9,
+              "signature": "79b95650086a3f6d5a4adfbcf80bffefb70b3c46624230df4310be172e15a7d9"
+            }
+          ],
+          "first": 7,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 163,
+                "charged": 96,
+                "erased": 19,
+                "ms": 1603656,
+                "status": "open",
+                "upper_uah": 1829322
+              },
+              "sequence": 10,
+              "signature": "1d4d20404ed9da2fddb776240a1e5f5fb204551252120959af57ef358b9c5afb"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 163,
+                "charged": 96,
+                "erased": 90,
+                "ms": 1612000,
+                "status": "open",
+                "upper_uah": 1838903
+              },
+              "sequence": 11,
+              "signature": "68827903980b3977b9a783dcfee3b8ddb7fa20b0e96b70e22f1cca982445a4e7"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 161,
+                "charged": 96,
+                "erased": 61,
+                "ms": 1598172,
+                "status": "open",
+                "upper_uah": 1822581
+              },
+              "sequence": 12,
+              "signature": "f3c4e74c0af88a370e9445b25c67b63918e2fc4190fb7e0f9b04cfae830a49b1"
+            }
+          ],
+          "first": 10,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 159,
+                "charged": 96,
+                "erased": 96,
+                "ms": 1586063,
+                "status": "open",
+                "upper_uah": 1808333
+              },
+              "sequence": 13,
+              "signature": "6a8120f11dd4db3138c228e975eafab85e2199d03fd631bd121cee63d64ac6d7"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 158,
+                "charged": 96,
+                "erased": 45,
+                "ms": 1584265,
+                "status": "open",
+                "upper_uah": 1806396
+              },
+              "sequence": 14,
+              "signature": "aee966a6a53274d574efc9c9cf4245b461eb99c4ccfe30b825cd97f128c76a71"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 156,
+                "charged": 96,
+                "erased": 86,
+                "ms": 1570766,
+                "status": "open",
+                "upper_uah": 1790467
+              },
+              "sequence": 15,
+              "signature": "f857a8f53ed3394d1611bf22b8fd7ad422469d6eeb433304a145a26f5de01499"
+            }
+          ],
+          "first": 13,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 159,
+                "charged": 96,
+                "erased": 13,
+                "ms": 1607141,
+                "status": "open",
+                "upper_uah": 1832734
+              },
+              "sequence": 16,
+              "signature": "5a62a2732deaf2198cf0a2c0d2a1f43ee1352f2db9cd8b18970db1b3e1ba9af2"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 157,
+                "charged": 96,
+                "erased": 49,
+                "ms": 1594625,
+                "status": "open",
+                "upper_uah": 1817838
+              },
+              "sequence": 17,
+              "signature": "b6a997e7755c349082a109211b872477c207b6d800efb9ab337620bb2cb9f081"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 155,
+                "charged": 96,
+                "erased": 111,
+                "ms": 1582734,
+                "status": "open",
+                "upper_uah": 1803700
+              },
+              "sequence": 18,
+              "signature": "79041f8dbddd94373a5a1ed6940ac48b1663fa0deb091dcd2cd57225dd508fbb"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 153,
+                "charged": 96,
+                "erased": 36,
+                "ms": 1569734,
+                "status": "open",
+                "upper_uah": 1788459
+              },
+              "sequence": 19,
+              "signature": "fcad0b734c002c81032eba7ed4d0c36a92b0c32cab970adf3d045b7a2a28d249"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 152,
+                "charged": 96,
+                "erased": 99,
+                "ms": 1563672,
+                "status": "open",
+                "upper_uah": 1781253
+              },
+              "sequence": 20,
+              "signature": "5a65b7c34ebb8c19127f444504e5da81c0f97fe7b6dacf7a1deb291108773ddd"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 152,
+                "charged": 96,
+                "erased": 12,
+                "ms": 1569671,
+                "status": "open",
+                "upper_uah": 1788108
+              },
+              "sequence": 21,
+              "signature": "c6aa0ceb4aba09f71380b7d62660811f316f676a73783efb401faaf70a3d3f5f"
+            }
+          ],
+          "first": 19,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 150,
+                "charged": 96,
+                "erased": 74,
+                "ms": 1555750,
+                "status": "open",
+                "upper_uah": 1771709
+              },
+              "sequence": 22,
+              "signature": "8984c02a847814e34a00d9360bee2905783d50ed432aedb12aa19fa5466c5ed8"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 149,
+                "charged": 96,
+                "erased": 78,
+                "ms": 1552203,
+                "status": "open",
+                "upper_uah": 1767373
+              },
+              "sequence": 23,
+              "signature": "e69cab1d72566439f5a63d538afd83608ee466383ba3a331550f28f196c6fb82"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 147,
+                "charged": 96,
+                "erased": 37,
+                "ms": 1536718,
+                "status": "open",
+                "upper_uah": 1749112
+              },
+              "sequence": 24,
+              "signature": "235caf1a6738563f66705f79e6c1432e2d83f7c9ddd15427de52cdd874e2b100"
+            }
+          ],
+          "first": 22,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 146,
+                "charged": 96,
+                "erased": 17,
+                "ms": 1530266,
+                "status": "open",
+                "upper_uah": 1741387
+              },
+              "sequence": 25,
+              "signature": "a116cccb6cbc18787cae32b7512e476a734e97205ebcdd5c8f3c2f74f182d78d"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 147,
+                "charged": 96,
+                "erased": 35,
+                "ms": 1547625,
+                "status": "open",
+                "upper_uah": 1761442
+              },
+              "sequence": 26,
+              "signature": "f319c9e7e5be41285be88cc517af7cf2d239e3133ab8b505b5b2f06a92e5833d"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 145,
+                "charged": 96,
+                "erased": 26,
+                "ms": 1533750,
+                "status": "open",
+                "upper_uah": 1745184
+              },
+              "sequence": 27,
+              "signature": "609b7adeaf03072e362fefec1346bbbc84e18e1d561e115c39de098e023a5049"
+            }
+          ],
+          "first": 25,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 144,
+                "charged": 96,
+                "erased": 55,
+                "ms": 1526906,
+                "status": "open",
+                "upper_uah": 1736981
+              },
+              "sequence": 28,
+              "signature": "9d75982eddbdcaaa957b868944e4e1e488acb6e92cbb90142505c73e34fee646"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 143,
+                "charged": 96,
+                "erased": 61,
+                "ms": 1522578,
+                "status": "open",
+                "upper_uah": 1731723
+              },
+              "sequence": 29,
+              "signature": "af65428901cafe7a57d62283a56f61df02d68313bc96864fa2befafa898b34dd"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 142,
+                "charged": 96,
+                "erased": 56,
+                "ms": 1516766,
+                "status": "open",
+                "upper_uah": 1724780
+              },
+              "sequence": 30,
+              "signature": "40a6709fdee6443698f3a5a43b6fe4382d367c7d0c2075d9c8f58753aaec6bad"
+            }
+          ],
+          "first": 28,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 141,
+                "charged": 96,
+                "erased": 44,
+                "ms": 1512594,
+                "status": "open",
+                "upper_uah": 1719690
+              },
+              "sequence": 31,
+              "signature": "3f35c2ea2ab089287d6ac4476b3653f4b6bce6397b27fdd7717f385c8bd4371e"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 140,
+                "charged": 96,
+                "erased": 10,
+                "ms": 1508125,
+                "status": "open",
+                "upper_uah": 1714349
+              },
+              "sequence": 32,
+              "signature": "73c1330061f972ff5ec9e9443d44424a966b9ee8b1a670f38ac05671a5ba9b06"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 138,
+                "charged": 96,
+                "erased": 15,
+                "ms": 1490640,
+                "status": "open",
+                "upper_uah": 1693781
+              },
+              "sequence": 33,
+              "signature": "1309a20c61c1d9e50e0defd43c3e0b043fbc8253ca56683e8641a889e655e254"
+            }
+          ],
+          "first": 31,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 137,
+                "charged": 96,
+                "erased": 53,
+                "ms": 1483281,
+                "status": "open",
+                "upper_uah": 1685079
+              },
+              "sequence": 34,
+              "signature": "514aad873ae099ff17323c1e59c4a95fdc900b574d1b9c3cb469c91ff3b8fa36"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 137,
+                "charged": 96,
+                "erased": 31,
+                "ms": 1487156,
+                "status": "open",
+                "upper_uah": 1689688
+              },
+              "sequence": 35,
+              "signature": "36fe87c32229086a152d4c1bd3a638271ecd200d8356a2dad96a1f36a8f1a5ee"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 137,
+                "charged": 96,
+                "erased": 64,
+                "ms": 1495500,
+                "status": "open",
+                "upper_uah": 1698907
+              },
+              "sequence": 36,
+              "signature": "fab4c3a51a1a393cb72d5986729647dd238531e62f1efb793a20f3284403c5d2"
+            }
+          ],
+          "first": 34,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 136,
+                "charged": 96,
+                "erased": 19,
+                "ms": 1487937,
+                "status": "open",
+                "upper_uah": 1690051
+              },
+              "sequence": 37,
+              "signature": "5f8438c096cb8c91a6011b9a2916d06bed1dfb8c6dd6202e45c42f96bb1dfe55"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": true,
+              "mask": {
+                "at": 134,
+                "charged": 96,
+                "erased": 14,
+                "ms": 1471328,
+                "status": "open",
+                "upper_uah": 1670485
+              },
+              "sequence": 38,
+              "signature": "3edf5b0b15e398a09394a3dbcb072263f621cee20bb785b91a6857914c6e54af"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": true,
+              "mask": {
+                "at": 133,
+                "charged": 96,
+                "erased": 6,
+                "ms": 1464437,
+                "status": "open",
+                "upper_uah": 1662441
+              },
+              "sequence": 39,
+              "signature": "d896fafbf24b63161c10d13ca5d6cade39c21527a490fd681322154fd3bda5bf"
+            }
+          ],
+          "first": 37,
+          "full": false
+        }
+      ],
+      "cell": "B0029"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "cb5de93d21c7695e6d74f73349d961226631bc08618668a8fed6a7e780f2ba0c"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 171,
+                "charged": 96,
+                "erased": 113,
+                "ms": 1608078,
+                "status": "open",
+                "upper_uah": 1836562
+              },
+              "sequence": 2,
+              "signature": "0754fccb8cdb14f65a83547fec0dc1aa4ecf37e6c4799ee1b61db7dd677d152a"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 168,
+                "charged": 96,
+                "erased": 62,
+                "ms": 1590547,
+                "status": "open",
+                "upper_uah": 1815848
+              },
+              "sequence": 3,
+              "signature": "6e5f27920f7af7996fcd4e18a1b15ea684e4ecf0dbb57e791a899fcf43f8540a"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 166,
+                "charged": 96,
+                "erased": 11,
+                "ms": 1581531,
+                "status": "open",
+                "upper_uah": 1805066
+              },
+              "sequence": 4,
+              "signature": "48e75111cca91cd0b6fb0dcf2cf9f3ea95efa3ff3dedc7b4748381ff867a5e5f"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 164,
+                "charged": 96,
+                "erased": 85,
+                "ms": 1569391,
+                "status": "open",
+                "upper_uah": 1790743
+              },
+              "sequence": 5,
+              "signature": "f034cb6fe5d516564cbbe5bcada625f2d0ed8c9079fb0085ce76fecb8a39fcec"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 165,
+                "charged": 96,
+                "erased": 90,
+                "ms": 1590344,
+                "status": "open",
+                "upper_uah": 1814772
+              },
+              "sequence": 6,
+              "signature": "d3af745bae598a8c8cadb2fd4f971ee324ebf0cdd82b84c0a1a7b6d7d4d38533"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 163,
+                "charged": 96,
+                "erased": 28,
+                "ms": 1579250,
+                "status": "open",
+                "upper_uah": 1801661
+              },
+              "sequence": 7,
+              "signature": "ded3a856f69ad2e2cca7c4a984505abef12571362e59cb6ddf72348c7dfd5ef3"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 160,
+                "charged": 96,
+                "erased": 101,
+                "ms": 1557953,
+                "status": "open",
+                "upper_uah": 1776668
+              },
+              "sequence": 8,
+              "signature": "933968272351a01ad87d4b4db85d600099841c46a8261ad5d9fd623264476e66"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 158,
+                "charged": 96,
+                "erased": 39,
+                "ms": 1545375,
+                "status": "open",
+                "upper_uah": 1761810
+              },
+              "sequence": 9,
+              "signature": "1f67873201fde35ed453590fdc39df50568b038e137a04e818f3ab4799d0d850"
+            }
+          ],
+          "first": 7,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 156,
+                "charged": 96,
+                "erased": 23,
+                "ms": 1534375,
+                "status": "open",
+                "upper_uah": 1748756
+              },
+              "sequence": 10,
+              "signature": "2e8eeb15ab972fe5381570a1af4379aad16f2568e0c38f6f04a42673d0be37f8"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 157,
+                "charged": 96,
+                "erased": 85,
+                "ms": 1552156,
+                "status": "open",
+                "upper_uah": 1769163
+              },
+              "sequence": 11,
+              "signature": "c5e9a6fe9358478b7c5fd3a777497ac36ad472be87725015d391e540aa70bd34"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 155,
+                "charged": 96,
+                "erased": 102,
+                "ms": 1538219,
+                "status": "open",
+                "upper_uah": 1752891
+              },
+              "sequence": 12,
+              "signature": "05ea388b33163347fa1281a8be3a42a0c6ac3d1491dcdc9d2df0383dd2ceed09"
+            }
+          ],
+          "first": 10,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 153,
+                "charged": 96,
+                "erased": 52,
+                "ms": 1525782,
+                "status": "open",
+                "upper_uah": 1738178
+              },
+              "sequence": 13,
+              "signature": "fd041fa404a0e2aedf5f0271305711a040eb2188dbf270795bf6c48c443d0027"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 151,
+                "charged": 96,
+                "erased": 6,
+                "ms": 1513531,
+                "status": "open",
+                "upper_uah": 1724070
+              },
+              "sequence": 14,
+              "signature": "33052c82a8d4313a3ec980575c8234e3332e46162c76927c026d74b7c4203ac7"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 150,
+                "charged": 96,
+                "erased": 17,
+                "ms": 1510125,
+                "status": "open",
+                "upper_uah": 1719916
+              },
+              "sequence": 15,
+              "signature": "0d032d32aedd5835af908790c33cec7aaf59c47955cfb508c342600a8ed42251"
+            }
+          ],
+          "first": 13,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 154,
+                "charged": 96,
+                "erased": 51,
+                "ms": 1556250,
+                "status": "open",
+                "upper_uah": 1773598
+              },
+              "sequence": 16,
+              "signature": "9ca07d4ac694c425ae73b8abc953bf37ce4c65d0e15aedd58a3001b58336a0b3"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 152,
+                "charged": 96,
+                "erased": 19,
+                "ms": 1543594,
+                "status": "open",
+                "upper_uah": 1758624
+              },
+              "sequence": 17,
+              "signature": "bf9d38b7723b27da61ae126ee11af9e17ddb971f6b8d1dd4ff69a78cbcf378b0"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 149,
+                "charged": 96,
+                "erased": 65,
+                "ms": 1521156,
+                "status": "open",
+                "upper_uah": 1732225
+              },
+              "sequence": 18,
+              "signature": "dc328c98dbf1db878847dd03aaf941f2d39ff8b00b71b8d97bab2cd1d0cdd78f"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 147,
+                "charged": 96,
+                "erased": 51,
+                "ms": 1507672,
+                "status": "open",
+                "upper_uah": 1716203
+              },
+              "sequence": 19,
+              "signature": "8e21ef7c868ab0218b449553af70ff1502ae79acabe882d5557e0c97ac85dab4"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 146,
+                "charged": 96,
+                "erased": 41,
+                "ms": 1501469,
+                "status": "open",
+                "upper_uah": 1708909
+              },
+              "sequence": 20,
+              "signature": "6a89bbee88902ddf96549859ce2d0773e928189f57975e692ab5b6c3bd9f5848"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 147,
+                "charged": 96,
+                "erased": 101,
+                "ms": 1517687,
+                "status": "open",
+                "upper_uah": 1727703
+              },
+              "sequence": 21,
+              "signature": "778d8cb1b2fb31082898610d8776a5b336805fa2e36db38807fa13de800a3391"
+            }
+          ],
+          "first": 19,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 144,
+                "charged": 96,
+                "erased": 99,
+                "ms": 1493188,
+                "status": "open",
+                "upper_uah": 1698858
+              },
+              "sequence": 22,
+              "signature": "f6df4f43ca44eb3b7743a37f97c59a2185ecb1e94d1611852b76d1e713caad01"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 143,
+                "charged": 96,
+                "erased": 33,
+                "ms": 1489312,
+                "status": "open",
+                "upper_uah": 1694235
+              },
+              "sequence": 23,
+              "signature": "e29166d4fbe86caf416c3e585ed8102045a843dfb05c3146b1bc5ef4b52d4e09"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 141,
+                "charged": 96,
+                "erased": 29,
+                "ms": 1473453,
+                "status": "open",
+                "upper_uah": 1675565
+              },
+              "sequence": 24,
+              "signature": "8b8f7829024141c4afe5ab493098606499e3addb9f66f915c2899067e148d5cc"
+            }
+          ],
+          "first": 22,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 140,
+                "charged": 96,
+                "erased": 47,
+                "ms": 1466828,
+                "status": "open",
+                "upper_uah": 1667669
+              },
+              "sequence": 25,
+              "signature": "3c7d89491127702474645a6c48e7ab4dc667673fa6099e6ea0da81dd4b9fa26a"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 142,
+                "charged": 96,
+                "erased": 6,
+                "ms": 1494562,
+                "status": "open",
+                "upper_uah": 1699811
+              },
+              "sequence": 26,
+              "signature": "c9e8c333c2c62217bbb61278b1e5d3e4bb65aa83687def87bf4c1373616708f5"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 140,
+                "charged": 96,
+                "erased": 18,
+                "ms": 1480547,
+                "status": "open",
+                "upper_uah": 1683287
+              },
+              "sequence": 27,
+              "signature": "af071a6e93344395886e635e04c7cf59ff90f08907905acc8e67b7cac6026d31"
+            }
+          ],
+          "first": 25,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 138,
+                "charged": 96,
+                "erased": 19,
+                "ms": 1462953,
+                "status": "open",
+                "upper_uah": 1662616
+              },
+              "sequence": 28,
+              "signature": "1f0a78db45e88d747ac56b67c0dad284a41e89366e280bd56c3afb8d441d7b2b"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 137,
+                "charged": 96,
+                "erased": 45,
+                "ms": 1458125,
+                "status": "open",
+                "upper_uah": 1656814
+              },
+              "sequence": 29,
+              "signature": "868734c3bbcbce64ef1428944754e5984dd37bda68b8cf3b0df1a44894618a3a"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 136,
+                "charged": 96,
+                "erased": 13,
+                "ms": 1452172,
+                "status": "open",
+                "upper_uah": 1649713
+              },
+              "sequence": 30,
+              "signature": "cceedced5b7d313e47df277dc65d97b24fdf4fce37020f4cadbb6ab298b8011f"
+            }
+          ],
+          "first": 28,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 136,
+                "charged": 96,
+                "erased": 17,
+                "ms": 1458547,
+                "status": "open",
+                "upper_uah": 1656918
+              },
+              "sequence": 31,
+              "signature": "078aef10c06e21052f46bbc43e80d9671374d96a70aab6630b14f00af5f361be"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 134,
+                "charged": 96,
+                "erased": 100,
+                "ms": 1442891,
+                "status": "open",
+                "upper_uah": 1638528
+              },
+              "sequence": 32,
+              "signature": "f545f2b6a228c0a1a038003b1ac5b4af680c4a70ed3033322ba64bd32ed6cac2"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 133,
+                "charged": 96,
+                "erased": 45,
+                "ms": 1436406,
+                "status": "open",
+                "upper_uah": 1630854
+              },
+              "sequence": 33,
+              "signature": "d65e072e9e6e642b96968e057bde0bcb821895168550e52c9480a653d28b5061"
+            }
+          ],
+          "first": 31,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 132,
+                "charged": 96,
+                "erased": 84,
+                "ms": 1428797,
+                "status": "open",
+                "upper_uah": 1621817
+              },
+              "sequence": 34,
+              "signature": "a3b3d68f4cbd5e72f1188a7e1735e818e9955d74392ea15ec970fef4e69a9d94"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 132,
+                "charged": 96,
+                "erased": 28,
+                "ms": 1432312,
+                "status": "open",
+                "upper_uah": 1625886
+              },
+              "sequence": 35,
+              "signature": "957cdeda73c493077a8f36447f69a35ecf7a7beb7bf23df0370538a361bb52f1"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 133,
+                "charged": 96,
+                "erased": 44,
+                "ms": 1451484,
+                "status": "open",
+                "upper_uah": 1647942
+              },
+              "sequence": 36,
+              "signature": "5e9d9770557c781263db92818bd816a8c89704410ed774251428e174f885c3db"
+            }
+          ],
+          "first": 34,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 131,
+                "charged": 96,
+                "erased": 71,
+                "ms": 1432906,
+                "status": "open",
+                "upper_uah": 1626095
+              },
+              "sequence": 37,
+              "signature": "ae56d4c96b579dccbb09e928decef870ee04eddb644d5284df59007e2e654f8e"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 130,
+                "charged": 96,
+                "erased": 69,
+                "ms": 1427234,
+                "status": "open",
+                "upper_uah": 1619365
+              },
+              "sequence": 38,
+              "signature": "ce7b6abfc19e689d8f78cf196e5fef16a6b168e9df7e50494fe50d44ceff29a7"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 129,
+                "charged": 96,
+                "erased": 26,
+                "ms": 1419969,
+                "status": "open",
+                "upper_uah": 1610834
+              },
+              "sequence": 39,
+              "signature": "45d884c363c9fb20f090e624f9b2969638b170b5eab11ff06dd8d2207bea4fee"
+            }
+          ],
+          "first": 37,
+          "full": false
+        }
+      ],
+      "cell": "B0030"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "e68b59df9cdbc01a271396a84376b4dc13698a68013002625f02a422e89bab65"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 178,
+                "charged": 96,
+                "erased": 86,
+                "ms": 1674453,
+                "status": "open",
+                "upper_uah": 1901127
+              },
+              "sequence": 2,
+              "signature": "5864d6ae52358e06d72dddd1931611384a327760d03fc20aebee79b6c9f2becd"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 175,
+                "charged": 96,
+                "erased": 37,
+                "ms": 1657297,
+                "status": "open",
+                "upper_uah": 1880830
+              },
+              "sequence": 3,
+              "signature": "dcce9055fb639484bbd68108b19cd76ae315c84a888b88f9dea5990605fbb1ee"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 174,
+                "charged": 96,
+                "erased": 73,
+                "ms": 1658438,
+                "status": "open",
+                "upper_uah": 1881800
+              },
+              "sequence": 4,
+              "signature": "a7d0629bba30196b426b14807da5ad22ed917eac67265c95f46eea6e00d355dc"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 172,
+                "charged": 96,
+                "erased": 85,
+                "ms": 1646734,
+                "status": "open",
+                "upper_uah": 1867893
+              },
+              "sequence": 5,
+              "signature": "f99c06295d637953624cf87c47b19f5402892aa9980e4616b683339c4c9f1688"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 168,
+                "charged": 96,
+                "erased": 74,
+                "ms": 1619219,
+                "status": "open",
+                "upper_uah": 1835247
+              },
+              "sequence": 6,
+              "signature": "f372e96fb195436e308ef4ec8a7be552f7bf374e068d5fa8c34cb86a37b86b92"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 171,
+                "charged": 96,
+                "erased": 75,
+                "ms": 1657594,
+                "status": "open",
+                "upper_uah": 1879800
+              },
+              "sequence": 7,
+              "signature": "430f845a9e09faf72bc8011749137da32657fa6a93547f6065d8b880691b60eb"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 169,
+                "charged": 96,
+                "erased": 11,
+                "ms": 1646140,
+                "status": "open",
+                "upper_uah": 1866235
+              },
+              "sequence": 8,
+              "signature": "32f4b088d75af7c07ea812f77c454e04f1f1a711a73aadcb4b55d2706e52a241"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 167,
+                "charged": 96,
+                "erased": 98,
+                "ms": 1634375,
+                "status": "open",
+                "upper_uah": 1852255
+              },
+              "sequence": 9,
+              "signature": "a00073fa9c14d3337a3ee9e23272866076111eb678202fccf0bcb36949ff336d"
+            }
+          ],
+          "first": 7,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 165,
+                "charged": 96,
+                "erased": 26,
+                "ms": 1623656,
+                "status": "open",
+                "upper_uah": 1839421
+              },
+              "sequence": 10,
+              "signature": "e183c850ea44aa6f68aeffc50e65ecab783d367368be5e1a6f3c536ea5101d7d"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 165,
+                "charged": 96,
+                "erased": 70,
+                "ms": 1632094,
+                "status": "open",
+                "upper_uah": 1848925
+              },
+              "sequence": 11,
+              "signature": "8f336a4526f2bb02b4ef9c68919a91a4c5b52c2b2fa55aa4a517cf49866f4469"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 164,
+                "charged": 96,
+                "erased": 86,
+                "ms": 1628250,
+                "status": "open",
+                "upper_uah": 1844190
+              },
+              "sequence": 12,
+              "signature": "55c0565da5b14132ad5bbf4731a38485f4bd50e781060e9835693f71149e6e41"
+            }
+          ],
+          "first": 10,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 163,
+                "charged": 96,
+                "erased": 69,
+                "ms": 1626547,
+                "status": "open",
+                "upper_uah": 1841955
+              },
+              "sequence": 13,
+              "signature": "54e3afcbf18b0218319181dc5af0120f4e98722b3e081c9fc73588b036ac7708"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 161,
+                "charged": 96,
+                "erased": 81,
+                "ms": 1614765,
+                "status": "open",
+                "upper_uah": 1828490
+              },
+              "sequence": 14,
+              "signature": "ab2a85303688b25f13c25f8075f1ec1f2213d5ab3e75d8caedfa37896afce8eb"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 160,
+                "charged": 96,
+                "erased": 16,
+                "ms": 1611563,
+                "status": "open",
+                "upper_uah": 1824463
+              },
+              "sequence": 15,
+              "signature": "05a3db7470ce0924840ef0af5e8319200d15f8fe50c95e160a22f998c14921f8"
+            }
+          ],
+          "first": 13,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 157,
+                "charged": 96,
+                "erased": 15,
+                "ms": 1586563,
+                "status": "open",
+                "upper_uah": 1795018
+              },
+              "sequence": 16,
+              "signature": "99860eb1fc5b83ae2c26a63892db930c7b842e687cba29db8bf9423f23c3c160"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 160,
+                "charged": 96,
+                "erased": 9,
+                "ms": 1625500,
+                "status": "open",
+                "upper_uah": 1840247
+              },
+              "sequence": 17,
+              "signature": "47d57eec1d25f8f0d8ff99ffe7a491105133bd923d6ee72a4cce13f7c347794d"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 158,
+                "charged": 96,
+                "erased": 17,
+                "ms": 1613609,
+                "status": "open",
+                "upper_uah": 1825972
+              },
+              "sequence": 18,
+              "signature": "6c08e1d9c8e6b0e3f6739330a88775f0a1874759d0ea5024675cf04ea4bcabac"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 157,
+                "charged": 96,
+                "erased": 63,
+                "ms": 1611375,
+                "status": "open",
+                "upper_uah": 1823154
+              },
+              "sequence": 19,
+              "signature": "889231e5404bc5725d480c2d998eb8f0886c3bb599c2f2ceeb5b2700840b939f"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 155,
+                "charged": 96,
+                "erased": 63,
+                "ms": 1594828,
+                "status": "open",
+                "upper_uah": 1803638
+              },
+              "sequence": 20,
+              "signature": "2f44d0f506fab7cf85ca7846e8a7b1314c21b2f24ecb619777481247b9ba93d2"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 156,
+                "charged": 96,
+                "erased": 37,
+                "ms": 1611531,
+                "status": "open",
+                "upper_uah": 1823078
+              },
+              "sequence": 21,
+              "signature": "06fdda73c485dac91520b505a00c5c8321a72903644cba69f96c7e595794f8cf"
+            }
+          ],
+          "first": 19,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 154,
+                "charged": 96,
+                "erased": 100,
+                "ms": 1598000,
+                "status": "open",
+                "upper_uah": 1806969
+              },
+              "sequence": 22,
+              "signature": "89a988957006770565421f21e44f48fe87e562ceeed2e2f1494be9af64f304eb"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 153,
+                "charged": 96,
+                "erased": 105,
+                "ms": 1594640,
+                "status": "open",
+                "upper_uah": 1802748
+              },
+              "sequence": 23,
+              "signature": "4090c13a2b914cfb47706a508e09d126abc08bbb01043585bbd1514d016d8373"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 151,
+                "charged": 96,
+                "erased": 12,
+                "ms": 1579031,
+                "status": "open",
+                "upper_uah": 1784312
+              },
+              "sequence": 24,
+              "signature": "14d7823397dd954fbe2a5bf310336c70b7f0a8586c94fbe3ff6cb549acac7d6c"
+            }
+          ],
+          "first": 22,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 150,
+                "charged": 96,
+                "erased": 32,
+                "ms": 1573125,
+                "status": "open",
+                "upper_uah": 1777286
+              },
+              "sequence": 25,
+              "signature": "f09fe3e74e74ecfefa983db3768a6c7cb0a3154c4f3f2d032fe8b0963c514698"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 151,
+                "charged": 96,
+                "erased": 96,
+                "ms": 1590453,
+                "status": "open",
+                "upper_uah": 1797222
+              },
+              "sequence": 26,
+              "signature": "b93378877eb23b11593a7652b8d4873515d1d79f228526e760de248e957a6820"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 150,
+                "charged": 96,
+                "erased": 19,
+                "ms": 1587922,
+                "status": "open",
+                "upper_uah": 1794121
+              },
+              "sequence": 27,
+              "signature": "be92b084c85f50aea46d793b83ff36a04da6446ed53bf8be0a9fbaaa52108da1"
+            }
+          ],
+          "first": 25,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 149,
+                "charged": 96,
+                "erased": 30,
+                "ms": 1581172,
+                "status": "open",
+                "upper_uah": 1786014
+              },
+              "sequence": 28,
+              "signature": "38841a9d10f8bffa631e7f2aac6714adbccef379407644db809513be3f386b29"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 147,
+                "charged": 96,
+                "erased": 105,
+                "ms": 1566344,
+                "status": "open",
+                "upper_uah": 1768462
+              },
+              "sequence": 29,
+              "signature": "47e04379d14cba1028f57cc272da8c613b3e13c5849dc1306779f38ecb95e249"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 146,
+                "charged": 96,
+                "erased": 24,
+                "ms": 1560406,
+                "status": "open",
+                "upper_uah": 1761384
+              },
+              "sequence": 30,
+              "signature": "c9688ffc7f62ae2e7380778762e468b3704337550d326d6f594217c14fc5aa02"
+            }
+          ],
+          "first": 28,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 146,
+                "charged": 96,
+                "erased": 81,
+                "ms": 1567313,
+                "status": "open",
+                "upper_uah": 1769076
+              },
+              "sequence": 31,
+              "signature": "8b43b4aeb79b6c7fa3040f50830b37e3727f8231fe5da7af59aec3829cc72ec5"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 145,
+                "charged": 96,
+                "erased": 58,
+                "ms": 1563282,
+                "status": "open",
+                "upper_uah": 1764276
+              },
+              "sequence": 32,
+              "signature": "69a839500e86705c664654be725efee465b34dc2e0a8f69f39dd3849cc293ee8"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 143,
+                "charged": 96,
+                "erased": 98,
+                "ms": 1545906,
+                "status": "open",
+                "upper_uah": 1743732
+              },
+              "sequence": 33,
+              "signature": "f35c3165343968750c356ec194e64dc004583d94eb36b9038e9ed7d0a2c26133"
+            }
+          ],
+          "first": 31,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 143,
+                "charged": 96,
+                "erased": 15,
+                "ms": 1550125,
+                "status": "open",
+                "upper_uah": 1748487
+              },
+              "sequence": 34,
+              "signature": "d78f5d7fc551703cee1bc78cc808320ea8c61fcd114863df795c4b2e54713355"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 142,
+                "charged": 96,
+                "erased": 42,
+                "ms": 1543000,
+                "status": "open",
+                "upper_uah": 1740083
+              },
+              "sequence": 35,
+              "signature": "c4120176ed8833aa090588a0d67b007a28ec4a2beb7b4aa4d28c71bf0f70ba48"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 143,
+                "charged": 96,
+                "erased": 13,
+                "ms": 1562375,
+                "status": "open",
+                "upper_uah": 1762249
+              },
+              "sequence": 36,
+              "signature": "dd6121d620a5a6479ca1d930f528f0f591405a71cff5c9f7e9c5a796663c6182"
+            }
+          ],
+          "first": 34,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 142,
+                "charged": 96,
+                "erased": 106,
+                "ms": 1555234,
+                "status": "open",
+                "upper_uah": 1753787
+              },
+              "sequence": 37,
+              "signature": "158275c1a1125f40d4e7af3ac9129058fbfcb3fc050e137c2dbeca293cf3bcb6"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 140,
+                "charged": 96,
+                "erased": 81,
+                "ms": 1538687,
+                "status": "open",
+                "upper_uah": 1734334
+              },
+              "sequence": 38,
+              "signature": "702b0613c0def37a65794f028fac62181676ae9de3434e7cd2af4f0a01c56fb5"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 139,
+                "charged": 96,
+                "erased": 91,
+                "ms": 1532250,
+                "status": "open",
+                "upper_uah": 1726695
+              },
+              "sequence": 39,
+              "signature": "b19b9103f1a39c5f713e8cca6c8090a6fc260c1c38aa297b29adac024204e5c1"
+            }
+          ],
+          "first": 37,
+          "full": false
+        }
+      ],
+      "cell": "B0031"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 43,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "0acf4486308f6b540314ba0da7ca68a98ee0de52296b4adc1216747a314bd7c6"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 183,
+                "charged": 96,
+                "erased": 24,
+                "ms": 1723281,
+                "status": "open",
+                "upper_uah": 1962079
+              },
+              "sequence": 2,
+              "signature": "18d05a4ba0a7855f749db7fbcfe088df25f807771e0790db978bb5607a30f02e"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 180,
+                "charged": 96,
+                "erased": 27,
+                "ms": 1705906,
+                "status": "open",
+                "upper_uah": 1941451
+              },
+              "sequence": 3,
+              "signature": "2251c7c2689817b20854deb63d1899c8cd7c8e3184bc2b80e81d88f272a4f5a5"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 178,
+                "charged": 96,
+                "erased": 11,
+                "ms": 1697688,
+                "status": "open",
+                "upper_uah": 1931558
+              },
+              "sequence": 4,
+              "signature": "4830a51d22f5b63a05c5b0b2af09f4c7bc50cecc8aeab3da7c2afcf33223d1dc"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 176,
+                "charged": 96,
+                "erased": 86,
+                "ms": 1686094,
+                "status": "open",
+                "upper_uah": 1917909
+              },
+              "sequence": 5,
+              "signature": "14d39c3f994f634e130d163bbd9d8ded22af03bba8ffb22c6200bda38a5049e1"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 174,
+                "charged": 96,
+                "erased": 56,
+                "ms": 1678563,
+                "status": "open",
+                "upper_uah": 1908532
+              },
+              "sequence": 6,
+              "signature": "ced54c4aca2b180dfc8b05798daf672a00c3c0c5ce2a88c53d5d367f76725326"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 173,
+                "charged": 96,
+                "erased": 25,
+                "ms": 1677469,
+                "status": "open",
+                "upper_uah": 1907085
+              },
+              "sequence": 7,
+              "signature": "b72eac89eb6c9b58825f1122ac5ce26c746247ded45aa6b32a1991a18e139804"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 171,
+                "charged": 96,
+                "erased": 52,
+                "ms": 1666093,
+                "status": "open",
+                "upper_uah": 1893517
+              },
+              "sequence": 8,
+              "signature": "fb00bbd0ac6b8c31155cf7b5d9252f4411d2aac55dc10fcda1b2d726015e88fa"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 169,
+                "charged": 96,
+                "erased": 43,
+                "ms": 1654328,
+                "status": "open",
+                "upper_uah": 1879643
+              },
+              "sequence": 9,
+              "signature": "f61c35ff114eb45375420666dcc95f0bc95b3885c86fc91068f64a8cb5b7c400"
+            }
+          ],
+          "first": 7,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 167,
+                "charged": 96,
+                "erased": 34,
+                "ms": 1643812,
+                "status": "open",
+                "upper_uah": 1867117
+              },
+              "sequence": 10,
+              "signature": "85eb2b92143e82f3a705538b660e8b61e54b4a75a53ae759131dff976d121234"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 167,
+                "charged": 96,
+                "erased": 103,
+                "ms": 1652266,
+                "status": "open",
+                "upper_uah": 1876705
+              },
+              "sequence": 11,
+              "signature": "897f0362b1299fb032081a45fb9dc3d03b1e88d042a811f105fdc0983a30d680"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 165,
+                "charged": 96,
+                "erased": 30,
+                "ms": 1638297,
+                "status": "open",
+                "upper_uah": 1860204
+              },
+              "sequence": 12,
+              "signature": "bbb1793623d652a16c520f40b2712d3511c131db888806c33fbd1dc20fa71660"
+            }
+          ],
+          "first": 10,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 163,
+                "charged": 96,
+                "erased": 30,
+                "ms": 1626547,
+                "status": "open",
+                "upper_uah": 1846247
+              },
+              "sequence": 13,
+              "signature": "65ad623c8107f9f0b8c885578dba99f277700ead98955e4c0e81337527cef09b"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 161,
+                "charged": 96,
+                "erased": 96,
+                "ms": 1614765,
+                "status": "open",
+                "upper_uah": 1832819
+              },
+              "sequence": 14,
+              "signature": "28621f192607c2f8e0b02d9c92a9f0254bd0f4eb87dae3b5f4c7d6a306b2ace3"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 160,
+                "charged": 96,
+                "erased": 74,
+                "ms": 1611563,
+                "status": "open",
+                "upper_uah": 1828837
+              },
+              "sequence": 15,
+              "signature": "b61e5f37eb3d56e2038f1a38d7adada5b14e291a84aa694b8103effb7f0d8b6d"
+            }
+          ],
+          "first": 13,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 162,
+                "charged": 96,
+                "erased": 44,
+                "ms": 1638422,
+                "status": "open",
+                "upper_uah": 1859929
+              },
+              "sequence": 16,
+              "signature": "a6164d6fc8ce6fb74979d28f4c2a0048e632ffe29fd1a6e612236743bf8c69be"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 161,
+                "charged": 96,
+                "erased": 100,
+                "ms": 1635875,
+                "status": "open",
+                "upper_uah": 1856775
+              },
+              "sequence": 17,
+              "signature": "9a66a2ff5a12d2a82b40e5e370ae181f08d294acce1585cec8e80a82e56c73bc"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 159,
+                "charged": 96,
+                "erased": 68,
+                "ms": 1624156,
+                "status": "open",
+                "upper_uah": 1842821
+              },
+              "sequence": 18,
+              "signature": "5a1ec854985367ccef3ddb86abdbbb58a1cb0825f46b1ebd2451eccca208e561"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 157,
+                "charged": 96,
+                "erased": 38,
+                "ms": 1611375,
+                "status": "open",
+                "upper_uah": 1827588
+              },
+              "sequence": 19,
+              "signature": "07c6d5a5fc395cee89f01811f5de079a5a48da12ac73ad4df4655669960248ee"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 155,
+                "charged": 96,
+                "erased": 45,
+                "ms": 1594828,
+                "status": "open",
+                "upper_uah": 1808158
+              },
+              "sequence": 20,
+              "signature": "b6bdc24f262cd4350c6cdfdf623c3730d890002175b1481e5552055ee7ebc229"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 156,
+                "charged": 96,
+                "erased": 34,
+                "ms": 1611531,
+                "status": "open",
+                "upper_uah": 1827455
+              },
+              "sequence": 21,
+              "signature": "eb87f95ebe1d449431e00d202e77b49f526fec798c8ba73dd4b4edc76a9e4beb"
+            }
+          ],
+          "first": 19,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 154,
+                "charged": 96,
+                "erased": 103,
+                "ms": 1598000,
+                "status": "open",
+                "upper_uah": 1811460
+              },
+              "sequence": 22,
+              "signature": "875803ac9e697aac39cd4b60236a85d6f4958f81a1910c0f6e0491370f1c57a4"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 152,
+                "charged": 96,
+                "erased": 39,
+                "ms": 1583703,
+                "status": "open",
+                "upper_uah": 1794536
+              },
+              "sequence": 23,
+              "signature": "33fa098d54e4076c096837f2bb6503dfea2c90482f311344e713a3a56e43d228"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 151,
+                "charged": 96,
+                "erased": 74,
+                "ms": 1579031,
+                "status": "open",
+                "upper_uah": 1788884
+              },
+              "sequence": 24,
+              "signature": "17579abb575f4e87684001054e5d94a2bcc9e894e2c2df5053042aad731bcd78"
+            }
+          ],
+          "first": 22,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 149,
+                "charged": 96,
+                "erased": 31,
+                "ms": 1562250,
+                "status": "open",
+                "upper_uah": 1769133
+              },
+              "sequence": 25,
+              "signature": "ba0129ec72b984912ad63ae24494fd834a1103b48e03f866e5398f19501c009a"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 151,
+                "charged": 96,
+                "erased": 87,
+                "ms": 1590453,
+                "status": "open",
+                "upper_uah": 1801740
+              },
+              "sequence": 26,
+              "signature": "8ae2d4005a171cd055a717a3b94c39639dd0f793a2300909ba93ca91e21fb07d"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 148,
+                "charged": 96,
+                "erased": 67,
+                "ms": 1565922,
+                "status": "open",
+                "upper_uah": 1772977
+              },
+              "sequence": 27,
+              "signature": "a1243ee235fa263832f7eefe9181942b235516564f54f918e78f5a7f502e898d"
+            }
+          ],
+          "first": 25,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 147,
+                "charged": 96,
+                "erased": 27,
+                "ms": 1559125,
+                "status": "open",
+                "upper_uah": 1764904
+              },
+              "sequence": 28,
+              "signature": "40ad9277c01de0676bbc0e79b875d0ef274a91950921d9f767eeb05f81eb91e5"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 145,
+                "charged": 96,
+                "erased": 40,
+                "ms": 1544250,
+                "status": "open",
+                "upper_uah": 1747351
+              },
+              "sequence": 29,
+              "signature": "f52c5c13f145c9aa054537e68154faf59b7085fb0efaa614499d3b3662084c1d"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 145,
+                "charged": 96,
+                "erased": 32,
+                "ms": 1549250,
+                "status": "open",
+                "upper_uah": 1752989
+              },
+              "sequence": 30,
+              "signature": "8882d7ea90f4dc2a5b724856eb093a1b4dfdc14d0ab45600159def0322e17f6f"
+            }
+          ],
+          "first": 28,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 145,
+                "charged": 96,
+                "erased": 10,
+                "ms": 1556047,
+                "status": "open",
+                "upper_uah": 1760602
+              },
+              "sequence": 31,
+              "signature": "a833f49c7ae2d608ee54c5757dfbdc13363f067f6c2410212ca7b297f42b65cc"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 143,
+                "charged": 96,
+                "erased": 93,
+                "ms": 1541000,
+                "status": "open",
+                "upper_uah": 1742942
+              },
+              "sequence": 32,
+              "signature": "88407b9d983326027113570b5fa6c9d6e5c55dbe8dcb6a86f17fc7992819d3fa"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 142,
+                "charged": 96,
+                "erased": 41,
+                "ms": 1534687,
+                "status": "open",
+                "upper_uah": 1735370
+              },
+              "sequence": 33,
+              "signature": "55b918d11556f50a05aff33df134b458e1158f4369efe55fd3a90f859e47ebf7"
+            }
+          ],
+          "first": 31,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 140,
+                "charged": 96,
+                "erased": 112,
+                "ms": 1516313,
+                "status": "open",
+                "upper_uah": 1713792
+              },
+              "sequence": 34,
+              "signature": "c655611631e647730ab4edc6840a26d84c9d90d94b6bbf5546d74878f8e118c7"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 140,
+                "charged": 96,
+                "erased": 42,
+                "ms": 1520390,
+                "status": "open",
+                "upper_uah": 1718382
+              },
+              "sequence": 35,
+              "signature": "7c45a011a4290f5867a14fa718f4fcd6eeccbc9c3e285ed58718a294ba64d965"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 141,
+                "charged": 96,
+                "erased": 44,
+                "ms": 1539766,
+                "status": "open",
+                "upper_uah": 1740602
+              },
+              "sequence": 36,
+              "signature": "98470137aec66cc27cf0e790d182b0bca2857a619beed6f14bbd4c28c58386c6"
+            }
+          ],
+          "first": 34,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 139,
+                "charged": 96,
+                "erased": 34,
+                "ms": 1521250,
+                "status": "open",
+                "upper_uah": 1718940
+              },
+              "sequence": 37,
+              "signature": "99927475962d460dbd9eac9acc7dd3e090713276e8edba7e5221da7e05533972"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 138,
+                "charged": 96,
+                "erased": 97,
+                "ms": 1515890,
+                "status": "open",
+                "upper_uah": 1712465
+              },
+              "sequence": 38,
+              "signature": "4b9c081b23730ec900627276920a5c8e4e91418ac171c314d7571bb5a2ea482a"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 43,
+              "battery": "pass",
+              "charge_pair": true,
+              "mask": {
+                "at": 136,
+                "charged": 96,
+                "erased": 27,
+                "ms": 1497906,
+                "status": "open",
+                "upper_uah": 1691380
+              },
+              "sequence": 39,
+              "signature": "e09289d10e2a220343e3718fd711bf1a33eeae0df6aaf5eea0c5a1fd391d7e98"
+            }
+          ],
+          "first": 37,
+          "full": false
+        }
+      ],
+      "cell": "B0032"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "e64686b6b4d2b2b2ba5f006370aaaae66d3f2b8b8ad073bb0bf37bad38c093dd"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 2,
+              "signature": "8603029cd2a93183e34f550b21dcc30dcb766bafe5e1b2456a9d8a08e5b8779c"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 3,
+              "signature": "e53ab0ef94b46adad00c6ebb5fcc9861120a6f2d1c9f0b85beef4d9cc97055c0"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 4,
+              "signature": "3e7510c8cf12eadcfe329d4f533c6d6733b7068f3a16f0548acf64414d707a20"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 5,
+              "signature": "49ad19abc4ec4a22642bb48023678dbd84815b7bfa8ac557bd39520bc535a12e"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 196,
+                "charged": 183,
+                "erased": 40,
+                "ms": 1911234,
+                "status": "flag",
+                "upper_uah": 1081611
+              },
+              "sequence": 6,
+              "signature": "71aa51dd19a08558768f4c4bf8fe84a492c308e22b50c8da59e32e5dd345d463"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 185,
+                "charged": 172,
+                "erased": 51,
+                "ms": 1815344,
+                "status": "flag",
+                "upper_uah": 1027522
+              },
+              "sequence": 7,
+              "signature": "ac18c61e4ab08d14cab2b67d836114325d3856d99be98aeabd098ca6e33d15ef"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 171,
+                "charged": 159,
+                "erased": 39,
+                "ms": 1687422,
+                "status": "flag",
+                "upper_uah": 955008
+              },
+              "sequence": 8,
+              "signature": "bf8628a03ad5bf82b34f7d9dff381e01a6217aa65c29f7181e4b6f70e1605604"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 168,
+                "charged": 156,
+                "erased": 131,
+                "ms": 1665687,
+                "status": "flag",
+                "upper_uah": 942689
+              },
+              "sequence": 9,
+              "signature": "8bd4f5bf60ff78461ebd836371d1c348c6182bff46ccfceb7c7a19bf175a0933"
+            }
+          ],
+          "first": 7,
+          "full": true
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 164,
+                "charged": 152,
+                "erased": 144,
+                "ms": 1633781,
+                "status": "flag",
+                "upper_uah": 924720
+              },
+              "sequence": 10,
+              "signature": "6729798b45458e8ca06933264336829fb98d3b749b236aa94ef4a59ad1e21261"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 154,
+                "charged": 143,
+                "erased": 97,
+                "ms": 1552125,
+                "status": "flag",
+                "upper_uah": 878508
+              },
+              "sequence": 11,
+              "signature": "e3b7a38c4c3fb45c2ab45013b6ad32901938466304654a9d1ad2058ee4634903"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 150,
+                "charged": 139,
+                "erased": 18,
+                "ms": 1511656,
+                "status": "flag",
+                "upper_uah": 855673
+              },
+              "sequence": 12,
+              "signature": "81f1ea0d61741c895abdaaa412a91d8429c787cfccdaa03e8471d9b7d76da0f6"
+            }
+          ],
+          "first": 10,
+          "full": true
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 151,
+                "charged": 140,
+                "erased": 28,
+                "ms": 1527172,
+                "status": "flag",
+                "upper_uah": 864433
+              },
+              "sequence": 13,
+              "signature": "a8a7807aec779d549f73123a1ec0873943c72e6a0ebadbdc9d91da557b946b2f"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 142,
+                "charged": 131,
+                "erased": 133,
+                "ms": 1458063,
+                "status": "flag",
+                "upper_uah": 825526
+              },
+              "sequence": 14,
+              "signature": "dc2e5e4435f5a263f5cadd12ad5444e67b769e4274676dc769a975ea568d8b24"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 139,
+                "charged": 128,
+                "erased": 114,
+                "ms": 1423688,
+                "status": "flag",
+                "upper_uah": 806092
+              },
+              "sequence": 15,
+              "signature": "62d0f0ba4c38d76c9a3a8dda525b57a2678d74e50d23a905f014ca9ddbc20cfc"
+            }
+          ],
+          "first": 13,
+          "full": true
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 139,
+                "charged": 128,
+                "erased": 81,
+                "ms": 1437172,
+                "status": "flag",
+                "upper_uah": 813657
+              },
+              "sequence": 16,
+              "signature": "36576865a42aa0788e3effd92a26ebe276d0af04490af0a94447c7987102d3a2"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "status": "open"
+              },
+              "sequence": 17,
+              "signature": "474a0ee0d0263c7d2a62108fb7a023b243b25256c4d3d7d0fce9edb842b19ff1"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 135,
+                "charged": 124,
+                "erased": 86,
+                "ms": 1411515,
+                "status": "flag",
+                "upper_uah": 799302
+              },
+              "sequence": 18,
+              "signature": "38a6c62d03d83669332d15130636243a9b1b933bed5b4edc4d1a6b6f080a6cd0"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 135,
+                "charged": 124,
+                "erased": 101,
+                "ms": 1404390,
+                "status": "flag",
+                "upper_uah": 795251
+              },
+              "sequence": 19,
+              "signature": "9492b2a9dc0dafac57c73fa94491d737933b2a415708ba228b2c438393481034"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 131,
+                "charged": 120,
+                "erased": 28,
+                "ms": 1381735,
+                "status": "flag",
+                "upper_uah": 782484
+              },
+              "sequence": 20,
+              "signature": "e632be1e2025fe2536f87693184efc0408a9b330b1c4a9b3a3f118a654196db7"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 127,
+                "charged": 116,
+                "erased": 106,
+                "ms": 1339875,
+                "status": "flag",
+                "upper_uah": 758735
+              },
+              "sequence": 21,
+              "signature": "e73297b05bec2bb2e089c74ecee8cbc0270c3624eef75c5463ad6696650af8bb"
+            }
+          ],
+          "first": 19,
+          "full": true
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 126,
+                "charged": 115,
+                "erased": 13,
+                "ms": 1342844,
+                "status": "flag",
+                "upper_uah": 760508
+              },
+              "sequence": 22,
+              "signature": "451e17c4fff13b1f22c358aee013f1527be40641b4586c79a791953e7b438dec"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 120,
+                "charged": 109,
+                "erased": 27,
+                "ms": 1283343,
+                "status": "flag",
+                "upper_uah": 726797
+              },
+              "sequence": 23,
+              "signature": "827f5687af3f0faa4c361b666b7970e63ed5587c3d4a35b867c4e8cf7b0fb027"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 121,
+                "charged": 110,
+                "erased": 10,
+                "ms": 1299922,
+                "status": "flag",
+                "upper_uah": 736296
+              },
+              "sequence": 24,
+              "signature": "9d64caf639f8c5e4aff280da61f8571d11715de488437e3f3fae8214b041f8df"
+            }
+          ],
+          "first": 22,
+          "full": true
+        }
+      ],
+      "cell": "B0049"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "83c21e41a01c89b94c784d95c4c65760af86bbc57453de36dc59f32e5f32f7d6"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 2,
+              "signature": "5ba96364fe25d58e171c7074ac1d4fd66751ad7bd9491b37965cf72a9a18e90b"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 3,
+              "signature": "334840adea25366e1e270d7f93cf38f927fa480921850e52e6e472393aaf2c71"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 4,
+              "signature": "e43d0f826018af47144a6afdd336d0e69c6974ac5924fcbac115cfbf07267efb"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 5,
+              "signature": "8b0ca17b3b8df5bd320f9109ce554b7ba0d05dd82b0b02851940b104c6e62804"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 6,
+              "signature": "7c5eadb3b46a0d6dbd89936a657330d81e33142781c231de8c49a0e2c42f982c"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 7,
+              "signature": "41ec4fb2c5281ece4bcca19c046d6e2db675a9a75b3cbc66598936222c38537c"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 250,
+                "charged": 230,
+                "erased": 218,
+                "ms": 2482563,
+                "status": "open",
+                "upper_uah": 1405591
+              },
+              "sequence": 8,
+              "signature": "5499fac4a32570729552894a0ef58651d69c84a5255ec32f339c16c2f94d0d22"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 9,
+              "signature": "c5255e66c4f2886b49fa8857483ef9686069c4101e433294ba682ca06686c4fd"
+            }
+          ],
+          "first": 7,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 244,
+                "charged": 225,
+                "erased": 228,
+                "ms": 2448531,
+                "status": "flag",
+                "upper_uah": 1386249
+              },
+              "sequence": 10,
+              "signature": "db3e10e4abff0a0bb48c3b99fa1d56a10a4f4618a02bd48c67cb973b8cf436e2"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 11,
+              "signature": "67c97d04d647934fdf419306197d05095689dae2dd7a992a0432fc2c893ce862"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "at": 248,
+                "charged": 230,
+                "erased": 209,
+                "ms": 2518984,
+                "status": "open",
+                "upper_uah": 1426217
+              },
+              "sequence": 12,
+              "signature": "cdef5c4e61cdc15e006817be98d9889731594d1871baacc6976736a652a16b88"
+            }
+          ],
+          "first": 10,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "pass",
+              "charge_pair": false,
+              "mask": {
+                "at": 253,
+                "charged": 232,
+                "erased": 232,
+                "ms": 2581422,
+                "status": "open",
+                "upper_uah": 1461505
+              },
+              "sequence": 13,
+              "signature": "08d429adc39fcec7687e1b9d2e7d9b5d53f1af2dd67d40bb837a3186201f269b"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 14,
+              "signature": "9e0dfedff0c54cc5390a3b15fbb63a79352c97d10408db04ec084fd2b408e922"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 15,
+              "signature": "4e9f5af458d934e2233ef2a1d45139c2549494dd962bddf146b1c85ae60817dd"
+            }
+          ],
+          "first": 13,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 16,
+              "signature": "bf9a09a994b0f0284c37b40a1aaca04f679c232304a393d35b88bb694f4b94b4"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 17,
+              "signature": "d71569c6261c10c8ac8a8b7348852052c1c4512e407ecb75fc65f80abbdfd0b0"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 18,
+              "signature": "4f121d5a1ab2ae5007f96d368c55248271202c04680d8c839488854a2d5084ed"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 19,
+              "signature": "9607443f20237b99ad12ada1783de1a84af690efaf5bb004d79a2bfcbcb6d49b"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 20,
+              "signature": "8365c4055be7f7376cbc235dbdc3211b5402cf75b027b92579f6ec1427573ef2"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 21,
+              "signature": "a03fb1361304d224342379ad4adf816ff49852396863ed87406d611d94d1cdda"
+            }
+          ],
+          "first": 19,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 22,
+              "signature": "f505a9c4e4af74199e00a4df1f849ee97ebbd61c360681678b08b60bd7761a88"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 23,
+              "signature": "fe50fe7c39ee9167fccfab7f1e8d68f75a0cacc66acc4c69f48687502ed9e34c"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 24,
+              "signature": "fdb1dd00a25aae8bf6472b00fb85f863a212ae4dafbc64920aae00273bd476fb"
+            }
+          ],
+          "first": 22,
+          "full": false
+        }
+      ],
+      "cell": "B0050"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "652ce993b12cd8ae9f32283c41355905db2e256cba9137eb31b2eb793fe0b305"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 250,
+                "charged": 230,
+                "erased": 72,
+                "ms": 2356891,
+                "status": "flag",
+                "upper_uah": 1318914
+              },
+              "sequence": 2,
+              "signature": "b3f3cb2770c2e66719a827ccc9a2a913e95c0c6e0144051f16be6d92bf168a48"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 3,
+              "signature": "becb5f784823fe4313c083e962d6ab398c9b4d2f538d3597b546a294d1831767"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 230,
+                "charged": 213,
+                "erased": 226,
+                "ms": 2194859,
+                "status": "flag",
+                "upper_uah": 1228204
+              },
+              "sequence": 4,
+              "signature": "bbaa16ce0d446a6bb2573609bd7d2f0f53b5359a389951b7e9984c7e760470b8"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 5,
+              "signature": "965c9e2abb433c23a4c94275bfedf54acfa2d63dfe250e209e33be1d314e5f45"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 189,
+                "charged": 176,
+                "erased": 179,
+                "ms": 1843078,
+                "status": "flag",
+                "upper_uah": 1030553
+              },
+              "sequence": 6,
+              "signature": "a1147518d13068d562c166a1c8a326f5b8a59e289781e363d20482c12dc802c2"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 179,
+                "charged": 166,
+                "erased": 130,
+                "ms": 1756562,
+                "status": "flag",
+                "upper_uah": 982748
+              },
+              "sequence": 7,
+              "signature": "e9ea06a65e3fe69ea7006812249f82d43a34152c741902d176d8a3c87cee0545"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 167,
+                "charged": 155,
+                "erased": 150,
+                "ms": 1647985,
+                "status": "flag",
+                "upper_uah": 921857
+              },
+              "sequence": 8,
+              "signature": "cd382c0c378e1a048d9fe2543a96e28bb39f555660438cdb29ba7ada2c61ed76"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 165,
+                "charged": 153,
+                "erased": 116,
+                "ms": 1635859,
+                "status": "flag",
+                "upper_uah": 915066
+              },
+              "sequence": 9,
+              "signature": "a16bc6950bcdbbd7fadfb8c2dff64a266b41b58cb8c53fa709427305d1b6fcff"
+            }
+          ],
+          "first": 7,
+          "full": true
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 162,
+                "charged": 150,
+                "erased": 144,
+                "ms": 1613844,
+                "status": "flag",
+                "upper_uah": 902862
+              },
+              "sequence": 10,
+              "signature": "05c753a4b2828a2332e7085fbe26ae04cdd22f5bcfeed8a35c00da05afc91a1e"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 153,
+                "charged": 142,
+                "erased": 148,
+                "ms": 1541891,
+                "status": "flag",
+                "upper_uah": 862501
+              },
+              "sequence": 11,
+              "signature": "71d0ed1013f3bb086f7fe8c754d4ced6656991bd315dbfb1b13da1c071176353"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 150,
+                "charged": 139,
+                "erased": 94,
+                "ms": 1511656,
+                "status": "flag",
+                "upper_uah": 845797
+              },
+              "sequence": 12,
+              "signature": "ac2521ec1f2a58f61960c4f1473c1d54434f04a7818ffa00f77f539afb24c471"
+            }
+          ],
+          "first": 10,
+          "full": true
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 151,
+                "charged": 140,
+                "erased": 138,
+                "ms": 1527172,
+                "status": "flag",
+                "upper_uah": 854524
+              },
+              "sequence": 13,
+              "signature": "e9086500fba07a71c02c49794a9b2e99cf08f866a0fb9d0eb50b9e3021b515a1"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 143,
+                "charged": 132,
+                "erased": 90,
+                "ms": 1468360,
+                "status": "flag",
+                "upper_uah": 821572
+              },
+              "sequence": 14,
+              "signature": "d2bb1a2544789192955d59631d33f645db3294efb65e90fd56a02913768528f3"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 140,
+                "charged": 129,
+                "erased": 128,
+                "ms": 1434094,
+                "status": "flag",
+                "upper_uah": 802768
+              },
+              "sequence": 15,
+              "signature": "79be7a713249cae906d2eef1942c537ab0d1044c427b9d7aca3e4a1c793db847"
+            }
+          ],
+          "first": 13,
+          "full": true
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 140,
+                "charged": 129,
+                "erased": 124,
+                "ms": 1447579,
+                "status": "flag",
+                "upper_uah": 810038
+              },
+              "sequence": 16,
+              "signature": "fa0d1979c9ef7c029211d10ac4523c772a5c5820ae14b893ee089ef7db12fc17"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "open",
+              "charge_pair": true,
+              "mask": {
+                "status": "open"
+              },
+              "sequence": 17,
+              "signature": "c219be565b1a1159b863229d4f7708308ca9502b435ef0dddf2a5cec85378155"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 134,
+                "charged": 123,
+                "erased": 95,
+                "ms": 1400984,
+                "status": "flag",
+                "upper_uah": 784137
+              },
+              "sequence": 18,
+              "signature": "5ef3cc8abaaa377c9603749ae54cbb985df025371d00470ae31cabbd897754e6"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 136,
+                "charged": 125,
+                "erased": 59,
+                "ms": 1414859,
+                "status": "flag",
+                "upper_uah": 791997
+              },
+              "sequence": 19,
+              "signature": "53f7e0bd099f93da3325014c4dde768f9f22ee7f25c26c031635dab112a19e9a"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 132,
+                "charged": 121,
+                "erased": 102,
+                "ms": 1392360,
+                "status": "flag",
+                "upper_uah": 779245
+              },
+              "sequence": 20,
+              "signature": "d56bd8913a4c37d867386349def2eacf0f2221a4b2752191cd80b51a0c895db2"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 129,
+                "charged": 118,
+                "erased": 111,
+                "ms": 1361109,
+                "status": "flag",
+                "upper_uah": 762022
+              },
+              "sequence": 21,
+              "signature": "8b8f7338cb215a70d8f767288af682a9789eef578629e34f8bc08cf8523b4c59"
+            }
+          ],
+          "first": 19,
+          "full": true
+        },
+        {
+          "confirmed": true,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 127,
+                "charged": 116,
+                "erased": 95,
+                "ms": 1353469,
+                "status": "flag",
+                "upper_uah": 757645
+              },
+              "sequence": 22,
+              "signature": "4381431e66efe7dde24a3a96fbd8aeaff566680a0abac3f0a4c9b49f1062dfec"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": true,
+              "mask": {
+                "at": 120,
+                "charged": 109,
+                "erased": 19,
+                "ms": 1283343,
+                "status": "flag",
+                "upper_uah": 719314
+              },
+              "sequence": 23,
+              "signature": "0202c400721ff512ad62c7b266c51a96e36f3ede2d521ba7a57392e4b093ca15"
+            },
+            {
+              "agrees": true,
+              "ambient_c": 4,
+              "battery": "fail",
+              "charge_pair": false,
+              "mask": {
+                "at": 120,
+                "charged": 109,
+                "erased": 47,
+                "ms": 1289187,
+                "status": "flag",
+                "upper_uah": 722645
+              },
+              "sequence": 24,
+              "signature": "32cee24aeba27af19c988304b62e1460dbd70ce591c3fdd50eeb4d455fb7824d"
+            }
+          ],
+          "first": 22,
+          "full": true
+        }
+      ],
+      "cell": "B0051"
+    },
+    {
+      "blocks": [
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 1,
+              "signature": "0f29f77613c032310f6740ec8b6a556ac3c2481a71ced8d2d5244f157e3c0d04"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 2,
+              "signature": "cbeb86c0f443faed019da40e6f5c3c448e3f94f0f75ba39f5b5559ce976b1a2c"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "status": "open"
+              },
+              "sequence": 3,
+              "signature": "998697670342c4ee18632953bf8034efeed0f22093d7f26993ff5b6a338f222a"
+            }
+          ],
+          "first": 1,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "open",
+              "charge_pair": false,
+              "mask": {
+                "status": "open"
+              },
+              "sequence": 4,
+              "signature": "7f90ad76dd8a31eef6e8bd82eeeb5f234f5905b9c26a3294221ad0d6fa8bd2ce"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 5,
+              "signature": "b77daa4ff58db8c72a7f854ec892695f53124ecdea94ce70bfef2a503e15e1d3"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 6,
+              "signature": "c15de60e096ac0f8e45372c35b7d7ab5ab04a21dc4d611932d93ee0590d5b462"
+            }
+          ],
+          "first": 4,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 7,
+              "signature": "eebb44824685fd5255af592c8626fac82541d87b27259fe2a94563bc37b568a2"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 8,
+              "signature": "e464bb13e69575555dd0df1d83364b20235a3b761ccf8ab92431d945e95f8eef"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 9,
+              "signature": "c027efd549362950eac314d16c884ff06c9829e72ccffee78c5c208aef9d62a0"
+            }
+          ],
+          "first": 7,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 10,
+              "signature": "bbdfa160478000ca5441a6ecda8c60f2b7d251a5db8bb45b307ceb46959cee33"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 11,
+              "signature": "2859746bca7dc8568b6812cd683bb1d66b0a447b9f6535ffc79183f04d7c009b"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 12,
+              "signature": "52c808dab4e2680dadb22809759eb9e413a969d35029526baaae7eca54f43183"
+            }
+          ],
+          "first": 10,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 13,
+              "signature": "8d04752fe9f5c3a300f9deddb563125dac06c454ec1170a366354cfab86c1f99"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 14,
+              "signature": "6c1ff4f29588bc96ea1976fa54b2a1cbf0f06ee58d34f1fbe2862f2d8da4c575"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 15,
+              "signature": "cc8ea2697aa10c3c417dfd373666422a8d30ed82e9d8e472b4532d8e875456b0"
+            }
+          ],
+          "first": 13,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 16,
+              "signature": "8adbcf9996acadfb3d059e3aa12618a6f9cb7292b6cfe9060141e17da3e60416"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 17,
+              "signature": "e1682433892514d55b2dc58beacbd8553061e86afadeb28520e714b77c4ace44"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 18,
+              "signature": "9267882bd5035bac5f4e780f4662f57b2e544f2126570a300daff081226f857b"
+            }
+          ],
+          "first": 16,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 19,
+              "signature": "9f919186fc484bfa66ae7d6900eea847e429d1df3af17a4ead373682ffa863d1"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 20,
+              "signature": "51289b774780bb12c92de6d8845f569c06a226a5c079ff43ad2964dc221fc9cc"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 21,
+              "signature": "2d2e2046dbe862820401332e9f188307df7eb01975913ed0d55507a9d72dc856"
+            }
+          ],
+          "first": 19,
+          "full": false
+        },
+        {
+          "confirmed": false,
+          "endpoint_supported": false,
+          "evidence": [
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 22,
+              "signature": "e1fb8c051941688e50c084b97ce5d1102e663c04d96c1d4de06229f07957cda7"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 23,
+              "signature": "5bb5cb8db6b1ee0c88356216f26de4d2672f97b8087f14c60f71f899f819b95d"
+            },
+            {
+              "agrees": false,
+              "ambient_c": 4,
+              "battery": "hold",
+              "charge_pair": false,
+              "mask": {
+                "status": "ineligible"
+              },
+              "sequence": 24,
+              "signature": "7004c8766f4b9e72e747034684869bdd163489dcc1b0c5ad8bccd9055f9258ba"
+            }
+          ],
+          "first": 22,
+          "full": false
+        }
+      ],
+      "cell": "B0052"
+    }
+  ],
+  "totals": {
+    "blocks": 84,
+    "cells": 8,
+    "confirmed": 10,
+    "confirmed_cells": 2,
+    "discharges": 260,
+    "endpoint": 0,
+    "endpoint_cells": 0,
+    "flag": 14,
+    "full": 10,
+    "ineligible": 20,
+    "missed": 0,
+    "open": 50,
+    "tail": 8,
+    "unconfirmed": 4
+  }
+}

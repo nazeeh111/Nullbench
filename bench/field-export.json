@@ -1,0 +1,298 @@
+{
+  "files": {
+    "cleaned_dataset/data/00009.csv": {
+      "blob": "9b4138d46fbd7c95e007ee26a2bc3400b747a483",
+      "bytes": 31510
+    },
+    "cleaned_dataset/data/00011.csv": {
+      "blob": "e31c4f6d09b9647c1cf059a842370ae857e61bff",
+      "bytes": 31254
+    },
+    "cleaned_dataset/data/00013.csv": {
+      "blob": "ef0f716a59f18ad2e6aeca92230ac5ca17804cf3",
+      "bytes": 30947
+    },
+    "cleaned_dataset/data/00063.csv": {
+      "blob": "4991f186f78a31ac397b75cbe7a8927b99d2f7c5",
+      "bytes": 27190
+    },
+    "cleaned_dataset/data/00065.csv": {
+      "blob": "161cc6c1b9a0e61e934b1e3346b0736ef317a0dc",
+      "bytes": 26941
+    },
+    "cleaned_dataset/data/00067.csv": {
+      "blob": "4128e7b2d11dee9d8341d36bea5c1ff563ebf74c",
+      "bytes": 26611
+    },
+    "cleaned_dataset/data/00193.csv": {
+      "blob": "98319b6b2d40b710c994433182d26d68639c9dbd",
+      "bytes": 32707
+    },
+    "cleaned_dataset/data/00195.csv": {
+      "blob": "8da9fcf873e417562f0fb755e4f751874a6a76d9",
+      "bytes": 32340
+    },
+    "cleaned_dataset/data/00197.csv": {
+      "blob": "a88b6b7f6ad3174650d5255eb33a4ff7f9d8435e",
+      "bytes": 32106
+    },
+    "cleaned_dataset/data/00377.csv": {
+      "blob": "7bc4681b78c3754d37dbf69e1f2d7724d8bbb3b9",
+      "bytes": 32409
+    },
+    "cleaned_dataset/data/00379.csv": {
+      "blob": "f9e67c832d51015fbbde8afb5af674c0ad28213f",
+      "bytes": 32017
+    },
+    "cleaned_dataset/data/00381.csv": {
+      "blob": "dc3432226565940b4344e39968f41a6e2e5fa7ca",
+      "bytes": 31724
+    },
+    "cleaned_dataset/data/00513.csv": {
+      "blob": "df985788ea268305dfe4ad87b432125019c1e479",
+      "bytes": 23802
+    },
+    "cleaned_dataset/data/00515.csv": {
+      "blob": "4355bd9b26fe6f020fc20212bbb0625efcd834e4",
+      "bytes": 23716
+    },
+    "cleaned_dataset/data/00517.csv": {
+      "blob": "b663228d3358703629b6be4b6f8f891809b50851",
+      "bytes": 23458
+    },
+    "cleaned_dataset/data/01117.csv": {
+      "blob": "b664e1442afb82a99572f79bf10a272d9bd642df",
+      "bytes": 11974
+    },
+    "cleaned_dataset/data/01119.csv": {
+      "blob": "7815bdf3c6939292d2e39a76c0ca2a1c9b4908ee",
+      "bytes": 11853
+    },
+    "cleaned_dataset/data/01121.csv": {
+      "blob": "1f3389c63bf5618a9f1f0b4707b86b323d9b8652",
+      "bytes": 11538
+    },
+    "cleaned_dataset/data/01255.csv": {
+      "blob": "421fb1660cf4947c5477855dadbf2c5a9ec40695",
+      "bytes": 11110
+    },
+    "cleaned_dataset/data/01257.csv": {
+      "blob": "022b3999a7beaa2b858154666ef6372fdbebc241",
+      "bytes": 10793
+    },
+    "cleaned_dataset/data/01259.csv": {
+      "blob": "9972d5417318f53bb252aa5abd35a9f9d0c02c15",
+      "bytes": 10599
+    },
+    "cleaned_dataset/data/01647.csv": {
+      "blob": "9bc4728f97a33f6f07a3a971ab16e4a86a414266",
+      "bytes": 7192
+    },
+    "cleaned_dataset/data/01649.csv": {
+      "blob": "6b4657d89095344dd9b9805651d8dd3d8b1c6ca0",
+      "bytes": 7075
+    },
+    "cleaned_dataset/data/01651.csv": {
+      "blob": "74be14207bfe618a917c7e8cd3f848dadddf07b9",
+      "bytes": 4745
+    },
+    "cleaned_dataset/data/01821.csv": {
+      "blob": "f6659106ca3c17ec194321a31e0f04895a153160",
+      "bytes": 25225
+    },
+    "cleaned_dataset/data/01823.csv": {
+      "blob": "376afad587a65eb3b26ae16a266847c962320c62",
+      "bytes": 25081
+    },
+    "cleaned_dataset/data/01825.csv": {
+      "blob": "b584462b06a22fe46521e520a2c2a5d34c5efbd5",
+      "bytes": 24969
+    },
+    "cleaned_dataset/data/02299.csv": {
+      "blob": "201126961de9e1d084ac49d92062cf0b7e6514b8",
+      "bytes": 11812
+    },
+    "cleaned_dataset/data/02301.csv": {
+      "blob": "b41d5db75e330aaf2b63692c62b155b75f62151a",
+      "bytes": 11685
+    },
+    "cleaned_dataset/data/02303.csv": {
+      "blob": "e8e9080b962f7b83e40f4f3a9a019df1d2cd58c5",
+      "bytes": 11367
+    },
+    "cleaned_dataset/data/02465.csv": {
+      "blob": "f0f9347c32ed679d156842f98f798f0ad3ac9c5a",
+      "bytes": 23407
+    },
+    "cleaned_dataset/data/02469.csv": {
+      "blob": "6ec542ee2c98907278652544c2610cf2eb0b641d",
+      "bytes": 23509
+    },
+    "cleaned_dataset/data/02471.csv": {
+      "blob": "5873a28509bada08a0ef63d57811f61e1c1b50b6",
+      "bytes": 23430
+    },
+    "cleaned_dataset/data/02561.csv": {
+      "blob": "153144cd7babe41e5a80411149f229e3a9509a94",
+      "bytes": 20052
+    },
+    "cleaned_dataset/data/02565.csv": {
+      "blob": "0290c8280e79a5dd01c5b14f4b372f08ea045229",
+      "bytes": 20078
+    },
+    "cleaned_dataset/data/02567.csv": {
+      "blob": "59b15ee76a379a7c90f964c0447938702b77de2b",
+      "bytes": 20020
+    },
+    "cleaned_dataset/data/03129.csv": {
+      "blob": "e7c4b19bf370f26c3964e599b0a3de26381a24b1",
+      "bytes": 32977
+    },
+    "cleaned_dataset/data/03131.csv": {
+      "blob": "3f5c00ad794bbc11b7e64f028558d6f75c4434cc",
+      "bytes": 32705
+    },
+    "cleaned_dataset/data/03133.csv": {
+      "blob": "ef72f63c8b6417edb5bdd008c525cf475e2ab672",
+      "bytes": 32579
+    },
+    "cleaned_dataset/data/03490.csv": {
+      "blob": "2109ad1eb78e52c57a84a422f5ab35c1c75735d0",
+      "bytes": 32174
+    },
+    "cleaned_dataset/data/03494.csv": {
+      "blob": "ad7b18652693932cd30457e2d72091e8aa3d11c5",
+      "bytes": 31883
+    },
+    "cleaned_dataset/data/03496.csv": {
+      "blob": "e93602a3c8afb821aae81bc7b99a2a62e2ebe21b",
+      "bytes": 31754
+    },
+    "cleaned_dataset/data/03522.csv": {
+      "blob": "80c1fe3f2bec191e8e240ea2da14f393f2e7a187",
+      "bytes": 25953
+    },
+    "cleaned_dataset/data/03524.csv": {
+      "blob": "4ae32342ef359a32b55d6d54a8e6681b051e9ab5",
+      "bytes": 25734
+    },
+    "cleaned_dataset/data/03526.csv": {
+      "blob": "feaec9ae7eaec22838e505c237e8d95591afc957",
+      "bytes": 25491
+    },
+    "cleaned_dataset/data/03980.csv": {
+      "blob": "7cc41fb858cec3a79730331775ffd09413333347",
+      "bytes": 15813
+    },
+    "cleaned_dataset/data/03982.csv": {
+      "blob": "6c69ea440e2a130b69957675c98e2cfb1bd70494",
+      "bytes": 14309
+    },
+    "cleaned_dataset/data/03984.csv": {
+      "blob": "3276cecca922733cdc0a4ea39a1fb642a07858a5",
+      "bytes": 14341
+    },
+    "cleaned_dataset/data/04506.csv": {
+      "blob": "082cfcf5d35480052e2af2bd97eb33e0473fe6cd",
+      "bytes": 15553
+    },
+    "cleaned_dataset/data/04508.csv": {
+      "blob": "97fbbef51a1ded93ca7c25bfb38417929c695fcd",
+      "bytes": 15386
+    },
+    "cleaned_dataset/data/04510.csv": {
+      "blob": "b75f444fc734adc59405e6a00758bdea2ba1f3df",
+      "bytes": 15335
+    },
+    "cleaned_dataset/data/04915.csv": {
+      "blob": "9ff4e97b3e4066c643516d7788e8ce85d3f8a81e",
+      "bytes": 24322
+    },
+    "cleaned_dataset/data/04919.csv": {
+      "blob": "28cb019d1dbda950cdf24dccfbf3e8cea84adf28",
+      "bytes": 24280
+    },
+    "cleaned_dataset/data/04923.csv": {
+      "blob": "015ad6e3e4beb006dbafb51630e6f2dda091ddbc",
+      "bytes": 24157
+    },
+    "cleaned_dataset/data/06355.csv": {
+      "blob": "a3c5a2406da6a5ecc2720edcdc1fcf69854f7896",
+      "bytes": 28349
+    },
+    "cleaned_dataset/data/06359.csv": {
+      "blob": "42198fe93e75493a7cb2cbdcaf2600ed2c24bdfc",
+      "bytes": 28293
+    },
+    "cleaned_dataset/data/06363.csv": {
+      "blob": "a89daf28218f4bb94016079086a486baec40e09f",
+      "bytes": 27949
+    },
+    "cleaned_dataset/data/06603.csv": {
+      "blob": "c059cc64e1bcc891e2994d5712e5ae62f51efc95",
+      "bytes": 16952
+    },
+    "cleaned_dataset/data/06605.csv": {
+      "blob": "f0e0332a30bb61a7d5023d40765b93806eb12593",
+      "bytes": 16860
+    },
+    "cleaned_dataset/data/06608.csv": {
+      "blob": "45634b3a4e3af8bc9acf8ebf8414f300757be026",
+      "bytes": 16761
+    },
+    "cleaned_dataset/data/06680.csv": {
+      "blob": "370b841ef80a9cb3a44432573693e932094c7efc",
+      "bytes": 17590
+    },
+    "cleaned_dataset/data/06682.csv": {
+      "blob": "a71376473b5fd0c50bdbabe5a6c102d8308d5d88",
+      "bytes": 17499
+    },
+    "cleaned_dataset/data/06684.csv": {
+      "blob": "c71c24279ae656da6a0564412ed61bfcacef6556",
+      "bytes": 17379
+    },
+    "cleaned_dataset/data/06831.csv": {
+      "blob": "f9fe340a62050621e981c2cee6dfa16f88e98b2a",
+      "bytes": 21365
+    },
+    "cleaned_dataset/data/06833.csv": {
+      "blob": "4b17e5400a10ba7903b6a6fc6f1cef948fd027fb",
+      "bytes": 18950
+    },
+    "cleaned_dataset/data/06837.csv": {
+      "blob": "da1670ad17051469a2b7bd2873dc5068ae613e8e",
+      "bytes": 21058
+    },
+    "cleaned_dataset/data/07078.csv": {
+      "blob": "f1a0a407340585638b169b1117039b63d125ca17",
+      "bytes": 20417
+    },
+    "cleaned_dataset/data/07080.csv": {
+      "blob": "c59e2c2ac14f9c051d92923237ccf7e50722203f",
+      "bytes": 19792
+    },
+    "cleaned_dataset/data/07082.csv": {
+      "blob": "8d19a72a59e27e13194de7db0ad437ad93f1dcd7",
+      "bytes": 21617
+    },
+    "cleaned_dataset/data/07322.csv": {
+      "blob": "4da65ecb1e86c0b678fbed4a6d9aa6f7986e8e93",
+      "bytes": 22202
+    },
+    "cleaned_dataset/data/07324.csv": {
+      "blob": "d1b38f5ff5d25416288825758845996ac7a883fb",
+      "bytes": 22556
+    },
+    "cleaned_dataset/data/07326.csv": {
+      "blob": "a58172ff7e009e77a04a8df91b3bc41175090ef1",
+      "bytes": 21603
+    },
+    "cleaned_dataset/metadata.csv": {
+      "blob": "59bebd934ed0ce16150cec40f523e05697102911",
+      "bytes": 849571
+    }
+  },
+  "revision": "d496fa5d4fb391654c562af677a4efabba3e5bf7",
+  "source": "iamShreerang/Battery-Analysis-using-NASA-Battery-Dataset"
+}

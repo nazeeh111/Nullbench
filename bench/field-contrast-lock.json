@@ -1,0 +1,16 @@
+{
+  "experiment": "contrast",
+  "files": {
+    "bench/field-timing.json": "684e5aa56454128aa06fd5af30281f466ac797fae7ddc090e532bcaad9c1bb3f",
+    "docs/FIELD-CONTRAST.md": "d82b1473289dd96ec8b74890ead18ec12d9c0a30332c978e3e12a0b8233bfbe9",
+    "nullbench/model.py": "2748eb58d3b365687f7df591736add2be4f4d6ac184f2a0e1912e96847096d77",
+    "nullbench/storage.py": "5eb133502a75c6109dba824c0ef7128e677c662c6cbc7a1a439f5260ecd81615",
+    "tools/field_contrast.py": "32c2998aab1795cf0d239b5460db8057170187ef23de1da608c78eb902ab6cdd",
+    "tools/field_gate.py": "2dc12224f0058df9cc86811709259909a744b7ee35380aedce4425b6b0dde071",
+    "tools/field_motion.py": "9f8123a038298cc4a9f16fec67d7d8c00f91f3abb66830782369f4df923f093f",
+    "tools/field_source.py": "b9a02dac4f5d1b7737a0902969306a2570bc026f919da6478b098a9fdd92aee2",
+    "tools/field_timing.py": "37a59a2aa65be2d746848200fc6cbe647fedaf528b80fe6767a4c26ab955da0b",
+    "tools/field_words.py": "14cd42ab1ad0fd43d1515420f9ffc993a6f144e52dea39bf86d5774e201f9f5a"
+  },
+  "format": "nullbench-field-protocol/1"
+}

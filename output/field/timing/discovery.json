@@ -1,0 +1,184 @@
+{
+  "counter": {
+    "discovery": 64,
+    "mean_checks": 100,
+    "missing_events": 0,
+    "paths": 4,
+    "phase_events": 12800,
+    "quiet_windows": 8,
+    "wrong_path": 0
+  },
+  "files": {
+    "gate-phase.csv": "752cfbb62b1b76d2fa1e1bdc867f2a740631d69db373ea24be759ccfd86f766a",
+    "raw-and-procedures.tar.gz": "c20b722cdd05e86e24c566e373e38483960a3448ad0bb76988adcc75195a0c8a",
+    "tdc-phase.csv": "beee4c0da80ee94bc2172d67cd1deca6ecaf8bd32ffee2f93e07e6cdbbeed8e3"
+  },
+  "format": "nullbench-timing/1",
+  "full": {
+    "acquisition": {
+      "points": 404,
+      "reported": 808,
+      "summary": "bcf2f4faf98b24c7b768324777a7114babd520a48c194699878cd4cd5852e551",
+      "unique_packets": 404,
+      "unique_signals": 404
+    },
+    "booked": {
+      "armed": false,
+      "disposition": "inspect",
+      "plan": "05bf71a5e9fca69d0469ebe45478ae63f74d8c94491ea908389b9f85c98011ea",
+      "returns": {
+        "10": "high",
+        "11": "switching",
+        "12": "high",
+        "13": "switching",
+        "14": "switching",
+        "15": "switching",
+        "8": "switching",
+        "9": "switching"
+      }
+    },
+    "census": {
+      "10": {
+        "high": 404,
+        "low": 0,
+        "rising_edges": 0,
+        "switching": 0
+      },
+      "11": {
+        "high": 0,
+        "low": 0,
+        "rising_edges": 275722,
+        "switching": 404
+      },
+      "12": {
+        "high": 404,
+        "low": 0,
+        "rising_edges": 0,
+        "switching": 0
+      },
+      "13": {
+        "high": 0,
+        "low": 0,
+        "rising_edges": 275734,
+        "switching": 404
+      },
+      "14": {
+        "high": 0,
+        "low": 0,
+        "rising_edges": 275723,
+        "switching": 404
+      },
+      "15": {
+        "high": 0,
+        "low": 0,
+        "rising_edges": 275737,
+        "switching": 404
+      },
+      "8": {
+        "high": 0,
+        "low": 0,
+        "rising_edges": 275730,
+        "switching": 404
+      },
+      "9": {
+        "high": 0,
+        "low": 0,
+        "rising_edges": 275729,
+        "switching": 404
+      }
+    },
+    "switching": {
+      "edges": [
+        682,
+        683
+      ],
+      "maximum_run": 27,
+      "minimum_complete_run": 21,
+      "outside_envelope": 0,
+      "returns": 2424
+    },
+    "windows": {
+      "failed": 0,
+      "minimum": 5,
+      "shapes": 288,
+      "starts": 13199488
+    }
+  },
+  "lock": "97ccec4385616dca2a5018f16c947c8265605233830406d6695208b43b126de2",
+  "plan": {
+    "armed": false,
+    "expected": "switching",
+    "flips_per_lane": 1,
+    "format": "nullbench-gate-check/1",
+    "logical_lanes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "lost_per_lane": 1,
+    "offsets": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "scope": "qualify the stimulus and all eight returns independently",
+    "span_words": 12
+  },
+  "proof": {
+    "clearance": 5,
+    "earlier_same_price": 2,
+    "lower": [
+      {
+        "excluded": 12,
+        "menu": "b1b1b71c576d6cf9dd6c00333ed58a96e6359163069911f70081afb1e925bd5a",
+        "words": 1
+      },
+      {
+        "excluded": 66,
+        "menu": "bbb80d7f773b5b9c686c3e045cc5456e774459bed76aa1adfa8de166f1193731",
+        "words": 2
+      },
+      {
+        "excluded": 220,
+        "menu": "4f1166028873f61205f9110fe6bba0526d1ebf1c08dc8e8a172497878f375e58",
+        "words": 3
+      }
+    ],
+    "offsets": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "status": "minimum"
+  },
+  "theorem": {
+    "envelopes": [
+      {
+        "distance": 2,
+        "long": 30,
+        "short": 18,
+        "strings": 452
+      },
+      {
+        "distance": 3,
+        "long": 29,
+        "short": 19,
+        "strings": 370
+      },
+      {
+        "distance": 5,
+        "long": 27,
+        "short": 21,
+        "strings": 240
+      }
+    ],
+    "three_word_classes": 56
+  }
+}

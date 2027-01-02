@@ -1,0 +1,38 @@
+{
+  "files": {
+    "app/demo_files/N15_M07_F10_K006_1.mat": {
+      "blob": "6115f422c562420d22ac2d1893550c321526210e",
+      "bytes": 8714904
+    },
+    "app/demo_files/N15_M07_F10_KA06_1.mat": {
+      "blob": "064a64904e6d313da56b47397c46a0037a33fdee",
+      "bytes": 8717688
+    },
+    "app/demo_files/N15_M07_F10_KA22_1.mat": {
+      "blob": "ab8e87bd2d9d94dc3c73cbe15761eb25c3682829",
+      "bytes": 8714872
+    },
+    "app/demo_files/N15_M07_F10_KI08_1.mat": {
+      "blob": "c8f3fec0c2363d0ca0798a4cc017db7e15be9285",
+      "bytes": 8714904
+    },
+    "app/presentation_examples/N15_M01_F10_K006_1.mat": {
+      "blob": "006efa50c61d0afb37b144feb4befdabb91bc1b0",
+      "bytes": 8731672
+    },
+    "app/presentation_examples/N15_M01_F10_KA06_1.mat": {
+      "blob": "485604f35f91912278ddd730d42091a1e160d08e",
+      "bytes": 8714904
+    },
+    "app/presentation_examples/N15_M01_F10_KA22_1.mat": {
+      "blob": "985a6a2eb01b4aaaacbfdf54d45102d8f30d4022",
+      "bytes": 8714904
+    },
+    "app/presentation_examples/N15_M01_F10_KI08_1.mat": {
+      "blob": "e9f22b78353230fd8b1454b73f24b1f8d3a04f83",
+      "bytes": 8714904
+    }
+  },
+  "revision": "22e710eb6ac4351bf7744b1502ff5c918a093bb1",
+  "source": "Cxjzzi/paderborn-bearing-classification"
+}

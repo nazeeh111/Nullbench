@@ -1,0 +1,22 @@
+{
+  "files": {
+    "cleaned_dataset/data/04961.csv": {
+      "blob": "c42f307ce30a7af29e4723cdb86bdc80cdbc1b5e",
+      "bytes": 23945
+    },
+    "cleaned_dataset/data/04965.csv": {
+      "blob": "631966c4ebe1dbdaf73a9ed7495bdd3116fcd8c6",
+      "bytes": 23926
+    },
+    "cleaned_dataset/data/04969.csv": {
+      "blob": "1923f8600b41dea6b52e14f46fb2d9ffe46a8b4f",
+      "bytes": 23879
+    },
+    "cleaned_dataset/metadata.csv": {
+      "blob": "59bebd934ed0ce16150cec40f523e05697102911",
+      "bytes": 849571
+    }
+  },
+  "revision": "d496fa5d4fb391654c562af677a4efabba3e5bf7",
+  "source": "iamShreerang/Battery-Analysis-using-NASA-Battery-Dataset"
+}

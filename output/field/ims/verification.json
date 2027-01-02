@@ -1,0 +1,465 @@
+{
+  "discovery": "564cb1acd4eebcad68942c96bbaf8e5956463095505751d2ddd3c976f8d97752",
+  "format": "nullbench-spin-check/1",
+  "lock": "3d1aebc4c83860ac1df1f3c1355649e4a57b31b07b4a352f0c179b7d3b67fc23",
+  "result": {
+    "channel": 1,
+    "family": "outer",
+    "status": "measured",
+    "tests": {
+      "first": {
+        "checked": true,
+        "observations": [
+          {
+            "check": [
+              {
+                "above_6db": 7,
+                "lines_mdb": [
+                  20636,
+                  20455,
+                  13255,
+                  14917,
+                  11780,
+                  13733,
+                  13743
+                ]
+              },
+              {
+                "above_6db": 0,
+                "lines_mdb": [
+                  827,
+                  1568,
+                  2938,
+                  -7569,
+                  -11193,
+                  -2686,
+                  -3765
+                ]
+              },
+              {
+                "above_6db": 1,
+                "lines_mdb": [
+                  350,
+                  12834,
+                  2614,
+                  5358,
+                  -5449,
+                  251,
+                  -36
+                ]
+              },
+              {
+                "above_6db": 2,
+                "lines_mdb": [
+                  5918,
+                  2441,
+                  12710,
+                  3398,
+                  -8250,
+                  -1445,
+                  8249
+                ]
+              }
+            ],
+            "file": "4b32e2bef9b74eec239fe4f9e8a78cf85421a566bfb84542b9f74a52944c6550",
+            "index": 552,
+            "repeat": {
+              "carrier": 1,
+              "harmonics_mdb": [
+                19897,
+                18412,
+                13935,
+                13798,
+                13797,
+                12229,
+                12859
+              ],
+              "hz_milli": 235862,
+              "order_ppm": 7075860,
+              "score_mdb": 16511
+            },
+            "spectral": true,
+            "verifies": true
+          },
+          {
+            "check": [
+              {
+                "above_6db": 7,
+                "lines_mdb": [
+                  22304,
+                  18141,
+                  16461,
+                  14122,
+                  14623,
+                  11877,
+                  10406
+                ]
+              },
+              {
+                "above_6db": 3,
+                "lines_mdb": [
+                  11864,
+                  -4288,
+                  8454,
+                  -6232,
+                  733,
+                  6590,
+                  -2116
+                ]
+              },
+              {
+                "above_6db": 0,
+                "lines_mdb": [
+                  -9993,
+                  -1829,
+                  1860,
+                  -6870,
+                  -5435,
+                  4270,
+                  4223
+                ]
+              },
+              {
+                "above_6db": 0,
+                "lines_mdb": [
+                  935,
+                  3202,
+                  4849,
+                  -751,
+                  2614,
+                  1316,
+                  -26
+                ]
+              }
+            ],
+            "file": "66b72a4dd44d2e2d601ca94fdb5e8f694fb1c1ea63757c0b559cdb92076c7077",
+            "index": 553,
+            "repeat": {
+              "carrier": 1,
+              "harmonics_mdb": [
+                22938,
+                16687,
+                12228,
+                17816,
+                13259,
+                12348,
+                14299
+              ],
+              "hz_milli": 235862,
+              "order_ppm": 7075860,
+              "score_mdb": 17935
+            },
+            "spectral": true,
+            "verifies": true
+          },
+          {
+            "check": [
+              {
+                "above_6db": 7,
+                "lines_mdb": [
+                  21575,
+                  17649,
+                  16410,
+                  14906,
+                  14364,
+                  13961,
+                  6162
+                ]
+              },
+              {
+                "above_6db": 1,
+                "lines_mdb": [
+                  3392,
+                  -4496,
+                  6398,
+                  4548,
+                  3722,
+                  4799,
+                  -677
+                ]
+              },
+              {
+                "above_6db": 0,
+                "lines_mdb": [
+                  758,
+                  -2825,
+                  3990,
+                  3728,
+                  -3375,
+                  -7086,
+                  3406
+                ]
+              },
+              {
+                "above_6db": 0,
+                "lines_mdb": [
+                  3054,
+                  1750,
+                  1438,
+                  -63,
+                  3461,
+                  -6561,
+                  -5853
+                ]
+              }
+            ],
+            "file": "e5333a5fe5f6326d4c48d4be752011d94c1866aa90a469cdb5ec9bf0e8f2956f",
+            "index": 554,
+            "repeat": {
+              "carrier": 1,
+              "harmonics_mdb": [
+                19602,
+                17793,
+                18202,
+                12366,
+                15192,
+                13289,
+                9962
+              ],
+              "hz_milli": 235862,
+              "order_ppm": 7075860,
+              "score_mdb": 17697
+            },
+            "spectral": true,
+            "verifies": true
+          }
+        ],
+        "probe": {
+          "carrier": 1,
+          "hz_milli": 235862,
+          "increase_mdb": 15217,
+          "index": 551,
+          "score_mdb": 15217
+        },
+        "repeated": true
+      },
+      "peak": {
+        "checked": true,
+        "observations": [
+          {
+            "check": [
+              {
+                "above_6db": 7,
+                "lines_mdb": [
+                  36651,
+                  36398,
+                  30237,
+                  27946,
+                  30339,
+                  22490,
+                  22163
+                ]
+              },
+              {
+                "above_6db": 6,
+                "lines_mdb": [
+                  22024,
+                  17800,
+                  13817,
+                  15635,
+                  11136,
+                  1062,
+                  9338
+                ]
+              },
+              {
+                "above_6db": 3,
+                "lines_mdb": [
+                  11385,
+                  7356,
+                  6181,
+                  3538,
+                  3550,
+                  -2152,
+                  217
+                ]
+              },
+              {
+                "above_6db": 6,
+                "lines_mdb": [
+                  17160,
+                  17554,
+                  14256,
+                  8402,
+                  10913,
+                  -7484,
+                  6371
+                ]
+              }
+            ],
+            "file": "b6edb6fe7e4436700f33389d192f3c183e62bd478d5a436aee7774c03068dd10",
+            "index": 722,
+            "repeat": {
+              "carrier": 1,
+              "harmonics_mdb": [
+                33441,
+                30423,
+                29809,
+                27135,
+                26793,
+                24059,
+                22926
+              ],
+              "hz_milli": 236063,
+              "order_ppm": 7081895,
+              "score_mdb": 30202
+            },
+            "spectral": true,
+            "verifies": true
+          },
+          {
+            "check": [
+              {
+                "above_6db": 7,
+                "lines_mdb": [
+                  33894,
+                  31442,
+                  25666,
+                  25168,
+                  23445,
+                  18595,
+                  14491
+                ]
+              },
+              {
+                "above_6db": 3,
+                "lines_mdb": [
+                  18728,
+                  12638,
+                  19009,
+                  4961,
+                  2324,
+                  1298,
+                  2654
+                ]
+              },
+              {
+                "above_6db": 1,
+                "lines_mdb": [
+                  4397,
+                  6655,
+                  1477,
+                  2846,
+                  5196,
+                  2642,
+                  3273
+                ]
+              },
+              {
+                "above_6db": 4,
+                "lines_mdb": [
+                  15362,
+                  16615,
+                  11968,
+                  3166,
+                  -788,
+                  4927,
+                  6375
+                ]
+              }
+            ],
+            "file": "4bb44fd2d72884e77b2f9cacc7789ccd55489aa1508736d915fd1f9dfd9b3f5c",
+            "index": 723,
+            "repeat": {
+              "carrier": 1,
+              "harmonics_mdb": [
+                32806,
+                30310,
+                27621,
+                27091,
+                24076,
+                20898,
+                19861
+              ],
+              "hz_milli": 235862,
+              "order_ppm": 7075860,
+              "score_mdb": 29457
+            },
+            "spectral": true,
+            "verifies": true
+          },
+          {
+            "check": [
+              {
+                "above_6db": 7,
+                "lines_mdb": [
+                  32314,
+                  31487,
+                  31126,
+                  26362,
+                  23060,
+                  20980,
+                  20364
+                ]
+              },
+              {
+                "above_6db": 5,
+                "lines_mdb": [
+                  10732,
+                  8454,
+                  9921,
+                  12310,
+                  7892,
+                  2064,
+                  -11156
+                ]
+              },
+              {
+                "above_6db": 2,
+                "lines_mdb": [
+                  7714,
+                  3758,
+                  6089,
+                  -1500,
+                  255,
+                  -2969,
+                  2654
+                ]
+              },
+              {
+                "above_6db": 5,
+                "lines_mdb": [
+                  16727,
+                  22907,
+                  16942,
+                  12737,
+                  12349,
+                  -16784,
+                  1763
+                ]
+              }
+            ],
+            "file": "2ac1312beaed7826625495c1f65ee3a432ba20bb6bb8866acd6456f0b1679ab3",
+            "index": 724,
+            "repeat": {
+              "carrier": 1,
+              "harmonics_mdb": [
+                33387,
+                30348,
+                28503,
+                24246,
+                21866,
+                20775,
+                20455
+              ],
+              "hz_milli": 236063,
+              "order_ppm": 7081895,
+              "score_mdb": 29121
+            },
+            "spectral": true,
+            "verifies": true
+          }
+        ],
+        "probe": {
+          "carrier": 1,
+          "hz_milli": 236063,
+          "increase_mdb": 29330,
+          "index": 721,
+          "score_mdb": 29330
+        },
+        "repeated": true
+      }
+    }
+  },
+  "task": "ims"
+}

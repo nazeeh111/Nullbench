@@ -1,0 +1,82 @@
+{
+  "branches": {
+    "ambiguous": 2,
+    "moves": 8,
+    "unsupported": 247
+  },
+  "format": "nullbench-recurrence/1",
+  "parent": "b40dbff71732ab886ce63e11422a2209cbc47959291c64eb5649571a2f7a93e4",
+  "shift_checks": 48,
+  "target": {
+    "alternative": [
+      {
+        "full_periods": [
+          682,
+          682
+        ],
+        "motion": 5,
+        "origin": -3,
+        "required_jitter": 1
+      },
+      {
+        "full_periods": [
+          682,
+          682
+        ],
+        "motion": 15,
+        "origin": 3,
+        "required_jitter": 1
+      }
+    ],
+    "compatible_origins": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "extended": [
+      6,
+      14
+    ],
+    "first": [
+      5,
+      15
+    ],
+    "independent_origin": [
+      {
+        "interval": [
+          8,
+          12
+        ],
+        "samples": 0
+      },
+      {
+        "interval": [
+          7,
+          13
+        ],
+        "samples": 1
+      },
+      {
+        "interval": [
+          6,
+          14
+        ],
+        "samples": 2
+      },
+      {
+        "interval": [
+          5,
+          15
+        ],
+        "samples": 3
+      }
+    ],
+    "possible_rises": [
+      6
+    ]
+  }
+}
